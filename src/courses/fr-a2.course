@@ -1,0 +1,845 @@
+# French A2. Adds units to fr.course.
+
+=== placement
+? "Je me lève à sept heures" means…
+- I go to bed at seven.
+* I get up at seven.
+- I have breakfast at seven.
+- I leave at seven.
+unit: routine
+why: Se lever is to get up. The little word me goes with it when you talk about yourself.
+? Choose the right word: "Hier, j'___ au cinéma."
+- vais
+- irai
+* suis allé
+- aller
+unit: past
+why: Aller uses être in the past: je suis allé, I went.
+
+=== unit routine | Daily routine | Reflexive verbs, the time and how often.
+
+--- lesson fr-a2-morning | My morning | 7
+note:
+Many daily actions are **reflexive**: **je me** lève, **tu te** lèves, **il se** lève, **nous nous** levons.
+
+Before a vowel, me, te and se lose their e: **je m'habille**.
+words:
+je me lève = I get up
+je me douche = I take a shower | I shower
+je m'habille = I get dressed
+je me réveille = I wake up
+je me couche = I go to bed
+le petit déjeuner = breakfast | the breakfast
+le déjeuner = lunch | the lunch
+le dîner = dinner | the dinner
+tôt = early
+tard = late
+d'abord = first | first of all
+ensuite = then | next | afterwards
+sentences:
+Je me lève tôt. = I get up early.
+D'abord je me douche, ensuite je m'habille. = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+Tu te réveilles à quelle heure ? = What time do you wake up?
+Le samedi, je me couche tard. = On Saturdays I go to bed late. | I go to bed late on Saturdays.
+Le petit déjeuner est prêt. = Breakfast is ready.
+Mon frère se lève à sept heures. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+Je [me] lève tôt. = I get up early. ~ te, se
+Tu [te] douches le matin. = You shower in the morning. ~ me, se
+Il [se] couche tard. = He goes to bed late. ~ me, te
+
+--- lesson fr-a2-time | Telling the time | 7
+note:
+**Quelle heure est-il ?** What time is it? Answer **il est** trois heures.
+
+**Et demie** is half past, **et quart** quarter past, **moins le quart** quarter to.
+words:
+l'heure = hour | time | the hour
+la minute = minute | the minute
+la montre = watch | the watch
+et demie = half past
+et quart = quarter past
+moins le quart = quarter to
+midi = noon | midday
+minuit = midnight
+la semaine = week | the week
+le mois = month | the month
+avant = before | earlier
+maintenant = now
+sentences:
+Quelle heure est-il ? = What time is it? | What's the time?
+Il est trois heures et demie. = It is half past three. | It's half past three. | It's three thirty.
+Il est une heure et quart. = It is a quarter past one. | It's quarter past one.
+Il est cinq heures moins le quart. = It is a quarter to five. | It's quarter to five.
+Le cours commence à neuf heures. = The class starts at nine. | The lesson starts at nine o'clock.
+Je n'ai pas le temps maintenant. = I don't have time now. | I do not have time right now.
+gaps:
+[Il] est trois heures. = It is three o'clock. ~ Elle, Ce
+Il est [midi]. = It is noon. ~ jour, matin
+Il est deux heures et [demie]. = It is half past two. ~ quart, heure
+
+--- lesson fr-a2-often | How often | 6
+note:
+**Ne ... jamais** means never: **je ne mange jamais de viande**.
+
+After a negative, **un, une, des, du** become **de**.
+words:
+jamais = never
+presque toujours = almost always | nearly always
+souvent = often
+chaque jour = every day | each day
+une fois = once | one time
+encore = again | still
+le week-end = weekend | the weekend
+le sport = sport | sports
+courir = to run | run
+lire = to read | read
+se reposer = to rest | rest
+d'habitude = usually
+sentences:
+Je ne mange jamais de viande. = I never eat meat.
+Je fais du sport chaque jour. = I do sport every day. | I exercise every day. | I play sport every day.
+Le week-end, je me repose. = At the weekend I rest. | I rest at the weekend. | On weekends I rest.
+D'habitude, je lis avant de dormir. = I usually read before sleeping. | Usually I read before I sleep.
+Je cours souvent le matin. = I often run in the morning.
+Dis-le encore une fois. = Say it again. | Say it one more time.
+gaps:
+Je ne bois [jamais] de café. = I never drink coffee. ~ toujours, souvent
+Je fais [du] sport. = I do sport. ~ de, la
+Je lis avant de [dormir]. = I read before sleeping. ~ dors, dormi
+
+=== unit home | At home | Rooms, furniture and chores.
+
+--- lesson fr-a2-rooms | Rooms | 7
+note:
+**Il y a** means there is and there are, and never changes.
+
+**En haut** is upstairs and **en bas** downstairs.
+words:
+la cuisine = kitchen | the kitchen
+le salon = living room | the living room
+la chambre = bedroom | room | the bedroom
+la salle à manger = dining room | the dining room
+la salle de bain = bathroom | the bathroom
+le jardin = garden | the garden | yard
+la porte = door | the door
+la fenêtre = window | the window
+l'escalier = stairs | the stairs | staircase
+en haut = upstairs
+en bas = downstairs
+il y a = there is | there are
+sentences:
+Il y a deux chambres en haut. = There are two bedrooms upstairs.
+La cuisine est en bas. = The kitchen is downstairs.
+Mon appartement a un petit jardin. = My flat has a small garden. | My apartment has a small garden.
+Ouvre la fenêtre, s'il te plaît. = Open the window, please.
+Est-ce qu'il y a une salle de bain ici ? = Is there a bathroom here?
+Le salon est très grand. = The living room is very big.
+gaps:
+[Il y a] trois portes. = There are three doors. ~ Elles sont, C'est
+La cuisine [est] en bas. = The kitchen is downstairs. ~ a, es
+Le jardin est [petit]. = The garden is small. ~ petite, petits
+
+--- lesson fr-a2-furniture | Furniture | 7
+note:
+**Sur** on, **sous** under, **à côté de** next to, **devant** in front of, **derrière** behind.
+
+**De + le** becomes **du**: **à côté du lit**.
+words:
+la table = table | the table
+la chaise = chair | the chair
+le lit = bed | the bed
+le canapé = sofa | couch | the sofa
+l'armoire = wardrobe | cupboard | the wardrobe
+la lampe = lamp | the lamp
+le frigo = fridge | refrigerator | the fridge
+sur = on | on top of
+sous = under | underneath | below
+à côté de = next to | beside
+devant = in front of
+derrière = behind
+sentences:
+Le chat est sous la table. = The cat is under the table.
+La lampe est sur l'armoire. = The lamp is on the wardrobe. | The lamp is on top of the wardrobe.
+La chaise est à côté du lit. = The chair is next to the bed. | The chair is beside the bed.
+Il y a du lait dans le frigo. = There is milk in the fridge.
+Le chien dort derrière le canapé. = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+Il n'y a rien devant la porte. = There is nothing in front of the door.
+gaps:
+Le chat est [sous] la chaise. = The cat is under the chair. ~ sur, devant
+La chaise est à côté [du] lit. = The chair is next to the bed. ~ de le, de la
+Il y a [du] lait. = There is some milk. ~ de la, des
+
+--- lesson fr-a2-chores | Chores | 7
+note:
+**Je dois** + verb means I have to: **je dois nettoyer**.
+
+**Il faut** is a general must: **il faut acheter du pain**.
+words:
+nettoyer = to clean | clean
+laver = to wash | wash
+cuisiner = to cook | cook
+repasser = to iron | iron
+la poubelle = bin | rubbish | trash | the bin
+les vêtements = clothes | clothing | the clothes
+la vaisselle = dishes | washing-up | the dishes
+je dois = I have to | I must
+il faut = one has to | you have to | it is necessary to
+aider = to help | help
+le sol = floor | ground | the floor
+sale = dirty
+sentences:
+Je dois nettoyer la cuisine. = I have to clean the kitchen. | I must clean the kitchen.
+Tu peux m'aider avec la vaisselle ? = Can you help me with the dishes?
+Il faut sortir la poubelle. = The bin has to go out. | We have to take out the trash. | You have to take out the rubbish.
+Mon père cuisine très bien. = My father cooks very well. | My dad cooks very well.
+Le sol est sale. = The floor is dirty.
+Je lave les vêtements le dimanche. = I wash the clothes on Sundays. | I do the laundry on Sunday.
+gaps:
+Je [dois] nettoyer. = I have to clean. ~ doit, devoir
+Il [faut] laver la vaisselle. = The dishes need washing. ~ faux, fait
+Le sol [est] sale. = The floor is dirty. ~ es, a
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson fr-a2-clothes | Clothes | 7
+note:
+**Porter** means to wear (and also to carry).
+
+**Essayer** is to try, and to try on.
+words:
+la chemise = shirt | the shirt
+le tee-shirt = t-shirt | tshirt
+le pantalon = trousers | pants | the trousers
+la jupe = skirt | the skirt
+la robe = dress | the dress
+les chaussures = shoes | the shoes
+le manteau = coat | the coat
+le chapeau = hat | the hat
+la veste = jacket | the jacket
+porter = to wear | to carry | wear
+essayer = to try | to try on | try on
+la taille = size | the size
+sentences:
+Elle porte une jolie robe. = She is wearing a pretty dress. | She's wearing a nice dress.
+Je peux essayer cette veste ? = Can I try on this jacket? | May I try this jacket on?
+J'ai besoin d'un nouveau manteau. = I need a new coat.
+Quelle est votre taille ? = What is your size? | What size are you?
+Ces chaussures sont très confortables. = These shoes are very comfortable.
+Le pantalon est trop long. = The trousers are too long. | The pants are too long.
+gaps:
+Ces chaussures [sont] chères. = These shoes are expensive. ~ est, es
+Elle [porte] une jupe. = She is wearing a skirt. ~ portes, portent
+J'ai besoin d'[un] chapeau. = I need a hat. ~ une, des
+
+--- lesson fr-a2-colours | Colours | 6
+note:
+Colours follow the noun and agree: **une chemise verte**, **des chaussures noires**.
+
+**Orange** and **marron** never change.
+words:
+rouge = red
+bleu = blue
+vert = green
+jaune = yellow
+noir = black
+blanc = white
+gris = grey | gray
+marron = brown
+orange = orange
+rose = pink
+joli = pretty | nice | lovely
+moche = ugly
+sentences:
+La chemise est rouge. = The shirt is red.
+Je voudrais les chaussures noires. = I would like the black shoes. | I'd like the black shoes.
+Ma couleur préférée est le vert. = My favourite colour is green. | My favorite color is green.
+Le ciel est bleu. = The sky is blue.
+Je n'aime pas le manteau gris. = I don't like the grey coat. | I do not like the gray coat.
+Quelle jolie jupe ! = What a pretty skirt! | What a nice skirt!
+gaps:
+La robe est [verte]. = The dress is green. ~ vert, verts
+Les chaussures sont [noires]. = The shoes are black. ~ noir, noirs
+La jupe est [blanche]. = The skirt is white. ~ blanc, blancs
+
+--- lesson fr-a2-paying | At the shop | 7
+note:
+**Ce** (this) changes: **ce livre**, **cet homme**, **cette maison**, **ces chaussures**.
+
+**Trop** means too: **trop cher**.
+words:
+le magasin = shop | store | the shop
+le prix = price | the price
+cher = expensive
+bon marché = cheap | inexpensive
+la carte bancaire = bank card | debit card
+les espèces = cash | the cash
+la monnaie = change | coins | the change
+le sac = bag | the bag
+le reçu = receipt | the receipt
+chercher = to look for | to search | search
+payer = to pay | pay
+trop = too | too much
+sentences:
+C'est trop cher. = It is too expensive. | It's too expensive. | That's too expensive.
+Vous prenez la carte ? = Do you take cards? | Do you accept cards?
+Je paie en espèces. = I am paying in cash. | I'm paying cash. | I pay in cash.
+Je cherche une chemise bon marché. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+Vous pouvez me donner le reçu ? = Can you give me the receipt? | Could you give me the receipt?
+Voici votre monnaie. = Here is your change.
+gaps:
+Je [cherche] un manteau. = I am looking for a coat. ~ cherches, cherchez
+C'est [trop] cher. = It is too expensive. ~ très de, beaucoup de
+Je paie [par] carte. = I pay by card. ~ dans, sur
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson fr-a2-market | At the market | 7
+note:
+For amounts use **un kilo de**, **un litre de**, **une douzaine de**, with no article after de.
+
+**Ça fait combien en tout ?** asks for the total.
+words:
+la pomme = apple | the apple
+le citron = lemon | the lemon
+la banane = banana | the banana
+la tomate = tomato | the tomato
+la pomme de terre = potato | the potato
+l'oignon = onion | the onion
+l'œuf = egg | the egg
+la viande = meat | the meat
+le riz = rice | the rice
+le kilo = kilo | kilogram | the kilo
+le litre = litre | liter | the litre
+frais = fresh | cool
+sentences:
+Un kilo de pommes, s'il vous plaît. = A kilo of apples, please.
+Les œufs sont frais. = The eggs are fresh.
+J'ai besoin d'oignons et de tomates. = I need onions and tomatoes.
+Ça fait combien en tout ? = How much is it all? | How much altogether?
+Je ne mange pas de viande. = I don't eat meat. | I do not eat meat.
+J'achète un litre de lait. = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+Un kilo [de] tomates. = A kilo of tomatoes. ~ des, en
+Les œufs [sont] frais. = The eggs are fresh. ~ est, es
+J'achète [une] pomme. = I buy an apple. ~ un, des
+
+--- lesson fr-a2-restaurant | At a restaurant | 7
+note:
+The waiter may ask **Qu'est-ce que vous prenez ?** What will you have? Answer **pour moi, la soupe**.
+
+**En entrée** is the starter and **en dessert** dessert.
+words:
+le restaurant = restaurant | the restaurant
+le serveur = waiter | the waiter
+le menu = menu | the menu | set meal
+la soupe = soup | the soup
+la salade = salad | the salad
+le dessert = dessert | the dessert
+la réservation = reservation | booking | the reservation
+le pourboire = tip | the tip
+pour moi = for me
+délicieux = delicious | tasty
+salé = salty | savoury
+sucré = sweet
+sentences:
+J'ai une réservation pour deux. = I have a reservation for two. | I have a booking for two.
+Vous pouvez m'apporter le menu ? = Could you bring me the menu? | Can you bring me the menu?
+Pour moi, la soupe, s'il vous plaît. = The soup for me, please. | For me, the soup, please.
+En dessert, je voudrais une glace. = For dessert I would like an ice cream. | I'd like ice cream for dessert.
+C'est vraiment délicieux. = It is really delicious. | It's really tasty.
+La soupe est trop salée. = The soup is too salty.
+gaps:
+J'ai [une] réservation. = I have a reservation. ~ un, des
+[Pour] moi, la salade. = The salad for me. ~ Par, De
+La soupe est [salée]. = The soup is salty. ~ salé, salés
+
+--- lesson fr-a2-tastes | Likes and tastes | 7
+note:
+**J'adore** is stronger than j'aime. **Je préfère** means I prefer; **je déteste** means I hate.
+
+**Goûter** means to taste.
+words:
+j'adore = I love | I adore
+je préfère = I prefer
+détester = to hate | hate
+le chocolat = chocolate | the chocolate
+la glace = ice cream | ice | the ice cream
+le sucre = sugar | the sugar
+le sel = salt | the salt
+épicé = spicy | hot
+amer = bitter
+goûter = to taste | to try | taste
+la nourriture = food | the food
+le goût = taste | flavour | the taste
+sentences:
+J'adore le chocolat. = I love chocolate.
+Je préfère le poisson à la viande. = I prefer fish to meat.
+Tu veux goûter la sauce ? = Do you want to try the sauce? | Would you like to taste the sauce?
+La nourriture indienne est épicée. = Indian food is spicy.
+Je ne prends pas de sucre dans mon café. = I don't take sugar in my coffee.
+Cette glace a un goût bizarre. = This ice cream tastes strange. | This ice cream has a strange taste.
+gaps:
+J'[adore] la glace. = I love ice cream. ~ adores, adorent
+Je préfère le thé [au] café. = I prefer tea to coffee. ~ à le, de
+La sauce est [épicée]. = The sauce is spicy. ~ épicé, épicés
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson fr-a2-body | The body | 7
+note:
+To say something hurts: **j'ai mal à la** tête, **au** dos, **aux** pieds.
+
+French uses **the** with body parts.
+words:
+la tête = head | the head
+la main = hand | the hand
+le pied = foot | the foot
+le bras = arm | the arm
+la jambe = leg | the leg
+l'œil = eye | the eye
+la bouche = mouth | the mouth
+la dent = tooth | the tooth
+le dos = back | the back
+le ventre = stomach | belly | the stomach
+j'ai mal = it hurts | I'm in pain
+le corps = body | the body
+sentences:
+J'ai mal à la tête. = My head hurts. | I have a headache.
+J'ai mal aux pieds. = My feet hurt.
+J'ai les yeux verts. = I have green eyes.
+J'ai très mal au dos. = My back hurts a lot.
+Lave-toi les mains avant de manger. = Wash your hands before eating. | Wash your hands before you eat.
+L'enfant a mal au ventre. = The child has a stomach ache. | The child's stomach hurts.
+gaps:
+J'ai mal [à la] jambe. = My leg hurts. ~ au, aux
+J'ai mal [au] dos. = My back hurts. ~ à la, aux
+J'ai mal [aux] dents. = My teeth hurt. ~ au, à la
+
+--- lesson fr-a2-ill | Feeling ill | 7
+note:
+**Avoir** appears in many states: **j'ai de la fièvre**, **j'ai froid**, **j'ai soif**, **j'ai faim**.
+
+**Être malade** is to be ill.
+words:
+malade = ill | sick
+la fièvre = fever | the fever
+la toux = cough | the cough
+le rhume = cold | the cold
+fatigué = tired
+mieux = better
+pire = worse
+avoir froid = to be cold | be cold
+avoir chaud = to be hot | be hot
+avoir faim = to be hungry | be hungry
+avoir soif = to be thirsty | be thirsty
+avoir sommeil = to be sleepy | be sleepy
+sentences:
+Je suis malade. = I am ill. | I'm sick.
+J'ai de la fièvre et de la toux. = I have a fever and a cough. | I've got a temperature and a cough.
+Je me sens mieux aujourd'hui. = I feel better today.
+Elle est très fatiguée. = She is very tired.
+Tu as soif ? = Are you thirsty?
+Je ne sors pas parce que j'ai un rhume. = I'm not going out because I have a cold.
+gaps:
+J'[ai] froid. = I am cold. ~ suis, es
+Je [suis] malade. = I am ill. ~ ai, es
+Il a [de la] fièvre. = He has a fever. ~ du, des
+
+--- lesson fr-a2-doctor | At the doctor | 7
+note:
+**Vous devez** means you must. **Vous devriez** is softer: you should.
+
+A chemist is **la pharmacie**.
+words:
+le médecin = doctor | the doctor
+la pharmacie = pharmacy | chemist | the pharmacy
+l'ordonnance = prescription | the prescription
+le comprimé = tablet | pill | the tablet
+l'hôpital = hospital | the hospital
+le rendez-vous = appointment | meeting | date
+la santé = health | the health
+vous devez = you must | you have to
+reposez-vous = rest | get some rest
+depuis hier = since yesterday
+deux fois par jour = twice a day
+l'urgence = emergency | the emergency
+sentences:
+J'ai besoin d'un rendez-vous chez le médecin. = I need an appointment with the doctor.
+Où est la pharmacie la plus proche ? = Where is the nearest pharmacy? | Where's the closest chemist?
+Prenez ce comprimé deux fois par jour. = Take this tablet twice a day.
+Je me sens mal depuis hier. = I have felt ill since yesterday. | I've felt bad since yesterday.
+Vous devez vous reposer et boire beaucoup d'eau. = You must rest and drink lots of water. | You have to rest and drink plenty of water.
+C'est une urgence. = It is an emergency. | It's an emergency.
+gaps:
+J'ai besoin d'[un] rendez-vous. = I need an appointment. ~ une, des
+Je suis malade [depuis] hier. = I have been ill since yesterday. ~ pour, dans
+Vous [devez] boire de l'eau. = You must drink water. ~ doit, devons
+
+=== unit past | Talking about the past | The passé composé: what you did.
+
+--- lesson fr-a2-did | What I did | 8
+note:
+The **passé composé** is **avoir** + a past form: **j'ai parlé**, **tu as mangé**, **il a travaillé**.
+
+-er verbs end in **-é**.
+words:
+hier = yesterday
+hier soir = last night | yesterday evening
+la semaine dernière = last week
+l'année dernière = last year
+j'ai parlé = I spoke | I talked
+j'ai travaillé = I worked
+j'ai acheté = I bought
+j'ai cuisiné = I cooked
+j'ai visité = I visited
+j'ai regardé = I watched | I looked
+j'ai appelé = I called
+j'ai étudié = I studied
+sentences:
+Hier, j'ai beaucoup travaillé. = Yesterday I worked a lot. | I worked a lot yesterday.
+Hier soir, j'ai appelé ma mère. = Last night I called my mother. | I called my mum last night.
+L'année dernière, j'ai visité Paris. = Last year I visited Paris. | I visited Paris last year.
+J'ai acheté un cadeau pour toi. = I bought a present for you. | I bought you a gift.
+Tu as étudié hier soir ? = Did you study last night?
+La semaine dernière, j'ai parlé au directeur. = Last week I spoke to the director. | I talked to the director last week.
+gaps:
+J'[ai] mangé une pomme. = I ate an apple. ~ suis, as
+Tu [as] travaillé hier. = You worked yesterday. ~ es, a
+Ils [ont] regardé la télé. = They watched TV. ~ sont, avons
+
+--- lesson fr-a2-irregular | Irregular past forms | 8
+note:
+Some past forms must be learned: **fait** (faire), **pris** (prendre), **vu** (voir), **bu** (boire), **lu** (lire), **eu** (avoir), **été** (être).
+
+All of these use **avoir**.
+words:
+j'ai fait = I did | I made
+j'ai pris = I took
+j'ai vu = I saw
+j'ai bu = I drank
+j'ai lu = I read it
+j'ai eu = I had
+j'ai été = I have been | I was
+j'ai écrit = I wrote
+j'ai compris = I understood
+j'ai mis = I put
+soudain = suddenly
+alors = then | so
+sentences:
+Qu'est-ce que tu as fait hier ? = What did you do yesterday?
+J'ai vu un bon film. = I saw a good film. | I watched a good movie.
+Nous avons pris le train. = We took the train.
+J'ai bu un café avec Léa. = I had a coffee with Léa. | I drank a coffee with Léa.
+Je n'ai pas compris la question. = I didn't understand the question. | I did not understand the question.
+J'ai écrit une lettre à ma grand-mère. = I wrote a letter to my grandmother.
+gaps:
+J'ai [fait] la cuisine. = I did the cooking. ~ faire, fais
+Tu as [vu] ce film ? = Have you seen this film? ~ voir, vois
+Il a [pris] le bus. = He took the bus. ~ prendre, prend
+
+--- lesson fr-a2-wentwas | Going and coming | 8
+note:
+Verbs of movement use **être** in the past, and the past form agrees: **il est allé**, **elle est allée**.
+
+These include **aller, venir, arriver, partir, rester**.
+words:
+je suis allé = I went
+elle est allée = she went
+je suis venu = I came
+je suis arrivé = I arrived
+je suis parti = I left
+je suis resté = I stayed
+je suis rentré = I got home | I came back
+je suis né = I was born
+les vacances = holiday | holidays | vacation
+amusant = fun | funny
+toute la journée = all day | the whole day
+c'était = it was
+sentences:
+Samedi, je suis allé à la plage. = On Saturday I went to the beach. | I went to the beach on Saturday.
+La fête, c'était très amusant. = The party was a lot of fun. | The party was very fun.
+Elle est allée au musée. = She went to the museum.
+Je suis resté à la maison toute la journée. = I stayed at home all day.
+Nous sommes arrivés tard. = We arrived late.
+Je suis né en France. = I was born in France.
+gaps:
+Je [suis] allé au cinéma. = I went to the cinema. ~ ai, es
+Elle est [partie] tôt. = She left early. ~ parti, partir
+Ils [sont] venus hier. = They came yesterday. ~ ont, est
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson fr-a2-station | At the station | 7
+note:
+**Un aller-retour** is a return ticket; **un aller simple** is one way.
+
+**À quelle heure part le train ?** asks when it leaves.
+words:
+l'aéroport = airport | the airport
+l'avion = plane | airplane | the plane
+le quai = platform | the platform
+les bagages = luggage | baggage | the luggage
+la valise = suitcase | the suitcase
+le passeport = passport | the passport
+l'horaire = timetable | schedule
+le retard = delay | lateness | the delay
+un aller-retour = return ticket | a round trip
+partir = to leave | leave
+arriver = to arrive | arrive
+rater = to miss | to fail | miss
+sentences:
+À quelle heure arrive le train ? = What time does the train arrive?
+Un aller-retour, s'il vous plaît. = A return ticket, please. | A round-trip ticket, please.
+Ma valise est très lourde. = My suitcase is very heavy.
+L'avion a du retard. = The plane is delayed. | The flight is late.
+J'ai perdu mon passeport. = I have lost my passport. | I've lost my passport.
+De quel quai part le train ? = Which platform does the train leave from?
+gaps:
+Le train [part] à huit heures. = The train leaves at eight. ~ pars, partons
+L'avion a [du] retard. = The plane is delayed. ~ de la, des
+J'ai raté [le] bus. = I missed the bus. ~ la, les
+
+--- lesson fr-a2-hotel | At the hotel | 7
+note:
+**Je souhaiterais** is a very polite I would like.
+
+**Compris** means included.
+words:
+la clé = key | the key
+la réception = reception | the reception
+la douche = shower | the shower
+la serviette = towel | napkin | the towel
+compris = included | understood
+la nuit = night | the night
+une chambre double = a double room
+une chambre simple = a single room
+réserver = to book | to reserve | book
+je souhaiterais = I would like
+libre = free | available | vacant
+le séjour = stay | the stay
+sentences:
+Je souhaiterais réserver une chambre double. = I would like to book a double room. | I'd like to reserve a double room.
+Le petit déjeuner est-il compris ? = Is breakfast included?
+Voici votre clé. = Here is your key. | Here's your key.
+Il n'y a pas de serviettes dans la salle de bain. = There are no towels in the bathroom.
+Nous restons trois nuits. = We are staying three nights. | We're staying for three nights.
+Vous avez une chambre libre ? = Do you have a free room? | Do you have a room available?
+gaps:
+Je voudrais [une] chambre. = I would like a room. ~ un, des
+Il n'y a pas [de] serviettes. = There are no towels. ~ des, les
+[Voici] votre clé. = Here is your key. ~ Voilà pas, Où
+
+--- lesson fr-a2-directions | Directions | 7
+note:
+Polite commands: **continuez** go on, **tournez** turn, **prenez** take, **traversez** cross.
+
+**Tout droit** means straight ahead.
+words:
+tout droit = straight ahead | straight on
+le coin = corner | the corner
+la rue = street | the street
+la place = square | place | seat
+le feu rouge = traffic light | red light
+le pont = bridge | the bridge
+continuez = go on | continue | carry on
+tournez = turn
+traversez = cross
+le plan = map | plan | the map
+perdu = lost
+à dix minutes = ten minutes away
+sentences:
+Continuez tout droit. = Go straight ahead. | Carry straight on.
+Tournez à gauche au coin. = Turn left at the corner.
+Traversez le pont et prenez la rue à droite. = Cross the bridge and take the street on the right.
+Je suis perdu. Vous avez un plan ? = I am lost. Do you have a map? | I'm lost. Do you have a map?
+La place est à dix minutes. = The square is ten minutes away.
+Tournez à droite au feu rouge. = Turn right at the traffic light. | Turn right at the red light.
+gaps:
+[Continuez] tout droit. = Go straight ahead. ~ Continuer, Continuons pas
+Tournez [à] droite. = Turn right. ~ en, de
+Prenez [la] rue à gauche. = Take the street on the left. ~ le, les
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson fr-a2-jobs | Jobs | 7
+note:
+With jobs, French drops the article: **je suis professeur**.
+
+Many jobs have a feminine form: **l'infirmier**, **l'infirmière**.
+words:
+le professeur = teacher | the teacher
+l'infirmier = nurse | the nurse
+l'ingénieur = engineer | the engineer
+le cuisinier = cook | chef | the cook
+l'avocat = lawyer | the lawyer
+le policier = police officer | policeman | the police officer
+l'étudiant = student | the student
+le patron = boss | the boss
+l'entreprise = company | firm | the company
+le bureau = office | desk | the office
+le salaire = salary | pay | wage
+le travail = work | job | the job
+sentences:
+Je suis ingénieur. = I am an engineer. | I'm an engineer.
+Mon patron est très sympa. = My boss is very nice. | My boss is very friendly.
+Qu'est-ce que tu fais comme travail ? = What do you do for a living? | What is your job?
+Je travaille dans un bureau. = I work in an office.
+L'entreprise cherche un cuisinier. = The company is looking for a cook.
+Le salaire n'est pas très élevé. = The salary is not very high. | The pay isn't very high.
+gaps:
+Je suis [professeur]. = I am a teacher. ~ un professeur, le professeur
+Je travaille [dans] un bureau. = I work in an office. ~ sur, à la
+Mon patron [est] sympa. = My boss is nice. ~ a, es
+
+--- lesson fr-a2-office | At the office | 7
+note:
+**Être en train de** + verb says what you are doing right now.
+
+**Venir de** + verb means to have just: **je viens d'arriver**.
+words:
+le mail = email | mail | the email
+l'ordinateur = computer | the computer
+la réunion = meeting | the meeting
+le rapport = report | relationship | the report
+l'appel = call | the call
+occupé = busy
+je suis en train de = I am in the middle of | I'm busy
+je viens juste de = I have just | I just
+envoyer = to send | send
+terminer = to finish | finish
+commencer = to start | to begin | start
+demain matin = tomorrow morning
+sentences:
+J'ai une réunion à dix heures. = I have a meeting at ten. | I have a meeting at ten o'clock.
+Je suis en train d'écrire un rapport. = I am writing a report. | I'm writing a report.
+Je viens d'envoyer le mail. = I have just sent the email. | I just sent the email.
+Mon ordinateur ne marche pas. = My computer does not work. | My computer isn't working.
+Je suis occupé en ce moment. = I am busy at the moment. | I'm busy right now.
+Nous terminons le projet demain. = We are finishing the project tomorrow. | We'll finish the project tomorrow.
+gaps:
+Je viens [d']arriver. = I have just arrived. ~ à, que
+J'ai [un] appel. = I have a call. ~ une, des
+Nous [commençons] à neuf heures. = We start at nine. ~ commencons pas, commencez
+
+--- lesson fr-a2-study | School and study | 7
+note:
+**Savoir** is to know a fact or how to do something; **connaître** is to know a person or place.
+
+**Apprendre à** + verb means to learn to.
+words:
+l'école = school | the school
+l'université = university | the university
+l'examen = exam | test | the exam
+les devoirs = homework | the homework
+le livre = book | the book
+le cahier = notebook | exercise book
+le stylo = pen | the pen
+la question = question | the question
+la réponse = answer | the answer
+savoir = to know | know
+connaître = to know | to be familiar with
+réussir = to succeed | to pass | succeed
+sentences:
+J'ai un examen demain. = I have an exam tomorrow. | I've got a test tomorrow.
+Tu as fait tes devoirs ? = Have you done your homework? | Did you do your homework?
+Je ne sais pas la réponse. = I don't know the answer.
+Je connais ton professeur. = I know your teacher.
+J'étudie à l'université. = I study at university. | I'm studying at the university.
+Je veux réussir l'examen. = I want to pass the exam.
+gaps:
+Je ne [sais] pas. = I don't know. ~ connais, savoir
+Je [connais] Paul. = I know Paul. ~ sais, connaître
+J'apprends [à] nager. = I am learning to swim. ~ de, pour
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson fr-a2-weather | The weather | 7
+note:
+Most weather uses **il fait**: **il fait beau**, **il fait froid**, **il fait chaud**.
+
+For rain and snow: **il pleut**, **il neige**.
+words:
+le temps = weather | time | the weather
+il fait beau = the weather is nice | it is nice out
+il fait froid = it is cold | it's cold
+il fait chaud = it is hot | it's hot
+il y a du vent = it is windy | it's windy
+il pleut = it rains | it is raining
+il neige = it snows | it is snowing
+le nuage = cloud | the cloud
+la pluie = rain | the rain
+la neige = snow | the snow
+le parapluie = umbrella | the umbrella
+le degré = degree | the degree
+sentences:
+Il fait très chaud aujourd'hui. = It is very hot today. | Today it's really hot.
+Demain, il va pleuvoir. = It is going to rain tomorrow. | It's going to rain tomorrow.
+Prends ton parapluie, il pleut. = Take your umbrella, it's raining.
+En hiver, il neige à la montagne. = In winter it snows in the mountains.
+Il fait vingt degrés. = It is twenty degrees. | It's twenty degrees.
+Je n'aime pas quand il y a du vent. = I don't like it when it is windy.
+gaps:
+Il [fait] froid. = It is cold. ~ est, a
+Il [pleut] beaucoup. = It rains a lot. ~ pluie, pleuvoir
+Il y a [du] vent. = It is windy. ~ de la, des
+
+--- lesson fr-a2-seasons | Months and seasons | 7
+note:
+In spring is **au printemps**; the other seasons take **en**: **en été**, **en automne**, **en hiver**.
+
+Dates: **le trois mai**.
+words:
+le printemps = spring | the spring
+l'été = summer | the summer
+l'automne = autumn | fall
+l'hiver = winter | the winter
+janvier = January
+mars = March
+mai = May
+juillet = July
+septembre = September
+décembre = December
+l'anniversaire = birthday | anniversary | the birthday
+la date = date | the date
+sentences:
+Mon anniversaire est en juillet. = My birthday is in July.
+En été, nous allons à la mer. = In summer we go to the sea.
+Aujourd'hui, c'est le trois mai. = Today is the third of May. | Today is May the third.
+Les feuilles tombent en automne. = The leaves fall in autumn. | Leaves fall in the autumn.
+C'est quand, ton anniversaire ? = When is your birthday?
+Le printemps est ma saison préférée. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+Il fait chaud [en] été. = It is hot in summer. ~ au, à
+Il pleut [au] printemps. = It rains in spring. ~ en, à
+Le deux [janvier]. = The second of January. ~ jour, mois
+
+--- lesson fr-a2-nature | Nature and animals | 7
+note:
+To compare: **plus ... que** (more than), **moins ... que** (less than), **aussi ... que** (as ... as).
+
+Better is **meilleur** for things.
+words:
+la montagne = mountain | the mountain
+la rivière = river | the river
+la mer = sea | the sea
+la forêt = forest | the forest
+l'arbre = tree | the tree
+la fleur = flower | the flower
+le cheval = horse | the horse
+l'oiseau = bird | the bird
+la vache = cow | the cow
+le lac = lake | the lake
+plus que = more than
+moins que = less than
+sentences:
+La rivière est plus longue que le lac. = The river is longer than the lake.
+J'aime marcher dans la forêt. = I like walking in the forest. | I like to walk in the woods.
+Il y a beaucoup d'oiseaux dans l'arbre. = There are many birds in the tree.
+Le cheval est plus grand que le chien. = The horse is bigger than the dog.
+Cette fleur est très belle. = This flower is very beautiful. | This flower is very pretty.
+La mer est moins froide que le lac. = The sea is less cold than the lake. | The sea is not as cold as the lake.
+gaps:
+La mer est plus grande [que] le lac. = The sea is bigger than the lake. ~ de, comme
+Il y a [une] fleur. = There is a flower. ~ un, des
+La montagne est [plus] haute. = The mountain is higher. ~ très que, trop que

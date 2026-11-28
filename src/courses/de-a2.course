@@ -1,0 +1,845 @@
+# German A2. Adds units to de.course.
+
+=== placement
+? "Ich stehe um sieben Uhr auf" means…
+- I go to bed at seven.
+* I get up at seven.
+- I have breakfast at seven.
+- I leave at seven.
+unit: routine
+why: Aufstehen is to get up. The prefix auf jumps to the end of the sentence.
+? Choose the right word: "Gestern ___ ich ins Kino gegangen."
+- habe
+* bin
+- war
+- werde
+unit: past
+why: Verbs of movement use sein in the past: ich bin gegangen.
+
+=== unit routine | Daily routine | Separable verbs, the time and how often.
+
+--- lesson de-a2-morning | My morning | 7
+note:
+Some verbs **split**: **aufstehen** becomes **ich stehe … auf**. The prefix goes to the end.
+
+Reflexive verbs take **mich, dich, sich**: **ich wasche mich**.
+words:
+ich stehe auf = I get up
+ich dusche = I take a shower | I shower
+ich ziehe mich an = I get dressed
+ich wache auf = I wake up
+ich gehe ins Bett = I go to bed
+das Frühstück = breakfast | the breakfast
+das Mittagessen = lunch | the lunch
+das Abendessen = dinner | the dinner
+früh = early
+spät = late
+zuerst = first | at first
+danach = after that | afterwards | then
+sentences:
+Ich stehe früh auf. = I get up early.
+Zuerst dusche ich, danach ziehe ich mich an. = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+Wann wachst du auf? = What time do you wake up? | When do you wake up?
+Am Samstag gehe ich spät ins Bett. = On Saturday I go to bed late. | I go to bed late on Saturdays.
+Das Frühstück ist fertig. = Breakfast is ready.
+Mein Bruder steht um sieben Uhr auf. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+Ich stehe früh [auf]. = I get up early. ~ an, ab
+Ich ziehe [mich] an. = I get dressed. ~ dich, sich
+Er [steht] um acht auf. = He gets up at eight. ~ stehe, stehst
+
+--- lesson de-a2-time | Telling the time | 7
+note:
+**Wie spät ist es?** What time is it? Answer **es ist drei Uhr**.
+
+Careful: **halb vier** means half past **three**, halfway to four.
+words:
+die Uhr = clock | watch | o'clock | the clock
+die Stunde = hour | the hour
+die Minute = minute | the minute
+halb vier = half past three | three thirty
+Viertel nach = quarter past
+Viertel vor = quarter to
+der Mittag = noon | midday
+die Mitternacht = midnight
+die Woche = week | the week
+der Monat = month | the month
+vorher = before | beforehand
+jetzt = now
+sentences:
+Wie spät ist es? = What time is it? | What's the time?
+Es ist halb vier. = It is half past three. | It's half past three. | It's three thirty.
+Es ist Viertel nach eins. = It is a quarter past one. | It's quarter past one.
+Es ist Viertel vor fünf. = It is a quarter to five. | It's quarter to five.
+Der Kurs beginnt um neun Uhr. = The class starts at nine. | The course starts at nine o'clock.
+Ich habe jetzt keine Zeit. = I don't have time now. | I do not have time right now.
+gaps:
+Es [ist] drei Uhr. = It is three o'clock. ~ sind, hat
+Der Film beginnt [um] acht. = The film starts at eight. ~ an, in
+Es ist [halb] drei. = It is half past two. ~ Viertel, Stunde
+
+--- lesson de-a2-often | How often | 6
+note:
+**Nie** means never, **oft** often, **meistens** mostly.
+
+Because the verb stays second: **am Wochenende ruhe ich mich aus**.
+words:
+nie = never
+fast immer = almost always | nearly always
+oft = often
+jeden Tag = every day | each day
+einmal = once | one time
+noch einmal = again | once more
+das Wochenende = weekend | the weekend
+der Sport = sport | sports
+laufen = to run | to walk | run
+lesen = to read | read
+sich ausruhen = to rest | rest
+normalerweise = usually | normally
+sentences:
+Ich esse nie Fleisch. = I never eat meat.
+Ich mache jeden Tag Sport. = I do sport every day. | I exercise every day. | I play sport every day.
+Am Wochenende ruhe ich mich aus. = At the weekend I rest. | I rest on the weekend.
+Normalerweise lese ich vor dem Schlafen. = I usually read before sleeping. | Usually I read before I sleep.
+Ich laufe oft am Morgen. = I often run in the morning.
+Sag das noch einmal, bitte. = Say that again, please.
+gaps:
+Ich trinke [nie] Kaffee. = I never drink coffee. ~ immer, oft
+Ich mache [jeden] Tag Sport. = I do sport every day. ~ jede, jedes
+Ich lese [gern] am Abend. = I like reading in the evening. ~ gut, schön
+
+=== unit home | At home | Rooms, furniture and where things are.
+
+--- lesson de-a2-rooms | Rooms | 7
+note:
+**Es gibt** means there is and there are, and takes the accusative: **es gibt einen Garten**.
+
+**Oben** is upstairs and **unten** downstairs.
+words:
+die Küche = kitchen | the kitchen
+das Wohnzimmer = living room | the living room
+das Schlafzimmer = bedroom | the bedroom
+das Esszimmer = dining room | the dining room
+das Badezimmer = bathroom | the bathroom
+der Garten = garden | the garden | yard
+die Tür = door | the door
+das Fenster = window | the window
+die Treppe = stairs | staircase | the stairs
+oben = upstairs | up | at the top
+unten = downstairs | down | at the bottom
+es gibt = there is | there are
+sentences:
+Oben gibt es zwei Schlafzimmer. = There are two bedrooms upstairs. | Upstairs there are two bedrooms.
+Die Küche ist unten. = The kitchen is downstairs.
+Meine Wohnung hat einen kleinen Garten. = My flat has a small garden. | My apartment has a small garden.
+Mach bitte das Fenster auf. = Open the window, please. | Please open the window.
+Gibt es hier ein Badezimmer? = Is there a bathroom here?
+Das Wohnzimmer ist sehr groß. = The living room is very big.
+gaps:
+Es [gibt] drei Türen. = There are three doors. ~ geben, ist
+Die Küche [ist] unten. = The kitchen is downstairs. ~ sind, bist
+Es gibt [einen] Garten. = There is a garden. ~ ein, eine
+
+--- lesson de-a2-furniture | Furniture | 7
+note:
+After **in, auf, unter, neben, vor, hinter**, saying where something **is** takes the **dative**: **auf dem Tisch**, **unter der Lampe**.
+
+Der and das become **dem**; die becomes **der**.
+words:
+der Tisch = table | the table
+der Stuhl = chair | the chair
+das Bett = bed | the bed
+das Sofa = sofa | couch | the sofa
+der Schrank = cupboard | wardrobe | the cupboard
+die Lampe = lamp | the lamp
+der Kühlschrank = fridge | refrigerator | the fridge
+auf = on | on top of
+unter = under | underneath | below
+neben = next to | beside
+vor = in front of | before
+hinter = behind
+sentences:
+Die Katze ist unter dem Tisch. = The cat is under the table.
+Die Lampe steht auf dem Schrank. = The lamp is on the cupboard. | The lamp is on top of the wardrobe.
+Der Stuhl steht neben dem Bett. = The chair is next to the bed. | The chair is beside the bed.
+Im Kühlschrank ist Milch. = There is milk in the fridge.
+Der Hund schläft hinter dem Sofa. = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+Vor der Tür ist nichts. = There is nothing in front of the door.
+gaps:
+Die Katze ist unter [dem] Stuhl. = The cat is under the chair. ~ der, den
+Die Lampe steht neben [der] Tür. = The lamp is next to the door. ~ die, dem
+Das Buch liegt [auf] dem Tisch. = The book is on the table. ~ bei, zu
+
+--- lesson de-a2-chores | Chores | 7
+note:
+**Müssen** means must: **ich muss putzen**. The second verb goes to the end.
+
+**Man muss** is a general must.
+words:
+putzen = to clean | clean
+waschen = to wash | wash
+kochen = to cook | cook
+bügeln = to iron | iron
+der Müll = rubbish | trash | garbage | the rubbish
+die Kleidung = clothes | clothing | the clothes
+das Geschirr = dishes | crockery | the dishes
+ich muss = I must | I have to
+man muss = one must | you have to
+helfen = to help | help
+der Boden = floor | ground | the floor
+schmutzig = dirty
+sentences:
+Ich muss die Küche putzen. = I have to clean the kitchen. | I must clean the kitchen.
+Kannst du mir beim Geschirr helfen? = Can you help me with the dishes?
+Man muss den Müll rausbringen. = The rubbish has to be taken out. | You have to take out the trash.
+Mein Vater kocht sehr gut. = My father cooks very well. | My dad cooks very well.
+Der Boden ist schmutzig. = The floor is dirty.
+Sonntags wasche ich die Kleidung. = On Sundays I wash the clothes. | I wash the clothes on Sundays.
+gaps:
+Ich muss [putzen]. = I have to clean. ~ putze, geputzt
+Er [muss] kochen. = He has to cook. ~ musst, müssen
+Kannst du [mir] helfen? = Can you help me? ~ mich, ich
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson de-a2-clothes | Clothes | 7
+note:
+**Tragen** means to wear and to carry: **du trägst**, **sie trägt**.
+
+**Anprobieren** is to try on, and it splits.
+words:
+das Hemd = shirt | the shirt
+das T-Shirt = t-shirt | tshirt
+die Hose = trousers | pants | the trousers
+der Rock = skirt | the skirt
+das Kleid = dress | the dress
+die Schuhe = shoes | the shoes
+der Mantel = coat | the coat
+der Hut = hat | the hat
+die Jacke = jacket | the jacket
+tragen = to wear | to carry | wear
+anprobieren = to try on | try on
+die Größe = size | the size
+sentences:
+Sie trägt ein schönes Kleid. = She is wearing a pretty dress. | She's wearing a nice dress.
+Kann ich diese Jacke anprobieren? = Can I try on this jacket? | May I try this jacket on?
+Ich brauche einen neuen Mantel. = I need a new coat.
+Welche Größe haben Sie? = What size are you? | What size do you have?
+Diese Schuhe sind sehr bequem. = These shoes are very comfortable.
+Die Hose ist zu lang. = The trousers are too long. | The pants are too long.
+gaps:
+Diese Schuhe [sind] teuer. = These shoes are expensive. ~ ist, seid
+Sie [trägt] einen Rock. = She is wearing a skirt. ~ trage, tragen
+Ich brauche [einen] Hut. = I need a hat. ~ ein, eine
+
+--- lesson de-a2-colours | Colours | 6
+note:
+After **ist**, colours take no ending: **das Hemd ist rot**.
+
+Before a noun they do: **das rote Hemd**.
+words:
+rot = red
+blau = blue
+grün = green
+gelb = yellow
+schwarz = black
+weiß = white
+grau = grey | gray
+braun = brown
+orange = orange
+rosa = pink
+schön = beautiful | pretty | nice
+hässlich = ugly
+sentences:
+Das Hemd ist rot. = The shirt is red.
+Ich möchte die schwarzen Schuhe. = I would like the black shoes. | I'd like the black shoes.
+Meine Lieblingsfarbe ist Grün. = My favourite colour is green. | My favorite color is green.
+Der Himmel ist blau. = The sky is blue.
+Ich mag den grauen Mantel nicht. = I don't like the grey coat. | I do not like the gray coat.
+Was für ein schöner Rock! = What a pretty skirt! | What a nice skirt!
+gaps:
+Das Kleid ist [grün]. = The dress is green. ~ grünes, grünen
+Die Schuhe [sind] schwarz. = The shoes are black. ~ ist, bist
+Das ist ein [rotes] Hemd. = That is a red shirt. ~ rot, roter
+
+--- lesson de-a2-paying | At the shop | 7
+note:
+**Dieser** changes with gender and case: **dieser Mann**, **diese Frau**, **dieses Buch**.
+
+**Zu** before an adjective means too: **zu teuer**.
+words:
+das Geschäft = shop | store | business | the shop
+der Preis = price | prize | the price
+teuer = expensive
+billig = cheap | inexpensive
+die Karte = card | map | ticket | the card
+das Bargeld = cash | the cash
+das Wechselgeld = change | the change
+die Tüte = bag | the bag
+die Quittung = receipt | the receipt
+suchen = to look for | to search | search
+bezahlen = to pay | pay
+zu teuer = too expensive
+sentences:
+Das ist zu teuer. = That is too expensive. | It's too expensive.
+Nehmen Sie Karten? = Do you take cards? | Do you accept cards?
+Ich bezahle bar. = I am paying in cash. | I'm paying cash. | I pay in cash.
+Ich suche ein billiges Hemd. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+Kann ich die Quittung haben? = Can I have the receipt? | Could I have the receipt?
+Hier ist Ihr Wechselgeld. = Here is your change.
+gaps:
+Ich [suche] einen Mantel. = I am looking for a coat. ~ suchst, sucht
+Das ist [zu] teuer. = That is too expensive. ~ auch, so zu
+Ich bezahle [mit] Karte. = I pay by card. ~ bei, von
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson de-a2-market | At the market | 7
+note:
+After amounts, German names the food directly: **ein Kilo Äpfel**, **ein Liter Milch**.
+
+**Was macht das zusammen?** asks for the total.
+words:
+der Apfel = apple | the apple
+die Zitrone = lemon | the lemon
+die Banane = banana | the banana
+die Tomate = tomato | the tomato
+die Kartoffel = potato | the potato
+die Zwiebel = onion | the onion
+das Ei = egg | the egg
+das Fleisch = meat | the meat
+der Reis = rice | the rice
+das Kilo = kilo | kilogram | the kilo
+der Liter = litre | liter | the litre
+frisch = fresh
+sentences:
+Ein Kilo Äpfel, bitte. = A kilo of apples, please.
+Die Eier sind frisch. = The eggs are fresh.
+Ich brauche Zwiebeln und Tomaten. = I need onions and tomatoes.
+Was macht das zusammen? = How much is it all together? | How much altogether?
+Ich esse kein Fleisch. = I don't eat meat. | I do not eat meat.
+Ich kaufe einen Liter Milch. = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+Die Eier [sind] frisch. = The eggs are fresh. ~ ist, seid
+Ich esse [kein] Fleisch. = I eat no meat. ~ keine, keinen
+Ich kaufe [eine] Banane. = I buy a banana. ~ ein, einen
+
+--- lesson de-a2-restaurant | At a restaurant | 7
+note:
+The waiter may ask **Was möchten Sie?** Answer **für mich die Suppe, bitte**.
+
+**Die Vorspeise** is the starter, **der Nachtisch** dessert.
+words:
+das Restaurant = restaurant | the restaurant
+der Kellner = waiter | the waiter
+die Speisekarte = menu | the menu
+die Suppe = soup | the soup
+der Salat = salad | lettuce | the salad
+der Nachtisch = dessert | the dessert
+die Reservierung = reservation | booking | the reservation
+das Trinkgeld = tip | the tip
+für mich = for me
+lecker = delicious | tasty | yummy
+salzig = salty
+süß = sweet
+sentences:
+Ich habe eine Reservierung für zwei. = I have a reservation for two. | I have a booking for two.
+Können Sie mir die Speisekarte bringen? = Could you bring me the menu? | Can you bring me the menu?
+Für mich die Suppe, bitte. = The soup for me, please. | For me, the soup, please.
+Zum Nachtisch möchte ich ein Eis. = For dessert I would like an ice cream. | I'd like ice cream for dessert.
+Das ist wirklich lecker. = That is really delicious. | That's really tasty.
+Die Suppe ist zu salzig. = The soup is too salty.
+gaps:
+Ich habe [eine] Reservierung. = I have a reservation. ~ ein, einen
+Das ist für [mich]. = That is for me. ~ mir, ich
+Die Suppe [ist] lecker. = The soup is tasty. ~ sind, bist
+
+--- lesson de-a2-tastes | Likes and tastes | 7
+note:
+**Lieber** means rather, and **am liebsten** most of all: **ich trinke lieber Tee**.
+
+**Schmecken** is about taste: **das schmeckt mir** I like the taste.
+words:
+ich liebe = I love
+lieber = rather | preferably | prefer
+hassen = to hate | hate
+die Schokolade = chocolate | the chocolate
+das Eis = ice cream | ice | the ice cream
+der Zucker = sugar | the sugar
+das Salz = salt | the salt
+scharf = spicy | hot | sharp
+bitter = bitter
+probieren = to try | to taste | try
+das Essen = food | meal | the food
+schmecken = to taste | taste
+sentences:
+Ich liebe Schokolade. = I love chocolate.
+Ich esse lieber Fisch als Fleisch. = I prefer eating fish to meat. | I would rather eat fish than meat.
+Willst du die Soße probieren? = Do you want to try the sauce? | Would you like to taste the sauce?
+Indisches Essen ist scharf. = Indian food is spicy.
+Ich nehme keinen Zucker in den Kaffee. = I don't take sugar in my coffee.
+Das Eis schmeckt komisch. = The ice cream tastes strange. | The ice cream tastes funny.
+gaps:
+Das schmeckt [mir]. = I like the taste of that. ~ mich, ich
+Ich trinke [lieber] Tee. = I prefer to drink tea. ~ liebe, lieben
+Die Soße ist [scharf]. = The sauce is spicy. ~ scharfe, scharfen
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson de-a2-body | The body | 7
+note:
+To say something hurts, say **mein Kopf tut weh**, or use **-schmerzen**: **ich habe Kopfschmerzen**.
+
+For more than one: **meine Füße tun weh**.
+words:
+der Kopf = head | the head
+die Hand = hand | the hand
+der Fuß = foot | the foot
+der Arm = arm | the arm
+das Bein = leg | the leg
+das Auge = eye | the eye
+der Mund = mouth | the mouth
+der Zahn = tooth | the tooth
+der Rücken = back | the back
+der Bauch = stomach | belly | tummy
+tut weh = hurts
+der Körper = body | the body
+sentences:
+Mein Kopf tut weh. = My head hurts. | I have a headache.
+Meine Füße tun weh. = My feet hurt.
+Ich habe grüne Augen. = I have green eyes.
+Mein Rücken tut sehr weh. = My back hurts a lot.
+Wasch dir vor dem Essen die Hände. = Wash your hands before eating. | Wash your hands before you eat.
+Das Kind hat Bauchschmerzen. = The child has a stomach ache. | The child has a tummy ache.
+gaps:
+Mein Arm [tut] weh. = My arm hurts. ~ tun, tue
+Meine Beine [tun] weh. = My legs hurt. ~ tut, tust
+[Mein] Zahn tut weh. = My tooth hurts. ~ Meine, Meinen
+
+--- lesson de-a2-ill | Feeling ill | 7
+note:
+**Haben** covers many states: **ich habe Fieber**, **Hunger**, **Durst**.
+
+For temperature use **mir ist kalt** and **mir ist warm**.
+words:
+krank = ill | sick
+das Fieber = fever | temperature | the fever
+der Husten = cough | the cough
+die Erkältung = cold | the cold
+müde = tired
+besser = better
+schlechter = worse
+mir ist kalt = I am cold | I'm cold
+mir ist warm = I am warm | I'm warm
+Hunger haben = to be hungry | be hungry
+Durst haben = to be thirsty | be thirsty
+gesund = healthy | well
+sentences:
+Ich bin krank. = I am ill. | I'm sick.
+Ich habe Fieber und Husten. = I have a fever and a cough. | I've got a temperature and a cough.
+Heute geht es mir besser. = I feel better today. | Today I am better.
+Sie ist sehr müde. = She is very tired.
+Hast du Durst? = Are you thirsty?
+Ich bleibe zu Hause, weil ich eine Erkältung habe. = I am staying at home because I have a cold. | I'm staying home because I have a cold.
+gaps:
+Ich [habe] Hunger. = I am hungry. ~ bin, ist
+[Mir] ist kalt. = I am cold. ~ Ich, Mich
+Er [ist] krank. = He is ill. ~ hat, bist
+
+--- lesson de-a2-doctor | At the doctor | 7
+note:
+**Sie müssen** means you must. **Sie sollten** is softer: you should.
+
+The chemist is **die Apotheke**.
+words:
+der Arzt = doctor | the doctor
+die Apotheke = pharmacy | chemist | the pharmacy
+das Rezept = prescription | recipe | the prescription
+die Tablette = tablet | pill | the tablet
+das Krankenhaus = hospital | the hospital
+der Termin = appointment | date | the appointment
+die Gesundheit = health | the health
+Sie müssen = you must | you have to
+ruhen Sie sich aus = rest | get some rest
+seit gestern = since yesterday
+zweimal am Tag = twice a day
+der Notfall = emergency | the emergency
+sentences:
+Ich brauche einen Termin beim Arzt. = I need an appointment with the doctor.
+Wo ist die nächste Apotheke? = Where is the nearest pharmacy? | Where's the closest chemist?
+Nehmen Sie diese Tablette zweimal am Tag. = Take this tablet twice a day.
+Mir ist seit gestern schlecht. = I have felt ill since yesterday. | I've felt sick since yesterday.
+Sie müssen sich ausruhen und viel Wasser trinken. = You must rest and drink lots of water. | You have to rest and drink plenty of water.
+Das ist ein Notfall. = This is an emergency. | It's an emergency.
+gaps:
+Ich brauche [einen] Termin. = I need an appointment. ~ ein, eine
+Ich bin [seit] gestern krank. = I have been ill since yesterday. ~ für, von
+Sie [müssen] viel trinken. = You must drink a lot. ~ muss, musst
+
+=== unit past | Talking about the past | The perfect tense: what you did.
+
+--- lesson de-a2-did | What I did | 8
+note:
+Spoken German uses the **perfect**: **haben** + a past form at the **end**: **ich habe gearbeitet**.
+
+Regular past forms are **ge** + stem + **t**.
+words:
+gestern = yesterday
+gestern Abend = last night | yesterday evening
+letzte Woche = last week
+letztes Jahr = last year
+gearbeitet = worked
+gekauft = bought
+gekocht = cooked
+gespielt = played
+gelernt = learned | learnt
+gemacht = done | made
+gesagt = said
+gewohnt = lived
+sentences:
+Gestern habe ich viel gearbeitet. = Yesterday I worked a lot. | I worked a lot yesterday.
+Ich habe ein Geschenk für dich gekauft. = I bought a present for you. | I have bought you a gift.
+Was hast du gestern gemacht? = What did you do yesterday?
+Wir haben Fußball gespielt. = We played football. | We played soccer.
+Ich habe zwei Jahre in Bonn gewohnt. = I lived in Bonn for two years.
+Gestern Abend habe ich gekocht. = Last night I cooked. | I cooked yesterday evening.
+gaps:
+Ich [habe] gekocht. = I cooked. ~ bin, hat
+Er hat viel [gelernt]. = He learned a lot. ~ lernen, lernt
+Du [hast] Fußball gespielt. = You played football. ~ bist, habe
+
+--- lesson de-a2-irregular | Strong past forms | 8
+note:
+Many common verbs end in **-en** in the past form, often with a new vowel: **gegessen**, **getrunken**, **gesehen**, **geschrieben**.
+
+These ones use **haben**.
+words:
+gegessen = eaten | ate
+getrunken = drunk | drank
+gesehen = seen | saw
+gelesen = read it
+geschrieben = written | wrote
+genommen = taken | took
+gefunden = found
+verstanden = understood
+gesprochen = spoken | spoke
+geschlafen = slept
+plötzlich = suddenly
+dann = then | next
+sentences:
+Ich habe einen guten Film gesehen. = I saw a good film. | I watched a good movie.
+Wir haben Pizza gegessen. = We ate pizza. | We have eaten pizza.
+Ich habe die Frage nicht verstanden. = I didn't understand the question. | I did not understand the question.
+Hast du gut geschlafen? = Did you sleep well?
+Ich habe meiner Oma einen Brief geschrieben. = I wrote my grandma a letter. | I wrote a letter to my grandmother.
+Plötzlich habe ich den Schlüssel gefunden. = Suddenly I found the key.
+gaps:
+Ich habe Brot [gegessen]. = I ate bread. ~ essen, geesst
+Er hat Tee [getrunken]. = He drank tea. ~ trinken, getrinkt
+Hast du das Buch [gelesen]? = Have you read the book? ~ lesen, geliest
+
+--- lesson de-a2-wentwas | Going, coming, being | 8
+note:
+Verbs of movement and change use **sein**: **ich bin gegangen**, **sie ist gekommen**.
+
+For was and had, German mostly uses **ich war** and **ich hatte**.
+words:
+ich bin gegangen = I went
+ich bin gefahren = I travelled | I drove | I went
+ich bin gekommen = I came
+ich bin geblieben = I stayed
+ich war = I was
+ich hatte = I had
+ich bin geboren = I was born
+angekommen = arrived
+der Urlaub = holiday | vacation | the holiday
+lustig = funny | fun
+den ganzen Tag = all day | the whole day
+das war = that was | it was
+sentences:
+Am Samstag bin ich ins Museum gegangen. = On Saturday I went to the museum. | I went to the museum on Saturday.
+Die Party war sehr lustig. = The party was a lot of fun. | The party was very funny.
+Wir sind spät angekommen. = We arrived late.
+Ich bin den ganzen Tag zu Hause geblieben. = I stayed at home all day.
+Ich hatte viel Arbeit. = I had a lot of work.
+Wohin bist du im Urlaub gefahren? = Where did you go on holiday? | Where did you travel on vacation?
+gaps:
+Ich [bin] nach Berlin gefahren. = I went to Berlin. ~ habe, ist
+Sie [ist] spät gekommen. = She came late. ~ hat, bin
+Wir [waren] im Urlaub. = We were on holiday. ~ war, haben
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson de-a2-station | At the station | 7
+note:
+**Hin und zurück** is a return ticket; **einfach** is one way.
+
+**Umsteigen** means to change trains, and it splits.
+words:
+der Flughafen = airport | the airport
+das Flugzeug = plane | airplane | the plane
+das Gleis = platform | track | the platform
+das Gepäck = luggage | baggage | the luggage
+der Koffer = suitcase | the suitcase
+der Reisepass = passport | the passport
+der Fahrplan = timetable | schedule
+die Verspätung = delay | the delay
+hin und zurück = return | round trip | there and back
+abfahren = to depart | to leave | depart
+ankommen = to arrive | arrive
+umsteigen = to change trains | to transfer | change
+sentences:
+Wann kommt der Zug an? = What time does the train arrive? | When does the train arrive?
+Einmal hin und zurück, bitte. = A return ticket, please. | One round-trip ticket, please.
+Mein Koffer ist sehr schwer. = My suitcase is very heavy.
+Der Zug hat Verspätung. = The train is delayed. | The train is late.
+Ich habe meinen Reisepass verloren. = I have lost my passport. | I've lost my passport.
+Muss ich umsteigen? = Do I have to change? | Do I need to change trains?
+gaps:
+Der Zug fährt um acht [ab]. = The train leaves at eight. ~ an, um
+Das Flugzeug kommt spät [an]. = The plane arrives late. ~ ab, zu
+Der Bus [hat] Verspätung. = The bus is delayed. ~ ist, haben
+
+--- lesson de-a2-hotel | At the hotel | 7
+note:
+**Ich hätte gern** is a very polite I would like.
+
+**Inklusive** means included.
+words:
+das Zimmer = room | the room
+der Schlüssel = key | the key
+die Rezeption = reception | the reception
+die Dusche = shower | the shower
+das Handtuch = towel | the towel
+inklusive = included | including
+die Nacht = night | the night
+das Doppelzimmer = double room | the double room
+das Einzelzimmer = single room | the single room
+reservieren = to book | to reserve | book
+ich hätte gern = I would like | I'd like
+frei = free | available | vacant
+sentences:
+Ich möchte ein Doppelzimmer reservieren. = I would like to book a double room. | I'd like to reserve a double room.
+Ist das Frühstück inklusive? = Is breakfast included?
+Hier ist Ihr Schlüssel. = Here is your key. | Here's your key.
+Im Bad gibt es keine Handtücher. = There are no towels in the bathroom.
+Wir bleiben drei Nächte. = We are staying three nights. | We're staying for three nights.
+Haben Sie ein Zimmer frei? = Do you have a free room? | Do you have a room available?
+gaps:
+Ich hätte gern [ein] Zimmer. = I would like a room. ~ eine, einen
+Hier ist [Ihr] Schlüssel. = Here is your key. ~ Ihre, Ihren
+Wir bleiben drei [Nächte]. = We are staying three nights. ~ Nacht, Nachts
+
+--- lesson de-a2-directions | Directions | 7
+note:
+Polite commands put the verb first: **gehen Sie**, **nehmen Sie**, **biegen Sie ab**.
+
+**Geradeaus** means straight ahead.
+words:
+geradeaus = straight ahead | straight on
+die Ecke = corner | the corner
+die Straße = street | road | the street
+der Platz = square | seat | place | the square
+die Ampel = traffic light | traffic lights
+die Brücke = bridge | the bridge
+gehen Sie = go | walk
+biegen Sie ab = turn | turn off
+überqueren = to cross | cross
+der Stadtplan = city map | street map | map
+ich habe mich verlaufen = I am lost | I got lost
+zehn Minuten entfernt = ten minutes away
+sentences:
+Gehen Sie immer geradeaus. = Go straight ahead. | Keep going straight on.
+Biegen Sie an der Ecke links ab. = Turn left at the corner.
+Gehen Sie über die Brücke. = Go over the bridge. | Cross the bridge.
+Ich habe mich verlaufen. Haben Sie einen Stadtplan? = I am lost. Do you have a map? | I got lost. Do you have a city map?
+Der Platz ist zehn Minuten entfernt. = The square is ten minutes away.
+Biegen Sie an der Ampel rechts ab. = Turn right at the traffic light. | Turn right at the traffic lights.
+gaps:
+[Gehen] Sie geradeaus. = Go straight ahead. ~ Geht, Gehst
+Biegen Sie links [ab]. = Turn left. ~ an, auf
+Nehmen Sie [die] erste Straße. = Take the first street. ~ der, das
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson de-a2-jobs | Jobs | 7
+note:
+With jobs, German drops the article: **ich bin Lehrer**.
+
+The feminine form usually adds **-in**: **die Lehrerin**.
+words:
+der Lehrer = teacher | the teacher
+der Krankenpfleger = nurse | the nurse
+der Ingenieur = engineer | the engineer
+der Koch = cook | chef | the cook
+der Anwalt = lawyer | the lawyer
+der Polizist = police officer | policeman | the police officer
+der Student = student | the student
+der Chef = boss | the boss
+die Firma = company | firm | the company
+das Büro = office | the office
+das Gehalt = salary | pay | wage
+der Beruf = job | profession | the job
+sentences:
+Ich bin Ingenieur. = I am an engineer. | I'm an engineer.
+Mein Chef ist sehr nett. = My boss is very nice. | My boss is very friendly.
+Was bist du von Beruf? = What do you do for a living? | What is your job?
+Ich arbeite in einem Büro. = I work in an office.
+Die Firma sucht einen Koch. = The company is looking for a cook.
+Das Gehalt ist nicht sehr hoch. = The salary is not very high. | The pay isn't very high.
+gaps:
+Ich bin [Lehrer]. = I am a teacher. ~ ein Lehrerin, der Lehrer
+Ich arbeite in [einem] Büro. = I work in an office. ~ ein, einen
+Die Firma sucht [einen] Koch. = The company is looking for a cook. ~ ein, einem
+
+--- lesson de-a2-office | At the office | 7
+note:
+**Gerade** shows what is happening right now: **ich schreibe gerade**.
+
+**Ich habe gerade** + past form means I have just.
+words:
+die E-Mail = email | e-mail | the email
+der Computer = computer | the computer
+die Besprechung = meeting | the meeting
+der Bericht = report | the report
+der Anruf = call | the call
+beschäftigt = busy
+gerade = just now | right now | straight
+schicken = to send | send
+beenden = to finish | to end | finish
+anfangen = to start | to begin | start
+funktionieren = to work | to function | work
+morgen früh = tomorrow morning
+sentences:
+Ich habe um zehn Uhr eine Besprechung. = I have a meeting at ten. | I have a meeting at ten o'clock.
+Ich schreibe gerade einen Bericht. = I am writing a report. | I'm writing a report right now.
+Ich habe gerade die E-Mail geschickt. = I have just sent the email. | I just sent the email.
+Mein Computer funktioniert nicht. = My computer does not work. | My computer isn't working.
+Im Moment bin ich beschäftigt. = I am busy at the moment. | I'm busy right now.
+Morgen beenden wir das Projekt. = Tomorrow we are finishing the project. | We'll finish the project tomorrow.
+gaps:
+Wir fangen um neun [an]. = We start at nine. ~ ab, auf
+Ich habe [einen] Anruf. = I have a call. ~ ein, eine
+Er schickt [die] E-Mail. = He sends the email. ~ der, das
+
+--- lesson de-a2-study | School and study | 7
+note:
+**Wissen** is to know a fact; **kennen** is to know a person or place.
+
+**Ich weiß** and **er weiß** are irregular.
+words:
+die Schule = school | the school
+die Universität = university | the university
+die Prüfung = exam | test | the exam
+die Hausaufgaben = homework | the homework
+das Buch = book | the book
+das Heft = notebook | exercise book
+der Stift = pen | pencil | the pen
+die Frage = question | the question
+die Antwort = answer | the answer
+wissen = to know | know
+kennen = to know | to be familiar with
+bestehen = to pass | pass
+sentences:
+Ich habe morgen eine Prüfung. = I have an exam tomorrow. | I've got a test tomorrow.
+Hast du deine Hausaufgaben gemacht? = Have you done your homework? | Did you do your homework?
+Ich weiß die Antwort nicht. = I don't know the answer.
+Ich kenne deinen Lehrer. = I know your teacher.
+Ich studiere an der Universität. = I study at university. | I'm studying at the university.
+Ich will die Prüfung bestehen. = I want to pass the exam.
+gaps:
+Ich [weiß] es nicht. = I don't know. ~ kenne, wissen
+Ich [kenne] Lena. = I know Lena. ~ weiß, wissen
+Er [weiß] die Antwort. = He knows the answer. ~ weißt, kennst
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson de-a2-weather | The weather | 7
+note:
+Weather uses **es**: **es ist kalt**, **es regnet**, **es schneit**.
+
+**Die Sonne scheint** means the sun is shining.
+words:
+das Wetter = weather | the weather
+die Sonne scheint = the sun is shining | it is sunny
+es ist kalt = it is cold | it's cold
+es ist heiß = it is hot | it's hot
+es ist windig = it is windy | it's windy
+es regnet = it rains | it is raining
+es schneit = it snows | it is snowing
+die Wolke = cloud | the cloud
+der Regen = rain | the rain
+der Schnee = snow | the snow
+der Regenschirm = umbrella | the umbrella
+der Grad = degree | the degree
+sentences:
+Heute ist es sehr heiß. = It is very hot today. | Today it's really hot.
+Morgen wird es regnen. = It is going to rain tomorrow. | It will rain tomorrow.
+Nimm den Regenschirm mit, es regnet. = Take the umbrella, it's raining.
+Im Winter schneit es in den Bergen. = In winter it snows in the mountains.
+Es sind zwanzig Grad. = It is twenty degrees. | It's twenty degrees.
+Ich mag es nicht, wenn es windig ist. = I don't like it when it is windy.
+gaps:
+Es [ist] kalt. = It is cold. ~ hat, bin
+Heute [regnet] es viel. = It is raining a lot today. ~ Regen, regnen
+Im Winter [schneit] es. = It snows in winter. ~ schneien, Schnee
+
+--- lesson de-a2-seasons | Months and seasons | 7
+note:
+Months and seasons take **im**: **im Juli**, **im Sommer**.
+
+Dates use **am** and an ordinal: **am dritten Mai**.
+words:
+der Frühling = spring | the spring
+der Sommer = summer | the summer
+der Herbst = autumn | fall
+der Winter = winter | the winter
+der Januar = January
+der März = March
+der Mai = May
+der Juli = July
+der September = September
+der Dezember = December
+der Geburtstag = birthday | the birthday
+das Datum = date | the date
+sentences:
+Mein Geburtstag ist im Juli. = My birthday is in July.
+Im Sommer fahren wir ans Meer. = In summer we go to the sea.
+Heute ist der dritte Mai. = Today is the third of May. | Today is May the third.
+Im Herbst fallen die Blätter. = The leaves fall in autumn. | In the fall the leaves fall.
+Wann hast du Geburtstag? = When is your birthday?
+Der Frühling ist meine Lieblingsjahreszeit. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+Es ist heiß [im] Sommer. = It is hot in summer. ~ am, um
+Mein Geburtstag ist [am] zweiten März. = My birthday is on the second of March. ~ im, um
+Wann hast [du] Geburtstag? = When is your birthday? ~ dein, dich
+
+--- lesson de-a2-nature | Nature and animals | 7
+note:
+To compare, add **-er** and use **als**: **größer als**.
+
+**Genauso … wie** means just as … as.
+words:
+der Berg = mountain | the mountain
+der Fluss = river | the river
+das Meer = sea | the sea
+der Wald = forest | wood | the forest
+der Baum = tree | the tree
+die Blume = flower | the flower
+das Pferd = horse | the horse
+der Vogel = bird | the bird
+die Kuh = cow | the cow
+der See = lake | the lake
+größer als = bigger than | taller than
+kleiner als = smaller than
+sentences:
+Der Fluss ist länger als der See. = The river is longer than the lake.
+Ich gehe gern im Wald spazieren. = I like walking in the forest. | I like to walk in the woods.
+Im Baum sind viele Vögel. = There are many birds in the tree.
+Das Pferd ist größer als der Hund. = The horse is bigger than the dog.
+Diese Blume ist sehr schön. = This flower is very beautiful. | This flower is very pretty.
+Das Meer ist nicht so kalt wie der See. = The sea is not as cold as the lake.
+gaps:
+Das Meer ist größer [als] der See. = The sea is bigger than the lake. ~ wie, dann
+Das ist [eine] Blume. = That is a flower. ~ ein, einen
+Der Berg ist [höher] als das Haus. = The mountain is higher than the house. ~ hoch, am höchsten

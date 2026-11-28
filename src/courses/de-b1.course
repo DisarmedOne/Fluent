@@ -1,0 +1,473 @@
+# German B1. Adds units to de.course.
+
+=== placement
+? "Früher wohnte ich in Köln" means…
+- I will live in Cologne.
+* I used to live in Cologne.
+- I want to live in Cologne.
+- Live in Cologne!
+unit: memories
+why: Früher means in the past, and wohnte is the past tense of wohnen.
+? Choose the right word: "Ich bleibe zu Hause, weil ich krank ___."
+- habe
+* bin
+- ist
+- sein
+unit: wishes
+why: After weil the verb goes to the end: weil ich krank bin.
+
+=== unit memories | Memories | The simple past of to be and to have, and "when I was".
+
+--- lesson de-b1-childhood | When I was a child | 8
+note:
+For one time in the past or a period, use **als**: **als ich ein Kind war**. The verb goes to the **end**.
+
+Common simple past forms: **war, hatte, wohnte, spielte, ging**.
+words:
+als ich ein Kind war = when I was a child
+ich spielte = I played | I used to play
+ich wohnte = I lived | I used to live
+ich ging = I went | I used to go
+früher = in the past | earlier | formerly
+das Dorf = village | the village
+die Erinnerung = memory | the memory
+die Kindheit = childhood | the childhood
+das Spielzeug = toy | toys | the toy
+jeden Sommer = every summer
+damals = back then | at that time
+der Spielplatz = playground | the playground
+sentences:
+Als ich ein Kind war, wohnte ich in einem Dorf. = When I was a child, I lived in a village.
+Jeden Sommer fuhren wir ans Meer. = Every summer we went to the sea.
+Meine Oma hatte einen großen Garten. = My grandmother had a big garden.
+Früher spielte ich oft Fußball. = I often used to play football. | In the past I often played soccer.
+Ich habe viele Erinnerungen an meine Kindheit. = I have many memories of my childhood.
+Damals war alles anders. = Back then everything was different.
+gaps:
+Als ich klein [war], hatte ich einen Hund. = When I was little, I had a dog. ~ bin, waren
+Früher [wohnte] ich in Bonn. = I used to live in Bonn. ~ wohnst, wohnen
+Wir [hatten] eine Katze. = We had a cat. ~ hatte, hattest
+
+--- lesson de-b1-story | Telling a story | 8
+note:
+**Als** is for one past event; **wenn** is for something that happens again and again.
+
+After **während** the verb goes to the end.
+words:
+während = while | during
+auf einmal = all of a sudden
+am Ende = in the end | at the end
+am Anfang = at first | at the beginning
+die Geschichte = story | history | the story
+erzählen = to tell | tell
+passieren = to happen | happen
+bemerken = to notice | notice
+das Geräusch = noise | sound | the noise
+die Überraschung = surprise | the surprise
+Angst haben = to be afraid | to be scared
+schließlich = finally | after all | in the end
+sentences:
+Es regnete, als ich aus dem Haus ging. = It was raining when I left the house.
+Während wir aßen, klingelte das Telefon. = While we were eating, the phone rang.
+Am Anfang habe ich nichts verstanden. = At first I did not understand anything. | At first I didn't understand anything.
+Auf einmal hörten wir ein Geräusch. = All of a sudden we heard a noise.
+Ich bemerkte, dass ich keine Schlüssel hatte. = I noticed that I had no keys.
+Was ist passiert? = What happened?
+gaps:
+[Als] ich ankam, schlief er. = When I arrived, he was sleeping. ~ Wenn, Wann
+Während ich [las], schlief er. = While I was reading, he slept. ~ lese, lesen
+Was ist [passiert]? = What happened? ~ passieren, passiere
+
+--- lesson de-b1-changes | Then and now | 8
+note:
+**Nicht mehr** means no longer, and **immer noch** means still.
+
+**Sich ändern** is to change.
+words:
+nicht mehr = no longer | not any more
+immer noch = still
+sich ändern = to change | change
+umziehen = to move house | to move
+aufwachsen = to grow up | grow up
+die Gewohnheit = habit | the habit
+das Viertel = neighbourhood | neighborhood | district | quarter
+modern = modern
+ruhig = quiet | calm
+laut = loud | noisy
+die Bevölkerung = population | the population
+heutzutage = nowadays | these days
+sentences:
+Früher habe ich geraucht, aber jetzt nicht mehr. = I used to smoke, but not any more.
+Ich wohne immer noch im selben Viertel. = I still live in the same neighbourhood.
+Letztes Jahr sind wir in die Stadt umgezogen. = Last year we moved to the city.
+Heutzutage hat fast jeder ein Handy. = Nowadays almost everyone has a mobile phone. | These days nearly everyone has a cell phone.
+Das Dorf hat sich sehr geändert. = The village has changed a lot.
+Mein Viertel war früher ruhiger. = My neighbourhood used to be quieter. | My neighborhood was calmer before.
+gaps:
+Ich arbeite dort nicht [mehr]. = I no longer work there. ~ noch, immer
+Ich lerne immer [noch] Deutsch. = I still learn German. ~ mehr, schon
+Wir sind nach Hamburg [umgezogen]. = We moved to Hamburg. ~ umziehen, umzogen
+
+=== unit future | The future | Predictions, conditions and arrangements.
+
+--- lesson de-b1-will | What will happen | 8
+note:
+The future uses **werden** + the verb at the end: **ich werde reisen**, **du wirst**, **er wird**.
+
+With a time word, the present is often enough: **morgen komme ich**.
+words:
+nächstes Jahr = next year
+bald = soon
+ich werde = I will | I am going to | I become
+du wirst = you will
+er wird = he will
+wir werden = we will
+die Zukunft = future | the future
+vielleicht = maybe | perhaps
+wahrscheinlich = probably | likely
+versprechen = to promise | promise
+morgen Nachmittag = tomorrow afternoon
+sicher = sure | certainly | safe
+sentences:
+Nächstes Jahr werde ich nach Österreich reisen. = Next year I will travel to Austria.
+Ich verspreche dir, dass ich anrufe. = I promise you that I will call. | I promise I'll call.
+Vielleicht wird es morgen regnen. = Maybe it will rain tomorrow. | Perhaps it'll rain tomorrow.
+Bald werde ich mehr Zeit haben. = Soon I will have more time.
+Ich werde nicht zur Party kommen können. = I won't be able to come to the party.
+Kommst du mit uns? = Are you coming with us? | Will you come with us?
+gaps:
+Ich [werde] morgen kochen. = I will cook tomorrow. ~ wird, wirst
+Du [wirst] das schaffen. = You will manage it. ~ werde, wird
+Er wird bald [kommen]. = He will come soon. ~ kommt, gekommen
+
+--- lesson de-b1-ifthen | If this, then that | 8
+note:
+**Wenn** means if or whenever. The verb goes to the end, and the next part starts with a verb: **wenn es regnet, bleibe ich zu Hause**.
+words:
+wenn = if | when | whenever
+falls = in case | if
+sobald = as soon as
+gewinnen = to win | win
+die Chance = chance | opportunity | the chance
+das Lotto = lottery | lotto
+sparen = to save | save
+ausgeben = to spend | spend
+das Geld = money | the money
+das Ziel = goal | aim | destination
+erreichen = to reach | to achieve | achieve
+die Mühe = effort | trouble | the effort
+sentences:
+Wenn ich Zeit habe, helfe ich dir. = If I have time, I will help you. | When I have time, I help you.
+Wenn ich spare, kann ich reisen. = If I save, I can travel.
+Wenn du nicht lernst, bestehst du nicht. = If you don't study, you won't pass.
+Wir gehen an den See, wenn die Sonne scheint. = We'll go to the lake if the sun shines.
+Ich rufe dich an, sobald ich ankomme. = I will call you as soon as I arrive.
+Gib nicht dein ganzes Geld aus. = Don't spend all your money.
+gaps:
+Wenn es [regnet], bleibe ich hier. = If it rains, I'll stay here. ~ regnen, geregnet
+Wenn ich Zeit habe, [komme] ich. = If I have time, I'll come. ~ ich komme, kommen
+[Wenn] du willst, komm mit. = If you want, come along. ~ Als, Ob
+
+--- lesson de-b1-planning | Making arrangements | 8
+note:
+**Sich treffen** means to meet: **wollen wir uns um sechs treffen?**
+
+To accept: **einverstanden**, **alles klar**, **passt**.
+words:
+sich treffen = to meet | to meet up
+der Kalender = calendar | diary
+einverstanden = agreed | OK
+alles klar = all right | got it
+einladen = to invite | invite
+die Einladung = invitation | the invitation
+absagen = to cancel | to call off | cancel
+verfügbar = available
+der Plan = plan | the plan
+bestätigen = to confirm | confirm
+nächste Woche = next week
+Bescheid sagen = to let know | to tell
+sentences:
+Wollen wir uns am Freitag um sechs treffen? = Shall we meet on Friday at six?
+Tut mir leid, ich habe keine Zeit. = Sorry, I don't have time. | I'm sorry, I have no time.
+Sag mir Bescheid, wenn du deinen Plan änderst. = Let me know if you change your plan.
+Ich lade dich zu meiner Party ein. = I'm inviting you to my party. | I invite you to my party.
+Ich muss die Besprechung absagen. = I have to cancel the meeting.
+Einverstanden, bis nächste Woche. = OK, see you next week.
+gaps:
+Wollen wir [uns] treffen? = Shall we meet? ~ wir, sich
+Ich lade dich [ein]. = I'm inviting you. ~ an, auf
+Sag mir [Bescheid]. = Let me know. ~ Antwort davon, Wissen
+
+=== unit wishes | Reasons and wishes | weil, dass and polite wishes.
+
+--- lesson de-b1-because | Because and that | 9
+note:
+**Weil** (because) and **dass** (that) send the verb to the **end**: **ich bleibe hier, weil ich müde bin**.
+
+**Denn** also means because, but keeps normal order.
+words:
+weil = because
+dass = that
+denn = because | for
+obwohl = although | even though
+deshalb = that's why | therefore
+trotzdem = anyway | nevertheless | still
+ich hoffe = I hope
+es tut mir leid = I am sorry | I'm sorry
+der Grund = reason | the reason
+pünktlich = on time | punctual
+sich beeilen = to hurry | hurry up
+verpassen = to miss | miss
+sentences:
+Ich bleibe zu Hause, weil ich müde bin. = I am staying at home because I am tired. | I'm staying home because I'm tired.
+Ich hoffe, dass es dir gut geht. = I hope that you are well. | I hope you're well.
+Obwohl es teuer ist, gefällt es mir. = Although it is expensive, I like it.
+Ich war müde, deshalb bin ich gegangen. = I was tired, that's why I left.
+Er hat den Bus verpasst, weil er spät war. = He missed the bus because he was late.
+Es regnet, trotzdem gehe ich raus. = It's raining, but I'm going out anyway. | It is raining, I'm still going out.
+gaps:
+Ich komme nicht, weil ich krank [bin]. = I'm not coming because I'm ill. ~ ist, sein
+Ich glaube, [dass] er recht hat. = I think that he is right. ~ weil, ob nicht
+Es ist kalt, [deshalb] bleibe ich hier. = It's cold, so I'm staying here. ~ weil, obwohl
+
+--- lesson de-b1-feelings | Feelings | 9
+note:
+Many feelings use **auf** or **über**: **ich freue mich auf** (look forward to), **ich freue mich über** (I'm happy about).
+
+**Stolz auf** means proud of.
+words:
+ich freue mich = I am happy | I'm glad
+ich ärgere mich = I am annoyed | I get annoyed
+ich mache mir Sorgen = I am worried | I'm worried
+traurig = sad
+glücklich = happy | lucky
+wütend = angry | furious
+nervös = nervous
+die Angst = fear | the fear
+stolz = proud
+langweilig = boring
+begeistert = excited | thrilled | enthusiastic
+das Lächeln = smile | the smile
+sentences:
+Ich freue mich, dass du hier bist. = I am glad that you are here. | I'm glad you're here.
+Ich mache mir Sorgen, weil du nicht schläfst. = I am worried because you don't sleep.
+Ich bin sehr stolz auf dich. = I am very proud of you.
+Ich habe Angst vor großen Hunden. = I am afraid of big dogs.
+Meine Schwester ist wütend auf mich. = My sister is angry with me.
+Ich freue mich auf den Urlaub. = I am looking forward to the holiday. | I'm looking forward to the vacation.
+gaps:
+Ich freue [mich] auf morgen. = I'm looking forward to tomorrow. ~ mir, ich
+Ich habe Angst [vor] Hunden. = I'm afraid of dogs. ~ von, für
+Er ist stolz [auf] seinen Sohn. = He is proud of his son. ~ über, von
+
+--- lesson de-b1-advice | Giving advice | 9
+note:
+**Du solltest** means you should. **An deiner Stelle würde ich** means if I were you, I would.
+
+**Es ist wichtig, … zu** + verb: it is important to.
+words:
+du solltest = you should
+an deiner Stelle = if I were you
+ich würde = I would
+der Rat = advice | the advice
+der Tipp = tip | hint | the tip
+sich erholen = to relax | to recover
+genug schlafen = to sleep enough
+aufpassen = to be careful | to pay attention
+vermeiden = to avoid | avoid
+der Stress = stress | the stress
+auf sich achten = to look after yourself | to take care of yourself
+es ist wichtig = it is important | it's important
+sentences:
+Du solltest dich mehr ausruhen. = You should rest more.
+Es ist wichtig, genug zu schlafen. = It is important to sleep enough. | It's important to get enough sleep.
+Du solltest zum Arzt gehen. = You should go to the doctor.
+An deiner Stelle würde ich nicht hingehen. = If I were you, I wouldn't go.
+Danke für den Tipp. = Thanks for the tip.
+Man sollte Stress vermeiden. = One should avoid stress. | You should avoid stress.
+gaps:
+Du [solltest] mehr trinken. = You should drink more. ~ sollt, sollte
+Es ist wichtig, Sport [zu] machen. = It is important to do sport. ~ um, an
+Ich [würde] das nicht machen. = I wouldn't do that. ~ werde, wirst
+
+=== unit opinions | Opinions | Agreeing, disagreeing and reporting.
+
+--- lesson de-b1-think | What I think | 8
+note:
+**Ich finde, dass** and **ich glaube, dass** send the verb to the end.
+
+**Meiner Meinung nach** is followed directly by the verb: **meiner Meinung nach ist das gut**.
+words:
+ich glaube = I think | I believe
+ich finde = I think | I find
+meiner Meinung nach = in my opinion
+ich bin einverstanden = I agree
+ich bin dagegen = I am against it | I disagree
+jedoch = however
+auch wenn = even if | even though
+nämlich = you see | namely
+die Wahrheit = truth | the truth
+die Lüge = lie | the lie
+es kommt darauf an = it depends
+natürlich = of course | naturally
+sentences:
+Ich glaube, dass du recht hast. = I think that you are right. | I think you're right.
+Meiner Meinung nach ist das eine gute Idee. = In my opinion that is a good idea.
+Ich bin nicht deiner Meinung. = I don't agree with you. | I disagree with you.
+Auch wenn es teuer ist, will ich es. = Even if it is expensive, I want it.
+Ich glaube nicht, dass das wahr ist. = I don't think that is true. | I don't think it's true.
+Es kommt darauf an, wie viel Zeit du hast. = It depends on how much time you have.
+gaps:
+Ich finde, dass es gut [ist]. = I think it is good. ~ sein, sind
+Meiner Meinung [nach] ist er nett. = In my opinion he is nice. ~ von, zu
+Es kommt [darauf] an. = It depends. ~ dafür, davon
+
+--- lesson de-b1-media | News and media | 8
+note:
+To report speech: **er sagt, dass er kommt**.
+
+**Laut** + noun means according to.
+words:
+die Nachrichten = news | messages | the news
+die Zeitung = newspaper | the newspaper
+das Fernsehen = television | TV
+die sozialen Medien = social media
+der Artikel = article | the article
+laut dem Bericht = according to the report
+er sagt = he says
+veröffentlichen = to publish | publish
+die Information = information | the information
+die Sendung = programme | program | show | broadcast
+das Interview = interview | the interview
+vertrauen = to trust | trust
+sentences:
+Laut dem Bericht wird es kalt. = According to the report, it will be cold.
+Ich lese jeden Morgen die Zeitung. = I read the newspaper every morning.
+Mein Freund sagt, dass er nicht kommt. = My friend says that he is not coming.
+Ich vertraue nicht allem, was ich lese. = I don't trust everything I read.
+Ich habe eine interessante Sendung gesehen. = I saw an interesting programme. | I watched an interesting show.
+Sie postet Fotos in den sozialen Medien. = She posts photos on social media.
+gaps:
+Er sagt, dass er müde [ist]. = He says he is tired. ~ bin, sein
+Sie sieht jeden Abend [fern]. = She watches TV every evening. ~ weit, nach
+Ich vertraue [ihm]. = I trust him. ~ ihn, er
+
+--- lesson de-b1-environment | The environment | 8
+note:
+**Damit** (so that) sends the verb to the end. **Um … zu** means in order to.
+words:
+die Umwelt = environment | the environment
+die Verschmutzung = pollution | the pollution
+recyceln = to recycle | recycle
+schützen = to protect | protect
+das Plastik = plastic | the plastic
+die Energie = energy | the energy
+der Planet = planet | the planet
+der Klimawandel = climate change
+das Trinkwasser = drinking water
+die Lösung = solution | the solution
+die öffentlichen Verkehrsmittel = public transport | public transportation
+damit = so that | with it
+sentences:
+Wir müssen die Umwelt schützen. = We must protect the environment.
+Man muss Plastik recyceln. = Plastic must be recycled. | You have to recycle plastic.
+Der Klimawandel ist ein großes Problem. = Climate change is a big problem.
+Ich fahre Bus, um die Umwelt zu schützen. = I take the bus to protect the environment.
+Ich mache das Licht aus, um Energie zu sparen. = I turn off the light to save energy.
+Es gibt keine einfache Lösung. = There is no easy solution.
+gaps:
+Wir müssen mehr [recyceln]. = We must recycle more. ~ recycelt, recycle
+Ich komme, [um] zu helfen. = I'm coming to help. ~ für, damit
+Es gibt [keine] einfache Lösung. = There is no easy solution. ~ kein, nicht
+
+=== unit life | Life and work | Interviews, complaints and polite requests.
+
+--- lesson de-b1-interview | A job interview | 9
+note:
+**Seit** + present means have been for: **ich arbeite seit drei Jahren hier**.
+
+After **seit** use the dative.
+words:
+seit drei Jahren = for three years
+die Erfahrung = experience | the experience
+der Lebenslauf = CV | resume
+die Stelle = job | position | place | the job
+die Fähigkeiten = skills | abilities
+zuverlässig = reliable
+motiviert = motivated
+das Team = team | the team
+sich bewerben = to apply | apply
+einstellen = to hire | to employ | hire
+das Vorstellungsgespräch = job interview
+die Ausbildung = training | apprenticeship | education
+sentences:
+Ich arbeite seit drei Jahren in einem Hotel. = I have been working in a hotel for three years. | I've worked in a hotel for three years.
+Ich habe Erfahrung mit Kunden. = I have experience with customers.
+Ich möchte mich um die Stelle bewerben. = I would like to apply for the position. | I'd like to apply for the job.
+Ich bin zuverlässig und pünktlich. = I am reliable and punctual.
+Ich arbeite gern im Team. = I like working in a team. | I like teamwork.
+Wann können Sie anfangen? = When can you start?
+gaps:
+Ich arbeite [seit] einem Jahr hier. = I have worked here for a year. ~ für, vor
+Ich bewerbe [mich] um die Stelle. = I am applying for the job. ~ mir, sich
+Er arbeitet seit zwei [Jahren] hier. = He has worked here for two years. ~ Jahre, Jahr
+
+--- lesson de-b1-problems | Solving problems | 9
+note:
+To complain politely: **Entschuldigung, es gibt ein Problem mit…** and **Könnten Sie…?**
+
+**Noch nicht** means not yet.
+words:
+die Beschwerde = complaint | the complaint
+die Rückerstattung = refund | the refund
+kaputt = broken
+das geht nicht = that does not work | that's not possible
+könnten Sie = could you
+zurückgeben = to return | to give back
+der Fehler = mistake | error | the mistake
+reparieren = to repair | to fix
+die Garantie = guarantee | warranty
+der Service = service | the service
+Entschuldigung = excuse me | sorry
+sofort = immediately | at once
+sentences:
+Entschuldigung, die Dusche ist kaputt. = Excuse me, the shower is broken.
+Könnten Sie mir bitte helfen? = Could you help me, please?
+Ich möchte diese Schuhe zurückgeben. = I would like to return these shoes.
+Ich hätte gern eine Rückerstattung. = I would like a refund. | I'd like a refund.
+Der Stuhl ist kaputt. = The chair is broken.
+Sie haben es noch nicht repariert. = They haven't repaired it yet. | They have not fixed it yet.
+gaps:
+[Könnten] Sie das wiederholen? = Could you repeat that? ~ Könnte, Könnt
+Ich gebe das Hemd [zurück]. = I am returning the shirt. ~ zu, nach
+Es ist noch [nicht] fertig. = It isn't ready yet. ~ kein, nein
+
+--- lesson de-b1-wouldlike | Polite requests and dreams | 9
+note:
+**Würde** + verb at the end means would. **Wäre** means would be, and **hätte** would have.
+
+**Wenn ich Geld hätte, würde ich reisen.**
+words:
+ich wäre = I would be
+ich hätte = I would have
+du könntest = you could
+reisen = to travel | travel
+der Traum = dream | the dream
+die ganze Welt = the whole world
+eines Tages = one day | some day
+unmöglich = impossible
+möglich = possible
+die Freiheit = freedom | liberty
+sich trauen = to dare | dare
+verwirklichen = to fulfil | to realise | to make come true
+sentences:
+Ich würde gern im Ausland leben. = I would like to live abroad. | I'd love to live abroad.
+Wenn ich mehr Geld hätte, würde ich um die Welt reisen. = If I had more money, I would travel around the world.
+Eines Tages werde ich meinen Traum verwirklichen. = One day I will make my dream come true.
+Könntest du die Tür zumachen? = Could you close the door?
+Ich würde ein Haus am Meer kaufen. = I would buy a house by the sea.
+Nichts ist unmöglich. = Nothing is impossible.
+gaps:
+Wenn ich Zeit [hätte], käme ich. = If I had time, I would come. ~ habe, haben
+Ich [würde] gern reisen. = I would like to travel. ~ werde, wird
+Das [wäre] toll. = That would be great. ~ war, waren

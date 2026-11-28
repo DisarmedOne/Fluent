@@ -90,6 +90,7 @@ function createEngine(state, catalog) {
       units: c.units.map((u, ui) => ({
         id: u.id,
         title: u.title,
+        level: u.level,
         summary: u.summary,
         pro: ui >= catalog.FREE_UNITS,
         lessons: u.lessons.map((l) => ({
@@ -201,11 +202,13 @@ function createEngine(state, catalog) {
   function placementFinish(courseId, answers) {
     const c = findCourse(courseId);
     const start = L.placementResult(c.placement, answers, c.units.map((u) => u.id));
+    let skipped = 0;
     for (const u of c.units.slice(0, start)) {
       for (const l of u.lessons) {
         if (!isDone(l.id)) S().progress[l.id] = { ...(S().progress[l.id] ?? { steps: {}, xp: 0 }), placed: true };
         // Words you placed out of go straight into review, so they are checked before long.
-        for (const w of l.words) if (!inDeck(w.key)) S().words[w.key] = { ...L.practise(wordState(w.key), true), due: Date.now() + 2 * L.DAY, ease: 2.5, interval: 2, reps: 1 };
+        // Spread over the coming days, so skipping far ahead does not make hundreds of words due at once.
+        for (const w of l.words) if (!inDeck(w.key)) S().words[w.key] = { ...L.practise(wordState(w.key), true), due: Date.now() + (2 + Math.floor(skipped++ / 15)) * L.DAY, ease: 2.5, interval: 2, reps: 1 };
       }
     }
     award(answers.filter((a) => a.right).length * 5);

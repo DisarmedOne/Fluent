@@ -1,0 +1,477 @@
+# Spanish B1. Adds units to es.course.
+
+=== placement
+? "Cuando era niño, vivía en Chile" talks about…
+- one finished event
+* how things used to be
+- a plan
+- an order
+unit: memories
+why: Era and vivía are the imperfect: background and habits in the past.
+? Choose the right word: "Quiero que tú ___ mañana."
+- vienes
+- venir
+* vengas
+- vendrás
+unit: wishes
+why: After quiero que, Spanish uses the subjunctive.
+
+=== unit memories | Memories | The imperfect: how things used to be.
+
+--- lesson es-b1-childhood | When I was a child | 8
+note:
+The **imperfect** describes habits and background in the past. -ar verbs take **-aba** (jug**aba**), -er and -ir verbs take **-ía** (com**ía**).
+
+Only three are irregular: **era** (ser), **iba** (ir), **veía** (ver).
+words:
+cuando era niño = when I was a child
+jugaba = I used to play | I played
+vivía = I used to live
+iba = I used to go
+era = I was | it was
+tenía = I used to have
+el pueblo = village | town | the village
+el recuerdo = memory | souvenir | the memory
+la infancia = childhood | the childhood
+el juguete = toy | the toy
+a menudo = often | frequently
+solía = I used to
+sentences:
+Cuando era niño, vivía en un pueblo. = When I was a child, I lived in a village.
+Cada verano iba a la playa. = Every summer I used to go to the beach.
+Mi abuela tenía un jardín enorme. = My grandmother had a huge garden.
+Jugaba al fútbol a menudo. = I often played football. | I often used to play soccer.
+Solía leer antes de dormir. = I used to read before sleeping.
+Tengo muchos recuerdos de mi infancia. = I have many memories of my childhood.
+gaps:
+De niño yo [jugaba] mucho. = As a child I played a lot. ~ juego, jugué
+Ella [era] muy tímida. = She was very shy. ~ fue, eres
+Nosotros [íbamos] al colegio a pie. = We used to walk to school. ~ vamos, fuimos
+
+--- lesson es-b1-story | Telling a story | 8
+note:
+In a story, the **imperfect** sets the scene and the **preterite** moves it on: **llovía cuando salí** it was raining when I went out.
+
+**Mientras** (while) usually takes the imperfect.
+words:
+mientras = while
+de pronto = all of a sudden
+al final = in the end
+al principio = at first | at the beginning
+la historia = story | history | the story
+contar = to tell | to count | tell
+ocurrir = to happen | to occur | happen
+darse cuenta = to realise | to realize
+quedarse = to stay | stay
+asustado = scared | frightened
+el ruido = noise | the noise
+la sorpresa = surprise | the surprise
+sentences:
+Llovía cuando salí de casa. = It was raining when I left home. | It was raining when I left the house.
+Mientras comíamos, sonó el teléfono. = While we were eating, the phone rang.
+Al principio no entendía nada. = At first I did not understand anything. | At first I didn't understand anything.
+De pronto oímos un ruido. = All of a sudden we heard a noise.
+Me di cuenta de que no tenía las llaves. = I realised that I didn't have the keys. | I realized I did not have the keys.
+Al final todo salió bien. = In the end everything went well. | In the end it all turned out fine.
+gaps:
+[Mientras] leía, él dormía. = While I was reading, he was sleeping. ~ Porque, Durante
+Cuando llegué, ella [estaba] cocinando. = When I arrived, she was cooking. ~ está, estará
+Me [di] cuenta del error. = I realised the mistake. ~ hago, das
+
+--- lesson es-b1-changes | Then and now | 8
+note:
+To contrast then and now: **antes** + imperfect, **ahora** + present: **antes fumaba, ahora no**.
+
+**Ya no** means no longer, and **todavía** means still.
+words:
+ya no = no longer | not anymore
+todavía = still | yet
+cambiar = to change | change
+mudarse = to move house | to move
+crecer = to grow | to grow up
+la costumbre = habit | custom | the habit
+el barrio = neighbourhood | neighborhood | district
+moderno = modern
+tranquilo = quiet | calm | peaceful
+ruidoso = noisy
+la población = population | the population
+en aquella época = at that time | back then
+sentences:
+Antes fumaba, pero ya no fumo. = I used to smoke, but I don't smoke any more.
+Todavía vivo en el mismo barrio. = I still live in the same neighbourhood.
+Nos mudamos a la ciudad el año pasado. = We moved to the city last year.
+En aquella época no había internet. = At that time there was no internet. | Back then there was no internet.
+El pueblo ha cambiado mucho. = The village has changed a lot.
+Mi barrio era más tranquilo antes. = My neighbourhood used to be quieter. | My neighborhood was calmer before.
+gaps:
+[Ya] no trabajo allí. = I no longer work there. ~ Aún, Todavía
+Antes [vivía] en el campo. = I used to live in the countryside. ~ vivo, viviré
+[Todavía] estudio español. = I still study Spanish. ~ Tampoco, Nunca
+
+=== unit future | The future | Plans, predictions and promises.
+
+--- lesson es-b1-will | What will happen | 8
+note:
+The future adds endings to the whole verb: hablar**é**, hablar**ás**, hablar**á**, hablar**emos**, hablar**án**.
+
+Some stems change: **tendré**, **haré**, **podré**, **saldré**.
+words:
+mañana por la tarde = tomorrow afternoon
+el próximo año = next year
+dentro de poco = soon | before long
+tendré = I will have
+haré = I will do | I will make
+podré = I will be able to | I will be able
+vendrá = will come | he will come
+seré = I will be
+el futuro = future | the future
+quizás = maybe | perhaps
+seguramente = probably | surely
+prometer = to promise | promise
+sentences:
+El próximo año viajaré a Perú. = Next year I will travel to Peru.
+Te prometo que llamaré. = I promise I will call. | I promise you I'll call.
+Quizás llueva mañana. = Maybe it will rain tomorrow. | Perhaps it'll rain tomorrow.
+Pronto tendré más tiempo. = Soon I will have more time.
+No podré ir a la fiesta. = I won't be able to go to the party.
+¿Vendrás con nosotros? = Will you come with us?
+gaps:
+Mañana [haré] la compra. = Tomorrow I will do the shopping. ~ hacía, hice
+Ellos [llegarán] a las ocho. = They will arrive at eight. ~ llegaron, llegaban
+Yo [tendré] veinte años. = I will be twenty. ~ tenía, tuve
+
+--- lesson es-b1-ifthen | If this, then that | 8
+note:
+For real possibilities: **si** + present, then the future: **si llueve, me quedaré en casa**.
+
+Never put the future right after **si**.
+words:
+si = if
+en caso de = in case of
+siempre que = whenever | as long as
+ganar = to win | to earn | win
+la oportunidad = opportunity | chance | the chance
+la lotería = lottery | the lottery
+ahorrar = to save | save
+gastar = to spend | spend
+el dinero = money | the money
+la meta = goal | aim | the goal
+conseguir = to get | to achieve | to obtain
+lograr = to manage | to achieve
+sentences:
+Si tengo tiempo, te ayudaré. = If I have time, I will help you.
+Si ahorro, podré viajar. = If I save, I will be able to travel.
+Si no estudias, no aprobarás. = If you don't study, you won't pass.
+Iremos a la playa si hace sol. = We'll go to the beach if it is sunny.
+Quiero conseguir un buen trabajo. = I want to get a good job.
+No gastes todo el dinero. = Don't spend all the money.
+gaps:
+Si [llueve], me quedaré. = If it rains, I'll stay. ~ lloverá, llovió
+Si estudias, [aprobarás]. = If you study, you'll pass. ~ aprobaste, aprobabas
+[Si] puedes, ven. = If you can, come. ~ Aunque, Para
+
+--- lesson es-b1-planning | Making arrangements | 8
+note:
+**Quedar** means to arrange to meet: **¿quedamos a las seis?** shall we meet at six?
+
+To accept: **de acuerdo**, **vale**, **perfecto**.
+words:
+quedar = to meet up | to arrange to meet
+la agenda = diary | schedule | planner
+de acuerdo = agreed | OK | all right
+vale = OK | all right
+invitar = to invite | invite
+la invitación = invitation | the invitation
+cancelar = to cancel | cancel
+disponible = available
+el plan = plan | the plan
+confirmar = to confirm | confirm
+la próxima semana = next week
+avisar = to let know | to warn
+sentences:
+¿Quedamos el viernes a las seis? = Shall we meet on Friday at six?
+Lo siento, no estoy disponible. = I'm sorry, I'm not available.
+Avísame si cambias de plan. = Let me know if you change your plans.
+Te invito a mi fiesta. = I'm inviting you to my party. | I invite you to my party.
+Tengo que cancelar la reunión. = I have to cancel the meeting.
+De acuerdo, nos vemos la próxima semana. = OK, see you next week.
+gaps:
+¿[Quedamos] mañana? = Shall we meet tomorrow? ~ Quedan, Quedó
+[De] acuerdo. = Agreed. ~ En, A
+Avísame [si] no puedes. = Tell me if you can't. ~ para, de
+
+=== unit wishes | Wishes and feelings | The subjunctive after wishes, feelings and doubts.
+
+--- lesson es-b1-wishes | I want you to | 9
+note:
+After **quiero que**, **espero que** and **ojalá**, use the **present subjunctive** when the subject changes.
+
+-ar verbs take **-e** endings (habl**es**), -er and -ir take **-a** endings (com**as**).
+words:
+quiero que = I want you to | I want that
+espero que = I hope that | I hope
+ojalá = I hope | hopefully | if only
+vengas = you come
+hables = you speak
+tengas = you have
+estés = you are
+puedas = you can
+la suerte = luck | the luck
+disfrutar = to enjoy | enjoy
+feliz = happy
+mejorar = to improve | to get better
+sentences:
+Quiero que vengas conmigo. = I want you to come with me.
+Espero que estés bien. = I hope you are well. | I hope you're well.
+Ojalá haga sol mañana. = I hope it's sunny tomorrow. | Hopefully it will be sunny tomorrow.
+¡Que tengas buena suerte! = Good luck! | May you have good luck!
+Espero que te mejores pronto. = I hope you get better soon.
+Quiero que me hables en español. = I want you to speak to me in Spanish.
+gaps:
+Quiero que tú [vengas]. = I want you to come. ~ vienes, venir
+Espero que [estés] bien. = I hope you are well. ~ estás, estar
+Ojalá [tengas] tiempo. = I hope you have time. ~ tienes, tener
+
+--- lesson es-b1-feelings | Feelings | 9
+note:
+After feelings with **que**, use the subjunctive: **me alegro de que estés aquí** I'm glad you are here.
+
+**Me preocupa que** means it worries me that.
+words:
+me alegro de que = I am glad that | I'm happy that
+me preocupa que = it worries me that
+me molesta que = it bothers me that
+triste = sad
+contento = happy | pleased | glad
+enfadado = angry | annoyed
+nervioso = nervous
+el miedo = fear | the fear
+orgulloso = proud
+aburrido = bored | boring
+emocionado = excited
+la sonrisa = smile | the smile
+sentences:
+Me alegro de que estés aquí. = I'm glad you're here.
+Me preocupa que no duermas. = It worries me that you don't sleep.
+Estoy muy orgulloso de ti. = I am very proud of you.
+Tengo miedo de los perros grandes. = I am afraid of big dogs.
+Mi hermana está enfadada conmigo. = My sister is angry with me.
+Me molesta que fumen aquí. = It bothers me that they smoke here.
+gaps:
+Me alegro de que [vengas]. = I'm glad you're coming. ~ vienes, venir
+Tengo [miedo] de volar. = I am afraid of flying. ~ asustado, triste
+Estoy [contento] con el resultado. = I am pleased with the result. ~ contenta, contentos
+
+--- lesson es-b1-advice | Giving advice | 9
+note:
+**Te recomiendo que** and **es importante que** also take the subjunctive.
+
+Softer advice: **deberías** + verb, or **yo que tú** (if I were you).
+words:
+te recomiendo que = I recommend that you
+es importante que = it is important that
+deberías = you should
+yo que tú = if I were you
+el consejo = advice | tip | the advice
+descanses = you rest
+duermas = you sleep
+hagas = you do | you make
+evitar = to avoid | avoid
+el estrés = stress | the stress
+cuidarse = to take care of oneself | to look after yourself
+la costumbre sana = healthy habit
+sentences:
+Te recomiendo que descanses más. = I recommend that you rest more.
+Es importante que duermas bien. = It's important that you sleep well.
+Deberías hablar con un médico. = You should talk to a doctor.
+Yo que tú, no iría. = If I were you, I wouldn't go.
+Gracias por el consejo. = Thanks for the advice.
+Tienes que evitar el estrés. = You have to avoid stress.
+gaps:
+Es importante que [hagas] deporte. = It is important that you do sport. ~ haces, hacer
+[Deberías] dormir más. = You should sleep more. ~ Deber, Debiendo
+Te recomiendo que [leas] este libro. = I recommend you read this book. ~ lees, leer
+
+=== unit opinions | Opinions | Agreeing, disagreeing and explaining why.
+
+--- lesson es-b1-think | What I think | 8
+note:
+**Creo que** and **pienso que** take the normal (indicative) form. But **no creo que** takes the subjunctive: **no creo que sea verdad**.
+
+**Sin embargo** means however.
+words:
+creo que = I think that | I believe that
+en mi opinión = in my opinion
+estoy de acuerdo = I agree
+no estoy de acuerdo = I disagree | I don't agree
+sin embargo = however | nevertheless
+aunque = although | even though
+porque = because
+por eso = that's why | therefore
+la verdad = truth | the truth
+la mentira = lie | the lie
+depende = it depends
+claro = of course | clear
+sentences:
+Creo que tienes razón. = I think you are right. | I think you're right.
+En mi opinión, es una buena idea. = In my opinion, it's a good idea.
+No estoy de acuerdo contigo. = I don't agree with you. | I disagree with you.
+Aunque es caro, me gusta. = Although it is expensive, I like it.
+No creo que sea verdad. = I don't think it's true.
+Estaba cansado, por eso me fui. = I was tired, that's why I left.
+gaps:
+Creo que [es] verdad. = I think it's true. ~ sea, ser
+No creo que [sea] fácil. = I don't think it's easy. ~ es, ser
+[Aunque] llueve, salgo. = Although it's raining, I'm going out. ~ Porque, Para
+
+--- lesson es-b1-media | News and media | 8
+note:
+To report what someone says: **dice que** + statement. In the past, the tense steps back: **dijo que venía**.
+
+**Según** means according to.
+words:
+las noticias = news | the news
+el periódico = newspaper | the newspaper
+la televisión = television | TV | the television
+la red social = social network | social media
+el artículo = article | the article
+según = according to
+dice que = says that | he says that
+publicar = to publish | to post
+la información = information | the information
+el programa = programme | program | show
+la entrevista = interview | the interview
+confiar = to trust | trust
+sentences:
+Según las noticias, hará frío. = According to the news, it will be cold.
+Leo el periódico cada mañana. = I read the newspaper every morning.
+Mi amigo dice que no viene. = My friend says he isn't coming.
+No confío en todo lo que leo. = I don't trust everything I read.
+Vi una entrevista muy interesante. = I saw a very interesting interview.
+Ella publica fotos en las redes sociales. = She posts photos on social media.
+gaps:
+[Según] el artículo, es cierto. = According to the article, it's true. ~ Sin, Hasta
+Él dijo que [estaba] cansado. = He said he was tired. ~ estará siempre ya, estés
+Dice [que] sí. = He says yes. ~ de, a
+
+--- lesson es-b1-environment | The environment | 8
+note:
+**Hay que** and **debemos** talk about duties: **debemos reciclar**.
+
+**Para que** (so that) takes the subjunctive.
+words:
+el medio ambiente = environment | the environment
+la contaminación = pollution | the pollution
+reciclar = to recycle | recycle
+proteger = to protect | protect
+el plástico = plastic | the plastic
+la energía = energy | the energy
+el planeta = planet | the planet
+el cambio climático = climate change
+ahorrar agua = to save water | save water
+la solución = solution | the solution
+el transporte público = public transport | public transportation
+para que = so that | in order that
+sentences:
+Debemos proteger el medio ambiente. = We must protect the environment.
+Hay que reciclar el plástico. = Plastic must be recycled. | We have to recycle plastic.
+El cambio climático es un problema grave. = Climate change is a serious problem.
+Uso el transporte público para contaminar menos. = I use public transport to pollute less.
+Apago la luz para ahorrar energía. = I turn off the light to save energy.
+No hay una solución fácil. = There is no easy solution.
+gaps:
+Debemos [reciclar] más. = We must recycle more. ~ reciclamos, reciclando
+[Para] que vivamos mejor. = So that we live better. ~ Por, Si
+La contaminación [es] un problema. = Pollution is a problem. ~ hay, son
+
+=== unit life | Life and work | Interviews, problems and polite requests.
+
+--- lesson es-b1-interview | A job interview | 9
+note:
+The **perfect** tense links past to now: **he** trabajado, **has** vivido, **ha** estudiado, **hemos** hecho.
+
+Use it for experience: **he trabajado en hoteles**.
+words:
+he trabajado = I have worked
+he vivido = I have lived
+he estudiado = I have studied
+la experiencia = experience | the experience
+el currículum = CV | resume
+el puesto = position | post | job
+las habilidades = skills | the skills
+responsable = responsible
+puntual = punctual
+el equipo = team | equipment | the team
+solicitar = to apply for | to request
+contratar = to hire | hire
+sentences:
+He trabajado en un hotel tres años. = I have worked in a hotel for three years.
+Tengo experiencia con clientes. = I have experience with customers.
+Quiero solicitar el puesto. = I want to apply for the position. | I would like to apply for the job.
+Soy responsable y puntual. = I am responsible and punctual.
+Me gusta trabajar en equipo. = I like working in a team. | I like teamwork.
+¿Cuándo puede empezar? = When can you start?
+gaps:
+[He] vivido en Londres. = I have lived in London. ~ Has, Ha
+Ella ha [estudiado] derecho. = She has studied law. ~ estudiar, estudia
+Nosotros [hemos] terminado. = We have finished. ~ han, habéis
+
+--- lesson es-b1-problems | Solving problems | 9
+note:
+To complain politely: **perdone, hay un problema con…** and **¿podría…?** (could you?).
+
+**Todavía no** means not yet.
+words:
+la queja = complaint | the complaint
+el reembolso = refund | the refund
+roto = broken
+no funciona = it does not work | it doesn't work
+podría = could you | I could | could
+devolver = to return | to give back
+el error = mistake | error | the mistake
+arreglar = to fix | to repair | fix
+la garantía = guarantee | warranty
+el servicio = service | the service
+disculpe = excuse me | sorry
+inmediatamente = immediately | at once
+sentences:
+Disculpe, la ducha no funciona. = Excuse me, the shower doesn't work.
+¿Podría ayudarme, por favor? = Could you help me, please?
+Quiero devolver estos zapatos. = I want to return these shoes.
+Me gustaría un reembolso. = I would like a refund. | I'd like a refund.
+La silla está rota. = The chair is broken.
+Todavía no lo han arreglado. = They haven't fixed it yet.
+gaps:
+¿[Podría] repetir, por favor? = Could you repeat, please? ~ Puedo, Podemos
+El teléfono está [roto]. = The phone is broken. ~ rota, romper
+Todavía [no] funciona. = It still doesn't work. ~ ni, sin
+
+--- lesson es-b1-wouldlike | Polite requests and dreams | 9
+note:
+The **conditional** means would: me gusta**ría**, ir**ía**, ten**dría**, podr**ías**.
+
+It makes requests softer and talks about dreams.
+words:
+me gustaría = I would like | I'd like
+iría = I would go
+viajaría = I would travel
+compraría = I would buy
+el sueño = dream | sleep | the dream
+el mundo entero = the whole world
+algún día = some day | one day
+imposible = impossible
+posible = possible
+la libertad = freedom | liberty
+atreverse = to dare | dare
+cumplir = to fulfil | to fulfill | to turn
+sentences:
+Me gustaría vivir en el extranjero. = I would like to live abroad. | I'd like to live abroad.
+Con más dinero, viajaría por el mundo. = With more money, I would travel the world.
+Algún día cumpliré mi sueño. = One day I will fulfil my dream.
+¿Podrías cerrar la puerta? = Could you close the door?
+Yo compraría una casa cerca del mar. = I would buy a house near the sea.
+Nada es imposible. = Nothing is impossible.
+gaps:
+Me [gustaría] ir. = I would like to go. ~ gusto, gustan
+Yo [iría] contigo. = I would go with you. ~ ir, irse
+¿[Podrías] ayudarme? = Could you help me? ~ Poder, Pudiendo

@@ -7,6 +7,24 @@ const { norm, tokens, words: lexiconOf, ARTICLES } = require('../main/check');
 
 const IDS = ['es', 'fr', 'de'];
 const FREE_UNITS = 1;
+const LEVELS = ['a1', 'a2', 'b1'];
+
+// A course is its main file (level A1) plus one file per further level, if there is one.
+function readCourse(dir, id) {
+  let course = null;
+  for (const level of LEVELS) {
+    const name = level === 'a1' ? `${id}.course` : `${id}-${level}.course`;
+    if (level !== 'a1' && !fs.existsSync(path.join(dir, name))) continue;
+    const part = parse(fs.readFileSync(path.join(dir, name), 'utf8'), name, { extension: level !== 'a1' });
+    for (const u of part.units) u.level = level.toUpperCase();
+    if (!course) course = part;
+    else {
+      course.units.push(...part.units);
+      course.placement.push(...part.placement);
+    }
+  }
+  return course;
+}
 
 function seeded(text) {
   let h = 2166136261;
@@ -43,7 +61,7 @@ const tilesOf = (text) => text.split(/\s+/).map((w) => w.replace(/^[¿¡"“«(]
 const article = (lang, target) => (ARTICLES[lang] ?? []).includes(tokens(norm(target, lang))[0]) && tokens(norm(target, lang)).length > 1;
 
 function load(dir = __dirname) {
-  const courses = IDS.map((id) => parse(fs.readFileSync(path.join(dir, `${id}.course`), 'utf8'), `${id}.course`));
+  const courses = IDS.map((id) => readCourse(dir, id));
   const byId = Object.fromEntries(courses.map((c) => [c.id, c]));
   const lessons = new Map();
   const wordsByCourse = {};

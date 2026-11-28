@@ -5,10 +5,13 @@ const { check } = require('../main/check');
 
 const catalog = load();
 
-test('three courses with five units of three lessons', () => {
+test('three courses, every unit with three lessons, levels in order', () => {
   assert.deepEqual(catalog.courses.map((c) => c.id), ['es', 'fr', 'de']);
   for (const c of catalog.courses) {
-    assert.equal(c.units.length, 5, c.id);
+    assert.ok(c.units.length >= 5, c.id);
+    const levels = c.units.map((u) => u.level);
+    assert.deepEqual(levels, [...levels].sort(), `${c.id} levels out of order`);
+    assert.equal(new Set(c.units.map((u) => u.id)).size, c.units.length, `${c.id} unit ids repeat`);
     for (const u of c.units) assert.equal(u.lessons.length, 3, `${c.id} ${u.id}`);
     for (const q of c.placement) assert.ok(c.units.some((u) => u.id === q.unit), `${c.id} placement unit ${q.unit}`);
   }

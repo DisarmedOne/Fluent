@@ -550,3 +550,7 @@ details.note-inline[open] summary { margin-bottom: var(--s2); }
 .stop .note-link { width: auto; display: inline-flex; padding: 0; background: none; border: 0; box-shadow: none; }
 .stop.next .note-link { box-shadow: none; }
 .task > svg, .tile-big > svg { color: var(--ink-3); }
+
+.level-head { display: flex; align-items: baseline; gap: 12px; margin: 0 0 var(--s4); padding: 14px 18px; background: var(--accent-soft); color: var(--ink); }
+.level-head b { font: 700 28px/1 var(--serif); color: var(--accent); }
+.level-head span { font: 600 11px var(--mono); letter-spacing: .14em; text-transform: uppercase; }

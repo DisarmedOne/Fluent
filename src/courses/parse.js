@@ -16,7 +16,8 @@ function side(text) {
   return { show: shown(alts[0] ?? ''), accept: [...new Set(alts.flatMap(expand))] };
 }
 
-function parse(source, file = 'course') {
+// extension: true for a level file (es-a2.course), which only adds units and placement questions to a course.
+function parse(source, file = 'course', { extension = false } = {}) {
   const lines = source.replace(/\r\n?/g, '\n').split('\n');
   const course = { placement: [], units: [] };
   let unit = null;
@@ -103,7 +104,7 @@ function parse(source, file = 'course') {
 
   for (const u of course.units) for (const l of u.lessons) l.note = l.note.trim();
   for (const q of course.placement) if (q.answer < 0 || !q.unit) throw new Error(`${file}: placement question "${q.question}" needs a * answer and a unit`);
-  if (!course.id) throw new Error(`${file}: missing the course line`);
+  if (!course.id && !extension) throw new Error(`${file}: missing the course line`);
   return course;
 }
 

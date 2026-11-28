@@ -2,6 +2,8 @@
 import { h, iconEl, api, toast, prose } from '../ui.js';
 import { t, tn } from '../i18n.js';
 
+const LEVEL_NAMES = { A1: 'Beginner', A2: 'Elementary', B1: 'Intermediate' };
+
 export default function course(root, S, ctx) {
   const c = S.courses.find((x) => x.id === S.route.id);
   if (!c) return ctx.go({ name: 'courses' });
@@ -52,6 +54,7 @@ export default function course(root, S, ctx) {
         h(
           'section',
           {},
+          u.level !== c.units[ui - 1]?.level ? h('div.level-head', {}, h('b', {}, u.level), h('span', {}, t(LEVEL_NAMES[u.level]))) : null,
           h(
             'div.unit-head',
             {},

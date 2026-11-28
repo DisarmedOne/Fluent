@@ -94,3 +94,16 @@ test('recommendation follows goals', () => {
   assert.equal(L.recommend(['culture']).at(0).id, 'fr');
   assert.equal(L.recommend([]).at(0).id, 'es');
 });
+
+test('skipping far ahead spreads the skipped words over many days', () => {
+  const { state, e } = setup();
+  const qs = catalog.byId.es.placement;
+  e.placementFinish('es', qs.map(() => ({ right: true })));
+  const perDay = {};
+  for (const w of Object.values(state.words)) {
+    const day = Math.round((w.due - Date.now()) / L.DAY);
+    perDay[day] = (perDay[day] || 0) + 1;
+  }
+  assert.ok(Object.keys(perDay).length > 10);
+  assert.ok(Math.max(...Object.values(perDay)) <= 15);
+});

@@ -1,0 +1,845 @@
+# Spanish A2. Adds units to es.course.
+
+=== placement
+? "Me levanto a las siete" means…
+- I go to bed at seven.
+* I get up at seven.
+- I have breakfast at seven.
+- I leave at seven.
+unit: routine
+why: Levantarse is to get up. The little word me goes with it when you talk about yourself.
+? Choose the right word: "Ayer ___ al cine."
+- voy
+- vamos a
+* fui
+- iré
+unit: past
+why: Fui is I went. Ayer (yesterday) calls for the past tense.
+
+=== unit routine | Daily routine | Reflexive verbs, telling the time and how often.
+
+--- lesson es-a2-morning | My morning | 7
+note:
+Many daily actions use **reflexive** verbs: you do them to yourself. The little word changes with the person: **me** levanto, **te** levantas, **se** levanta, **nos** levantamos.
+
+**Levantarse** is to get up, **ducharse** to shower, **vestirse** to get dressed.
+words:
+me levanto = I get up
+me ducho = I take a shower | I shower
+me visto = I get dressed | I dress myself
+me despierto = I wake up
+me acuesto = I go to bed
+el desayuno = breakfast | the breakfast
+el almuerzo = lunch | the lunch
+la cena = dinner | the dinner
+temprano = early
+tarde = late
+primero = first
+después = after | afterwards | then
+sentences:
+Me levanto temprano. = I get up early.
+Primero me ducho y después me visto. = First I shower and then I get dressed. | First I take a shower and afterwards I get dressed.
+¿A qué hora te despiertas? = What time do you wake up? | At what time do you wake up?
+Los sábados me acuesto tarde. = On Saturdays I go to bed late. | I go to bed late on Saturdays.
+El desayuno está listo. = Breakfast is ready. | The breakfast is ready.
+Mi hermano se levanta a las siete. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+Yo [me] levanto temprano. = I get up early. ~ te, se
+Tú [te] duchas por la mañana. = You shower in the morning. ~ me, se
+Él [se] acuesta tarde. = He goes to bed late. ~ me, te
+
+--- lesson es-a2-time | Telling the time | 7
+note:
+**¿Qué hora es?** What time is it? For one o'clock say **es la una**; for every other hour **son las** dos, tres, cuatro.
+
+**Y media** is half past, **y cuarto** a quarter past, **menos cuarto** a quarter to.
+words:
+la hora = hour | the hour | time
+el minuto = minute | the minute
+el reloj = clock | watch | the clock | the watch
+y media = half past
+y cuarto = quarter past
+menos cuarto = quarter to
+el mediodía = noon | midday
+la medianoche = midnight | the midnight
+la semana = week | the week
+el mes = month | the month
+antes = before | earlier
+ahora = now
+sentences:
+¿Qué hora es? = What time is it? | What's the time?
+Son las tres y media. = It is half past three. | It's half past three. | It's three thirty.
+Es la una y cuarto. = It is a quarter past one. | It's quarter past one.
+Son las cinco menos cuarto. = It is a quarter to five. | It's quarter to five.
+La clase empieza a las nueve. = The class starts at nine. | The lesson starts at nine o'clock.
+Ahora no tengo tiempo. = I do not have time now. | I don't have time now. | Right now I don't have time.
+gaps:
+[Son] las tres. = It is three o'clock. ~ Es, Está
+[Es] la una. = It is one o'clock. ~ Son, Hay
+Son las dos y [media]. = It is half past two. ~ cuarto, hora
+
+--- lesson es-a2-often | How often | 6
+note:
+**Casi** means almost: **casi siempre** almost always, **casi nunca** hardly ever.
+
+With **nunca** after the verb, Spanish keeps **no** before it: **no como nunca carne**. Before the verb it needs no **no**: **nunca como carne**.
+words:
+nunca = never
+casi siempre = almost always | nearly always
+muchas veces = often | many times
+cada día = every day | each day
+una vez = once | one time
+otra vez = again | another time
+el fin de semana = weekend | the weekend
+el deporte = sport | sports | the sport
+correr = to run | run
+leer = to read | read
+descansar = to rest | rest
+normalmente = usually | normally
+sentences:
+Nunca como carne. | No como carne nunca. = I never eat meat.
+Hago deporte cada día. = I do sport every day. | I exercise every day. | I play sports every day.
+El fin de semana descanso. = I rest at the weekend. | At the weekend I rest. | On weekends I rest.
+Normalmente leo antes de dormir. = I usually read before sleeping. | Normally I read before I sleep.
+Corro muchas veces por la mañana. = I often run in the morning.
+Dilo otra vez, por favor. = Say it again, please.
+gaps:
+[Nunca] como carne. = I never eat meat. ~ Siempre, Jamás de
+Descanso el [fin] de semana. = I rest at the weekend. ~ final, día
+Leo antes de [dormir]. = I read before sleeping. ~ duermo, dormido
+
+=== unit home | At home | Rooms, furniture and where things are.
+
+--- lesson es-a2-rooms | Rooms | 7
+note:
+**Hay** means there is and there are. It never changes: **hay un baño**, **hay dos baños**.
+
+**Estar** tells you where something is: **la cocina está abajo**.
+words:
+la cocina = kitchen | the kitchen
+el salón = living room | the living room
+el dormitorio = bedroom | the bedroom
+el comedor = dining room | the dining room
+el jardín = garden | the garden | yard
+la puerta = door | the door
+la ventana = window | the window
+la escalera = stairs | the stairs | staircase
+el piso = flat | apartment | floor
+arriba = upstairs | up | above
+abajo = downstairs | down | below
+hay = there is | there are
+sentences:
+Hay dos dormitorios arriba. = There are two bedrooms upstairs.
+La cocina está abajo. = The kitchen is downstairs.
+Mi piso tiene un jardín pequeño. = My flat has a small garden. | My apartment has a small garden.
+Abre la ventana, por favor. = Open the window, please.
+¿Hay un baño aquí? = Is there a bathroom here? | Is there a toilet here?
+El salón es muy grande. = The living room is very big.
+gaps:
+[Hay] tres puertas. = There are three doors. ~ Está, Son
+La cocina [está] abajo. = The kitchen is downstairs. ~ hay, es
+Mi piso es [pequeño]. = My flat is small. ~ pequeña, pequeños
+
+--- lesson es-a2-furniture | Furniture | 7
+note:
+Prepositions of place: **encima de** on top of, **debajo de** under, **al lado de** next to, **delante de** in front of, **detrás de** behind.
+
+Remember **de + el** becomes **del**: **encima del sofá**.
+words:
+la mesa = table | the table
+la silla = chair | the chair
+la cama = bed | the bed
+el sofá = sofa | couch | the sofa
+el armario = wardrobe | cupboard | closet
+la lámpara = lamp | the lamp
+la nevera = fridge | refrigerator | the fridge
+encima de = on top of | on | above
+debajo de = under | underneath | below
+al lado de = next to | beside
+delante de = in front of
+detrás de = behind
+sentences:
+El gato está debajo de la mesa. = The cat is under the table.
+La lámpara está encima del armario. = The lamp is on top of the wardrobe. | The lamp is on the wardrobe. | The lamp is on the cupboard.
+La silla está al lado de la cama. = The chair is next to the bed. | The chair is beside the bed.
+Hay leche en la nevera. = There is milk in the fridge.
+El perro duerme detrás del sofá. = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+No hay nada delante de la puerta. = There is nothing in front of the door.
+gaps:
+El gato está [debajo] de la silla. = The cat is under the chair. ~ encima, delante
+La lámpara está encima [del] sofá. = The lamp is on top of the sofa. ~ de el, de la
+Hay agua en [la] nevera. = There is water in the fridge. ~ el, los
+
+--- lesson es-a2-chores | Chores | 7
+note:
+**Tener que** + verb means to have to: **tengo que limpiar**.
+
+**Hay que** is a general must, without saying who: **hay que comprar pan**.
+words:
+limpiar = to clean | clean
+lavar = to wash | wash
+cocinar = to cook | cook
+planchar = to iron | iron
+la basura = rubbish | trash | garbage | the rubbish
+la ropa = clothes | clothing | the clothes
+los platos = dishes | plates | the dishes
+tengo que = I have to | I must
+hay que = one has to | you have to | it is necessary to
+ayudar = to help | help
+el suelo = floor | ground | the floor
+sucio = dirty
+sentences:
+Tengo que limpiar la cocina. = I have to clean the kitchen. | I must clean the kitchen.
+¿Puedes ayudarme con los platos? = Can you help me with the dishes?
+Hay que sacar la basura. = The rubbish has to be taken out. | We have to take out the trash. | You have to take out the rubbish.
+Mi padre cocina muy bien. = My father cooks very well. | My dad cooks very well.
+El suelo está sucio. = The floor is dirty.
+Lavo la ropa los domingos. = I wash the clothes on Sundays. | I do the laundry on Sundays.
+gaps:
+Tengo [que] limpiar. = I have to clean. ~ de, a
+Hay que [lavar] los platos. = The dishes need washing. ~ lavo, lavamos
+El suelo [está] sucio. = The floor is dirty. ~ es, hay
+
+=== unit shopping | Shopping | Clothes, colours, prices and paying.
+
+--- lesson es-a2-clothes | Clothes | 7
+note:
+**Llevar** means to wear (and also to carry). **Lleva una camisa blanca** means he is wearing a white shirt.
+
+**Zapatos** and **pantalones** are normally plural.
+words:
+la camisa = shirt | the shirt
+la camiseta = t-shirt | tshirt | the t-shirt
+los pantalones = trousers | pants | the trousers
+la falda = skirt | the skirt
+el vestido = dress | the dress
+los zapatos = shoes | the shoes
+el abrigo = coat | the coat
+el sombrero = hat | the hat
+la chaqueta = jacket | the jacket
+llevar = to wear | wear | to carry
+probarse = to try on | try on
+la talla = size | the size
+sentences:
+Ella lleva un vestido bonito. = She is wearing a pretty dress. | She's wearing a nice dress.
+¿Puedo probarme esta chaqueta? = Can I try on this jacket? | May I try this jacket on?
+Necesito un abrigo nuevo. = I need a new coat.
+¿Qué talla lleva usted? = What size do you wear? | What size are you?
+Estos zapatos son muy cómodos. = These shoes are very comfortable.
+Los pantalones son demasiado largos. = The trousers are too long. | The pants are too long.
+gaps:
+Estos zapatos [son] caros. = These shoes are expensive. ~ es, está
+Ella [lleva] una falda. = She is wearing a skirt. ~ lleve, llevan
+Necesito [un] sombrero. = I need a hat. ~ una, la
+
+--- lesson es-a2-colours | Colours | 6
+note:
+Colours are adjectives, so they follow the noun and match it: **la camisa roja**, **los zapatos negros**.
+
+Colours ending in **-e** or a consonant do not change for gender: **verde**, **azul**.
+words:
+rojo = red
+azul = blue
+verde = green
+amarillo = yellow
+negro = black
+blanco = white
+gris = grey | gray
+marrón = brown
+naranja = orange
+rosa = pink
+bonito = pretty | nice | lovely
+feo = ugly
+sentences:
+La camisa es roja. = The shirt is red.
+Quiero los zapatos negros. = I want the black shoes. | I would like the black shoes.
+Mi color favorito es el verde. = My favourite colour is green. | My favorite color is green.
+El cielo es azul. = The sky is blue.
+No me gusta el abrigo gris. = I don't like the grey coat. | I do not like the gray coat.
+¡Qué falda tan bonita! = What a pretty skirt! | What a nice skirt!
+gaps:
+La camisa es [roja]. = The shirt is red. ~ rojo, rojos
+Los zapatos son [negros]. = The shoes are black. ~ negro, negras
+La falda es [azul]. = The skirt is blue. ~ azula, azulo
+
+--- lesson es-a2-paying | At the shop | 7
+note:
+**Este** (this), **ese** (that, near you) and **aquel** (that, over there) match the noun: **este libro**, **esta casa**.
+
+**Demasiado** means too (much): **demasiado caro**.
+words:
+la tienda = shop | store | the shop
+el precio = price | the price
+caro = expensive
+barato = cheap | inexpensive
+la tarjeta = card | the card
+el efectivo = cash | the cash
+el cambio = change | the change
+la bolsa = bag | the bag
+el recibo = receipt | the receipt
+buscar = to look for | to search | search
+pagar = to pay | pay
+demasiado = too | too much
+sentences:
+Es demasiado caro. = It is too expensive. | It's too expensive.
+¿Aceptan tarjeta? = Do you take cards? | Do you accept cards? | Can I pay by card here?
+Pago en efectivo. = I am paying in cash. | I'm paying cash. | I pay in cash.
+Busco una camisa barata. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+¿Me da el recibo, por favor? = Can you give me the receipt, please? | Could I have the receipt, please?
+Aquí tiene su cambio. = Here is your change.
+gaps:
+[Busco] un abrigo. = I am looking for a coat. ~ Busca, Buscamos
+Es [demasiado] caro. = It is too expensive. ~ demasiada, mucha
+Pago con [tarjeta]. = I pay by card. ~ efectiva, cambio
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson es-a2-market | At the market | 7
+note:
+For amounts use **un kilo de**, **un litro de**, **una docena de** + the food, without an article.
+
+**¿Cuánto es todo?** asks for the total.
+words:
+la manzana = apple | the apple
+el limón = lemon | the lemon
+el plátano = banana | the banana
+el tomate = tomato | the tomato
+la patata = potato | the potato
+la cebolla = onion | the onion
+el huevo = egg | the egg
+la carne = meat | the meat
+el arroz = rice | the rice
+el kilo = kilo | kilogram | the kilo
+el litro = litre | liter | the litre
+fresco = fresh | cool
+sentences:
+Un kilo de manzanas, por favor. = A kilo of apples, please.
+Los huevos son frescos. = The eggs are fresh.
+Necesito cebollas y tomates. = I need onions and tomatoes.
+¿Cuánto es todo? = How much is it all? | How much is everything? | How much altogether?
+No como carne. = I don't eat meat. | I do not eat meat.
+Compro un litro de leche. = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+Un kilo [de] tomates. = A kilo of tomatoes. ~ del, en
+Los huevos [son] frescos. = The eggs are fresh. ~ es, hay
+Compro [una] manzana. = I buy an apple. ~ un, unos
+
+--- lesson es-a2-restaurant | At a restaurant | 7
+note:
+The waiter may ask **¿Qué va a tomar?** What will you have? Answer **para mí, la sopa**.
+
+**De primero** is the first course, **de segundo** the main course, **de postre** dessert.
+words:
+el restaurante = restaurant | the restaurant
+el camarero = waiter | the waiter
+la carta = menu | the menu | letter
+la sopa = soup | the soup
+la ensalada = salad | the salad
+el postre = dessert | the dessert
+la reserva = reservation | booking | the reservation
+la propina = tip | the tip
+para mí = for me
+rico = delicious | tasty | rich
+salado = salty
+dulce = sweet
+sentences:
+Tengo una reserva para dos. = I have a reservation for two. | I have a booking for two.
+¿Me trae la carta, por favor? = Could you bring me the menu, please? | Can you bring me the menu, please?
+Para mí, la sopa, por favor. = The soup for me, please. | For me, the soup, please.
+De postre quiero helado. = For dessert I want ice cream. | I would like ice cream for dessert.
+La comida está muy rica. = The food is delicious. | The food is very tasty.
+La sopa está demasiado salada. = The soup is too salty.
+gaps:
+Tengo [una] reserva. = I have a reservation. ~ un, unos
+La comida [está] rica. = The food is tasty. ~ es, hay
+[Para] mí, la ensalada. = The salad for me. ~ Por, De
+
+--- lesson es-a2-tastes | Likes and tastes | 7
+note:
+**Encantar** works like **gustar** but is stronger: **me encanta el chocolate** I love chocolate.
+
+**Prefiero** means I prefer; its stem changes like **quiero**.
+words:
+me encanta = I love | I really love
+prefiero = I prefer
+odiar = to hate | hate
+el chocolate = chocolate | the chocolate
+el helado = ice cream | the ice cream
+el azúcar = sugar | the sugar
+la sal = salt | the salt
+picante = spicy | hot
+amargo = bitter
+probar = to taste | taste | to try
+la comida = food | meal | the food
+el sabor = flavour | flavor | taste
+sentences:
+Me encanta el chocolate. = I love chocolate.
+Prefiero el pescado a la carne. = I prefer fish to meat.
+¿Quieres probar la salsa? = Do you want to try the sauce? | Would you like to taste the sauce?
+La comida mexicana es picante. = Mexican food is spicy.
+No tomo azúcar con el café. = I don't take sugar in my coffee. | I do not have sugar with coffee.
+Este helado tiene un sabor raro. = This ice cream has a strange flavour. | This ice cream tastes strange.
+gaps:
+[Me] encanta el helado. = I love ice cream. ~ Yo, Mi
+Prefiero el té [al] café. = I prefer tea to coffee. ~ a el, de
+La salsa está [picante]. = The sauce is spicy. ~ picanta, picantes
+
+=== unit health | Body and health | Feeling ill, the doctor and the chemist.
+
+--- lesson es-a2-body | The body | 7
+note:
+To say something hurts use **me duele** + singular and **me duelen** + plural: **me duele la cabeza**, **me duelen los pies**.
+
+Spanish uses **the** with body parts, not **my**.
+words:
+la cabeza = head | the head
+la mano = hand | the hand
+el pie = foot | the foot
+el brazo = arm | the arm
+la pierna = leg | the leg
+el ojo = eye | the eye
+la boca = mouth | the mouth
+el diente = tooth | the tooth
+la espalda = back | the back
+el estómago = stomach | the stomach
+me duele = it hurts | my ... hurts
+el cuerpo = body | the body
+sentences:
+Me duele la cabeza. = My head hurts. | I have a headache.
+Me duelen los pies. = My feet hurt.
+Tengo los ojos verdes. = I have green eyes.
+Me duele mucho la espalda. = My back hurts a lot.
+Lávate las manos antes de comer. = Wash your hands before eating. | Wash your hands before you eat.
+El niño tiene dolor de estómago. = The child has a stomach ache. | The boy has a stomachache.
+gaps:
+Me [duele] la cabeza. = My head hurts. ~ duelen, duelo
+Me [duelen] las piernas. = My legs hurt. ~ duele, dolemos
+Me duele [el] diente. = My tooth hurts. ~ mi, la
+
+--- lesson es-a2-ill | Feeling ill | 7
+note:
+**Tener** appears in many states: **tengo fiebre** I have a fever, **tengo frío** I am cold, **tengo sed** I am thirsty.
+
+**Estar enfermo** means to be ill.
+words:
+enfermo = ill | sick
+la fiebre = fever | the fever
+la tos = cough | the cough
+el resfriado = cold | the cold
+cansado = tired
+mejor = better
+peor = worse
+tener frío = to be cold | be cold
+tener calor = to be hot | be hot
+tener hambre = to be hungry | be hungry
+tener sed = to be thirsty | be thirsty
+tener sueño = to be sleepy | be sleepy
+sentences:
+Estoy enfermo. = I am ill. | I'm sick.
+Tengo fiebre y tos. = I have a fever and a cough. | I've got a fever and a cough.
+Hoy me siento mejor. = I feel better today. | Today I feel better.
+Estoy muy cansada. = I am very tired. | I'm really tired.
+¿Tienes sed? = Are you thirsty?
+No quiero salir porque tengo un resfriado. = I don't want to go out because I have a cold.
+gaps:
+[Tengo] frío. = I am cold. ~ Soy, Estoy
+[Estoy] enfermo. = I am ill. ~ Tengo, Soy
+Hoy estoy [peor]. = I am worse today. ~ peora, malo
+
+--- lesson es-a2-doctor | At the doctor | 7
+note:
+**Debe** means you must (polite). **Debería** is softer: you should.
+
+The chemist is **la farmacia**; the person is **el farmacéutico**.
+words:
+el médico = doctor | the doctor
+la farmacia = pharmacy | chemist | the pharmacy
+la receta = prescription | recipe | the prescription
+la pastilla = pill | tablet | the pill
+el hospital = hospital | the hospital
+la cita = appointment | date | the appointment
+la salud = health | the health
+debe = you must | you should | he must
+descanse = rest
+beber mucha agua = to drink lots of water | drink plenty of water
+desde ayer = since yesterday
+la urgencia = emergency | the emergency
+sentences:
+Necesito una cita con el médico. = I need an appointment with the doctor.
+¿Dónde está la farmacia más cercana? = Where is the nearest pharmacy? | Where's the closest chemist?
+Tome esta pastilla dos veces al día. = Take this pill twice a day.
+Me siento mal desde ayer. = I have felt bad since yesterday. | I've felt ill since yesterday.
+Debe descansar y beber mucha agua. = You must rest and drink lots of water. | You should rest and drink plenty of water.
+Es una urgencia. = It is an emergency. | It's an emergency.
+gaps:
+Necesito [una] cita. = I need an appointment. ~ un, unos
+Tome una pastilla dos [veces] al día. = Take one pill twice a day. ~ vez, tiempos
+Me siento mal [desde] ayer. = I have felt bad since yesterday. ~ de, por
+
+=== unit past | Talking about the past | The preterite: what you did yesterday.
+
+--- lesson es-a2-did | What I did | 8
+note:
+The **preterite** tells what happened and finished. For -ar verbs: habl**é**, habl**aste**, habl**ó**, habl**amos**, habl**aron**.
+
+Time words like **ayer** (yesterday) and **anoche** (last night) go with it.
+words:
+ayer = yesterday
+anoche = last night
+la semana pasada = last week
+el año pasado = last year
+hablé = I spoke | I talked
+trabajé = I worked
+compré = I bought
+cociné = I cooked
+visité = I visited
+miré = I watched | I looked
+llamé = I called
+estudié = I studied
+sentences:
+Ayer trabajé mucho. = Yesterday I worked a lot. | I worked a lot yesterday.
+Anoche llamé a mi madre. = Last night I called my mother. | I called my mum last night.
+El año pasado visité Madrid. = Last year I visited Madrid. | I visited Madrid last year.
+Compré un regalo para ti. = I bought a present for you. | I bought you a gift.
+¿Estudiaste anoche? = Did you study last night?
+La semana pasada hablé con el director. = Last week I spoke with the director. | I talked to the director last week.
+gaps:
+Ayer [compré] pan. = Yesterday I bought bread. ~ compro, compras
+Anoche tú [cocinaste] muy bien. = Last night you cooked very well. ~ cocinas, cociné
+Ellos [trabajaron] el sábado. = They worked on Saturday. ~ trabajan, trabajé
+
+--- lesson es-a2-ate | -er and -ir in the past | 8
+note:
+For -er and -ir verbs the preterite endings are the same: com**í**, com**iste**, com**ió**, com**imos**, com**ieron**.
+
+So **viví** is I lived and **bebí** is I drank.
+words:
+comí = I ate
+bebí = I drank
+viví = I lived
+escribí = I wrote
+abrí = I opened
+salí = I went out | I left
+aprendí = I learned | I learnt
+volví = I returned | I came back
+recibí = I received
+vendí = I sold
+entonces = then | so
+de repente = suddenly
+sentences:
+Ayer comí paella. = Yesterday I ate paella. | I had paella yesterday.
+Viví en Sevilla dos años. = I lived in Seville for two years.
+Escribí una carta a mi abuela. = I wrote a letter to my grandmother.
+Anoche salí con mis amigos. = Last night I went out with my friends.
+¿A qué hora volviste? = What time did you come back? | At what time did you get back?
+De repente abrí la puerta. = Suddenly I opened the door.
+gaps:
+Ayer [comí] pescado. = Yesterday I ate fish. ~ como, comes
+Ellos [vivieron] en Madrid. = They lived in Madrid. ~ viven, viví
+Tú [escribiste] el mensaje. = You wrote the message. ~ escribes, escribió
+
+--- lesson es-a2-wentwas | Went, was, had | 8
+note:
+A few very common verbs are irregular. **Ir** and **ser** share the same preterite: **fui, fuiste, fue, fuimos, fueron**.
+
+**Tener** becomes **tuve**, **hacer** becomes **hice**, **estar** becomes **estuve**.
+words:
+fui = I went | I was
+fuiste = you went | you were
+fue = he went | it was | she went
+fuimos = we went | we were
+tuve = I had
+hice = I did | I made
+estuve = I was
+vi = I saw
+dije = I said | I told
+pude = I could | I managed to
+las vacaciones = holiday | holidays | vacation
+divertido = fun | funny
+sentences:
+Fui a la playa el sábado. = I went to the beach on Saturday.
+La fiesta fue muy divertida. = The party was a lot of fun. | The party was very fun.
+¿Qué hiciste ayer? = What did you do yesterday?
+No pude dormir anoche. = I couldn't sleep last night. | I was not able to sleep last night.
+Estuve en casa todo el día. = I was at home all day.
+Vi una película en el cine. = I saw a film at the cinema. | I watched a movie at the cinema.
+gaps:
+Ayer [fui] al museo. = Yesterday I went to the museum. ~ voy, iré
+Nosotros [fuimos] a Madrid. = We went to Madrid. ~ vamos, fueron
+Yo [tuve] mucho trabajo. = I had a lot of work. ~ tengo, tuvo
+
+=== unit travel | Travel | At the station, the hotel and asking directions.
+
+--- lesson es-a2-station | At the station | 7
+note:
+**A qué hora sale** means what time does it leave, **llega** means it arrives.
+
+**Ida y vuelta** is a return ticket; **solo ida** is one way.
+words:
+el aeropuerto = airport | the airport
+el avión = plane | airplane | the plane
+el andén = platform | the platform
+el equipaje = luggage | baggage | the luggage
+la maleta = suitcase | the suitcase
+el pasaporte = passport | the passport
+el horario = timetable | schedule | hours
+el retraso = delay | the delay
+ida y vuelta = return | round trip
+salir = to leave | to go out | leave
+llegar = to arrive | arrive
+perder = to lose | to miss | lose
+sentences:
+¿A qué hora llega el tren? = What time does the train arrive?
+Un billete de ida y vuelta, por favor. = A return ticket, please. | A round-trip ticket, please.
+Mi maleta es muy pesada. = My suitcase is very heavy.
+El avión tiene un retraso. = The plane is delayed. | The flight has a delay.
+He perdido mi pasaporte. = I have lost my passport. | I've lost my passport.
+¿De qué andén sale el tren? = Which platform does the train leave from?
+gaps:
+El tren [sale] a las ocho. = The train leaves at eight. ~ salgo, salimos
+El avión [llega] tarde. = The plane arrives late. ~ llego, llegas
+Un billete de ida [y] vuelta. = A return ticket. ~ o, de
+
+--- lesson es-a2-hotel | At the hotel | 7
+note:
+**Quisiera** is a very polite I would like, better than **quiero** in hotels.
+
+**Incluido** means included: **el desayuno está incluido**.
+words:
+la habitación = room | the room | bedroom
+la llave = key | the key
+la recepción = reception | the reception
+la ducha = shower | the shower
+la toalla = towel | the towel
+incluido = included
+la noche = night | the night
+doble = double
+individual = single
+reservar = to book | to reserve | book
+quisiera = I would like
+libre = free | available | vacant
+sentences:
+Quisiera reservar una habitación doble. = I would like to book a double room. | I'd like to reserve a double room.
+¿Está incluido el desayuno? = Is breakfast included?
+Aquí tiene la llave. = Here is the key. | Here's your key.
+No hay toallas en el baño. = There are no towels in the bathroom.
+Nos quedamos tres noches. = We are staying three nights. | We're staying for three nights.
+¿Tiene una habitación libre? = Do you have a free room? | Do you have a room available?
+gaps:
+Quisiera [una] habitación. = I would like a room. ~ un, unos
+El desayuno está [incluido]. = Breakfast is included. ~ incluida, incluidos
+[Aquí] tiene su llave. = Here is your key. ~ Allí, Dónde
+
+--- lesson es-a2-directions | Directions | 7
+note:
+For directions use the polite command: **siga** go on, **gire** turn, **tome** take, **cruce** cross.
+
+**Todo recto** means straight ahead.
+words:
+todo recto = straight ahead | straight on
+la esquina = corner | the corner
+la calle = street | the street
+la plaza = square | the square
+el semáforo = traffic light | traffic lights
+el puente = bridge | the bridge
+siga = go on | continue | follow
+gire = turn
+cruce = cross
+el mapa = map | the map
+perdido = lost
+a diez minutos = ten minutes away
+sentences:
+Siga todo recto. = Go straight ahead. | Carry straight on.
+Gire a la izquierda en la esquina. = Turn left at the corner.
+Cruce el puente y siga por la calle. = Cross the bridge and carry on along the street. | Cross the bridge and follow the street.
+Estoy perdido. ¿Tiene un mapa? = I am lost. Do you have a map? | I'm lost. Do you have a map?
+La plaza está a diez minutos. = The square is ten minutes away.
+Gire a la derecha en el semáforo. = Turn right at the traffic lights. | Turn right at the traffic light.
+gaps:
+[Siga] todo recto. = Go straight ahead. ~ Sigo, Sigues
+Gire [a] la derecha. = Turn right. ~ en, de
+Estoy [perdido]. = I am lost. ~ perder, perdida de
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson es-a2-jobs | Jobs | 7
+note:
+With jobs, Spanish normally drops the article: **soy profesor**, not **soy un profesor**.
+
+Many jobs have a feminine form: **el enfermero**, **la enfermera**.
+words:
+el profesor = teacher | the teacher
+el enfermero = nurse | the nurse
+el ingeniero = engineer | the engineer
+el cocinero = cook | chef | the cook
+el abogado = lawyer | the lawyer
+el policía = police officer | policeman | the police officer
+el estudiante = student | the student
+el jefe = boss | the boss
+la empresa = company | firm | the company
+la oficina = office | the office
+el sueldo = salary | pay | wage
+el trabajo = work | job | the job
+sentences:
+Soy ingeniera. = I am an engineer. | I'm an engineer.
+Mi jefe es muy simpático. = My boss is very nice. | My boss is very friendly.
+¿En qué trabajas? = What do you do for a living? | What is your job?
+Trabajo en una oficina. = I work in an office.
+La empresa busca un cocinero. = The company is looking for a cook.
+El sueldo no es muy alto. = The salary is not very high. | The pay isn't very high.
+gaps:
+Soy [profesor]. = I am a teacher. ~ una profesora, el profesor
+Trabajo [en] una oficina. = I work in an office. ~ a, de
+Mi jefe [es] simpático. = My boss is nice. ~ está en, hay
+
+--- lesson es-a2-office | At the office | 7
+note:
+**Estar** + the **-ando / -iendo** form says what you are doing right now: **estoy trabajando**.
+
+**Acabo de** + verb means I have just.
+words:
+el correo = email | mail | the email
+el ordenador = computer | the computer
+la reunión = meeting | the meeting
+el informe = report | the report
+la llamada = call | the call
+ocupado = busy
+estoy trabajando = I am working | I'm working
+acabo de = I have just
+enviar = to send | send
+terminar = to finish | finish
+empezar = to start | to begin | start
+mañana por la mañana = tomorrow morning
+sentences:
+Tengo una reunión a las diez. = I have a meeting at ten. | I have a meeting at ten o'clock.
+Estoy trabajando en un informe. = I am working on a report. | I'm working on a report.
+Acabo de enviar el correo. = I have just sent the email. | I just sent the email.
+Mi ordenador no funciona. = My computer does not work. | My computer isn't working.
+Ahora mismo estoy ocupado. = I am busy right now.
+Terminamos el proyecto mañana. = We are finishing the project tomorrow. | We'll finish the project tomorrow.
+gaps:
+Estoy [trabajando]. = I am working. ~ trabajar, trabajo
+Acabo [de] llegar. = I have just arrived. ~ a, que
+Tengo [una] llamada. = I have a call. ~ un, unos
+
+--- lesson es-a2-study | School and study | 7
+note:
+**Aprender a** + verb means to learn to do something: **aprendo a nadar**.
+
+**Saber** is to know how to or know a fact; **conocer** is to know a person or place.
+words:
+la escuela = school | the school
+la universidad = university | the university
+el examen = exam | test | the exam
+la tarea = homework | task | the homework
+el libro = book | the book
+el cuaderno = notebook | exercise book
+el bolígrafo = pen | the pen
+la pregunta = question | the question
+la respuesta = answer | the answer
+saber = to know | know
+conocer = to know | to meet | to be familiar with
+aprobar = to pass | pass
+sentences:
+Tengo un examen mañana. = I have an exam tomorrow. | I've got a test tomorrow.
+¿Has hecho la tarea? = Have you done your homework? | Did you do the homework?
+No sé la respuesta. = I don't know the answer.
+Conozco a tu profesor. = I know your teacher.
+Estudio en la universidad. = I study at university. | I'm studying at the university.
+Quiero aprobar el examen. = I want to pass the exam.
+gaps:
+No [sé] la respuesta. = I don't know the answer. ~ conozco, saber
+[Conozco] a María. = I know María. ~ Sé, Saber
+Aprendo [a] nadar. = I am learning to swim. ~ de, que
+
+=== unit world | Weather and nature | Weather, seasons, animals and the outdoors.
+
+--- lesson es-a2-weather | The weather | 7
+note:
+Most weather uses **hace**: **hace sol**, **hace frío**, **hace calor**, **hace viento**.
+
+For rain and snow use their own verbs: **llueve**, **nieva**.
+words:
+el tiempo = weather | time | the weather
+hace sol = it is sunny | it's sunny
+hace frío = it is cold | it's cold
+hace calor = it is hot | it's hot
+hace viento = it is windy | it's windy
+llueve = it rains | it is raining
+nieva = it snows | it is snowing
+la nube = cloud | the cloud
+la lluvia = rain | the rain
+la nieve = snow | the snow
+el paraguas = umbrella | the umbrella
+el grado = degree | the degree
+sentences:
+Hoy hace mucho calor. = It is very hot today. | Today it's really hot.
+Mañana va a llover. = It is going to rain tomorrow. | It's going to rain tomorrow.
+Lleva el paraguas, que llueve. = Take the umbrella, it's raining.
+En invierno nieva en las montañas. = In winter it snows in the mountains.
+Estamos a veinte grados. = It is twenty degrees. | It's twenty degrees.
+No me gusta cuando hace viento. = I don't like it when it is windy.
+gaps:
+[Hace] frío. = It is cold. ~ Es, Está
+Hoy [llueve] mucho. = It is raining a lot today. ~ lluvia, llover
+El [paraguas] es azul. = The umbrella is blue. ~ nube, nieve
+
+--- lesson es-a2-seasons | Months and seasons | 7
+note:
+Months and seasons are written in lower case. For in use **en**: **en julio**, **en verano**.
+
+Dates use the number plus **de** plus the month: **el tres de mayo**.
+words:
+la primavera = spring | the spring
+el verano = summer | the summer
+el otoño = autumn | fall
+el invierno = winter | the winter
+enero = January
+marzo = March
+mayo = May
+julio = July
+septiembre = September
+diciembre = December
+el cumpleaños = birthday | the birthday
+la fecha = date | the date
+sentences:
+Mi cumpleaños es en julio. = My birthday is in July.
+En verano vamos al mar. = In summer we go to the sea.
+Hoy es el tres de mayo. = Today is the third of May. | Today is May the third.
+Las hojas caen en otoño. = The leaves fall in autumn. | Leaves fall in the autumn.
+¿Cuándo es tu cumpleaños? = When is your birthday?
+La primavera es mi estación favorita. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+Mi cumpleaños es [en] marzo. = My birthday is in March. ~ a, de
+El dos [de] enero. = The second of January. ~ en, del
+Hace calor en [verano]. = It is hot in summer. ~ invierno, nieve
+
+--- lesson es-a2-nature | Nature and animals | 7
+note:
+To compare use **más ... que** (more than) and **menos ... que** (less than).
+
+**Mejor** and **peor** need no más.
+words:
+la montaña = mountain | the mountain
+el río = river | the river
+el mar = sea | the sea
+el bosque = forest | wood | the forest
+el árbol = tree | the tree
+la flor = flower | the flower
+el caballo = horse | the horse
+el pájaro = bird | the bird
+la vaca = cow | the cow
+el lago = lake | the lake
+más que = more than
+menos que = less than
+sentences:
+El río es más largo que el lago. = The river is longer than the lake.
+Me gusta caminar por el bosque. = I like walking through the forest. | I like to walk in the woods.
+Hay muchos pájaros en el árbol. = There are many birds in the tree.
+El caballo es más grande que el perro. = The horse is bigger than the dog.
+Esta flor es muy bonita. = This flower is very pretty.
+El mar está menos frío que el lago. = The sea is less cold than the lake. | The sea is not as cold as the lake.
+gaps:
+El mar es más grande [que] el lago. = The sea is bigger than the lake. ~ de, como
+Hay [una] flor. = There is a flower. ~ un, unos
+La montaña es [más] alta. = The mountain is higher. ~ muy que, tanto
