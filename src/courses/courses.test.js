@@ -65,3 +65,29 @@ test('sentences know which taught words they practise', () => {
   assert.ok(catalog.keysIn('es', 'Quiero un café, por favor.').includes('es:por favor'));
   assert.ok(catalog.keysIn('de', 'Ich möchte einen Kaffee.').includes('de:der Kaffee'));
 });
+
+test('everything Fluent reads aloud has a recording', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const dir = path.join(__dirname, '../renderer/audio');
+  const recordings = JSON.parse(fs.readFileSync(path.join(dir, 'manifest.js'), 'utf8').replace(/^export default /, '').replace(/;\s*$/, ''));
+  const missing = [];
+  const need = (lang, text) => {
+    const file = recordings[lang]?.[text];
+    if (!file || !fs.existsSync(path.join(dir, file))) missing.push(`${lang}: ${text}`);
+  };
+  for (const c of catalog.courses) need(c.id, c.hello);
+  for (const [id, entry] of catalog.lessons) {
+    for (const s of catalog.steps(id)) {
+      for (const x of [s, s.fallback].filter(Boolean)) {
+        if (x.speak) need(entry.course, x.speak);
+        if (x.speakAnswer) need(entry.course, x.speakAnswer);
+        for (const w of x.words ?? []) need(entry.course, w.target);
+        for (const p of x.pairs ?? []) need(entry.course, p.target);
+        if (x.kind === 'choose' && x.dir === 'to-target') for (const o of x.options) need(entry.course, o);
+        if (x.kind === 'build' && x.dir === 'to-target') for (const tile of x.tiles) need(entry.course, tile);
+      }
+    }
+  }
+  assert.deepEqual([...new Set(missing)].slice(0, 10), [], 'run build/make-audio.py to record new text');
+});

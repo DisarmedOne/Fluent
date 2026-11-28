@@ -1,7 +1,7 @@
 // Settings: look and sound, voices, the daily goal, the account, updates and your data.
 import { h, api, toast, ask, iconEl } from '../ui.js';
 import { t } from '../i18n.js';
-import { loadVoices, voicesFor, voiceFor, say } from '../voice.js';
+import { say } from '../voice.js';
 
 export default function settings(root, S, ctx) {
   const set = async (patch) => {
@@ -20,30 +20,13 @@ export default function settings(root, S, ctx) {
   const page = h('div.page');
   root.append(page);
 
-  // One row per course: which voice reads it aloud, or how to add one.
-  const voiceRow = (c) => {
-    const list = voicesFor(c.id);
-    const current = voiceFor(c.id);
-    if (!list.length) {
-      return row(
-        t('{lang} voice', { lang: c.name }),
-        t('No {lang} voice is installed. In Windows, choose Add voices and install {lang}. It is free and works offline.', { lang: c.name }),
-        h('div.row', {}, h('button.btn.sm', { onclick: () => window.fluent.openVoices() }, t('Add voices')), h('button.btn.sm.ghost', { onclick: async () => { await loadVoices(); draw(); } }, t('Check again'))),
-      );
-    }
-    return row(
-      t('{lang} voice', { lang: c.name }),
-      t('Used for every {lang} word and sentence.', { lang: c.name }),
-      h(
-        'div.row',
-        {},
-        list.length > 1
-          ? h('div.seg', {}, list.map((v) => h('button', { 'aria-pressed': String(v === current), onclick: () => set({ voices: { [c.id]: v.name } }) }, v.name.replace(/^Microsoft /, '').replace(/ - .*$/, ''))))
-          : h('span.small', {}, current.name.replace(/^Microsoft /, '')),
-        h('button.btn.sm.secondary', { onclick: () => say(c.hello, c.id) }, iconEl('speaker'), t('Test')),
-      ),
+  // Every course is read by recordings that ship with Fluent; this row lets you hear each one.
+  const voiceRow = () =>
+    row(
+      t('Voices'),
+      t('Every word and sentence is recorded with Piper, open-source voices that work offline. French voice: SIWIS French Speech Synthesis Database (CC BY 4.0). Spanish and German voices: davefx and Thorsten-Voice (CC0).'),
+      h('div.row', {}, S.courses.map((c) => h('button.btn.sm.secondary', { onclick: () => say(c.hello, c.id) }, iconEl('speaker'), c.name))),
     );
-  };
 
   function draw() {
     const update = h('button.btn.sm.secondary', {
@@ -80,7 +63,7 @@ export default function settings(root, S, ctx) {
         h(
           'div.settings-list',
           {},
-          ...S.courses.map(voiceRow),
+          voiceRow(),
           row(t('Speed'), t('How fast words and sentences are read. The slow button in exercises is slower still.'), seg('rate', [[0.75, t('Slow')], [0.9, t('Normal')], [1.05, t('Fast')]])),
           row(t('Play automatically'), t('Read words and sentences aloud as soon as they appear.'), toggle('autoplay')),
           row(t('Listening exercises'), t('Turn off to replace them with other exercises, for example in a quiet place.'), toggle('listening')),

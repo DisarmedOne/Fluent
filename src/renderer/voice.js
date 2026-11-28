@@ -1,9 +1,12 @@
-// Reading aloud with the voices built into Windows (Settings > Time & language > Speech). Free and offline.
-// Each course names its language (es-ES, fr-FR, de-DE); a voice from another region of the same language is the
-// fallback, and the learner can pick a voice in Settings.
+// Reading aloud. Every word and sentence in the courses is recorded ahead of time with Piper, an open-source voice
+// (build/make-audio.py), so it sounds the same on every computer, offline, with nothing to install. A voice built
+// into Windows is only a fallback for text that has no recording.
+import recordings from './audio/manifest.js';
+
 let voices = [];
-let chosen = {}; // course id -> voice name
+let chosen = {}; // course id -> Windows voice name, for the fallback
 let rate = 0.9;
+let playing = null;
 const LANG = { es: 'es-ES', fr: 'fr-FR', de: 'de-DE' };
 
 export function loadVoices() {
@@ -27,23 +30,42 @@ export function configureVoice(settings) {
   rate = settings.rate ?? 0.9;
 }
 
-export const voicesFor = (course) => {
-  const prefix = LANG[course].slice(0, 2);
-  return voices.filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith(prefix));
-};
-
-export function voiceFor(course) {
+export const voicesFor = (course) => voices.filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith(LANG[course].slice(0, 2)));
+const windowsVoice = (course) => {
   const list = voicesFor(course);
   return list.find((v) => v.name === chosen[course]) ?? list.find((v) => v.lang.replace('_', '-') === LANG[course]) ?? list[0] ?? null;
+};
+const recordingOf = (text, course) => recordings[course]?.[text] ?? recordings[course]?.[String(text).trim()] ?? null;
+
+export const hasRecordings = (course) => !!recordings[course];
+export const canSpeak = (course) => hasRecordings(course) || !!windowsVoice(course);
+
+export function hush() {
+  if (playing) {
+    playing.pause();
+    playing = null;
+  }
+  speechSynthesis.cancel();
 }
 
-export const canSpeak = (course) => !!voiceFor(course);
-
-// Says the text, stopping anything already speaking. Resolves when it has finished (or could not start).
+// Says the text, stopping anything already playing. Resolves when it has finished (or could not start).
 export function say(text, course, { slow = false } = {}) {
-  const voice = voiceFor(course);
-  if (!voice || !text) return Promise.resolve(false);
-  speechSynthesis.cancel();
+  if (!text) return Promise.resolve(false);
+  hush();
+  const file = recordingOf(text, course);
+  if (file) {
+    const audio = new Audio(`audio/${file}`);
+    audio.preservesPitch = true;
+    audio.playbackRate = (rate / 0.9) * (slow ? 0.7 : 1);
+    playing = audio;
+    return new Promise((resolve) => {
+      audio.onended = () => resolve(true);
+      audio.onerror = () => resolve(false);
+      audio.play().catch(() => resolve(false));
+    });
+  }
+  const voice = windowsVoice(course);
+  if (!voice) return Promise.resolve(false);
   const u = new SpeechSynthesisUtterance(String(text).replace(/…/g, ''));
   u.voice = voice;
   u.lang = voice.lang;
@@ -54,5 +76,3 @@ export function say(text, course, { slow = false } = {}) {
     speechSynthesis.speak(u);
   });
 }
-
-export const hush = () => speechSynthesis.cancel();

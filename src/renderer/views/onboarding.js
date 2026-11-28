@@ -450,7 +450,7 @@ export default function onboarding(root, S, ctx) {
           ? h(
               'div.stack',
               {},
-              h('p.lede', {}, t('Fluent reads every {lang} word and sentence aloud with the voice built into Windows. Turn your sound on and press play.', { lang: c.name })),
+              h('p.lede', {}, t('Every {lang} word and sentence in Fluent is read aloud by a recorded voice. It works offline. Turn your sound on and press play.', { lang: c.name })),
               h('div.hear', {}, h('button.speak.huge', { type: 'button', onclick: () => say(c.hello, c.id), title: t('Play') }, iconEl('speaker')), h('span.hello', { lang: c.id }, c.hello)),
               h('div.row', {}, h('button.btn.lg.accent', { onclick: () => go('firstwords'), autofocus: true }, t('I can hear it'), iconEl('arrow')), h('button.btn.lg.ghost', { onclick: async () => { ctx.applySettings(await api(window.fluent.setSettings({ listening: false }))); go('firstwords'); } }, t('Continue without sound'))),
             )
