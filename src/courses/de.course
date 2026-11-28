@@ -1,0 +1,476 @@
+# German for English speakers. Format: see schema.md. Standard German as spoken in Germany.
+course de | German | Deutsch | de-DE
+about: Spoken by about 130 million people in Germany, Austria and Switzerland, and the most spoken first language in the EU. It is a close cousin of English: Haus, Hand and Wasser are no accident.
+hello: Hallo!
+
+=== placement
+? How do you say "thank you"?
+- bitte
+* danke
+- tschüss
+- Entschuldigung
+unit: first
+why: Danke is thank you. Bitte is please, and also you're welcome.
+? "Ich heiße Lena" means…
+- I like Lena.
+* My name is Lena.
+- I call Lena.
+- Lena is hot.
+unit: first
+why: Ich heiße means I am called: it is how you give your name.
+? Choose the right word: "Ich möchte ___ Kaffee."
+* einen
+- eine
+- ein
+- der
+unit: cafe
+why: Kaffee is masculine (der Kaffee), and after möchte, ein becomes einen.
+? "Wie viel kostet das?" means…
+- Where is it?
+- What time is it?
+* How much is it?
+- How are you?
+unit: cafe
+why: Wie viel means how much, and kostet means costs.
+? "Meine Schwester ist groß." Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: Schwester is sister. After ist, the adjective groß has no ending.
+? Choose the right word: "Wir ___ Deutsch."
+- lerne
+- lernst
+* lernen
+- lernt
+unit: daily
+why: With wir (we), verbs end in -en.
+? Choose the right word: "Heute ___ ich."
+- ich arbeite
+* arbeite
+- arbeitest
+- arbeiten
+unit: daily
+why: The verb comes second in a German sentence, so after heute comes the verb, then ich.
+? "Wo ist der Bahnhof?" asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: Wo is where, and der Bahnhof is the railway station.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson de-hello | Hello and goodbye | 5
+note:
+German is spelled much as it sounds. A few letters to know: **w** sounds like an English v, **ie** like ee, **ei** like the word eye, and **ch** is a soft breath in the throat.
+
+All German nouns start with a capital letter, wherever they are in the sentence: **Guten Morgen**. You can type in lower case in Fluent, but watch the capitals when you read.
+
+**Bitte** is a busy word: it means please, and also you're welcome.
+words:
+hallo = hello | hi
+tschüss = bye | goodbye
+guten Morgen = good morning
+gute Nacht = good night
+danke = thank you | thanks
+bitte = please | you're welcome
+ja = yes
+nein = no
+sentences:
+Hallo, guten Morgen! = Hello, good morning! | Hi, good morning!
+Tschüss und danke! = Bye and thank you! | Bye and thanks! | Goodbye and thank you! | Goodbye and thanks!
+Ja, bitte. = Yes, please.
+Nein, danke. = No, thank you. | No, thanks.
+Gute Nacht, Lena. = Good night, Lena.
+Hallo, Jonas! Wie geht's? = Hello, Jonas! How are you? | Hi, Jonas! How are you? | Hi, Jonas! How's it going? | Hello, Jonas! How's it going?
+gaps:
+[Guten] Morgen! = Good morning! ~ Gute, Gut
+Nein, [danke]. = No, thank you. ~ hallo, tschüss
+[Gute] Nacht! = Good night! ~ Guten, Gut
+
+--- lesson de-name | Who are you? | 6
+note:
+**Ich bin** means I am, and **du bist** means you are. These come from **sein**, to be.
+
+**Du** is the friendly you, for friends, family and children. Adults you do not know are **Sie**, written with a capital S. To give your name, say **ich heiße**: I am called.
+
+The letter **ß** sounds like ss. If your keyboard has no ß, you can type ss.
+words:
+ich = I
+du = you
+ich bin = I am | I'm
+du bist = you are | you're
+ich heiße = my name is | I am called
+wie heißt du? = what is your name? | what's your name?
+freut mich = nice to meet you | pleased to meet you
+und = and
+sentences:
+Ich heiße Lena. = My name is Lena. | I am called Lena. | I'm called Lena. | I am Lena. | I'm Lena.
+Wie heißt du? = What is your name? | What's your name? | What are you called?
+Ich bin Jonas. = I am Jonas. | I'm Jonas.
+Bist du Lena? = Are you Lena?
+Freut mich, Lena. = Nice to meet you, Lena. | Pleased to meet you, Lena.
+Ich bin Lena und du bist Jonas. = I am Lena and you are Jonas. | I'm Lena and you're Jonas.
+gaps:
+Ich [bin] Lena. = I am Lena. ~ bist, ist
+Du [bist] Jonas. = You are Jonas. ~ bin, ist
+Ich [heiße] Jonas. = My name is Jonas. ~ heißt, heißen
+
+--- lesson de-from | Where are you from? | 6
+note:
+**Ich komme aus** means I come from. **Woher kommst du?** asks where are you from? Literally: from where come you?
+
+Nationalities change with the person: a man is **Engländer**, a woman is **Engländerin**. Adjectives of nationality, like **englisch** and **deutsch**, take no capital, but the language does when it stands alone: **ich spreche Deutsch**.
+words:
+aus = from | out of
+ich komme aus = I come from | I am from | I'm from
+Deutschland = Germany
+England = England
+Englisch = English
+Deutsch = German
+auch = also | too
+aber = but
+sentences:
+Ich komme aus Deutschland. = I come from Germany. | I am from Germany. | I'm from Germany.
+Woher kommst du? = Where do you come from? | Where are you from?
+Ich komme aus England. = I come from England. | I am from England. | I'm from England.
+Jonas ist Deutscher. = Jonas is German.
+Lena ist Engländerin. = Lena is English.
+Ich bin Engländer, aber ich spreche Deutsch. = I am English, but I speak German. | I'm English, but I speak German.
+Ich komme auch aus Deutschland. = I also come from Germany. | I come from Germany too. | I'm from Germany too. | I am also from Germany.
+gaps:
+Ich komme [aus] Deutschland. = I come from Germany. ~ von, in
+Woher [kommst] du? = Where do you come from? ~ komme, kommt
+Jonas [ist] Deutscher. = Jonas is German. ~ bin, bist
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson de-order | Ordering | 6
+note:
+German has three genders: **der** (masculine), **die** (feminine) and **das** (neuter). There are a few patterns, but mostly you learn each noun with its article: der Kaffee, die Milch, das Wasser.
+
+**Ich möchte** means I would like. When you order or have something, a masculine **ein** becomes **einen**: **ich möchte einen Kaffee**. Feminine and neuter stay the same: eine Cola, ein Wasser.
+words:
+der Kaffee = coffee | the coffee
+der Tee = tea | the tea
+das Wasser = water | the water
+die Milch = milk | the milk
+ich möchte = I would like | I'd like | I want
+mit = with
+ohne = without
+die Rechnung = the bill | bill | the check
+sentences:
+Ich möchte einen Kaffee, bitte. = I would like a coffee, please. | I'd like a coffee, please. | I want a coffee, please. | A coffee, please.
+Einen Tee mit Milch, bitte. = A tea with milk, please. | Tea with milk, please.
+Einen Kaffee ohne Zucker, bitte. = A coffee without sugar, please. | Coffee without sugar, please.
+Ich möchte ein Wasser. = I would like a water. | I'd like a water. | I would like water. | I'd like water. | I would like some water.
+Die Rechnung, bitte. = The bill, please. | The check, please.
+Sonst noch etwas? = Anything else? | Something else?
+gaps:
+Ich möchte [einen] Kaffee. = I would like a coffee. ~ eine, ein
+[Die] Milch. = The milk. ~ Der, Das
+Einen Tee [mit] Milch. = A tea with milk. ~ ohne, von
+
+--- lesson de-numbers | Numbers and prices | 7
+note:
+The numbers one to ten: **eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn**.
+
+When counting, one is **eins**; in front of a noun it is **ein** or **eine**. **Wie viel kostet das?** asks how much something costs. Prices: **zwei Euro fünfzig** is 2.50. Euro does not change in the plural.
+words:
+eins = one
+zwei = two
+drei = three
+vier = four
+fünf = five
+sechs = six
+sieben = seven
+acht = eight
+neun = nine
+zehn = ten
+wie viel kostet das? = how much is it? | how much does it cost? | how much is that?
+der Euro = euro | the euro
+sentences:
+Wie viel kostet der Kaffee? = How much is the coffee? | How much does the coffee cost?
+Das kostet zwei Euro. = That costs two euros. | It costs two euros. | That is two euros. | That's two euros. | It's two euros.
+Zwei Kaffee, bitte. = Two coffees, please.
+Drei Tee und ein Wasser. = Three teas and a water. | Three teas and one water.
+Das macht zehn Euro. = That is ten euros. | That's ten euros. | That makes ten euros. | It's ten euros.
+Ich möchte fünf, bitte. = I would like five, please. | I'd like five, please. | I want five, please.
+gaps:
+Das kostet [zwei] Euro. = That costs two euros. ~ zehn, drei
+Das [macht] zehn Euro. = That is ten euros. ~ machst, kostest
+Sechs, sieben, [acht]. = Six, seven, eight. ~ neun, fünf
+
+--- lesson de-likes | What you like | 6
+note:
+The easiest way to say you like doing or having something is **gern** (gladly) after the verb: **ich trinke gern Kaffee** means I like drinking coffee. For things and people, use **ich mag**: **ich mag Käse**.
+
+To say not, put **nicht** after the verb, or use **kein** for no, not a: **ich mag keinen Käse** means I do not like cheese.
+words:
+ich mag = I like
+ich trinke gern = I like to drink | I like drinking
+das Brot = bread | the bread
+der Käse = cheese | the cheese
+der Wein = wine | the wine
+das Bier = beer | the beer
+sehr = very | very much
+magst du? = do you like?
+sentences:
+Ich mag Kaffee. = I like coffee.
+Ich trinke nicht gern Tee. = I do not like drinking tea. | I don't like drinking tea. | I don't like tea. | I do not like tea.
+Ich mag Käse sehr. | Ich mag Käse sehr gern. = I like cheese a lot. | I really like cheese. | I like cheese very much.
+Magst du Wein? = Do you like wine?
+Ich mag Katzen. = I like cats.
+Ja, sehr gern. = Yes, I like it a lot. | Yes, very much. | Yes, gladly.
+gaps:
+Ich [mag] Brot. = I like bread. ~ magst, mögen
+[Magst] du Bier? = Do you like beer? ~ Mag, Mögen
+Ich trinke [gern] Wein. = I like drinking wine. ~ gut, sehr
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson de-family | Family | 6
+note:
+**Mein** means my and **dein** means your. They take the same endings as ein: **mein Vater** (der), **meine Mutter** (die), **mein Kind** (das). For more than one, it is always **meine**: **meine Eltern**.
+words:
+die Mutter = mother | the mother | mum | mom
+der Vater = father | the father | dad
+der Bruder = brother | the brother
+die Schwester = sister | the sister
+der Sohn = son | the son
+die Tochter = daughter | the daughter
+mein = my
+meine = my
+sentences:
+Meine Mutter heißt Anna. = My mother is called Anna. | My mother's name is Anna. | My mum is called Anna. | My mom is called Anna.
+Wie heißt dein Vater? = What is your father called? | What is your father's name? | What's your father's name?
+Ich habe einen Bruder und eine Schwester. = I have a brother and a sister. | I've got a brother and a sister.
+Meine Eltern kommen aus Berlin. = My parents come from Berlin. | My parents are from Berlin.
+Meine Tochter ist sehr nett. = My daughter is very nice. | My daughter is very kind.
+Lena ist die Schwester von Jonas. = Lena is Jonas's sister. | Lena is Jonas' sister. | Lena is the sister of Jonas.
+gaps:
+[Meine] Mutter heißt Anna. = My mother is called Anna. ~ Mein, Meinen
+[Mein] Vater kommt aus Berlin. = My father comes from Berlin. ~ Meine, Meinen
+Wie heißt [dein] Bruder? = What is your brother called? ~ deine, mein
+
+--- lesson de-describe | Describing people | 6
+note:
+Good news first: after **ist** and **sind**, adjectives take no ending at all. **Der Mann ist groß. Die Frau ist groß. Die Kinder sind groß.**
+
+Before a noun they do take endings (**ein großer Mann**), which you will meet later. **Er** is he, **sie** is she, and **sie sind** is they are.
+words:
+groß = tall | big
+klein = small | short | little
+nett = nice | kind
+jung = young
+alt = old
+wirklich = really
+der Mann = man | the man | husband
+die Frau = woman | the woman | wife
+sentences:
+Mein Bruder ist groß. = My brother is tall.
+Meine Schwester ist groß. = My sister is tall.
+Die Frau ist sehr nett. = The woman is very nice. | The woman is very kind.
+Die Kinder sind jung. = The children are young. | The kids are young.
+Mein Vater ist alt. = My father is old. | My dad is old.
+Sie ist klein. = She is small. | She's small. | She is short. | She's short. | She is little.
+gaps:
+Meine Schwester ist [groß]. = My sister is tall. ~ große, großer
+Die Kinder [sind] jung. = The children are young. ~ ist, seid
+Der Mann ist sehr [nett]. = The man is very nice. ~ netter, nette
+
+--- lesson de-have | Having and ages | 6
+note:
+**Haben** means to have: **ich habe**, **du hast**, **er hat**, **sie hat**. After haben, a masculine ein becomes **einen**: **ich habe einen Hund**.
+
+For age, German says what you are, like English: **ich bin zwanzig Jahre alt**, or just **ich bin zwanzig**. To ask, say **wie alt bist du?**
+words:
+ich habe = I have | I've got
+du hast = you have | you've got
+er hat = he has | he's got
+der Hund = dog | the dog
+die Katze = cat | the cat
+das Haus = house | the house | home
+Jahre alt = years old
+wie alt bist du? = how old are you?
+sentences:
+Ich habe einen Hund. = I have a dog. | I've got a dog.
+Hast du eine Katze? = Do you have a cat? | Have you got a cat?
+Lena hat ein großes Haus. = Lena has a big house.
+Ich bin zwanzig Jahre alt. | Ich bin zwanzig. = I am twenty years old. | I am twenty. | I'm twenty. | I'm twenty years old.
+Wie alt bist du? = How old are you?
+Mein Sohn ist zehn Jahre alt. | Mein Sohn ist zehn. = My son is ten years old. | My son is ten.
+gaps:
+Ich [habe] einen Hund. = I have a dog. ~ hast, hat
+Jonas [hat] eine Katze. = Jonas has a cat. ~ habe, hast
+Ich habe [einen] Hund. = I have a dog. ~ ein, eine
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson de-speak | Talking about yourself | 7
+note:
+Most German verbs end in -en. Take off -en and add an ending for each person. With **lernen** (to learn):
+
+- ich **lerne**
+- du **lernst**
+- er, sie **lernt**
+- wir **lernen**
+- ihr **lernt**
+- sie **lernen**
+
+Some verbs also change their vowel with du and er: **sprechen** becomes ich spreche, but du **sprichst** and er **spricht**.
+words:
+sprechen = to speak | speak | to talk
+arbeiten = to work | work
+lernen = to learn | learn | to study
+ich spreche = I speak | I talk
+ich arbeite = I work
+ich lerne = I learn | I study | I am learning
+wir = we
+in = in
+sentences:
+Ich spreche Englisch und Deutsch. = I speak English and German.
+Sprichst du Deutsch? = Do you speak German?
+Mein Vater arbeitet in Berlin. = My father works in Berlin. | My dad works in Berlin.
+Wir sprechen Englisch. = We speak English.
+Ich lerne Deutsch. = I am learning German. | I'm learning German. | I learn German. | I study German.
+Lena und Jonas arbeiten in einem Café. = Lena and Jonas work in a café. | Lena and Jonas work in a cafe.
+gaps:
+Ich [lerne] Deutsch. = I am learning German. ~ lernst, lernt
+Wir [sprechen] Englisch. = We speak English. ~ spreche, spricht
+Er [spricht] Deutsch. = He speaks German. ~ sprecht, sprechen
+
+--- lesson de-days | Days and time | 6
+note:
+Days of the week are nouns, so they start with a capital: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. **Am Montag** means on Monday.
+
+The big rule of German word order: the verb is the second idea in the sentence. If you start with a time word, the person moves after the verb: **ich arbeite heute** becomes **heute arbeite ich**.
+words:
+heute = today
+morgen = tomorrow
+am Montag = on Monday | Monday
+am Freitag = on Friday | Friday
+am Samstag = on Saturday | Saturday
+am Sonntag = on Sunday | Sunday
+immer = always
+manchmal = sometimes
+sentences:
+Heute ist Montag. = Today is Monday. | It is Monday today. | It's Monday today.
+Morgen ist Samstag. = Tomorrow is Saturday.
+Ich arbeite am Freitag. | Am Freitag arbeite ich. = I work on Friday. | I am working on Friday. | I'm working on Friday.
+Am Sonntag lerne ich. = On Sunday I study. | I study on Sunday. | On Sunday I learn. | I learn on Sunday.
+Ich spreche immer Deutsch mit Lena. = I always speak German with Lena.
+Manchmal arbeite ich am Samstag. = Sometimes I work on Saturday. | I sometimes work on Saturday. | Sometimes I work on Saturdays.
+gaps:
+Heute [arbeite] ich. = Today I work. ~ ich arbeite, arbeitet
+Ich arbeite [am] Freitag. = I work on Friday. ~ im, um
+Ich spreche [immer] Deutsch. = I always speak German. ~ nie, heute
+
+--- lesson de-eat | Eating and living | 7
+note:
+**Essen** (to eat) changes its vowel: ich esse, du **isst**, er **isst**. **Trinken** (to drink) and **wohnen** (to live) are regular: ich trinke, du trinkst, er trinkt.
+
+Use **in** before a city: **ich wohne in Hamburg**.
+words:
+essen = to eat | eat
+trinken = to drink | drink
+wohnen = to live | live
+ich esse = I eat
+ich trinke = I drink
+ich wohne = I live
+die Stadt = city | the city | town
+der Fisch = fish | the fish
+sentences:
+Ich esse Brot mit Käse. = I eat bread with cheese. | I'm eating bread with cheese. | I am eating bread with cheese.
+Ich trinke kein Bier. = I do not drink beer. | I don't drink beer.
+Ich wohne in einer großen Stadt. = I live in a big city. | I live in a big town.
+Wo wohnst du? = Where do you live?
+Am Freitag essen wir Fisch. = On Friday we eat fish. | We eat fish on Friday. | We eat fish on Fridays.
+Meine Eltern wohnen in Hamburg. = My parents live in Hamburg.
+gaps:
+Ich [wohne] in Berlin. = I live in Berlin. ~ wohnst, wohnt
+Du [isst] Fisch. = You eat fish. ~ esst, esse
+Wir [trinken] Wasser. = We drink water. ~ trinkt, trinke
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson de-where | Where is it? | 6
+note:
+**Wo ist…?** asks where one thing is, and **wo sind…?** asks about more than one.
+
+Directions are short: **links** (left), **rechts** (right), **geradeaus** (straight on). **In der Nähe** means nearby, literally in the nearness.
+words:
+wo ist…? = where is…? | where is
+der Bahnhof = station | the station | train station
+das Hotel = hotel | the hotel
+die Toilette = toilet | the toilet | bathroom | the bathroom
+links = on the left | left | to the left
+rechts = on the right | right | to the right
+in der Nähe = nearby | near here | close by
+weit = far | far away
+sentences:
+Wo ist der Bahnhof? = Where is the station? | Where's the station? | Where is the train station?
+Wo ist die Toilette, bitte? = Where is the toilet, please? | Where's the toilet, please? | Where is the bathroom, please?
+Das Hotel ist rechts. = The hotel is on the right. | The hotel is to the right.
+Der Bahnhof ist in der Nähe. = The station is nearby. | The station is near here. | The station is close by.
+Ist es weit? = Is it far? | Is it far away?
+Die Toilette ist links. = The toilet is on the left. | The bathroom is on the left.
+gaps:
+Wo [ist] das Hotel? = Where is the hotel? ~ sind, bist
+Das Hotel ist [rechts]. = The hotel is on the right. ~ recht, links
+Ist es [weit]? = Is it far? ~ weiß, nah
+
+--- lesson de-need | Wanting and needing | 6
+note:
+**Können** (can) and **wollen** (to want) are irregular: **ich kann, du kannst, er kann** and **ich will, du willst, er will**. **Ich möchte** is the softer I would like.
+
+With these verbs, the second verb goes all the way to the end of the sentence: **ich möchte nach Berlin fahren** is literally I would like to Berlin to go.
+words:
+ich will = I want
+ich kann = I can
+ich brauche = I need
+fahren = to go | go | to travel | to drive
+die Fahrkarte = ticket | the ticket
+der Zug = train | the train
+der Bus = bus | the bus
+ein Taxi = a taxi | taxi
+sentences:
+Ich brauche eine Fahrkarte. = I need a ticket.
+Ich möchte nach Berlin fahren. = I would like to go to Berlin. | I'd like to go to Berlin. | I want to go to Berlin. | I would like to travel to Berlin.
+Kann ich mit Karte zahlen? = Can I pay by card? | Can I pay with a card? | May I pay by card?
+Ich brauche ein Taxi, bitte. = I need a taxi, please.
+Der Zug fährt um zehn Uhr. = The train leaves at ten. | The train leaves at ten o'clock. | The train goes at ten.
+Wo ist der Bus? = Where is the bus? | Where's the bus?
+gaps:
+Ich möchte nach Berlin [fahren]. = I would like to go to Berlin. ~ fahre, fährt
+[Kann] ich mit Karte zahlen? = Can I pay by card? ~ Kannst, Können
+Ich brauche [eine] Fahrkarte. = I need a ticket. ~ einen, ein
+
+--- lesson de-plans | Making plans | 7
+note:
+German usually talks about plans in the present tense, with a time word to show when: **morgen fahre ich nach Berlin** means tomorrow I am going to Berlin.
+
+**Gehen** means to go on foot, and **fahren** to go by car, bike or train. **Gehen wir!** or **los geht's!** means let's go!
+words:
+ich gehe = I go | I am going | I'm going
+wir gehen = we go | we are going | we're going
+der Strand = beach | the beach
+das Museum = museum | the museum
+heute Abend = tonight | this evening
+zusammen = together
+super! = great! | super!
+los geht's! = let's go! | here we go!
+sentences:
+Ich gehe an den Strand. = I am going to the beach. | I'm going to the beach. | I go to the beach.
+Wir essen zusammen. = We are eating together. | We're eating together. | We eat together.
+Gehst du ins Museum? = Are you going to the museum? | Do you go to the museum?
+Heute Abend lerne ich. = Tonight I am studying. | I'm studying tonight. | I am learning tonight. | Tonight I study. | This evening I study.
+Morgen gehen wir an den Strand. = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We are going to the beach tomorrow. | Tomorrow we go to the beach.
+Super! Los geht's! = Great! Let's go! | Super! Let's go!
+gaps:
+Ich [gehe] ins Museum. = I am going to the museum. ~ gehst, geht
+Morgen [gehen] wir an den Strand. = Tomorrow we are going to the beach. ~ wir gehen, geht
+Heute Abend [lerne] ich. = Tonight I am studying. ~ ich lerne, lernt

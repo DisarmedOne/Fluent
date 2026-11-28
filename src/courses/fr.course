@@ -1,0 +1,484 @@
+# French for English speakers. Format: see schema.md. Standard French as spoken in France.
+course fr | French | Français | fr-FR
+about: Spoken across five continents, from Paris and Brussels to Montreal and Dakar. Many English words come from French, so you already know more than you think.
+hello: Bonjour !
+
+=== placement
+? How do you say "thank you"?
+- s'il vous plaît
+* merci
+- de rien
+- pardon
+unit: first
+why: Merci is thank you. S'il vous plaît is please, and de rien is you're welcome.
+? "Je m'appelle Léa" means…
+- I like Léa.
+* My name is Léa.
+- I call Léa.
+- Léa is here.
+unit: first
+why: Je m'appelle literally means "I call myself": it is how you give your name.
+? Choose the right word: "Je voudrais ___ café."
+* un
+- une
+- le
+- la
+unit: cafe
+why: Café is masculine, so it takes un (a) or le (the).
+? "C'est combien ?" means…
+- Where is it?
+- What time is it?
+* How much is it?
+- How are you?
+unit: cafe
+why: Combien means how much.
+? "Ma sœur est grande." Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: Sœur is sister. Grande ends in -e because it describes a woman.
+? Choose the right word: "Nous ___ français."
+- parle
+- parles
+* parlons
+- parlent
+unit: daily
+why: With nous (we), -er verbs end in -ons.
+? Choose the right word: "J'___ à Paris."
+- habites
+* habite
+- habitons
+- habitent
+unit: daily
+why: With je (I), -er verbs end in a silent -e: j'habite, je parle.
+? "Où est la gare ?" asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: Où is where, and la gare is the railway station.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson fr-hello | Hello and goodbye | 5
+note:
+In French, the last letter of a word is often silent: **salut** sounds like "salu", and the s in **merci beaucoup** is the only s you hear.
+
+There are two ways to say you. **Tu** is for friends, family and children; **vous** is polite, and also the plural. That is why please has two forms: **s'il vous plaît** (polite) and **s'il te plaît** (friendly).
+
+French puts a space before ? and !. You do not need to type it in Fluent.
+words:
+bonjour = hello | good morning | good day
+bonsoir = good evening
+salut = hi | bye
+au revoir = goodbye | bye
+merci = thank you | thanks
+s'il vous plaît = please
+oui = yes
+non = no
+sentences:
+Bonjour, madame. = Hello, madam. | Good morning, madam. | Hello. | Good morning.
+Au revoir et merci ! = Goodbye and thank you! | Bye and thanks! | Goodbye and thanks! | Bye and thank you!
+Oui, s'il vous plaît. = Yes, please.
+Non, merci. = No, thank you. | No, thanks.
+Bonsoir, Paul. = Good evening, Paul.
+Salut, Léa ! Ça va ? = Hi, Léa! How are you? | Hi, Léa! How's it going? | Hi, Léa! Are you OK? | Hi, Léa! Are you okay?
+gaps:
+[Bonjour], madame. = Hello, madam. ~ Bonsoir, Salut
+Non, [merci]. = No, thank you. ~ salut, oui
+Oui, s'il vous [plaît]. = Yes, please. ~ plaisir, plaire
+
+--- lesson fr-name | Who are you? | 6
+note:
+**Je suis** means I am, and **tu es** means you are. These come from **être**, to be.
+
+Before a vowel, **je** becomes **j'** and **me** becomes **m'**: **je m'appelle Léa** is literally I call myself Léa. That is the usual way to give your name.
+words:
+je = I
+tu = you
+je suis = I am | I'm
+tu es = you are | you're
+je m'appelle = my name is | I am called
+comment tu t'appelles ? = what is your name? | what's your name?
+enchanté = nice to meet you | pleased to meet you
+et = and
+sentences:
+Je m'appelle Léa. = My name is Léa. | I am called Léa. | I'm called Léa. | I am Léa. | I'm Léa.
+Comment tu t'appelles ? | Tu t'appelles comment ? = What is your name? | What's your name? | What are you called?
+Je suis Paul. = I am Paul. | I'm Paul.
+Tu es Léa ? = Are you Léa? | You are Léa? | You're Léa?
+Enchanté, Léa. | Enchantée, Léa. = Nice to meet you, Léa. | Pleased to meet you, Léa.
+Je suis Léa et tu es Paul. = I am Léa and you are Paul. | I'm Léa and you're Paul.
+gaps:
+Je [suis] Léa. = I am Léa. ~ es, est
+Tu [es] Paul ? = Are you Paul? ~ suis, sont
+Je [m'appelle] Paul. = My name is Paul. ~ t'appelles, s'appelle
+
+--- lesson fr-from | Where are you from? | 6
+note:
+**Je viens de** means I come from. Before a vowel, **de** becomes **d'**: **je viens d'Angleterre**.
+
+Nationalities change with the person: a man is **anglais**, a woman is **anglaise**. The extra -e makes the s sound. Nationalities and languages take no capital letter in French: **il est français**.
+words:
+de = from | of
+je viens de = I come from | I am from | I'm from
+la France = France
+l'Angleterre = England
+anglais = English
+français = French
+aussi = also | too
+mais = but
+sentences:
+Je viens de France. = I come from France. | I am from France. | I'm from France.
+Tu viens d'où ? | D'où viens-tu ? = Where do you come from? | Where are you from?
+Je viens d'Angleterre. = I come from England. | I am from England. | I'm from England.
+Paul est français. = Paul is French.
+Léa est anglaise. = Léa is English.
+Je suis anglais, mais je parle français. = I am English, but I speak French. | I'm English, but I speak French.
+Moi aussi, je viens de France. = Me too, I come from France. | I also come from France. | I'm from France too. | I am from France too.
+gaps:
+Je viens [de] France. = I come from France. ~ en, à
+Léa est [anglaise]. = Léa is English. ~ anglais, anglaises
+Paul [est] français. = Paul is French. ~ es, suis
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson fr-order | Ordering | 6
+note:
+Every French noun is masculine or feminine. Masculine nouns take **le** (the) and **un** (a); feminine nouns take **la** and **une**. Before a vowel, le and la both become **l'**, which hides the gender, so learn each noun with un or une as well: **l'eau** is feminine, une eau.
+
+**Je voudrais** means I would like. It is the polite way to order anything.
+words:
+le café = coffee | the coffee
+le thé = tea | the tea
+l'eau = water | the water
+le lait = milk | the milk
+je voudrais = I would like | I'd like | I want
+avec = with
+sans = without
+l'addition = the bill | bill | the check
+sentences:
+Je voudrais un café, s'il vous plaît. = I would like a coffee, please. | I'd like a coffee, please. | I want a coffee, please. | A coffee, please.
+Un thé avec du lait. = A tea with milk. | Tea with milk.
+Un café sans sucre, s'il vous plaît. = A coffee without sugar, please. | Coffee without sugar, please.
+Je voudrais de l'eau. = I would like some water. | I'd like some water. | I would like water. | I'd like water.
+L'addition, s'il vous plaît. = The bill, please. | The check, please.
+Et avec ceci ? = Anything else? | And with this? | Anything else with that?
+gaps:
+Je voudrais [un] café. = I would like a coffee. ~ une, la
+[Le] lait. = The milk. ~ La, Les
+Un thé [avec] du lait. = A tea with milk. ~ sans, de
+
+--- lesson fr-numbers | Numbers and prices | 7
+note:
+The numbers one to ten: **un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix**.
+
+**Un** becomes **une** before a feminine noun: une bière. **C'est combien ?** asks how much something is. Prices are said with the euros first: **deux euros cinquante** is 2.50.
+words:
+un = one | a
+deux = two
+trois = three
+quatre = four
+cinq = five
+six = six
+sept = seven
+huit = eight
+neuf = nine
+dix = ten
+c'est combien ? = how much is it? | how much is that?
+l'euro = euro | the euro
+sentences:
+C'est combien, le café ? | Le café, c'est combien ? = How much is the coffee? | How much is the coffee, please?
+Ça fait deux euros. = That is two euros. | That's two euros. | It's two euros. | It is two euros.
+Deux cafés, s'il vous plaît. = Two coffees, please.
+Trois thés et une eau. = Three teas and a water. | Three teas and one water.
+C'est dix euros. = It is ten euros. | It's ten euros. | That is ten euros. | That's ten euros.
+J'en voudrais cinq. = I would like five. | I'd like five. | I would like five of them. | I'd like five of them.
+gaps:
+Ça fait [deux] euros. = That is two euros. ~ dix, trois
+Trois thés et [une] eau. = Three teas and a water. ~ un, des
+Six, sept, [huit]. = Six, seven, eight. ~ neuf, cinq
+
+--- lesson fr-likes | What you like | 6
+note:
+**J'aime** means I like (and also I love). To make a verb negative, put **ne** before it and **pas** after it: **je n'aime pas**. Ne becomes n' before a vowel.
+
+French keeps the article when you talk about what you like in general: **j'aime le fromage** means I like cheese.
+words:
+j'aime = I like | I love
+je n'aime pas = I do not like | I don't like
+le pain = bread | the bread
+le fromage = cheese | the cheese
+le vin = wine | the wine
+la bière = beer | the beer
+beaucoup = a lot | very much
+tu aimes ? = do you like?
+sentences:
+J'aime le café. = I like coffee. | I love coffee. | I like the coffee.
+Je n'aime pas le thé. = I do not like tea. | I don't like tea. | I don't like the tea.
+J'aime beaucoup le fromage. = I like cheese a lot. | I really like cheese. | I like cheese very much.
+Tu aimes le vin ? = Do you like wine? | Do you like the wine?
+J'aime les chats. = I like cats. | I love cats.
+Oui, j'aime beaucoup. = Yes, I like it a lot. | Yes, I really like it. | Yes, I like it very much.
+gaps:
+[J'aime] le pain. = I like bread. ~ J'aimes, J'aiment
+Je n'aime [pas] la bière. = I do not like beer. ~ rien, non
+Tu [aimes] le vin ? = Do you like wine? ~ aime, aimez
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson fr-family | Family | 6
+note:
+The word for my depends on the noun, not on who owns it: **mon** before a masculine noun, **ma** before a feminine one and **mes** for more than one: **mon père, ma mère, mes parents**. Your works the same way: **ton, ta, tes**.
+
+Before a vowel, ma becomes **mon** to keep it easy to say: **mon amie**.
+words:
+la mère = mother | the mother | mum | mom
+le père = father | the father | dad
+le frère = brother | the brother
+la sœur = sister | the sister
+le fils = son | the son
+la fille = daughter | the daughter | girl | the girl
+mon = my
+ma = my
+sentences:
+Ma mère s'appelle Claire. = My mother is called Claire. | My mother's name is Claire. | My mum is called Claire. | My mom is called Claire.
+Comment s'appelle ton père ? = What is your father called? | What is your father's name? | What's your father's name?
+J'ai un frère et une sœur. = I have a brother and a sister. | I've got a brother and a sister.
+Mes parents sont de Paris. = My parents are from Paris.
+Ma fille est très gentille. = My daughter is very kind. | My daughter is very nice.
+Léa est la sœur de Paul. = Léa is Paul's sister. | Léa is the sister of Paul.
+gaps:
+[Ma] mère est française. = My mother is French. ~ Mon, Mes
+[Mes] parents sont de Paris. = My parents are from Paris. ~ Ma, Mon
+[Mon] frère s'appelle Paul. = My brother is called Paul. ~ Ma, Mes
+
+--- lesson fr-describe | Describing people | 6
+note:
+Adjectives match the noun: add **-e** for feminine and **-s** for plural: **grand, grande, grands, grandes**. An adjective that already ends in -e stays the same: **jeune**.
+
+Most adjectives come after the noun, but a few short, common ones come before it: **un grand homme, une petite fille, une jeune femme**.
+words:
+grand = tall | big
+petit = small | short | little
+gentil = kind | nice
+jeune = young
+très = very
+l'homme = man | the man
+la femme = woman | the woman | wife
+il est = he is | he's | it is
+sentences:
+Mon frère est grand. = My brother is tall.
+Ma sœur est grande. = My sister is tall.
+La femme est très gentille. = The woman is very kind. | The woman is very nice.
+Les garçons sont jeunes. = The boys are young.
+C'est un homme très gentil. = He is a very kind man. | He's a very kind man. | He is a very nice man. | He's a very nice man.
+Elle est petite. = She is small. | She's small. | She is short. | She's short. | She is little.
+gaps:
+Ma sœur est [grande]. = My sister is tall. ~ grand, grands
+Les garçons [sont] jeunes. = The boys are young. ~ est, es
+La femme est très [gentille]. = The woman is very kind. ~ gentil, gentils
+
+--- lesson fr-have | Having and ages | 6
+note:
+**Avoir** means to have: **j'ai** (I have), **tu as** (you have), **il a**, **elle a** (he has, she has).
+
+French uses avoir for age: **j'ai vingt ans** is literally I have twenty years. Always say **ans**: j'ai vingt alone sounds unfinished. To ask, say **tu as quel âge ?**
+words:
+j'ai = I have | I've got
+tu as = you have | you've got
+il a = he has | he's got
+le chien = dog | the dog
+le chat = cat | the cat
+la maison = house | the house | home
+ans = years | years old
+tu as quel âge ? = how old are you?
+sentences:
+J'ai un chien. = I have a dog. | I've got a dog.
+Tu as un chat ? = Do you have a cat? | Have you got a cat?
+Léa a une grande maison. = Léa has a big house.
+J'ai vingt ans. = I am twenty years old. | I am twenty. | I'm twenty. | I'm twenty years old.
+Tu as quel âge ? | Quel âge as-tu ? = How old are you?
+Mon fils a dix ans. = My son is ten years old. | My son is ten.
+gaps:
+[J'ai] un chien. = I have a dog. ~ Je suis, Tu as
+Paul [a] un chat. = Paul has a cat. ~ as, ai
+J'ai vingt [ans]. = I am twenty. ~ années, an
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson fr-speak | Talking about yourself | 7
+note:
+Most French verbs end in -er. Take off -er and add an ending for each person. With **parler** (to speak):
+
+- je **parle**
+- tu **parles**
+- il, elle **parle**
+- nous **parlons**
+- vous **parlez**
+- ils, elles **parlent**
+
+Good news: parle, parles and parlent all sound exactly the same.
+words:
+parler = to speak | speak | to talk
+travailler = to work | work
+étudier = to study | study
+je parle = I speak | I talk
+je travaille = I work
+j'étudie = I study
+nous = we | us
+à = in | at | to
+sentences:
+Je parle anglais et français. = I speak English and French.
+Tu parles français ? = Do you speak French?
+Mon père travaille à Paris. = My father works in Paris. | My dad works in Paris.
+Nous parlons anglais. = We speak English.
+J'étudie le français. = I study French. | I am studying French. | I'm studying French. | I'm learning French.
+Léa et Paul travaillent dans un café. = Léa and Paul work in a café. | Léa and Paul work in a cafe.
+gaps:
+Je [parle] français. = I speak French. ~ parles, parlons
+Nous [parlons] anglais. = We speak English. ~ parlez, parlent
+Ils [travaillent] à Paris. = They work in Paris. ~ travaille, travaillons
+
+--- lesson fr-days | Days and time | 6
+note:
+Days of the week are written in lower case: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.
+
+**Lundi** on its own means this Monday, and **le lundi** means on Mondays, every week.
+
+**Aujourd'hui** is today and **demain** is tomorrow.
+words:
+aujourd'hui = today
+demain = tomorrow
+lundi = Monday | on Monday
+vendredi = Friday | on Friday
+samedi = Saturday | on Saturday
+dimanche = Sunday | on Sunday
+toujours = always
+parfois = sometimes
+sentences:
+Aujourd'hui, c'est lundi. | Aujourd'hui, on est lundi. = Today is Monday. | It is Monday today. | It's Monday today.
+Demain, c'est samedi. = Tomorrow is Saturday.
+Je travaille vendredi. = I work on Friday. | I am working on Friday. | I'm working on Friday.
+Le dimanche, j'étudie. = On Sundays I study. | I study on Sundays.
+Je parle toujours français avec Léa. = I always speak French with Léa.
+Parfois, je travaille le samedi. = Sometimes I work on Saturdays. | I sometimes work on Saturdays.
+gaps:
+Aujourd'hui, [c'est] lundi. = Today is Monday. ~ ce sont, il a
+Je travaille [vendredi]. = I work on Friday. ~ le vendredis, en vendredi
+Je parle [toujours] français. = I always speak French. ~ jamais, aujourd'hui
+
+--- lesson fr-eat | Eating and living | 7
+note:
+Some common verbs are irregular and simply have to be learned. **Boire** (to drink): je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent.
+
+**Manger** (to eat) and **habiter** (to live) are regular -er verbs, with one twist: nous **mangeons** keeps an e so the g still sounds soft.
+
+Use **à** before a city: **j'habite à Lyon**.
+words:
+manger = to eat | eat
+boire = to drink | drink
+habiter = to live | live
+je mange = I eat
+je bois = I drink
+j'habite = I live
+la ville = city | the city | town
+le poisson = fish | the fish
+sentences:
+Je mange du pain avec du fromage. = I eat bread with cheese. | I'm eating bread with cheese. | I am eating bread with cheese.
+Je ne bois pas de vin. = I do not drink wine. | I don't drink wine.
+J'habite dans une grande ville. = I live in a big city. | I live in a big town.
+Tu habites où ? | Où habites-tu ? = Where do you live?
+Nous mangeons du poisson le vendredi. = We eat fish on Fridays. | On Fridays we eat fish.
+Mes parents habitent à Lyon. = My parents live in Lyon.
+gaps:
+J'[habite] à Paris. = I live in Paris. ~ habites, habitons
+Nous [mangeons] du poisson. = We eat fish. ~ mangons, mangez
+Je [bois] de l'eau. = I drink water. ~ boit, buvons
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson fr-where | Where is it? | 6
+note:
+**Où est… ?** asks where one thing is, and **où sont… ?** asks about more than one: **où sont les toilettes ?** (toilettes is always plural in French).
+
+**À** plus **le** becomes **au**, and **de** plus **le** becomes **du**: **à côté du café** means next to the café.
+words:
+où est… ? = where is…? | where is
+la gare = station | the station | train station
+l'hôtel = hotel | the hotel
+les toilettes = toilet | the toilet | toilets | the toilets
+à gauche = on the left | to the left | left
+à droite = on the right | to the right | right
+près = near | nearby | close
+loin = far | far away
+sentences:
+Où est la gare ? = Where is the station? | Where's the station? | Where is the train station?
+Où sont les toilettes, s'il vous plaît ? = Where are the toilets, please? | Where is the toilet, please? | Where's the toilet, please?
+L'hôtel est à droite. = The hotel is on the right. | The hotel is to the right.
+La gare est près d'ici. = The station is near here. | The station is close to here. | The station is nearby.
+C'est loin ? = Is it far? | Is it far away?
+Les toilettes sont à gauche. = The toilets are on the left. | The toilet is on the left.
+gaps:
+Où [est] l'hôtel ? = Where is the hotel? ~ sont, es
+Où [sont] les toilettes ? = Where are the toilets? ~ est, es
+L'hôtel est à [droite]. = The hotel is on the right. ~ droit, près
+
+--- lesson fr-need | Wanting and needing | 6
+note:
+**Vouloir** (to want) and **pouvoir** (can) are irregular: **je veux, tu veux, il veut** and **je peux, tu peux, il peut**.
+
+After them, the next verb stays in its basic form, as in English: **je veux partir**, **je peux payer**. **J'ai besoin de** means I need, literally I have need of.
+words:
+je veux = I want
+je peux = I can
+j'ai besoin de = I need
+aller = to go | go
+le billet = ticket | the ticket
+le train = train | the train
+le bus = bus | the bus
+un taxi = a taxi | taxi
+sentences:
+J'ai besoin d'un billet. = I need a ticket.
+Je veux aller à Paris. = I want to go to Paris.
+Je peux payer par carte ? = Can I pay by card? | Can I pay with a card? | May I pay by card?
+J'ai besoin d'un taxi, s'il vous plaît. = I need a taxi, please.
+Le train part à dix heures. = The train leaves at ten. | The train leaves at ten o'clock.
+Où est le bus ? = Where is the bus? | Where's the bus?
+gaps:
+Je [veux] aller à Paris. = I want to go to Paris. ~ voudrait, peut
+Je [peux] payer par carte ? = Can I pay by card? ~ peut, veut
+J'ai besoin [d'un] billet. = I need a ticket. ~ d'une, un
+
+--- lesson fr-plans | Making plans | 7
+note:
+To talk about plans, use **aller** plus a verb, just like going to in English: **je vais manger** means I am going to eat.
+
+- je **vais**: I am going
+- tu **vas**: you are going
+- nous **allons**: we are going
+
+In everyday French, people often say **on** instead of nous: **on va à la plage** means we are going to the beach. **Allons-y !** means let's go!
+words:
+je vais = I am going | I'm going | I go
+on va = we are going | we're going | let's go
+la plage = beach | the beach
+le musée = museum | the museum
+ce soir = tonight | this evening
+ensemble = together
+super ! = great! | super!
+allons-y ! = let's go!
+sentences:
+Je vais à la plage. = I am going to the beach. | I'm going to the beach. | I go to the beach.
+On va manger ensemble. = We are going to eat together. | We're going to eat together. | Let's eat together.
+Tu vas aller au musée ? = Are you going to go to the museum?
+Ce soir, je vais étudier. = Tonight I am going to study. | I'm going to study tonight. | I am going to study tonight.
+Demain, on va à la plage. = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We are going to the beach tomorrow.
+Super ! Allons-y ! = Great! Let's go!
+gaps:
+Je [vais] à la plage. = I am going to the beach. ~ va, allons
+Nous [allons] manger. = We are going to eat. ~ allez, vais
+Tu vas aller [au] musée ? = Are you going to go to the museum? ~ à le, à la

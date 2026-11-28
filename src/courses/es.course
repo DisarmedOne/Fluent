@@ -1,0 +1,484 @@
+# Spanish for English speakers. Format: see schema.md. Spanish from Spain, with notes where Latin America differs.
+course es | Spanish | Español | es-ES
+about: Spoken by more than 500 million people, in Spain and most of Latin America. Spelling follows sound, so you can read a word aloud the day you learn it.
+hello: ¡Hola!
+
+=== placement
+? How do you say "thank you"?
+* gracias
+- por favor
+- de nada
+- perdón
+unit: first
+why: Gracias is thank you. Por favor is please, and de nada is you're welcome.
+? "Me llamo Ana" means…
+- I like Ana.
+* My name is Ana.
+- I call Ana.
+- Ana is here.
+unit: first
+why: Me llamo literally means "I call myself": it is how you give your name.
+? Choose the right word: "Quiero ___ café."
+* un
+- una
+- el
+- la
+unit: cafe
+why: Café is masculine, so it takes un (a) or el (the).
+? "¿Cuánto cuesta?" means…
+- Where is it?
+- What time is it?
+* How much is it?
+- How are you?
+unit: cafe
+why: Cuánto means how much, and cuesta comes from costar, to cost.
+? "Mi hermana es alta." Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: Hermana is sister. Alta ends in -a because it describes a woman.
+? Choose the right word: "Nosotros ___ español."
+- hablo
+- hablas
+* hablamos
+- hablan
+unit: daily
+why: With nosotros (we), -ar verbs end in -amos.
+? Choose the right word: "Yo ___ en Madrid."
+- vives
+* vivo
+- vive
+- vivimos
+unit: daily
+why: With yo (I), most verbs end in -o: vivo, como, hablo.
+? "¿Dónde está la estación?" asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: Dónde is where, and está is used for where things are.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson es-hello | Hello and goodbye | 5
+note:
+Spanish is easier to say than it looks: every letter is pronounced, and the stress usually falls on the second-to-last syllable. An accent mark (as in **adiós**) tells you when it falls somewhere else.
+
+Spanish questions and exclamations start with an upside-down mark: **¿Qué tal?**, **¡Hola!** You do not need to type those marks in Fluent.
+words:
+hola = hello | hi
+adiós = goodbye | bye
+buenos días = good morning | good day
+buenas noches = good night | good evening
+gracias = thank you | thanks
+por favor = please
+sí = yes
+no = no
+sentences:
+Hola, buenos días. = Hello, good morning. | Hi, good morning.
+Adiós, gracias. = Goodbye, thank you. | Bye, thanks. | Goodbye, thanks. | Bye, thank you.
+Sí, por favor. = Yes, please.
+No, gracias. = No, thank you. | No, thanks.
+Buenas noches, Ana. = Good night, Ana. | Good evening, Ana.
+¡Hola, Pablo! ¿Qué tal? = Hello, Pablo! How are you? | Hi, Pablo! How are you? | Hi, Pablo! How's it going? | Hello, Pablo! How's it going?
+gaps:
+[Buenos] días. = Good morning. ~ Buenas, Bueno
+No, [gracias]. = No, thank you. ~ hola, adiós
+[Buenas] noches. = Good night. ~ Buenos, Bueno
+
+--- lesson es-name | Who are you? | 6
+note:
+**Soy** means I am, and **eres** means you are. Spanish often leaves out the word for I: **soy Ana** is more natural than **yo soy Ana**, because soy can only mean I am.
+
+To give your name, say **me llamo**: literally, I call myself. **Tú** is the friendly you, for friends, family and people your age.
+words:
+yo = I
+tú = you
+soy = I am | I'm
+eres = you are | you're
+me llamo = my name is | I am called
+¿cómo te llamas? = what is your name? | what's your name?
+mucho gusto = nice to meet you | pleased to meet you
+y = and
+sentences:
+Me llamo Ana. = My name is Ana. | I am called Ana. | I'm called Ana. | I am Ana.
+¿Cómo te llamas? = What is your name? | What's your name? | What are you called?
+Soy Pablo. | Yo soy Pablo. = I am Pablo. | I'm Pablo.
+¿Eres Ana? | ¿Tú eres Ana? = Are you Ana?
+Mucho gusto, Ana. = Nice to meet you, Ana. | Pleased to meet you, Ana.
+Yo soy Ana y tú eres Pablo. = I am Ana and you are Pablo. | I'm Ana and you're Pablo.
+gaps:
+Yo [soy] Ana. = I am Ana. ~ eres, es
+Tú [eres] Pablo. = You are Pablo. ~ soy, es
+Me [llamo] Pablo. = My name is Pablo. ~ llamas, llama
+
+--- lesson es-from | Where are you from? | 6
+note:
+**De** means from (and of). **¿De dónde eres?** is where are you from? Literally: from where are you?
+
+Words for nationality change with the person: a man is **inglés**, a woman is **inglesa**. Most adjectives in Spanish work like this, as you will see later. Nationalities and languages are written without a capital letter.
+words:
+de = from | of
+¿de dónde eres? = where are you from?
+España = Spain
+Inglaterra = England
+inglés = English
+español = Spanish
+también = also | too
+pero = but
+sentences:
+Soy de España. | Yo soy de España. = I am from Spain. | I'm from Spain.
+¿De dónde eres? = Where are you from?
+Soy de Inglaterra. = I am from England. | I'm from England.
+Pablo es español. = Pablo is Spanish.
+Ana es inglesa. = Ana is English.
+Soy inglés, pero hablo español. = I am English, but I speak Spanish. | I'm English, but I speak Spanish.
+Yo también soy de España. = I am also from Spain. | I'm from Spain too. | I am from Spain too. | I'm also from Spain.
+gaps:
+Soy [de] España. = I am from Spain. ~ y, en
+Ana es [inglesa]. = Ana is English. ~ inglés, ingleses
+Pablo [es] español. = Pablo is Spanish. ~ soy, eres
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson es-order | Ordering | 6
+note:
+Every Spanish noun is masculine or feminine. Masculine nouns take **el** (the) and **un** (a); feminine nouns take **la** and **una**. Most nouns ending in -o are masculine and most ending in -a are feminine, but not all, so learn each noun with its article.
+
+One surprise: **el agua** is feminine, but takes el because it starts with a stressed a-sound.
+
+**Quiero** means I want. In a café, **quiero un café, por favor** is perfectly polite.
+words:
+el café = coffee | the coffee
+el té = tea | the tea
+el agua = water | the water
+la leche = milk | the milk
+quiero = I want | I would like | I'd like
+con = with
+sin = without
+la cuenta = the bill | bill | the check
+sentences:
+Quiero un café, por favor. = I want a coffee, please. | I would like a coffee, please. | I'd like a coffee, please. | A coffee, please.
+Un té con leche. = A tea with milk. | Tea with milk.
+Un café sin leche, por favor. = A coffee without milk, please. | Coffee without milk, please. | A black coffee, please.
+Quiero agua, por favor. = I want water, please. | I would like water, please. | I'd like water, please. | I want some water, please. | I'd like some water, please.
+La cuenta, por favor. = The bill, please. | The check, please.
+¿Algo más? = Anything else? | Something else?
+gaps:
+Quiero [un] café. = I want a coffee. ~ una, la
+[La] leche. = The milk. ~ El, Un
+Un té [con] leche. = A tea with milk. ~ sin, de
+
+--- lesson es-numbers | Numbers and prices | 7
+note:
+The numbers one to ten: **uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez**.
+
+**Uno** becomes **un** before a masculine noun and **una** before a feminine one: un café, una cerveza. **¿Cuánto cuesta?** asks how much one thing costs.
+words:
+uno = one
+dos = two
+tres = three
+cuatro = four
+cinco = five
+seis = six
+siete = seven
+ocho = eight
+nueve = nine
+diez = ten
+¿cuánto cuesta? = how much is it? | how much does it cost?
+el euro = euro | the euro
+sentences:
+¿Cuánto cuesta el café? = How much is the coffee? | How much does the coffee cost?
+Cuesta dos euros. = It costs two euros. | It is two euros. | It's two euros.
+Dos cafés, por favor. = Two coffees, please.
+Tres tés y un agua. = Three teas and a water. | Three teas and one water.
+Son diez euros. = That is ten euros. | That's ten euros. | It is ten euros. | It's ten euros.
+Quiero cinco, por favor. = I want five, please. | I would like five, please. | I'd like five, please.
+gaps:
+Cuesta [dos] euros. = It costs two euros. ~ diez, tres
+[Son] diez euros. = That is ten euros. ~ Es, Soy
+Seis, siete, [ocho]. = Six, seven, eight. ~ nueve, cinco
+
+--- lesson es-likes | What you like | 6
+note:
+To say you like something, Spanish turns the sentence around: **me gusta el café** literally means coffee pleases me. Use **me gusta** for one thing and **me gustan** for more than one.
+
+Put **no** in front to say you do not: **no me gusta**. Spanish keeps the article here: **me gusta el pan**, not me gusta pan.
+words:
+me gusta = I like
+no me gusta = I do not like | I don't like
+el pan = bread | the bread
+el queso = cheese | the cheese
+la fruta = fruit | the fruit
+la cerveza = beer | the beer
+mucho = a lot | very much
+¿te gusta? = do you like?
+sentences:
+Me gusta el café. = I like coffee. | I like the coffee.
+No me gusta el té. = I do not like tea. | I don't like tea. | I don't like the tea. | I do not like the tea.
+Me gusta mucho el queso. = I like cheese a lot. | I really like cheese. | I like cheese very much.
+¿Te gusta la fruta? = Do you like fruit? | Do you like the fruit?
+Me gustan los gatos. = I like cats.
+Sí, me gusta mucho. = Yes, I like it a lot. | Yes, I really like it. | Yes, I like it very much.
+gaps:
+Me [gusta] el pan. = I like bread. ~ gustan, gusto
+Me [gustan] los gatos. = I like cats. ~ gusta, gusto
+[No] me gusta la cerveza. = I do not like beer. ~ Sin, Ni
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson es-family | Family | 6
+note:
+**Mi** means my and **tu** means your (without an accent: tú with an accent is you). Both stay the same for masculine and feminine: **mi padre, mi madre**.
+
+For more than one, add -s: **mis padres** (my parents), **tus hermanos** (your brothers, or your brothers and sisters). A mixed group always takes the masculine form.
+words:
+la madre = mother | the mother | mum | mom
+el padre = father | the father | dad
+el hermano = brother | the brother
+la hermana = sister | the sister
+el hijo = son | the son
+la hija = daughter | the daughter
+mi = my
+tu = your
+sentences:
+Mi madre se llama Carmen. = My mother is called Carmen. | My mother's name is Carmen. | My mum is called Carmen. | My mom is called Carmen.
+¿Cómo se llama tu padre? = What is your father called? | What is your father's name? | What's your father's name?
+Tengo un hermano y una hermana. = I have a brother and a sister. | I've got a brother and a sister.
+Mis padres son de Madrid. = My parents are from Madrid.
+Mi hija es muy simpática. = My daughter is very nice. | My daughter is very friendly.
+Ana es la hermana de Pablo. = Ana is Pablo's sister. | Ana is the sister of Pablo.
+gaps:
+[Mi] madre es de España. = My mother is from Spain. ~ Mis, Me
+[Mis] padres son de Madrid. = My parents are from Madrid. ~ Mi, Tu
+Ana es la [hermana] de Pablo. = Ana is Pablo's sister. ~ hermano, hija
+
+--- lesson es-describe | Describing people | 6
+note:
+Adjectives come after the noun and match it: **un chico alto**, **una chica alta**, **dos chicos altos**. Adjectives that end in -e or a consonant stay the same for both: **grande, joven**.
+
+**Es** means he is, she is or it is, and **son** means they are. Use them (from the verb ser) for what someone is like.
+words:
+alto = tall
+bajo = short
+simpático = nice | friendly
+joven = young
+mayor = old | older
+muy = very
+el chico = boy | the boy
+la chica = girl | the girl
+sentences:
+Mi hermano es alto. = My brother is tall.
+Mi hermana es alta. = My sister is tall.
+La chica es muy simpática. = The girl is very nice. | The girl is very friendly.
+Los chicos son jóvenes. = The boys are young.
+Mi padre es mayor. = My father is old. | My father is older. | My dad is old. | My dad is older.
+Es un chico muy alto. = He is a very tall boy. | He's a very tall boy.
+gaps:
+Mi hermana es [alta]. = My sister is tall. ~ alto, altos
+Los chicos [son] simpáticos. = The boys are nice. ~ es, soy
+La chica es muy [simpática]. = The girl is very nice. ~ simpático, simpáticos
+
+--- lesson es-have | Having and ages | 6
+note:
+**Tener** means to have: **tengo** (I have), **tienes** (you have), **tiene** (he, she or it has).
+
+Spanish uses tener for age: **tengo veinte años** is literally I have twenty years. To ask, say **¿cuántos años tienes?**
+words:
+tengo = I have | I've got
+tienes = you have | you've got
+tiene = he has | she has | has
+el perro = dog | the dog
+el gato = cat | the cat
+la casa = house | the house | home
+años = years | years old
+¿cuántos años tienes? = how old are you?
+sentences:
+Tengo un perro. = I have a dog. | I've got a dog.
+¿Tienes un gato? = Do you have a cat? | Have you got a cat?
+Ana tiene una casa grande. = Ana has a big house.
+Tengo veinte años. = I am twenty years old. | I am twenty. | I'm twenty. | I'm twenty years old.
+¿Cuántos años tienes? = How old are you?
+Mi hijo tiene diez años. = My son is ten years old. | My son is ten.
+gaps:
+Yo [tengo] un perro. = I have a dog. ~ tienes, tiene
+Pablo [tiene] un gato. = Pablo has a cat. ~ tengo, tienes
+Tengo veinte [años]. = I am twenty. ~ año, días
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson es-speak | Talking about yourself | 7
+note:
+Most Spanish verbs end in -ar. Take off -ar and add an ending for each person. With **hablar** (to speak):
+
+- yo **hablo**
+- tú **hablas**
+- él, ella **habla**
+- nosotros **hablamos**
+- ellos, ellas **hablan**
+
+The ending already says who is speaking, so the person word is often left out: **hablamos español** means we speak Spanish.
+words:
+hablar = to speak | speak | to talk
+trabajar = to work | work
+estudiar = to study | study
+hablo = I speak | I talk
+trabajo = I work
+estudio = I study
+nosotros = we
+en = in | at | on
+sentences:
+Hablo inglés y español. = I speak English and Spanish.
+¿Hablas español? = Do you speak Spanish?
+Mi padre trabaja en Madrid. = My father works in Madrid. | My dad works in Madrid.
+Nosotros hablamos inglés. | Hablamos inglés. = We speak English.
+Estudio español. = I study Spanish. | I am studying Spanish. | I'm studying Spanish. | I'm learning Spanish.
+Ana y Pablo trabajan en un café. = Ana and Pablo work in a café. | Ana and Pablo work in a cafe.
+gaps:
+Yo [hablo] español. = I speak Spanish. ~ hablas, habla
+Nosotros [hablamos] inglés. = We speak English. ~ hablan, hablo
+Ellos [trabajan] en Madrid. = They work in Madrid. ~ trabaja, trabajamos
+
+--- lesson es-days | Days and time | 6
+note:
+Days of the week are written in lower case and take **el**: **el lunes** means on Monday. **Los lunes** means on Mondays.
+
+lunes, martes, miércoles, jueves, viernes, sábado, domingo.
+
+**Hoy** is today and **mañana** is tomorrow (and also morning).
+words:
+hoy = today
+mañana = tomorrow
+el lunes = Monday | on Monday
+el viernes = Friday | on Friday
+el sábado = Saturday | on Saturday
+el domingo = Sunday | on Sunday
+siempre = always
+a veces = sometimes
+sentences:
+Hoy es lunes. = Today is Monday. | It is Monday today. | It's Monday today.
+Mañana es sábado. = Tomorrow is Saturday.
+Trabajo el viernes. = I work on Friday. | I am working on Friday. | I'm working on Friday.
+Los domingos estudio. = On Sundays I study. | I study on Sundays.
+Siempre hablo español con Ana. = I always speak Spanish with Ana.
+A veces trabajo los sábados. = Sometimes I work on Saturdays. | I sometimes work on Saturdays.
+gaps:
+Hoy [es] lunes. = Today is Monday. ~ son, soy
+Trabajo [el] viernes. = I work on Friday. ~ en, la
+[Siempre] hablo español. = I always speak Spanish. ~ Nunca, Hoy
+
+--- lesson es-eat | Eating and living | 7
+note:
+Verbs ending in -er and -ir have their own endings, and they are almost the same:
+
+- **comer** (to eat): como, comes, come, comemos, comen
+- **vivir** (to live): vivo, vives, vive, vivimos, viven
+
+Only the we-form differs: com**emos**, but viv**imos**.
+words:
+comer = to eat | eat
+beber = to drink | drink
+vivir = to live | live
+como = I eat
+bebo = I drink
+vivo = I live
+la ciudad = city | the city | town
+el pescado = fish | the fish
+sentences:
+Como pan con queso. = I eat bread with cheese. | I'm eating bread with cheese. | I am eating bread with cheese.
+No bebo cerveza. = I do not drink beer. | I don't drink beer.
+Vivo en una ciudad grande. = I live in a big city. | I live in a big town.
+¿Dónde vives? = Where do you live?
+Comemos pescado los viernes. = We eat fish on Fridays. | On Fridays we eat fish.
+Mis padres viven en Madrid. = My parents live in Madrid.
+gaps:
+Yo [vivo] en Madrid. = I live in Madrid. ~ vives, vive
+Nosotros [vivimos] en España. = We live in Spain. ~ vivemos, viven
+¿Tú [comes] pescado? = Do you eat fish? ~ como, come
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson es-where | Where is it? | 6
+note:
+Spanish has two verbs for to be. **Ser** (soy, eres, es) is for what something is. **Estar** (estoy, estás, está) is for where something is and how someone feels: **¿dónde está el hotel?**, **estoy bien**.
+
+**A** plus **el** becomes **al**, and **de** plus **el** becomes **del**: **al lado del hotel** means next to the hotel.
+words:
+¿dónde está? = where is it? | where is
+la estación = station | the station
+el hotel = hotel | the hotel
+el baño = toilet | the toilet | bathroom | the bathroom
+a la izquierda = on the left | to the left | left
+a la derecha = on the right | to the right | right
+cerca = near | nearby | close
+lejos = far | far away
+sentences:
+¿Dónde está la estación? = Where is the station? | Where's the station?
+¿Dónde está el baño, por favor? = Where is the toilet, please? | Where is the bathroom, please? | Where's the toilet, please?
+El hotel está a la derecha. = The hotel is on the right. | The hotel is to the right.
+La estación está cerca. = The station is near. | The station is nearby. | The station is close.
+¿Está lejos? = Is it far? | Is it far away?
+El baño está a la izquierda. = The toilet is on the left. | The bathroom is on the left.
+gaps:
+¿Dónde [está] el hotel? = Where is the hotel? ~ es, son
+El hotel está a la [derecha]. = The hotel is on the right. ~ derecho, cerca
+¿Está [lejos]? = Is it far? ~ cerca, lejano
+
+--- lesson es-need | Wanting and needing | 6
+note:
+Some verbs change their stem. In **querer** (to want) and **poder** (can), the stem changes in most forms: **quiero, quieres, quiere** and **puedo, puedes, puede**.
+
+After these verbs, and after **necesito** (I need), the next verb stays in its basic form: **quiero comer**, **puedo ir**, **necesito trabajar**.
+words:
+necesito = I need
+puedo = I can
+¿puedo…? = can I…? | may I…?
+ir = to go | go
+el billete = ticket | the ticket
+el tren = train | the train
+el autobús = bus | the bus
+un taxi = a taxi | taxi
+sentences:
+Necesito un billete. = I need a ticket.
+Quiero ir a Madrid. = I want to go to Madrid. | I would like to go to Madrid. | I'd like to go to Madrid.
+¿Puedo pagar con tarjeta? = Can I pay by card? | Can I pay with a card? | May I pay by card?
+Necesito un taxi, por favor. = I need a taxi, please.
+El tren sale a las diez. = The train leaves at ten. | The train leaves at ten o'clock.
+¿Dónde está el autobús? = Where is the bus? | Where's the bus?
+gaps:
+[Quiero] ir a Madrid. = I want to go to Madrid. ~ Quero, Quiere
+¿[Puedo] pagar con tarjeta? = Can I pay by card? ~ Podo, Puede
+Necesito [un] billete. = I need a ticket. ~ una, la
+
+--- lesson es-plans | Making plans | 7
+note:
+To talk about plans, use **ir a** plus a verb, just like going to in English: **voy a comer** means I am going to eat.
+
+- **voy** a: I am going to
+- **vas** a: you are going to
+- **vamos** a: we are going to
+
+**¡Vamos!** on its own means let's go.
+words:
+voy a = I am going to | I'm going to
+vamos a = we are going to | we're going to | let's
+la playa = beach | the beach
+el museo = museum | the museum
+esta noche = tonight | this evening
+juntos = together
+¡qué bien! = great! | how nice! | that's great!
+¡vamos! = let's go!
+sentences:
+Voy a la playa. = I am going to the beach. | I'm going to the beach. | I go to the beach.
+Vamos a comer juntos. = We are going to eat together. | We're going to eat together. | Let's eat together.
+¿Vas a ir al museo? = Are you going to go to the museum?
+Esta noche voy a estudiar. = Tonight I am going to study. | I'm going to study tonight. | I am going to study tonight.
+Mañana vamos a la playa. = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We are going to the beach tomorrow.
+¡Qué bien! ¡Vamos! = Great! Let's go! | How nice! Let's go!
+gaps:
+Yo [voy] a la playa. = I am going to the beach. ~ vamos, va
+Nosotros [vamos] a comer. = We are going to eat. ~ voy, van
+Voy [a] estudiar. = I am going to study. ~ de, en

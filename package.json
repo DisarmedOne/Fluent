@@ -1,0 +1,53 @@
+{
+  "name": "fluent",
+  "productName": "Fluent",
+  "version": "1.0.0",
+  "description": "Learn Spanish, French or German by using it.",
+  "main": "src/main/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test src/main/ src/courses/",
+    "icon": "electron build/make-icon.js",
+    "dist": "electron-builder --win dir --publish never && powershell -NoProfile -ExecutionPolicy Bypass -File build/make-installer.ps1"
+  },
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@fontsource/source-serif-4": "^5.3.1",
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "app.fluent.languages",
+    "productName": "Fluent",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "!src/**/*.test.js",
+      "build/icon.png",
+      "package.json"
+    ],
+    "win": {
+      "target": "dir",
+      "icon": "build/icon.png"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "DisarmedOne",
+      "repo": "Fluent",
+      "releaseType": "release"
+    }
+  },
+  "allowScripts": {
+    "electron@45.5.0": true
+  }
+}
