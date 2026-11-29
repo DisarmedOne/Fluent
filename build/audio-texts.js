@@ -18,4 +18,4 @@ for (const c of catalog.courses) {
   }
   out[c.id] = [...texts].filter((t) => t.trim());
 }
-process.stdout.write(JSON.stringify(out));
+process.stdout.write(JSON.stringify({ texts: out, voices: Object.fromEntries(catalog.courses.map((c) => [c.id, c.piper])) }));

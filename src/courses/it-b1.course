@@ -1,0 +1,447 @@
+# Italian B1. Adds units to it.course.
+
+=== placement
+? "Da bambino abitavo a Pisa" means…
+- I will live in Pisa.
+* As a child I used to live in Pisa.
+- I want to live in Pisa.
+- Live in Pisa!
+unit: memories
+why: Abitavo is the imperfetto: how things used to be.
+? Choose the right word: "Voglio che tu ___."
+- vieni
+- venire
+* venga
+- verrai
+unit: wishes
+why: After voglio che, Italian uses the subjunctive.
+
+=== unit memories | Memories | The imperfetto: how things used to be.
+
+--- lesson it-b1-childhood | When I was little | 8
+note:
+The **imperfetto** is for habits and background: parl**avo**, parl**avi**, parl**ava**. **Essere** is irregular: **ero, eri, era**.
+words:
+da bambino = as a child
+giocavo = I used to play | I played
+abitavo = I used to live
+andavo = I used to go
+ero = I was
+avevo = I had | I used to have
+il paese = village | country | town
+il ricordo = memory | souvenir | the memory
+l'infanzia = childhood | the childhood
+il giocattolo = toy | the toy
+ogni estate = every summer
+una volta c'era = there used to be | once there was
+sentences:
+Da bambino abitavo in un paese. = As a child I lived in a village.
+Ogni estate andavo al mare. = Every summer I used to go to the sea.
+Mia nonna aveva un grande giardino. = My grandmother had a big garden.
+Giocavo spesso a calcio. = I often played football. | I often used to play soccer.
+Ho molti ricordi della mia infanzia. = I have many memories of my childhood.
+Da piccolo ero molto timido. = As a little child I was very shy. | When I was little I was very shy.
+gaps:
+Da piccolo [giocavo] molto. = As a child I played a lot. ~ gioco, giocherò
+Lei [era] timida. = She was shy. ~ è, sarà
+Noi [andavamo] a scuola a piedi. = We used to walk to school. ~ andiamo, andremo
+
+--- lesson it-b1-story | Telling a story | 8
+note:
+The imperfetto sets the scene and the passato prossimo moves it on: **pioveva quando sono uscito**.
+words:
+mentre = while
+all'inizio = at first | at the beginning
+alla fine = in the end | at the end
+la storia = story | history | the story
+raccontare = to tell | tell
+succedere = to happen | happen
+accorgersi = to notice | to realise
+il rumore = noise | the noise
+la sorpresa = surprise | the surprise
+avere paura = to be afraid | to be scared
+finalmente = finally | at last
+a un certo punto = at some point | at one point
+sentences:
+Pioveva quando sono uscito. = It was raining when I went out.
+Mentre mangiavamo, è suonato il telefono. = While we were eating, the phone rang.
+All'inizio non capivo niente. = At first I did not understand anything. | At first I didn't understand anything.
+A un certo punto abbiamo sentito un rumore. = At one point we heard a noise.
+Mi sono accorto che non avevo le chiavi. = I realised that I didn't have the keys. | I noticed that I did not have the keys.
+Che cosa è successo? = What happened?
+gaps:
+[Mentre] leggevo, lui dormiva. = While I was reading, he was sleeping. ~ Durante, Perché
+Quando sono arrivato, lei [cucinava]. = When I arrived, she was cooking. ~ cucina, cucinerà
+Che cosa è [successo]? = What happened? ~ succedere, succede
+
+--- lesson it-b1-changes | Then and now | 8
+note:
+**Non … più** means no longer. **Ancora** means still.
+words:
+non più = no longer | not any more
+tuttora = still
+cambiare = to change | change
+trasferirsi = to move house | to move
+crescere = to grow up | to grow
+l'abitudine = habit | the habit
+il quartiere = neighbourhood | neighborhood | district
+moderno = modern
+tranquillo = quiet | calm
+rumoroso = noisy
+la popolazione = population | the population
+a quei tempi = back then | in those days
+sentences:
+Prima fumavo, ma ora non fumo più. = I used to smoke, but I don't smoke any more.
+Abito ancora nello stesso quartiere. = I still live in the same neighbourhood.
+L'anno scorso ci siamo trasferiti in città. = Last year we moved to the city.
+A quei tempi non c'era internet. = Back then there was no internet. | In those days there was no internet.
+Il paese è cambiato molto. = The village has changed a lot.
+Il mio quartiere era più tranquillo. = My neighbourhood used to be quieter. | My neighborhood was calmer.
+gaps:
+Non lavoro [più] lì. = I no longer work there. ~ ancora, già
+Studio [ancora] l'italiano. = I still study Italian. ~ più, mai
+Ci siamo [trasferiti] a Bari. = We moved to Bari. ~ trasferire, trasferirsi
+
+=== unit future | The future | Predictions, conditions and arrangements.
+
+--- lesson it-b1-will | What will happen | 8
+note:
+The future: parl**erò**, parl**erai**, parl**erà**. Irregular: **sarò**, **avrò**, **farò**, **andrò**.
+words:
+l'anno prossimo = next year
+fra poco = soon | shortly
+sarò = I will be
+avrò = I will have
+farò = I will do | I will make
+andrò = I will go
+il futuro = future | the future
+forse = maybe | perhaps
+probabilmente = probably
+promettere = to promise | promise
+domani pomeriggio = tomorrow afternoon
+sicuramente = surely | definitely
+sentences:
+L'anno prossimo andrò in Canada. = Next year I will go to Canada.
+Ti prometto che chiamerò. = I promise I will call. | I promise you I'll call.
+Forse domani pioverà. = Maybe it will rain tomorrow. | Perhaps it'll rain tomorrow.
+Fra poco avrò più tempo. = Soon I will have more time.
+Non potrò venire alla festa. = I won't be able to come to the party.
+Verrai con noi? = Will you come with us?
+gaps:
+Domani [farò] la spesa. = Tomorrow I will do the shopping. ~ facevo, ho fatto
+Loro [arriveranno] alle otto. = They will arrive at eight. ~ arrivavano, arrivati
+[Avrò] vent'anni. = I will be twenty. ~ Avevo, Ho avuto
+
+--- lesson it-b1-ifthen | If this, then that | 8
+note:
+For real possibilities: **se** + present or future: **se piove, resto a casa**.
+words:
+se = if
+nel caso = in case
+appena possibile = as soon as possible
+vincere = to win | win
+l'occasione = opportunity | chance | the chance
+la lotteria = lottery | the lottery
+risparmiare = to save | save
+spendere = to spend | spend
+i soldi = money | the money
+lo scopo = goal | aim | purpose
+ottenere = to get | to obtain | get
+lo sforzo = effort | the effort
+sentences:
+Se ho tempo, ti aiuto. = If I have time, I will help you. | If I have time, I help you.
+Se risparmio, potrò viaggiare. = If I save, I will be able to travel.
+Se non studi, non passerai l'esame. = If you don't study, you won't pass the exam.
+Andiamo al mare se c'è il sole. = We'll go to the sea if it is sunny.
+Ti chiamo appena arrivo. = I will call you as soon as I arrive.
+Non spendere tutti i soldi. = Don't spend all your money. | Don't spend all the money.
+gaps:
+Se [piove], resto qui. = If it rains, I'll stay here. ~ pioveva, piovesse
+Se studi, [passerai]. = If you study, you will pass. ~ passavi, passato
+[Se] puoi, vieni. = If you can, come. ~ Ma, Quindi
+
+--- lesson it-b1-planning | Making arrangements | 8
+note:
+**Ci vediamo** means we'll meet or see you. To accept: **va bene**, **d'accordo**, **perfetto**.
+words:
+ci vediamo = see you | we'll meet
+l'agenda = diary | planner | the diary
+d'accordo = agreed | OK | all right
+va bene = OK | that's fine
+invitare = to invite | invite
+l'invito = invitation | the invitation
+annullare = to cancel | cancel
+disponibile = available
+il programma = plan | programme | the plan
+confermare = to confirm | confirm
+la settimana prossima = next week
+fammi sapere = let me know
+sentences:
+Ci vediamo venerdì alle sei? = Shall we meet on Friday at six? | See you on Friday at six?
+Mi dispiace, non sono disponibile. = I'm sorry, I'm not available.
+Fammi sapere se cambi programma. = Let me know if your plans change. | Let me know if you change your plans.
+Ti invito alla mia festa. = I'm inviting you to my party. | I invite you to my party.
+Devo annullare la riunione. = I have to cancel the meeting.
+Va bene, alla settimana prossima. = OK, see you next week.
+gaps:
+[Ci] vediamo domani. = See you tomorrow. ~ Si, Mi
+Sono [d'accordo]. = I agree. ~ in accordo di, accordato
+Fammi [sapere]. = Let me know. ~ so, saputo
+
+=== unit wishes | Wishes and feelings | The subjunctive after wishes, feelings and advice.
+
+--- lesson it-b1-wishes | I want you to | 9
+note:
+After **voglio che** and **spero che** use the **congiuntivo**: **che tu venga**, **che tu sia**, **che tu abbia**.
+words:
+voglio che = I want you to | I want that
+bisogna che = it is necessary that
+spero che = I hope that | I hope
+che tu venga = that you come
+che tu sia = that you are
+che tu abbia = that you have
+che tu faccia = that you do
+la fortuna = luck | fortune | the luck
+godersi = to enjoy | enjoy
+felice = happy
+in bocca al lupo = good luck | break a leg
+auguri = best wishes | congratulations
+sentences:
+Voglio che tu venga con me. = I want you to come with me.
+Bisogna che tu sia puntuale. = You have to be on time. | You must be on time.
+Spero che tu stia bene. = I hope you are well. | I hope you're well.
+In bocca al lupo per l'esame! = Good luck with your exam!
+Auguri, sono molto felice per te. = Congratulations, I am very happy for you.
+Bisogna che io vada. = I have to go. | I need to go.
+gaps:
+Voglio che tu [venga]. = I want you to come. ~ vieni, venire
+Spero che tu [sia] felice. = I hope you are happy. ~ sei, essere
+Bisogna che lui [faccia] presto. = He needs to hurry. ~ fa, fare
+
+--- lesson it-b1-feelings | Feelings | 9
+note:
+After feelings with **che**, use the subjunctive: **sono contento che tu sia qui**.
+words:
+sono contento che = I am glad that | I'm happy that
+mi preoccupa che = it worries me that
+mi dà fastidio = it annoys me | it bothers me
+triste = sad
+contento = happy | pleased | glad
+arrabbiato = angry
+preoccupato = worried
+la paura = fear | the fear
+orgoglioso = proud
+annoiato = bored
+entusiasta = enthusiastic | excited
+il sorriso = smile | the smile
+sentences:
+Sono contento che tu sia qui. = I'm glad you're here.
+Mi preoccupa che tu non dorma. = It worries me that you don't sleep.
+Sono molto orgoglioso di te. = I am very proud of you.
+Ho paura dei cani grandi. = I am afraid of big dogs.
+Mia sorella è arrabbiata con me. = My sister is angry with me.
+Mi dà fastidio il rumore. = The noise bothers me. | The noise annoys me.
+gaps:
+Sono contento che tu [venga]. = I'm glad you're coming. ~ vieni, venire
+Ho paura [di] volare. = I am afraid of flying. ~ a, per
+Lei è [orgogliosa] di te. = She is proud of you. ~ orgoglioso, orgogliosi
+
+--- lesson it-b1-advice | Giving advice | 9
+note:
+**Ti consiglio di** + infinitive. **Dovresti** means you should. **Al tuo posto** means if I were you.
+words:
+ti consiglio di = I advise you to | I recommend you
+è importante = it is important | it's important
+dovresti = you should
+al tuo posto = if I were you
+il consiglio = advice | tip | the advice
+riposarti = to rest
+dormire abbastanza = to sleep enough
+stare attento = to be careful | to pay attention
+evitare = to avoid | avoid
+lo stress = stress | the stress
+prenderti cura di te = to take care of yourself
+la salute mentale = mental health
+sentences:
+Ti consiglio di riposare. = I advise you to rest.
+È importante dormire bene. = It is important to sleep well. | It's important to sleep well.
+Dovresti andare dal medico. = You should see a doctor. | You should go to the doctor.
+Al tuo posto non andrei. = If I were you, I wouldn't go.
+Grazie del consiglio. = Thanks for the advice.
+Bisogna evitare lo stress. = You have to avoid stress.
+gaps:
+Ti consiglio [di] leggere. = I advise you to read. ~ a, per
+[Dovresti] dormire di più. = You should sleep more. ~ Dovere, Dovrebbero
+È importante [muoversi]. = It is important to move. ~ muovo, mosso
+
+=== unit opinions | Opinions | Agreeing, disagreeing and explaining why.
+
+--- lesson it-b1-think | What I think | 8
+note:
+**Penso che** and **credo che** take the subjunctive: **penso che sia vero**.
+words:
+penso che = I think that | I think
+secondo me = in my opinion
+sono d'accordo con te = I agree with you
+non sono d'accordo = I disagree | I don't agree
+tuttavia = however | nevertheless
+anche se = even if | even though
+perché = because | why
+perciò = therefore | so
+la verità = truth | the truth
+la bugia = lie | the lie
+dipende = it depends
+certo = of course | certain
+sentences:
+Penso che tu abbia ragione. = I think you are right. | I think you're right.
+Secondo me è una buona idea. = In my opinion it's a good idea.
+Non sono d'accordo con te. = I don't agree with you. | I disagree with you.
+Anche se è caro, mi piace. = Even if it is expensive, I like it.
+Non credo che sia vero. = I don't think it's true.
+Ero stanco, perciò sono andato via. = I was tired, that's why I left. | I was tired, so I left.
+gaps:
+Penso che [sia] vero. = I think it's true. ~ essere, siamo
+Sono d'accordo [con] te. = I agree with you. ~ a, di
+[Secondo] me è giusto. = In my opinion it is right. ~ Seguente, Dopo
+
+--- lesson it-b1-media | News and media | 8
+note:
+To report speech: **dice che** + statement. In the past: **ha detto che veniva**.
+words:
+le notizie = news | the news
+il giornale = newspaper | the newspaper
+la televisione = television | TV | the television
+i social = social media
+l'articolo = article | the article
+secondo il rapporto = according to the report
+dice che = he says that | says that
+pubblicare = to publish | to post
+l'informazione = information | the information
+la trasmissione = programme | broadcast | show
+l'intervista = interview | the interview
+fidarsi di = to trust | trust
+sentences:
+Secondo le notizie, farà freddo. = According to the news, it will be cold.
+Leggo il giornale ogni mattina. = I read the newspaper every morning.
+Il mio amico dice che non viene. = My friend says he isn't coming.
+Non mi fido di tutto quello che leggo. = I don't trust everything I read.
+Ho visto un'intervista molto interessante. = I saw a very interesting interview.
+Lei pubblica foto sui social. = She posts photos on social media.
+gaps:
+Ha detto che [era] stanco. = He said he was tired. ~ sarà, sono
+Dice [che] sì. = He says yes. ~ di, a
+Non mi fido [di] lui. = I don't trust him. ~ a, con
+
+--- lesson it-b1-environment | The environment | 8
+note:
+**Bisogna** and **dobbiamo** talk about duties. **Affinché** takes the subjunctive.
+words:
+l'ambiente = environment | the environment
+l'inquinamento = pollution | the pollution
+riciclare = to recycle | recycle
+proteggere = to protect | protect
+la plastica = plastic | the plastic
+l'energia = energy | the energy
+il pianeta = planet | the planet
+il cambiamento climatico = climate change
+l'acqua potabile = drinking water
+la soluzione = solution | the solution
+i mezzi pubblici = public transport | public transportation
+affinché = so that | in order that
+sentences:
+Dobbiamo proteggere l'ambiente. = We must protect the environment.
+Bisogna riciclare la plastica. = Plastic must be recycled. | We have to recycle plastic.
+Il cambiamento climatico è un problema grave. = Climate change is a serious problem.
+Uso i mezzi pubblici per inquinare meno. = I use public transport to pollute less.
+Spengo la luce per risparmiare energia. = I turn off the light to save energy.
+Non c'è una soluzione facile. = There is no easy solution.
+gaps:
+Dobbiamo [riciclare] di più. = We must recycle more. ~ ricicliamo, riciclato
+L'inquinamento [è] un problema. = Pollution is a problem. ~ ha, sono
+Vengo [per] aiutare. = I'm coming to help. ~ da, con
+
+=== unit life | Life and work | Interviews, complaints and polite requests.
+
+--- lesson it-b1-interview | A job interview | 9
+note:
+**Da** + present means have been for: **lavoro qui da tre anni**.
+words:
+da tre anni = for three years
+l'esperienza = experience | the experience
+il curriculum = CV | resume
+il posto di lavoro = job | position | workplace
+le competenze = skills | the skills
+affidabile = reliable
+puntuale = punctual | on time
+la squadra = team | the team
+candidarsi = to apply | apply
+assumere = to hire | to take on | hire
+il colloquio = job interview | interview
+la formazione = training | education
+sentences:
+Lavoro in un albergo da tre anni. = I have been working in a hotel for three years. | I've worked in a hotel for three years.
+Ho esperienza con i clienti. = I have experience with customers.
+Vorrei candidarmi per questo posto. = I would like to apply for this position.
+Sono affidabile e puntuale. = I am reliable and punctual.
+Mi piace lavorare in squadra. = I like working in a team. | I like teamwork.
+Quando può cominciare? = When can you start?
+gaps:
+Lavoro qui [da] un anno. = I have worked here for a year. ~ per, di
+[Ho] vissuto a Londra. = I have lived in London. ~ Sono, Ha
+L'azienda mi ha [assunto]. = The company has hired me. ~ assumere, assumo
+
+--- lesson it-b1-problems | Solving problems | 9
+note:
+To complain politely: **scusi, c'è un problema con…** and **potrebbe…?**
+words:
+il reclamo = complaint | the complaint
+il rimborso = refund | the refund
+rotto = broken
+non funziona = it does not work | it doesn't work
+potrebbe = could you | could he
+restituire = to return | to give back
+l'errore = mistake | error | the mistake
+riparare = to repair | to fix
+la garanzia = guarantee | warranty
+il servizio = service | the service
+mi scusi = excuse me | sorry
+subito = immediately | at once
+sentences:
+Mi scusi, la doccia non funziona. = Excuse me, the shower doesn't work.
+Potrebbe aiutarmi, per favore? = Could you help me, please?
+Vorrei restituire queste scarpe. = I would like to return these shoes.
+Vorrei un rimborso. = I would like a refund. | I'd like a refund.
+La sedia è rotta. = The chair is broken.
+Non l'hanno ancora riparato. = They haven't fixed it yet.
+gaps:
+[Potrebbe] ripetere? = Could you repeat? ~ Potere, Potrebbero
+La TV è [rotta]. = The TV is broken. ~ rotto, rompere
+[Non] funziona. = It doesn't work. ~ No, Niente di
+
+--- lesson it-b1-wouldlike | Polite requests and dreams | 9
+note:
+The **conditional** means would: **vorrei, andrei, potresti**.
+words:
+mi piacerebbe = I would like | I'd like
+viaggerei = I would travel
+comprerei = I would buy
+potresti = you could
+il sogno = dream | the dream
+tutto il mondo = the whole world | all over the world
+un giorno = one day | some day
+impossibile = impossible
+possibile = possible
+la libertà = freedom | liberty
+osare = to dare | dare
+realizzare = to fulfil | to achieve | to realise
+sentences:
+Mi piacerebbe vivere all'estero. = I would like to live abroad. | I'd like to live abroad.
+Con più soldi, viaggerei in tutto il mondo. = With more money, I would travel all over the world.
+Un giorno realizzerò il mio sogno. = One day I will fulfil my dream.
+Potresti chiudere la porta? = Could you close the door?
+Comprerei una casa vicino al mare. = I would buy a house near the sea.
+Niente è impossibile. = Nothing is impossible.
+gaps:
+Mi [piacerebbe] andare. = I would like to go. ~ piacere, piaciuto
+[Potresti] aiutarmi? = Could you help me? ~ Potere, Potrebbe
+[Viaggerei] con te. = I would travel with you. ~ Viaggiare, Viaggiato

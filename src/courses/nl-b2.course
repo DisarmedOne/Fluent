@@ -1,0 +1,371 @@
+# Dutch B2. Adds units to nl.course.
+
+=== placement
+? "Het huis wordt verkocht" means…
+- The house was sold.
+* The house is being sold.
+- The house has to sell.
+- They sell houses.
+unit: passive
+why: Wordt + past form is the passive: something is being done.
+? Choose the right word: "Als ik dat had geweten, ___ ik gebleven."
+- zal
+* was
+- heb
+- word
+unit: hypothetical
+why: With blijven, "would have stayed" can be "was gebleven".
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson nl-b2-passive | It is being done | 9
+note:
+The passive uses **worden** + past form: **het wordt gemaakt**. For something finished use **zijn**: **het is gemaakt**.
+
+**Door** means by.
+words:
+er wordt gezegd = it is said
+gebouwd = built
+verkocht = sold
+ontworpen = designed
+uitgevonden = invented
+onderzocht = researched | investigated
+door = by | through
+de overheid = government | authorities | the government
+de wet = law | the law
+invoeren = to introduce | to import | introduce
+de maatregel = measure | the measure
+de uitvinding = invention | the invention
+sentences:
+Het museum wordt dit jaar gerenoveerd. = The museum is being renovated this year.
+Dit huis is in 1900 gebouwd. = This house was built in 1900.
+De nieuwe wet wordt volgend jaar ingevoerd. = The new law will be introduced next year. | The new law is being introduced next year.
+Er wordt gezegd dat hij vertrekt. = It is said that he is leaving. | People say he is leaving.
+De brug is door een Nederlander ontworpen. = The bridge was designed by a Dutch person. | The bridge was designed by a Dutchman.
+De maatregel wordt nog onderzocht. = The measure is still being investigated. | The measure is still being researched.
+gaps:
+Het huis [wordt] nu verkocht. = The house is being sold now. ~ worden, bent
+De fiets is [door] mijn vader gemaakt. = The bike was made by my father. ~ van, met
+De ramen worden [gewassen]. = The windows are being washed. ~ wassen, wast
+
+--- lesson nl-b2-relative | The one who | 9
+note:
+**Die** follows de-words and plurals; **dat** follows het-words: **de man die…**, **het huis dat…**. The verb goes to the end.
+
+After a preposition use **wie** for people and **waar-** for things: **waarover**.
+words:
+degene die = the one who | the person who
+alles wat = everything that | all that
+waarover = about which | what about
+met wie = with whom
+iemand die = someone who
+niets dat = nothing that
+de buurman = neighbour | neighbor | the neighbour
+de collega = colleague | the colleague
+het onderwerp = subject | topic | the subject
+bespreken = to discuss | discuss
+kennelijk = apparently | evidently
+inmiddels = by now | meanwhile
+sentences:
+De vrouw die daar staat, is mijn collega. = The woman who is standing there is my colleague.
+Het boek dat ik lees, is spannend. = The book that I am reading is exciting. | The book I'm reading is exciting.
+Dat is alles wat ik weet. = That is all I know. | That's everything I know.
+De man met wie ik werk, is aardig. = The man I work with is nice. | The man with whom I work is kind.
+Het onderwerp waarover we praten, is moeilijk. = The subject we are talking about is difficult. | The topic we're talking about is hard.
+Ik zoek iemand die Italiaans spreekt. = I am looking for someone who speaks Italian. | I'm looking for someone who speaks Italian.
+gaps:
+Het kind [dat] daar speelt, is mijn neef. = The child playing there is my nephew. ~ die, wie
+De film [die] we zagen, was lang. = The film we saw was long. ~ dat, wat
+Alles [wat] hij zegt, klopt. = Everything he says is right. ~ die, wie
+
+--- lesson nl-b2-process | How things are made | 9
+note:
+Formal texts often use the passive with **worden** and nouns ending in **-ing**: **de productie**, **de verwerking**.
+words:
+de productie = production | the production
+de grondstof = raw material | the raw material
+de fabriek = factory | the factory
+verwerken = to process | process
+vervoeren = to transport | transport
+vervolgens = subsequently | next | then
+tenslotte = finally | lastly | after all
+de kwaliteit = quality | the quality
+controleren = to check | to inspect | check
+de consument = consumer | the consumer
+leveren = to deliver | to supply | deliver
+het product = product | the product
+sentences:
+Eerst worden de grondstoffen vervoerd. = First the raw materials are transported.
+Vervolgens worden ze in de fabriek verwerkt. = Next they are processed in the factory.
+De kwaliteit wordt streng gecontroleerd. = The quality is strictly checked. | The quality is checked strictly.
+Tenslotte worden de producten geleverd. = Finally the products are delivered.
+De consument betaalt de prijs. = The consumer pays the price.
+Hoe wordt kaas gemaakt? = How is cheese made?
+gaps:
+De pakjes worden morgen [geleverd]. = The parcels will be delivered tomorrow. ~ leveren, levert
+Hoe [wordt] dit gemaakt? = How is this made? ~ worden, word je
+Eerst [worden] de appels gewassen. = First the apples are washed. ~ wordt, word
+
+=== unit hypothetical | What if | Regrets, possibilities and careful guesses.
+
+--- lesson nl-b2-regret | If only | 9
+note:
+For unreal past: **als ik … had geweten, had ik … gedaan**.
+
+**Had ik maar** expresses regret: if only I had.
+words:
+had ik maar = if only I had
+spijt hebben van = to regret | regret
+zich vergissen = to be mistaken | to make a mistake
+anders = otherwise | different | else
+de beslissing = decision | the decision
+de keuze = choice | the choice
+achteraf = in hindsight | afterwards
+voorkomen = to prevent | to occur | prevent
+de gelegenheid = opportunity | occasion | the opportunity
+twijfelen = to doubt | doubt
+de gevolgen = consequences | the consequences
+eerder = earlier | sooner | rather
+sentences:
+Als ik dat had geweten, was ik gebleven. = If I had known that, I would have stayed.
+Had ik maar beter opgelet! = If only I had paid more attention!
+Ik heb spijt van mijn beslissing. = I regret my decision.
+Achteraf was het een goede keuze. = In hindsight it was a good choice.
+We hadden het probleem kunnen voorkomen. = We could have prevented the problem.
+Je had me eerder moeten bellen. = You should have called me earlier. | You should have called me sooner.
+gaps:
+Had ik [maar] geluisterd! = If only I had listened! ~ alleen niet, toch niet
+Ik heb spijt [van] die keuze. = I regret that choice. ~ voor, met
+Als hij was gekomen, [had] ik hem gezien. = If he had come, I would have seen him. ~ heb, hebben
+
+--- lesson nl-b2-guess | Probably and perhaps | 9
+note:
+**Zal wel** gives a guess: **hij zal wel ziek zijn** he is probably ill.
+
+**Blijken** means to turn out, and **lijken** to seem.
+words:
+het lijkt erop dat = it looks as if | it seems that
+het blijkt dat = it turns out that
+vermoedelijk = presumably | probably
+kennelijk niet = apparently not
+de kans is groot = chances are high | it is very likely
+uitsluiten = to rule out | to exclude
+veronderstellen = to assume | to suppose
+de indruk = impression | the impression
+zeker weten = to know for sure
+het schijnt dat = apparently | it seems that
+onwaarschijnlijk = unlikely
+mogelijkerwijs = possibly
+sentences:
+Hij zal wel in de file staan. = He is probably stuck in traffic. | He's probably in a traffic jam.
+Het lijkt erop dat het gaat regenen. = It looks as if it is going to rain. | It looks like it's going to rain.
+Het blijkt dat ze gelijk had. = It turns out that she was right.
+Ik heb de indruk dat hij moe is. = I have the impression that he is tired.
+We kunnen niets uitsluiten. = We can't rule anything out. | We cannot exclude anything.
+Dat lijkt me heel onwaarschijnlijk. = That seems very unlikely to me.
+gaps:
+Het [blijkt] dat hij gelijk heeft. = It turns out he is right. ~ blijken, gebleken
+Ze [zal] wel thuis zijn. = She is probably at home. ~ zult, zullen
+Dat lijkt [me] niet waar. = That doesn't seem true to me. ~ ik, mijn
+
+--- lesson nl-b2-reported | He said that | 9
+note:
+In reported speech the verb often steps back: **hij zei dat hij moe was**.
+
+**Of** means whether or if in indirect questions: **ze vroeg of ik kwam**.
+words:
+hij zei dat = he said that
+ze vroeg of = she asked whether | she asked if
+beweren = to claim | to assert | claim
+toegeven = to admit | admit
+ontkennen = to deny | deny
+uitleggen = to explain | explain
+waarschuwen = to warn | warn
+de uitspraak = statement | pronunciation | ruling
+volgens hem = according to him
+de bron = source | spring | the source
+het gerucht = rumour | rumor | the rumour
+de mededeling = announcement | the announcement
+sentences:
+Hij zei dat hij moe was. = He said that he was tired. | He said he was tired.
+Ze vroeg of ik mee wilde. = She asked whether I wanted to come along. | She asked if I wanted to come.
+De minister ontkent het gerucht. = The minister denies the rumour. | The minister denies the rumor.
+Hij gaf toe dat hij zich had vergist. = He admitted that he had made a mistake.
+Kun je uitleggen wat er gebeurd is? = Can you explain what happened?
+De politie waarschuwt voor gladheid. = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+Ze vroeg [of] ik tijd had. = She asked if I had time. ~ als, dat of niet
+Hij zei [dat] hij zou komen. = He said he would come. ~ wat, die
+Ik heb [uitgelegd] hoe het werkt. = I explained how it works. ~ uitleggen, uitlegt
+
+=== unit society | Society and debate | Arguing a point, work life and the world.
+
+--- lesson nl-b2-argue | Making an argument | 9
+note:
+Linking words make an argument clear: **enerzijds … anderzijds**, **bovendien**, **daarentegen**.
+words:
+enerzijds = on the one hand
+anderzijds = on the other hand
+bovendien = moreover | besides | in addition
+daarentegen = on the other hand | by contrast
+desondanks = nevertheless | despite that
+het argument = argument | the argument
+het standpunt = point of view | position | standpoint
+het voordeel = advantage | benefit | the advantage
+het nadeel = disadvantage | drawback | the disadvantage
+overtuigen = to convince | to persuade | convince
+concluderen = to conclude | conclude
+de discussie = discussion | debate | the discussion
+sentences:
+Enerzijds is het handig, anderzijds is het duur. = On the one hand it is handy, on the other hand it is expensive.
+Bovendien kost het veel tijd. = Moreover, it takes a lot of time. | Besides, it takes a lot of time.
+Dat argument overtuigt me niet. = That argument does not convince me. | That argument doesn't convince me.
+Ik begrijp uw standpunt. = I understand your point of view. | I understand your position.
+Elk voordeel heeft ook een nadeel. = Every advantage also has a disadvantage.
+We kunnen concluderen dat het werkt. = We can conclude that it works.
+gaps:
+[Enerzijds] is het leuk, anderzijds zwaar. = On the one hand it's fun, on the other hard. ~ Eenzijdig, Eerstens
+[Bovendien] is het te laat. = Besides, it's too late. ~ Bovenop van, Behalve
+Hij heeft me [overtuigd]. = He has convinced me. ~ overtuigen, overtuigt
+
+--- lesson nl-b2-worklife | Work life | 9
+note:
+Formal emails often start with **Geachte heer/mevrouw** and end with **Met vriendelijke groet**.
+words:
+geachte = dear
+met vriendelijke groet = kind regards | best regards
+de deadline = deadline | the deadline
+de werkdruk = workload | work pressure
+het overleg = consultation | meeting | discussion
+de verantwoordelijkheid = responsibility | the responsibility
+de promotie = promotion | the promotion
+het ontslag = dismissal | resignation | notice
+de vakbond = trade union | union
+thuiswerken = to work from home
+onderhandelen = to negotiate | negotiate
+de bijlage = attachment | appendix | the attachment
+sentences:
+In de bijlage vindt u het verslag. = You will find the report in the attachment. | The report is attached.
+De werkdruk is de laatste tijd hoog. = The workload has been high lately.
+Ik werk twee dagen per week thuis. = I work from home two days a week.
+We moeten over het salaris onderhandelen. = We have to negotiate about the salary. | We must negotiate the salary.
+Zij heeft veel verantwoordelijkheid. = She has a lot of responsibility.
+Kunnen we de deadline verschuiven? = Can we move the deadline?
+gaps:
+[Geachte] mevrouw De Vries, = Dear Mrs De Vries, ~ Lieverd, Beste van
+Met vriendelijke [groet] = Kind regards ~ groot, groeten van de
+Hij heeft [ontslag] genomen. = He has resigned. ~ ontslagen, ontslaan
+
+--- lesson nl-b2-world | The wider world | 9
+words:
+de samenleving = society | the society
+de verkiezingen = elections | the elections
+de economie = economy | the economy
+de werkloosheid = unemployment
+de huizenmarkt = housing market | the housing market
+de migratie = migration
+de gelijkheid = equality
+de toename = increase | rise | the increase
+de afname = decrease | decline | the decrease
+stijgen = to rise | to increase | rise
+dalen = to fall | to decrease | fall
+het beleid = policy | the policy
+note:
+For trends use **stijgen** and **dalen**, and the nouns **toename** and **afname**.
+sentences:
+De prijzen stijgen al maanden. = Prices have been rising for months.
+De werkloosheid is gedaald. = Unemployment has fallen. | Unemployment has gone down.
+Over twee weken zijn er verkiezingen. = There are elections in two weeks.
+Het beleid van de overheid is veranderd. = The government's policy has changed.
+Er is een grote toename van het aantal studenten. = There is a large increase in the number of students. | There's a big rise in the number of students.
+De huizenmarkt is een groot probleem. = The housing market is a big problem.
+gaps:
+De prijzen zijn [gestegen]. = Prices have risen. ~ stijgen, gestijgd
+Het aantal [daalt]. = The number is falling. ~ dalen, daal
+Er is een toename [van] het verkeer. = There is an increase in traffic. ~ in de, aan
+
+=== unit idioms | Natural Dutch | Everyday expressions and little words.
+
+--- lesson nl-b2-sayings | Everyday sayings | 9
+note:
+Idioms rarely translate word for word. **Dat komt goed uit** means that suits me well.
+words:
+gezellig = cosy | pleasant | sociable
+dat komt goed uit = that suits me | that is convenient
+het valt mee = it is not too bad | it's not as bad as expected
+het valt tegen = it is disappointing | it's harder than expected
+geen idee = no idea
+doe maar gewoon = just act normal
+de knoop doorhakken = to make a decision | to cut the knot
+iets onder de knie krijgen = to master something | to get the hang of it
+op de hoogte = up to date | informed
+in de war = confused
+het zit erop = it is done | that's it
+succes ermee = good luck with it
+sentences:
+Wat gezellig dat je er bent! = How nice that you are here! | It's so nice that you're here!
+Het examen viel mee. = The exam was not as bad as I expected. | The exam wasn't too bad.
+Ik ga eindelijk de knoop doorhakken. = I am finally going to make a decision. | I'm finally going to decide.
+Houd me op de hoogte. = Keep me informed. | Keep me up to date. | Keep me posted.
+Nu ben ik helemaal in de war. = Now I am completely confused. | Now I'm totally confused.
+Het kost tijd om dit onder de knie te krijgen. = It takes time to master this. | It takes time to get the hang of this.
+gaps:
+Het valt [mee]. = It's not too bad. ~ met, aan
+Ik ben in de [war]. = I am confused. ~ oorlog, waar
+Houd me op de [hoogte]. = Keep me posted. ~ hoog, hoogste
+
+--- lesson nl-b2-particles | Little words | 9
+note:
+Words like **even**, **maar**, **toch** and **wel** soften or stress what you say. They rarely have one translation.
+words:
+even wachten = wait a moment | hang on
+kom maar binnen = come on in
+dat dacht ik al = I thought so
+zeg het maar = go ahead | tell me
+laat maar = never mind | leave it
+het is wel goed = it is fine | that's all right
+joh = hey | you know
+nou ja = oh well
+trouwens = by the way | besides
+eigenlijk = actually | really
+sowieso = anyway | definitely | in any case
+best wel = quite | pretty
+sentences:
+Kun je even wachten? = Can you wait a moment? | Could you hang on a moment?
+Laat maar, het is niet belangrijk. = Never mind, it is not important. | Never mind, it's not important.
+Trouwens, heb je Daan nog gezien? = By the way, have you seen Daan?
+Eigenlijk heb ik geen zin. = Actually, I don't feel like it.
+Het was best wel moeilijk. = It was quite difficult. | It was pretty hard.
+Kom maar binnen en ga zitten. = Come on in and sit down.
+gaps:
+[Laat] maar. = Never mind. ~ Laten, Later
+Ik heb [eigenlijk] geen tijd. = Actually I have no time. ~ eigen, eigendom
+[Trouwens], hoe gaat het met je zus? = By the way, how is your sister? ~ Trouw, Vertrouwen
+
+--- lesson nl-b2-culture | Dutch life | 9
+words:
+de fiets = bike | bicycle | the bike
+het fietspad = cycle path | bike path
+de gracht = canal | the canal
+de dijk = dike | dam | the dike
+Koningsdag = King's Day
+de verjaardagskring = birthday circle
+de hagelslag = chocolate sprinkles
+de stroopwafel = syrup waffle | stroopwafel
+de buurt = neighbourhood | area | neighborhood
+op visite gaan = to go visiting | to visit
+de afspraak nakomen = to keep an appointment | to keep a promise
+nuchter = down-to-earth | sober
+note:
+Dutch people value being **nuchter** (down-to-earth) and being on time. Make an **afspraak** before visiting.
+sentences:
+In Nederland gaat bijna iedereen op de fiets. = In the Netherlands almost everyone goes by bike. | In the Netherlands nearly everyone cycles.
+Pas op, je staat op het fietspad. = Watch out, you are standing on the cycle path. | Careful, you're on the bike path.
+Op Koningsdag is de hele stad oranje. = On King's Day the whole city is orange.
+De dijken beschermen het land tegen het water. = The dikes protect the land from the water.
+Ik eet graag hagelslag op brood. = I like eating chocolate sprinkles on bread.
+Nederlanders zijn vaak heel nuchter. = Dutch people are often very down-to-earth.
+gaps:
+Ik ga [op] de fiets. = I'm going by bike. ~ in, bij het
+Zij wonen aan een [gracht]. = They live on a canal. ~ graf, kracht
+Kom je zondag op [visite]? = Are you coming to visit on Sunday? ~ visitekaartje, bezoeken

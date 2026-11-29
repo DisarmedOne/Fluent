@@ -1,0 +1,361 @@
+# Spanish B2. Adds units to es.course.
+
+=== placement
+? "La casa se vende" means…
+- The house sold.
+* The house is being sold.
+- The house must sell.
+- They are at the house.
+unit: passive
+why: Se + verb often makes the passive: se vende, it is (being) sold.
+? Choose the right word: "Si lo hubiera sabido, me ___ quedado."
+- he
+* habría
+- había
+- haya
+unit: hypothetical
+why: Habría quedado is "would have stayed".
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson es-b2-passive | It is being done | 9
+note:
+**Ser** + participle makes the passive: **la casa fue construida**. In speech **se** is more common: **se venden casas**. **Por** means by.
+words:
+se dice que = it is said that
+fue construido = was built
+se vende = is sold | is for sale
+diseñado = designed
+inventado = invented
+investigado = investigated | researched
+mediante = through | by means of
+el gobierno = the government | government
+una ley = law | a law
+introducir = to introduce | introduce
+una medida = measure | a measure
+un invento = invention | an invention
+sentences:
+El museo se renueva este año. = The museum is being renovated this year.
+Esta casa fue construida en 1900. = This house was built in 1900.
+La nueva ley se introducirá el año que viene. = The new law will be introduced next year.
+Se dice que va a dimitir. = It is said that he is going to quit. | People say he is leaving.
+El puente fue diseñado por una española. = The bridge was designed by a Spanish woman.
+La medida todavía se está discutiendo. = The measure is still being discussed.
+gaps:
+La casa [se] vende ahora. = The house is being sold now. ~ le, lo
+La bici fue reparada [por] mi padre. = The bike was repaired by my father. ~ para, de
+El puente [fue] construido el año pasado. = The bridge was built last year. ~ era, es
+
+--- lesson es-b2-relative | The one who | 9
+note:
+**Que** means who, which and that. After a preposition use **el que / la que** or **quien**. **Cuyo** means whose and agrees with what is owned.
+words:
+el que = the one who | whoever
+todo lo que = everything that
+lo cual = which
+cuyo = whose
+alguien que = someone who
+nada que = nothing that
+el vecino = the neighbour | the neighbor
+un colega = colleague | a colleague
+un tema = subject | topic | a subject
+discutir = to discuss | discuss
+por lo visto = apparently
+mientras tanto = meanwhile | in the meantime
+sentences:
+La mujer que está ahí es mi colega. = The woman who is standing there is my colleague.
+El libro que estoy leyendo es emocionante. = The book I'm reading is exciting. | The book that I am reading is exciting.
+Es todo lo que sé. = That is all I know. | That's everything I know.
+El hombre con el que trabajo es simpático. = The man I work with is nice.
+El tema del que hablamos es difícil. = The subject we are talking about is difficult.
+Busco a alguien que hable japonés. = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+El niño [que] juega es mi primo. = The child who is playing is my cousin. ~ quien es, cual
+El hombre [cuyo] coche es rojo vive aquí. = The man whose car is red lives here. ~ cuya, que
+Todo lo [que] dice es verdad. = Everything he says is right. ~ cual, quien
+
+--- lesson es-b2-process | How things are made | 9
+note:
+Process texts use **se** with the verb: **la leche se calienta**.
+words:
+la producción = the production | production
+una materia prima = raw material | a raw material
+una fábrica = factory | a factory
+procesar = to process | process
+transportar = to transport | transport
+a continuación = after that | next | subsequently
+finalmente = finally | lastly
+la calidad = the quality | quality
+controlar = to check | to inspect | check
+el consumidor = the consumer | consumer
+entregar = to deliver | deliver
+un producto = product | a product
+sentences:
+Primero se transportan las materias primas. = First the raw materials are transported.
+A continuación se procesan en la fábrica. = Next they are processed in the factory.
+La calidad se controla con cuidado. = The quality is carefully checked.
+Finalmente se entregan los productos. = Finally the products are delivered.
+El consumidor paga el precio. = The consumer pays the price.
+¿Cómo se hace el queso? = How is cheese made?
+gaps:
+Los paquetes [se] entregan mañana. = The parcels will be delivered tomorrow. ~ le, lo
+¿Cómo se [hace] esto? = How is this made? ~ hizo, hacer
+Las manzanas se [lavan] primero. = The apples are washed first. ~ lava, lavar
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson es-b2-regret | If only | 9
+note:
+Unreal past: **si hubiera sabido, me habría quedado**. **Ojalá** + past subjunctive means if only.
+words:
+ojalá hubiera = if only I had | I wish I had
+arrepentirse = to regret | regret
+equivocarse = to be mistaken | to make a mistake
+si no = otherwise | or else
+la decisión = the decision | decision
+una elección = choice | election | a choice
+a posteriori = in hindsight | afterwards
+impedir = to prevent | prevent
+una oportunidad = opportunity | an opportunity
+dudar = to doubt | doubt
+las consecuencias = the consequences
+de antemano = in advance
+sentences:
+Si lo hubiera sabido, me habría quedado. = If I had known that, I would have stayed.
+¡Ojalá hubiera escuchado! = If only I had listened!
+Me arrepiento de mi decisión. = I regret my decision.
+A posteriori fue una buena elección. = In hindsight it was a good choice.
+Podríamos haber impedido el problema. = We could have prevented the problem.
+Deberías haberme llamado antes. = You should have called me earlier. | You should have phoned me sooner.
+gaps:
+¡Ojalá lo [hubiera] sabido! = If only I had known! ~ había, habría
+Me [arrepiento] de eso. = I regret it. ~ arrepiente, arrepentir
+Deberías [haber] llamado. = You should have called. ~ has, habías
+
+--- lesson es-b2-guess | Probably and perhaps | 9
+note:
+**Deber de** gives a guess: **debe de estar enfermo**. The future can guess too: **estará en casa** (she is probably at home).
+words:
+parece que = it seems that | it looks like
+resulta que = it turns out that
+supuestamente = presumably | supposedly
+evidentemente = obviously | evidently
+es probable que = it is likely that
+descartar = to rule out | to exclude
+suponer = to assume | to suppose
+una impresión = impression | an impression
+saber con certeza = to know for sure
+al parecer = reportedly | apparently
+poco probable = unlikely
+posiblemente = possibly
+sentences:
+Debe de estar en un atasco. = He is probably stuck in traffic. | He's probably stuck in traffic.
+Parece que va a llover. = It looks as if it is going to rain. | It looks like it's going to rain.
+Resulta que tenía razón. = It turns out that she was right.
+Tengo la impresión de que está cansado. = I have the impression that he is tired.
+No podemos descartar nada. = We can't rule anything out. | We cannot exclude anything.
+Parece muy poco probable. = That seems very unlikely.
+gaps:
+[Resulta] que es verdad. = It turns out to be true. ~ Resultó ser, Resultar
+Es probable que [venga]. = He is likely to come. ~ viene, vendrá
+[Estará] en casa. = She is probably at home. ~ Está siendo, Estar
+
+--- lesson es-b2-reported | He said that | 9
+note:
+In reported speech the tense steps back: **dijo que estaba cansado**. **Si** means whether.
+words:
+dijo que = he said that
+preguntó si = she asked whether | she asked if
+afirmar = to claim | to assert | claim
+admitir = to admit | to confess | admit
+negar = to deny | deny
+explicar = to explain | explain
+advertir = to warn | warn
+una declaración = statement | a statement
+según él = according to him
+una fuente = source | spring | a source
+un rumor = rumour | rumor | a rumour
+un mensaje = message | announcement | a message
+sentences:
+Dijo que estaba cansado. = He said that he was tired. | He said he was tired.
+Preguntó si quería ir con ella. = She asked if I wanted to come along. | She asked whether I wanted to come.
+El ministro niega el rumor. = The minister denies the rumour. | The minister denies the rumor.
+Admitió que se había equivocado. = He admitted that he had been wrong.
+¿Puedes explicar lo que ha pasado? = Can you explain what has happened? | Can you explain what happened?
+La policía advierte del hielo en las carreteras. = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+Preguntó [si] tenía tiempo. = She asked if I had time. ~ que, cual
+Dijo que [vendría]. = He said he would come. ~ viene, vendrá
+Lo he [explicado]. = I have explained it. ~ explicar, expliqué
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson es-b2-argue | Making an argument | 9
+note:
+Linking words: **por un lado … por otro lado**, **además**, **en cambio**, **sin embargo**.
+words:
+por un lado = on the one hand
+por otro lado = on the other hand
+además = moreover | besides | in addition
+en cambio = on the other hand | by contrast
+aun así = despite that | nevertheless | even so
+un argumento = argument | an argument
+un punto de vista = position | point of view
+una ventaja = advantage | an advantage
+una desventaja = disadvantage | drawback | a disadvantage
+convencer = to convince | to persuade | convince
+concluir = to conclude | conclude
+un debate = debate | a debate
+sentences:
+Por un lado es práctico, por otro lado es caro. = On the one hand it is practical, on the other hand expensive.
+Además, tarda mucho tiempo. = Moreover, it takes a long time. | Besides, it takes a long time.
+Ese argumento no me convence. = That argument does not convince me. | That argument doesn't convince me.
+Entiendo tu punto de vista. = I understand your position. | I understand your point of view.
+Cada ventaja tiene también una desventaja. = Every advantage also has a disadvantage.
+Podemos concluir que funciona. = We can conclude that it works.
+gaps:
+Por un [lado] es bueno. = On the one hand it's good. ~ lugar, lada
+[Además], es tarde. = Besides, it's late. ~ Demás, Mientras
+Me ha [convencido]. = He has convinced me. ~ convencer, convenció
+
+--- lesson es-b2-worklife | Work life | 9
+note:
+Spanish work emails start with **Estimada Ana:** or **Hola, Ana:** and end with **Un saludo** or **Saludos cordiales**.
+words:
+estimado cliente = dear customer
+saludos cordiales = kind regards | best regards
+un plazo = deadline | a deadline
+la carga de trabajo = the workload | workload
+una consulta = consultation | a consultation | an inquiry
+la responsabilidad = the responsibility | responsibility
+un ascenso = promotion | a promotion
+un despido = dismissal | a dismissal
+el sindicato = the union | the trade union
+teletrabajar = to work from home | work from home
+negociar = to negotiate | negotiate
+un archivo adjunto = attachment | an attachment
+sentences:
+El informe está en el archivo adjunto. = The report is in the attachment. | The report is attached.
+La carga de trabajo ha sido alta últimamente. = The workload has been high lately.
+Teletrabajo dos días a la semana. = I work from home two days a week.
+Tenemos que negociar el sueldo. = We have to negotiate the salary. | We must negotiate about pay.
+Tiene mucha responsabilidad. = She has a lot of responsibility. | She has a big responsibility.
+¿Podemos mover el plazo? = Can we move the deadline?
+gaps:
+Saludos [cordiales] = Kind regards ~ cordial, corazones
+[Teletrabajo] los lunes. = I work from home on Mondays. ~ Teletrabajar, Teletrabaja
+Tenemos que [negociar]. = We have to negotiate. ~ negociamos, negociado
+
+--- lesson es-b2-world | The wider world | 9
+note:
+For trends: **aumentar**, **bajar**, **un aumento**, **una bajada**.
+words:
+la sociedad = society | the society
+las elecciones = the election | the elections
+la economía = the economy | economy
+el paro = unemployment
+el mercado de la vivienda = the housing market
+la inmigración = immigration
+la igualdad = equality | gender equality
+un aumento = increase | rise | an increase
+una bajada = decrease | fall | a decrease
+aumentar = to rise | to increase | rise
+bajar = to fall | to decrease | to go down
+la política = politics | policy
+sentences:
+Los precios llevan meses subiendo. = Prices have been rising for several months. | Prices have risen for several months.
+El paro ha bajado. = Unemployment has fallen. | Unemployment has gone down.
+Dentro de dos semanas hay elecciones. = There is an election in two weeks. | In two weeks there is an election.
+La política del gobierno ha cambiado. = The government's policy has changed.
+Ha habido un gran aumento del número de estudiantes. = There has been a large increase in the number of students.
+El mercado de la vivienda es un gran problema. = The housing market is a big problem.
+gaps:
+Los precios han [subido]. = Prices have risen. ~ subir, suben
+Hay un aumento [del] tráfico. = There is an increase in traffic. ~ al, por
+El número [baja]. = The number is falling. ~ bajar, bajado
+
+=== unit idioms | Natural Spanish | Everyday expressions and little words.
+
+--- lesson es-b2-sayings | Everyday sayings | 9
+note:
+**¡Qué guay!** (Spain) and **¡Qué padre!** (Mexico) both mean how cool. Spanish varies from country to country; Fluent teaches the forms from Spain.
+words:
+lo justo = just right | just enough | the right amount
+acogedor = cosy | cozy
+no pasa nada = no problem | don't worry
+me viene bien = that suits me | that works for me
+ni idea = no idea
+tómatelo con calma = take it easy
+echar una mano = to lend a hand
+apañarse = to manage | to get by
+estar sin blanca = to be broke
+estar al tanto = to keep track | to keep an eye on
+pasarse = to drop by | to pop round
+mucha suerte = good luck
+sentences:
+Hoy hace el calor justo. = It is just warm enough today. | The temperature is just right today.
+¡Qué bien que estés aquí! = How nice that you are here!
+No pasa nada, está bien. = No problem, it's fine. | Don't worry, it's fine.
+No tengo ni idea. = I have no idea.
+Este mes estoy sin blanca. = I am completely broke this month. | I'm broke this month.
+Me paso esta noche. = I'll drop by tonight. | I'll pop round this evening.
+gaps:
+Tómatelo con [calma]. = Take it easy. ~ calmo, cama
+No tengo ni [idea]. = I have no idea. ~ ida, ideal
+¡Mucha [suerte]! = Good luck! ~ suerto, sueño
+
+--- lesson es-b2-particles | Little words | 9
+note:
+Small words like **pues**, **vale** and **o sea** carry a lot of meaning and rarely translate directly.
+words:
+pues = well | then
+o sea = I mean | in other words
+ah, ya = oh | I see
+bueno = well | all right
+anda = oh | come on | wow
+exacto = exactly | precisely
+por cierto = by the way
+en realidad = actually | really
+de todos modos = anyway | in any case
+bastante = quite | rather | fairly
+da igual = never mind | it doesn't matter
+ni hablar = absolutely not | no way
+sentences:
+Pues ya sabes cómo es. = Well, you know how it is. | You know how it is.
+Da igual, no es importante. = Never mind, it is not important. | Whatever, it's not important.
+Por cierto, ¿has visto a Óscar? = By the way, have you seen Oskar? | By the way, have you seen Óscar?
+En realidad no me apetece. = Actually, I don't feel like it.
+Fue bastante difícil. = It was quite difficult. | It was fairly hard.
+De todos modos, nos vemos mañana. = Anyway, we'll see each other tomorrow. | Anyway, see you tomorrow.
+gaps:
+Por [cierto], ¿qué haces? = By the way, what are you doing? ~ cierta, ciento
+De todos [modos] voy. = I'm going anyway. ~ modas, mundos
+Fue [bastante] bueno. = It was quite good. ~ basta, bastón
+
+--- lesson es-b2-culture | Spanish life | 9
+note:
+Meals are late in Spain: lunch around two or three, dinner after nine. **La sobremesa** is the long chat at the table after eating.
+words:
+la sobremesa = after-meal chat | time at the table after a meal
+unas tapas = tapas | small dishes
+las fiestas = festivals | the local festival
+la siesta = nap | siesta | an afternoon nap
+el jamón = ham | cured ham
+el aceite de oliva = olive oil
+la feria = fair | the fair | funfair
+el paseo = walk | stroll | evening stroll
+el chiringuito = beach bar | a beach bar
+la tortilla = Spanish omelette | omelette | tortilla
+¡que aproveche! = enjoy your meal
+una cola = queue | line | a queue
+sentences:
+¿Vamos de tapas? = Shall we go for tapas? | Shall we have some tapas?
+Me encanta el pan con aceite de oliva. = I love bread with olive oil.
+En agosto hay fiestas en el pueblo. = In August there are festivals in the village.
+En verano vamos al pueblo de mis abuelos. = In summer we go to my grandparents' village.
+Después de comer hacemos la sobremesa. = After eating we stay and chat at the table.
+La plaza mayor es preciosa. = The main square is beautiful.
+gaps:
+¿Vamos de [tapas]? = Shall we go for tapas? ~ tapa, tapar
+Hacemos [cola]. = We are queueing. ~ colas, cole
+¡Que [aproveche]! = Enjoy your meal! ~ aprovecha, aprovechar

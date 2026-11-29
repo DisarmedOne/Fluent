@@ -1,0 +1,361 @@
+# Danish B2. Adds units to da.course.
+
+=== placement
+? "Huset sælges" means…
+- The house sold.
+* The house is being sold.
+- The house must sell.
+- They are at the house.
+unit: passive
+why: The -s ending makes the passive.
+? Choose the right word: "Hvis jeg havde vidst det, ___ jeg blevet."
+- skal
+* var
+- har
+- bliver
+unit: hypothetical
+why: Var blevet is "would have stayed".
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson da-b2-passive | It is being done | 9
+note:
+Add **-s** for the passive, or use **blive** + past participle: **huset bygges**, **huset blev bygget**. **Af** means by.
+words:
+det siges at = it is said that
+blev bygget = was built
+sælges = is sold
+designet = designed
+opfundet = invented
+undersøgt = investigated | researched
+gennem = through | by means of
+regeringen = the government | government
+en lov = law | a law
+at indføre = to introduce | introduce
+et tiltag = measure | a measure
+en opfindelse = invention | an invention
+sentences:
+Museet renoveres i år. = The museum is being renovated this year.
+Det her hus blev bygget i 1900. = This house was built in 1900.
+Den nye lov indføres næste år. = The new law will be introduced next year. | The new law is being introduced next year.
+Det siges, at han vil holde op. = It is said that he is going to quit. | People say he is leaving.
+Broen blev tegnet af en dansker. = The bridge was designed by a Dane.
+Tiltaget diskuteres stadig. = The measure is still being discussed.
+gaps:
+Huset [sælges] nu. = The house is being sold now. ~ sælge, solgte
+Cyklen blev repareret [af] min far. = The bike was repaired by my father. ~ fra, med
+Broen [blev] bygget sidste år. = The bridge was built last year. ~ bliver, blive
+
+--- lesson da-b2-relative | The one who | 9
+note:
+**Som** and **der** mean who, which and that. **Hvis** means whose. A preposition goes to the end.
+words:
+den, der = the one who | whoever
+alt, hvad = everything that
+hvilket = which
+hvis bil = whose car
+nogen, der = someone who
+intet, der = nothing that
+naboen = the neighbour | the neighbor
+en kollega = colleague | a colleague
+et emne = subject | topic | a subject
+at diskutere = to discuss | discuss
+tilsyneladende = apparently
+i mellemtiden = meanwhile | in the meantime
+sentences:
+Kvinden, der står der, er min kollega. = The woman who is standing there is my colleague.
+Bogen, som jeg læser, er spændende. = The book I'm reading is exciting. | The book that I am reading is exciting.
+Det er alt, hvad jeg ved. = That is all I know. | That's everything I know.
+Manden, som jeg arbejder sammen med, er flink. = The man I work with is nice.
+Emnet, som vi taler om, er svært. = The subject we are talking about is difficult.
+Jeg leder efter nogen, der taler japansk. = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+Barnet, [der] leger, er min fætter. = The child who is playing is my cousin. ~ hvem, hvis
+Manden, [hvis] bil er rød, bor her. = The man whose car is red lives here. ~ hvem, hvilket
+Alt, [hvad] han siger, passer. = Everything he says is right. ~ at, hvem
+
+--- lesson da-b2-process | How things are made | 9
+note:
+Process texts often use the **-s** passive: **mælken varmes**.
+words:
+produktionen = the production | production
+et råstof = raw material | a raw material
+en fabrik = factory | a factory
+at forarbejde = to process | process
+at transportere = to transport | transport
+derefter = after that | subsequently
+sluttelig = finally | lastly
+kvaliteten = the quality | quality
+at kontrollere = to check | to inspect | check
+forbrugeren = the consumer | consumer
+at levere = to deliver | deliver
+et produkt = product | a product
+sentences:
+Først transporteres råstofferne. = First the raw materials are transported.
+Derefter forarbejdes de på fabrikken. = Next they are processed in the factory.
+Kvaliteten kontrolleres grundigt. = The quality is carefully checked.
+Til sidst leveres produkterne. = Finally the products are delivered.
+Forbrugeren betaler prisen. = The consumer pays the price.
+Hvordan laves ost? = How is cheese made?
+gaps:
+Pakkerne [leveres] i morgen. = The parcels will be delivered tomorrow. ~ leverer, levere
+Hvordan [laves] det her? = How is this made? ~ lave, lavede
+Æblerne [vaskes] først. = The apples are washed first. ~ vaske, vaskede
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson da-b2-regret | If only | 9
+note:
+Unreal past: **hvis jeg havde vidst det, var jeg blevet**. **Hvis bare jeg havde** means if only I had.
+words:
+hvis bare jeg havde = if only I had
+at fortryde = to regret | regret
+at tage fejl = to be mistaken | to make a mistake
+ellers = otherwise | or else
+beslutningen = the decision | decision
+et valg = choice | election | a choice
+bagefter = in hindsight | afterwards
+at forhindre = to prevent | prevent
+en mulighed = opportunity | chance | an opportunity
+at tvivle = to doubt | doubt
+konsekvenserne = the consequences
+på forhånd = in advance
+sentences:
+Hvis jeg havde vidst det, var jeg blevet. = If I had known that, I would have stayed.
+Hvis bare jeg havde lyttet! = If only I had listened!
+Jeg fortryder min beslutning. = I regret my decision.
+Bagefter var det et godt valg. = In hindsight it was a good choice.
+Vi kunne have forhindret problemet. = We could have prevented the problem.
+Du burde have ringet til mig noget før. = You should have called me earlier. | You should have phoned me sooner.
+gaps:
+Hvis bare jeg [havde] vidst det! = If only I had known! ~ har, have
+Jeg [fortryder] det. = I regret it. ~ fortryde, fortrudt
+Du burde [have] ringet. = You should have called. ~ har, havde
+
+--- lesson da-b2-guess | Probably and perhaps | 9
+note:
+**Nok** and **vel** give a guess: **han er nok syg**. **Efter sigende** means is said to.
+words:
+det virker som om = it seems as if | it looks like
+det viser sig, at = it turns out that
+formentlig = presumably | probably
+åbenbart = obviously | evidently
+det er sandsynligt, at = it is likely that
+at udelukke = to rule out | to exclude
+at antage = to assume | to suppose
+et indtryk = impression | an impression
+at vide det med sikkerhed = to know for sure
+efter sigende = reportedly | it is said
+usandsynligt = unlikely
+eventuelt = possibly
+sentences:
+Han sidder nok fast i trafikken. = He is probably stuck in traffic. | He's probably stuck in traffic.
+Det ser ud, som om det begynder at regne. = It looks as if it is going to rain. | It looks like it's going to rain.
+Det viser sig, at hun havde ret. = It turns out that she was right.
+Jeg har et indtryk af, at han er træt. = I have the impression that he is tired.
+Vi kan ikke udelukke noget. = We can't rule anything out. | We cannot exclude anything.
+Det virker meget usandsynligt. = That seems very unlikely.
+gaps:
+Det [viser] sig, at det er sandt. = It turns out to be true. ~ vise, vist
+Det er sandsynligt, [at] han kommer. = He is likely to come. ~ om, for
+Hun er [nok] hjemme. = She is probably at home. ~ nøje, nå
+
+--- lesson da-b2-reported | He said that | 9
+note:
+In reported speech the tense steps back: **han sagde, at han var træt**. **Om** means whether.
+words:
+han sagde, at = he said that
+hun spurgte, om = she asked whether | she asked if
+at påstå = to claim | to assert | claim
+at indrømme = to admit | to confess | admit
+at benægte = to deny | deny
+at forklare = to explain | explain
+at advare = to warn | warn
+en udtalelse = statement | a statement
+ifølge ham = according to him
+en kilde = source | spring | a source
+et rygte = rumour | rumor | reputation
+en meddelelse = message | announcement | a message
+sentences:
+Han sagde, at han var træt. = He said that he was tired. | He said he was tired.
+Hun spurgte, om jeg ville med. = She asked if I wanted to come along. | She asked whether I wanted to come.
+Ministeren benægter rygtet. = The minister denies the rumour. | The minister denies the rumor.
+Han indrømmede, at han havde taget fejl. = He admitted that he had been wrong.
+Kan du forklare, hvad der er sket? = Can you explain what has happened? | Can you explain what happened?
+Politiet advarer mod glatte veje. = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+Hun spurgte, [om] jeg havde tid. = She asked if I had time. ~ at, hvilken
+Han sagde, [at] han ville komme. = He said he would come. ~ hvad, som
+Jeg har [forklaret] det. = I have explained it. ~ forklare, forklarede
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson da-b2-argue | Making an argument | 9
+note:
+Linking words: **på den ene side … på den anden side**, **desuden**, **derimod**.
+words:
+på den ene side = on the one hand
+på den anden side = on the other hand
+desuden = moreover | besides | in addition
+derimod = on the other hand | by contrast
+trods det = despite that | nevertheless
+et argument = argument | an argument
+et standpunkt = position | point of view
+en fordel = advantage | an advantage
+en ulempe = disadvantage | drawback | a disadvantage
+at overbevise = to convince | to persuade | convince
+at konkludere = to conclude | conclude
+en debat = debate | a debate
+sentences:
+På den ene side er det praktisk, på den anden side dyrt. = On the one hand it is practical, on the other hand expensive.
+Desuden tager det lang tid. = Moreover, it takes a long time. | Besides, it takes a long time.
+Det argument overbeviser mig ikke. = That argument does not convince me. | That argument doesn't convince me.
+Jeg forstår dit standpunkt. = I understand your position. | I understand your point of view.
+Hver fordel har også en ulempe. = Every advantage also has a disadvantage.
+Vi kan konkludere, at det virker. = We can conclude that it works.
+gaps:
+På den ene [side] er det godt. = On the one hand it's good. ~ sider, siden
+[Desuden] er det sent. = Besides, it's late. ~ Desværre, Uden
+Han har [overbevist] mig. = He has convinced me. ~ overbevise, overbeviste
+
+--- lesson da-b2-worklife | Work life | 9
+note:
+Danish work emails are informal: **Hej Anna** and **Venlig hilsen**.
+words:
+kære kunde = dear customer
+venlig hilsen = kind regards | best regards
+en frist = deadline | a deadline
+arbejdsbyrden = the workload | workload
+en høring = consultation | a consultation
+ansvaret = the responsibility | responsibility
+en forfremmelse = promotion | a promotion
+en opsigelse = dismissal | resignation | notice
+fagforeningen = the union | the trade union
+at arbejde hjemmefra = to work from home
+at forhandle = to negotiate | negotiate
+en vedhæftet fil = attachment | an attachment
+sentences:
+Rapporten er vedhæftet. = The report is attached. | The report is in the attachment.
+Arbejdsbyrden har været stor på det seneste. = The workload has been high lately.
+Jeg arbejder hjemmefra to dage om ugen. = I work from home two days a week.
+Vi skal forhandle om lønnen. = We have to negotiate the salary. | We must negotiate about pay.
+Hun har et stort ansvar. = She has a lot of responsibility. | She has a big responsibility.
+Kan vi rykke fristen? = Can we move the deadline?
+gaps:
+Venlig [hilsen] = Kind regards ~ hilse, hilsner
+Jeg arbejder [hjemmefra]. = I work from home. ~ hjemad, hjemme
+Vi skal [forhandle]. = We have to negotiate. ~ forhandler, forhandlede
+
+--- lesson da-b2-world | The wider world | 9
+note:
+For trends: **stige**, **falde**, **en stigning**, **et fald**.
+words:
+samfundet = society | the society
+valget = the election | the choice
+økonomien = the economy | economy
+arbejdsløsheden = unemployment
+boligmarkedet = the housing market
+indvandringen = immigration
+ligestillingen = gender equality | equality
+en stigning = increase | rise | an increase
+et fald = decrease | reduction | a decrease
+at stige = to rise | to increase | rise
+at falde = to fall | to decrease | reduce
+politikken = politics | policy
+sentences:
+Priserne er steget i flere måneder. = Prices have been rising for several months. | Prices have risen for several months.
+Arbejdsløsheden er faldet. = Unemployment has fallen. | Unemployment has gone down.
+Om to uger er der valg. = There is an election in two weeks. | In two weeks there is an election.
+Regeringens politik har ændret sig. = The government's policy has changed.
+Der har været en stor stigning i antallet af studerende. = There has been a large increase in the number of students.
+Boligmarkedet er et stort problem. = The housing market is a big problem.
+gaps:
+Priserne er [steget]. = Prices have risen. ~ stige, stiger
+Der er en stigning [i] trafikken. = There is an increase in traffic. ~ om, til
+Antallet [falder]. = The number is falling. ~ falde, faldet
+
+=== unit idioms | Natural Danish | Everyday expressions and little words.
+
+--- lesson da-b2-sayings | Everyday sayings | 9
+note:
+**Hygge** is the warm, relaxed feeling of good company, candles and time to spare.
+words:
+passende = just right | just enough | the right amount
+hyggeligt = cosy | cozy | nice
+ingen fare = no problem | don't worry
+det passer godt = that suits me | that works well
+ingen anelse = no idea
+tag det roligt = take it easy
+at give en hånd med = to lend a hand
+at klare sig = to manage | to get by
+at være flad = to be broke
+at holde styr på = to keep track | to keep an eye on
+at kigge forbi = to drop by | to pop round
+held og lykke = good luck
+sentences:
+Det er passende varmt i dag. = It is just warm enough today. | The temperature is just right today.
+Hvor hyggeligt, at du er her! = How nice that you are here! | It's so cosy that you're here!
+Ingen fare, det går fint. = No problem, it's fine. | Don't worry, it's fine.
+Jeg har ingen anelse. = I have no idea.
+Jeg er helt flad denne måned. = I am completely broke this month. | I'm totally broke this month.
+Jeg kigger forbi i aften. = I'll drop by tonight. | I'll pop round this evening.
+gaps:
+Tag det [roligt]. = Take it easy. ~ rolig, rolige
+Jeg har ingen [anelse]. = I have no idea. ~ ane, åndedræt
+Held og [lykke]! = Good luck! ~ lykkelig, lykken
+
+--- lesson da-b2-particles | Little words | 9
+note:
+Small words like **jo**, **vel** and **nok** carry a lot of meaning and rarely translate directly.
+words:
+jo = as you know | after all
+vel = surely | I suppose
+nok = probably | enough
+ligesom = like | sort of
+nå = oh | I see | well
+præcis = exactly | precisely
+forresten = by the way
+egentlig = actually | really
+i hvert fald = anyway | in any case
+ret = quite | rather | fairly
+pyt med det = never mind | whatever
+absolut ikke = absolutely not | no way
+sentences:
+Du ved jo, hvordan det er. = You know how it is, after all. | You know how it is.
+Pyt med det, det er ikke vigtigt. = Never mind, it is not important. | Whatever, it's not important.
+Forresten, har du set Oskar? = By the way, have you seen Oskar?
+Egentlig har jeg ikke lyst. = Actually, I don't feel like it.
+Det var ret svært. = It was quite difficult. | It was fairly hard.
+I hvert fald ses vi i morgen. = Anyway, we'll see each other tomorrow. | Anyway, see you tomorrow.
+gaps:
+[Forresten], hvad laver du? = By the way, what are you doing? ~ Forrige, Først
+I hvert [fald] går jeg. = I'm going anyway. ~ falde, fejl
+Det var [ret] godt. = It was quite good. ~ rat, rede
+
+--- lesson da-b2-culture | Danish life | 9
+note:
+**Hygge** is close to a national value, and the bike is how most people get around.
+words:
+smørrebrød = open sandwich | open sandwiches
+et wienerbrød = Danish pastry | a Danish pastry
+sankthans = Midsummer Eve
+rugbrød = rye bread
+frikadeller = meatballs
+rødgrød med fløde = red berry pudding with cream
+et sommerhus = summer house | holiday cottage | a summer house
+en cykelsti = cycle path | bike lane | a cycle path
+fredagshygge = cosy Friday night
+skærgården = the archipelago | archipelago
+velbekomme = enjoy your meal | you're welcome
+en kø = queue | line | a queue
+sentences:
+Skal vi tage en kop kaffe? = Shall we have a coffee? | Shall we have a cup of coffee?
+Jeg elsker friskbagt wienerbrød. = I love freshly baked Danish pastry.
+Til sankthans tænder vi bål på stranden. = On Midsummer Eve we light bonfires on the beach.
+Om sommeren bor vi i et sommerhus. = In summer we live in a summer house. | In the summer we stay at a holiday cottage.
+Frikadeller med rugbrød er godt. = Meatballs with rye bread are tasty.
+Jeg cykler på arbejde hver dag. = I cycle to work every day. | I bike to work every day.
+gaps:
+Skal vi tage [en] kop kaffe? = Shall we have a coffee? ~ et, det
+Vi står i [kø]. = We are queueing. ~ køer, køen
+Tak for [mad]! = Thanks for the meal! ~ måde, møde

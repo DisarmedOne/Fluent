@@ -1,0 +1,361 @@
+# Swedish B2. Adds units to sv.course.
+
+=== placement
+? "Huset säljs" means…
+- The house sold.
+* The house is being sold.
+- The house must sell.
+- They are at the house.
+unit: passive
+why: The -s ending makes the passive.
+? Choose the right word: "Om jag hade vetat det, ___ jag stannat."
+- ska
+* hade
+- har
+- blir
+unit: hypothetical
+why: Hade stannat is "would have stayed".
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson sv-b2-passive | It is being done | 9
+note:
+Add **-s** for the passive: **huset byggs**. **Av** means by.
+words:
+det sägs att = it is said that
+byggdes = was built
+säljs = is sold
+formgiven = designed
+uppfunnen = invented
+undersökt = investigated | researched
+genom = through | by means of
+regeringen = the government | government
+en lag = law | a law
+att införa = to introduce | introduce
+en åtgärd = measure | a measure
+en uppfinning = invention | an invention
+sentences:
+Museet renoveras i år. = The museum is being renovated this year.
+Det här huset byggdes år 1900. = This house was built in 1900.
+Den nya lagen införs nästa år. = The new law will be introduced next year. | The new law is being introduced next year.
+Det sägs att han ska sluta. = It is said that he is going to quit. | People say he is leaving.
+Bron ritades av en svensk. = The bridge was designed by a Swede.
+Åtgärden diskuteras fortfarande. = The measure is still being discussed.
+gaps:
+Huset [säljs] nu. = The house is being sold now. ~ sälja, sålde
+Cykeln lagades [av] min pappa. = The bike was repaired by my father. ~ från, med
+Bron [byggdes] förra året. = The bridge was built last year. ~ bygger, bygga
+
+--- lesson sv-b2-relative | The one who | 9
+note:
+**Som** means who, which and that. **Vars** means whose. A preposition goes to the end.
+words:
+den som = the one who | whoever
+allt som = everything that
+vilket = which
+vars = whose
+någon som = someone who
+ingenting som = nothing that
+grannen = the neighbour | the neighbor
+en kollega = colleague | a colleague
+ett ämne = subject | topic | a subject
+att diskutera = to discuss | discuss
+tydligen = apparently
+under tiden = meanwhile | in the meantime
+sentences:
+Kvinnan som står där är min kollega. = The woman who is standing there is my colleague.
+Boken som jag läser är spännande. = The book I'm reading is exciting. | The book that I am reading is exciting.
+Det är allt jag vet. = That is all I know. | That's everything I know.
+Mannen som jag jobbar med är trevlig. = The man I work with is nice.
+Ämnet som vi pratar om är svårt. = The subject we are talking about is difficult.
+Jag söker någon som talar japanska. = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+Barnet [som] leker är min kusin. = The child who is playing is my cousin. ~ vem, vars
+Mannen [vars] bil är röd bor här. = The man whose car is red lives here. ~ vem, vilket
+Allt [som] han säger stämmer. = Everything he says is right. ~ att, vem
+
+--- lesson sv-b2-process | How things are made | 9
+note:
+Process texts often use the **-s** passive: **mjölken värms**.
+words:
+tillverkningen = the production | production
+en råvara = raw material | a raw material
+en fabrik = factory | a factory
+att bearbeta = to process | process
+att transportera = to transport | transport
+därefter = after that | subsequently
+slutligen = finally | lastly
+kvaliteten = the quality | quality
+att kontrollera = to check | to inspect | check
+konsumenten = the consumer | consumer
+att leverera = to deliver | deliver
+en produkt = product | a product
+sentences:
+Först transporteras råvarorna. = First the raw materials are transported.
+Därefter bearbetas de i fabriken. = Next they are processed in the factory.
+Kvaliteten kontrolleras noga. = The quality is carefully checked.
+Slutligen levereras produkterna. = Finally the products are delivered.
+Konsumenten betalar priset. = The consumer pays the price.
+Hur görs ost? = How is cheese made?
+gaps:
+Paketen [levereras] imorgon. = The parcels will be delivered tomorrow. ~ levererar, leverera
+Hur [görs] det här? = How is this made? ~ göra, gjorde
+Äpplena [tvättas] först. = The apples are washed first. ~ tvätta, tvättade
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson sv-b2-regret | If only | 9
+note:
+Unreal past: **om jag hade vetat, hade jag stannat**. **Om jag bara hade** means if only I had.
+words:
+om jag bara hade = if only I had
+att ångra = to regret | regret
+att ta miste = to be mistaken | to make a mistake
+annars = otherwise | or else
+beslutet = the decision | decision
+ett val = choice | election | a choice
+i efterhand = in hindsight | afterwards
+att förhindra = to prevent | prevent
+ett tillfälle = opportunity | occasion | an opportunity
+att tvivla = to doubt | doubt
+konsekvenserna = the consequences
+i förväg = in advance
+sentences:
+Om jag hade vetat det hade jag stannat. = If I had known that, I would have stayed.
+Om jag bara hade lyssnat! = If only I had listened!
+Jag ångrar mitt beslut. = I regret my decision.
+I efterhand var det ett bra val. = In hindsight it was a good choice.
+Vi hade kunnat förhindra problemet. = We could have prevented the problem.
+Du borde ha ringt mig tidigare. = You should have called me earlier. | You should have phoned me sooner.
+gaps:
+Om jag bara [hade] vetat! = If only I had known! ~ har, ha
+Jag [ångrar] det. = I regret it. ~ ångra, ångrat
+Du borde [ha] ringt. = You should have called. ~ har, hade
+
+--- lesson sv-b2-guess | Probably and perhaps | 9
+note:
+**Nog** and **väl** give a guess: **han är nog sjuk**. **Lär** means is said to or is likely to.
+words:
+det verkar som = it seems as if | it looks like
+det visar sig att = it turns out that
+antagligen = presumably | probably
+uppenbarligen = obviously | evidently
+det är troligt att = it is likely that
+att utesluta = to rule out | to exclude
+att anta = to assume | to suppose
+ett intryck = impression | an impression
+att veta säkert = to know for sure
+det lär vara = it is said to be
+osannolikt = unlikely
+eventuellt = possibly
+sentences:
+Han sitter nog fast i trafiken. = He is probably stuck in traffic. | He's probably stuck in traffic.
+Det verkar som att det ska börja regna. = It looks as if it is going to rain. | It looks like it's going to rain.
+Det visar sig att hon hade rätt. = It turns out that she was right.
+Jag har ett intryck av att han är trött. = I have the impression that he is tired.
+Vi kan inte utesluta någonting. = We can't rule anything out. | We cannot exclude anything.
+Det verkar väldigt osannolikt. = That seems very unlikely.
+gaps:
+Det [visar] sig att det är sant. = It turns out to be true. ~ visa, visat
+Det är troligt [att] han kommer. = He is likely to come. ~ om, för
+Hon är [nog] hemma. = She is probably at home. ~ noga, nå
+
+--- lesson sv-b2-reported | He said that | 9
+note:
+In reported speech the tense steps back: **han sa att han var trött**. **Om** means whether.
+words:
+han sa att = he said that
+hon frågade om = she asked whether | she asked if
+att påstå = to claim | to assert | claim
+att erkänna = to admit | to confess | admit
+att förneka = to deny | deny
+att förklara = to explain | explain
+att varna = to warn | warn
+ett uttalande = statement | a statement
+enligt honom = according to him
+en källa = source | spring | a source
+ett rykte = rumour | rumor | reputation
+ett meddelande = message | announcement | a message
+sentences:
+Han sa att han var trött. = He said that he was tired. | He said he was tired.
+Hon frågade om jag ville följa med. = She asked if I wanted to come along. | She asked whether I wanted to come.
+Ministern förnekar ryktet. = The minister denies the rumour. | The minister denies the rumor.
+Han erkände att han hade haft fel. = He admitted that he had been wrong.
+Kan du förklara vad som har hänt? = Can you explain what has happened? | Can you explain what happened?
+Polisen varnar för halka. = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+Hon frågade [om] jag hade tid. = She asked if I had time. ~ att, vilken
+Han sa [att] han skulle komma. = He said he would come. ~ vad, som
+Jag har [förklarat] det. = I have explained it. ~ förklara, förklarade
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson sv-b2-argue | Making an argument | 9
+note:
+Linking words: **å ena sidan … å andra sidan**, **dessutom**, **däremot**.
+words:
+å ena sidan = on the one hand
+å andra sidan = on the other hand
+dessutom = moreover | besides | in addition
+däremot = on the other hand | by contrast
+trots det = despite that | nevertheless
+ett argument = argument | an argument
+en ståndpunkt = position | point of view
+en fördel = advantage | an advantage
+en nackdel = disadvantage | drawback | a disadvantage
+att övertyga = to convince | to persuade | convince
+att dra slutsatsen = to conclude | to draw the conclusion
+en debatt = debate | a debate
+sentences:
+Å ena sidan är det praktiskt, å andra sidan dyrt. = On the one hand it is practical, on the other hand expensive.
+Dessutom tar det lång tid. = Moreover, it takes a long time. | Besides, it takes a long time.
+Det argumentet övertygar mig inte. = That argument does not convince me. | That argument doesn't convince me.
+Jag förstår din ståndpunkt. = I understand your position. | I understand your point of view.
+Varje fördel har också en nackdel. = Every advantage also has a disadvantage.
+Vi kan dra slutsatsen att det fungerar. = We can conclude that it works.
+gaps:
+Å ena [sidan] är det bra. = On the one hand it's good. ~ sida, sidorna
+[Dessutom] är det sent. = Besides, it's late. ~ Dessförinnan, Utom
+Han har [övertygat] mig. = He has convinced me. ~ övertyga, övertygade
+
+--- lesson sv-b2-worklife | Work life | 9
+note:
+Swedish work emails are informal: **Hej Anna!** and **Med vänliga hälsningar**.
+words:
+bästa kund = dear customer
+med vänliga hälsningar = kind regards | best regards
+en tidsfrist = deadline | a deadline
+arbetsbelastningen = the workload | workload
+ett samråd = consultation | a consultation
+ansvaret = the responsibility | responsibility
+en befordran = promotion | a promotion
+en uppsägning = dismissal | resignation | notice
+facket = the union | the trade union
+att jobba hemifrån = to work from home
+att förhandla = to negotiate | negotiate
+en bilaga = attachment | appendix | an attachment
+sentences:
+Rapporten finns i bilagan. = The report is in the attachment. | The report is attached.
+Arbetsbelastningen har varit hög på sistone. = The workload has been high lately.
+Jag jobbar hemifrån två dagar i veckan. = I work from home two days a week.
+Vi måste förhandla om lönen. = We have to negotiate the salary. | We must negotiate about pay.
+Hon har ett stort ansvar. = She has a lot of responsibility. | She has a big responsibility.
+Kan vi flytta tidsfristen? = Can we move the deadline?
+gaps:
+Med vänliga [hälsningar] = Kind regards ~ hälsa, hälsan
+Jag jobbar [hemifrån]. = I work from home. ~ hemåt, hemma
+Vi måste [förhandla]. = We have to negotiate. ~ förhandlar, förhandlade
+
+--- lesson sv-b2-world | The wider world | 9
+note:
+For trends: **öka**, **minska**, **en ökning**, **en minskning**.
+words:
+samhället = society | the society
+valet = the election | the choice
+ekonomin = the economy | economy
+arbetslösheten = unemployment
+bostadsmarknaden = the housing market
+invandringen = immigration
+jämställdheten = gender equality | equality
+en ökning = increase | rise | an increase
+en minskning = decrease | reduction | a decrease
+att öka = to rise | to increase | rise
+att minska = to fall | to decrease | reduce
+politiken = politics | policy
+sentences:
+Priserna har ökat i flera månader. = Prices have been rising for several months. | Prices have risen for several months.
+Arbetslösheten har minskat. = Unemployment has fallen. | Unemployment has gone down.
+Om två veckor är det val. = There is an election in two weeks. | In two weeks there is an election.
+Regeringens politik har ändrats. = The government's policy has changed.
+Det har skett en stor ökning av antalet studenter. = There has been a large increase in the number of students.
+Bostadsmarknaden är ett stort problem. = The housing market is a big problem.
+gaps:
+Priserna har [ökat]. = Prices have risen. ~ öka, ökar
+Det är en ökning [av] trafiken. = There is an increase in traffic. ~ om, till
+Antalet [minskar]. = The number is falling. ~ minska, minskat
+
+=== unit idioms | Natural Swedish | Everyday expressions and little words.
+
+--- lesson sv-b2-sayings | Everyday sayings | 9
+note:
+**Lagom** means just the right amount: not too much, not too little.
+words:
+lagom = just right | just enough | the right amount
+mysigt = cosy | cozy
+ingen fara = no problem | don't worry
+det passar bra = that suits me | that works well
+ingen aning = no idea
+ta det lugnt = take it easy
+att ge en hand = to lend a hand
+att klara sig = to manage | to get by
+att vara pank = to be broke
+att hålla koll = to keep track | to keep an eye on
+att titta förbi = to drop by | to pop round
+lycka till = good luck
+sentences:
+Det är lagom varmt idag. = It is just warm enough today. | The temperature is just right today.
+Vad mysigt att du är här! = How nice that you are here! | It's so cosy that you're here!
+Ingen fara, det går bra. = No problem, it's fine. | Don't worry, it's fine.
+Jag har ingen aning. = I have no idea.
+Jag är helt pank den här månaden. = I am completely broke this month. | I'm totally broke this month.
+Jag tittar förbi ikväll. = I'll drop by tonight. | I'll pop round this evening.
+gaps:
+Ta det [lugnt]. = Take it easy. ~ lugn, lugna
+Jag har ingen [aning]. = I have no idea. ~ andning, ana
+Lycka [till]! = Good luck! ~ för, med
+
+--- lesson sv-b2-particles | Little words | 9
+note:
+Small words like **ju**, **väl** and **nog** carry a lot of meaning and rarely translate directly.
+words:
+ju = as you know | after all
+väl = surely | I suppose
+nog = probably | enough
+asså = like | I mean
+jaha = oh | I see
+precis = exactly | precisely
+förresten = by the way
+egentligen = actually | really
+i alla fall = anyway | in any case
+ganska = quite | rather | fairly
+strunt samma = never mind | whatever
+absolut inte = absolutely not | no way
+sentences:
+Du vet ju hur det är. = You know how it is, after all. | You know how it is.
+Strunt samma, det är inte viktigt. = Never mind, it is not important. | Whatever, it's not important.
+Förresten, har du sett Oskar? = By the way, have you seen Oskar?
+Egentligen har jag ingen lust. = Actually, I don't feel like it.
+Det var ganska svårt. = It was quite difficult. | It was fairly hard.
+I alla fall ses vi imorgon. = Anyway, we'll see each other tomorrow. | Anyway, see you tomorrow.
+gaps:
+[Förresten], vad gör du? = By the way, what are you doing? ~ Förra, Förrän
+I alla [fall] går jag. = I'm going anyway. ~ falla, fel
+Det var [ganska] bra. = It was quite good. ~ gamla, ganske
+
+--- lesson sv-b2-culture | Swedish life | 9
+note:
+**Allemansrätten** gives everyone the right to roam in nature, with care.
+words:
+fika = coffee break | coffee and cake
+en kanelbulle = cinnamon bun | a cinnamon bun
+midsommar = Midsummer
+allemansrätten = the right to roam
+köttbullar = meatballs
+lingon = lingonberries
+en stuga = cottage | cabin | a cottage
+en bastu = sauna | a sauna
+fredagsmys = cosy Friday night
+skärgården = the archipelago | archipelago
+smaklig måltid = enjoy your meal
+en kö = queue | line | a queue
+sentences:
+Ska vi ta en fika? = Shall we have a coffee? | Shall we have a coffee break?
+Jag älskar nybakade kanelbullar. = I love freshly baked cinnamon buns.
+På midsommar dansar vi runt stången. = At Midsummer we dance around the pole.
+På sommaren bor vi i en stuga. = In summer we live in a cottage. | In the summer we stay in a cabin.
+Köttbullar med lingon är gott. = Meatballs with lingonberries are tasty.
+Stockholms skärgård är vacker. = The Stockholm archipelago is beautiful.
+gaps:
+Ska vi ta [en] fika? = Shall we have a coffee? ~ ett, det
+Vi står i [kö]. = We are queueing. ~ köer, köa
+[Smaklig] måltid! = Enjoy your meal! ~ Smaka, Smaken

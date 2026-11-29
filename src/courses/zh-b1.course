@@ -1,0 +1,447 @@
+# Mandarin B1. Adds units to zh.course.
+
+=== placement
+? "我 以前 住 在 南京" (wǒ yǐqián zhù zài Nánjīng) means…
+- I will live in Nanjing.
+* I used to live in Nanjing.
+- I want to live in Nanjing.
+- Live in Nanjing!
+unit: memories
+why: 以前 (yǐqián) means before, in the past.
+? Choose the right order: "…because I am not tired."
+- 因为 不 我 累
+* 因为 我 不 累
+- 因为 我 累 不
+- 不 因为 我 累
+unit: wishes
+why: 不 goes straight before the word it negates.
+
+=== unit memories | Memories | Telling stories about the past.
+
+--- lesson zh-b1-childhood | When I was little | 8
+note:
+**我 小 时候** (wǒ xiǎo shíhou) means when I was little. **以前 常常** says what you used to do.
+words:
+我 小 时候 {wǒ xiǎo shíhou} = when I was little | when I was small
+我 常常 玩 {wǒ chángcháng wán} = I played | I used to play
+以前 常常 {yǐqián chángcháng} = used to | I used to
+我 上 小学 {wǒ shàng xiǎoxué} = I went to school | I went to primary school
+以前 {yǐqián} = in the past | before | formerly
+村子 {cūnzi} = village | a village
+回忆 {huíyì} = memory | memories
+童年 {tóngnián} = childhood | the childhood
+玩具 {wánjù} = toy | a toy
+每 年 夏天 {měi nián xiàtiān} = every summer
+那 个 时候 {nà ge shíhou} = back then | at that time
+游乐场 {yóulèchǎng} = the playground | playground
+sentences:
+我 小 时候 住 在 一 个 村子 里。 {wǒ xiǎo shíhou zhù zài yí ge cūnzi lǐ.} = When I was little, I lived in a village.
+每 年 夏天 我们 去 海边。 {měi nián xiàtiān wǒmen qù hǎibiān.} = Every summer we went to the sea.
+我 奶奶 有 一 个 大 花园。 {wǒ nǎinai yǒu yí ge dà huāyuán.} = My grandmother had a big garden. | My grandmother has a big garden.
+以前 我 常常 踢 足球。 {yǐqián wǒ chángcháng tī zúqiú.} = I often used to play football. | In the past I often played soccer.
+我 有 很 多 童年 的 回忆。 {wǒ yǒu hěn duō tóngnián de huíyì.} = I have many memories from my childhood. | I have many memories of childhood.
+那 个 时候 一切 都 不 一样。 {nà ge shíhou yíqiè dōu bù yíyàng.} = Back then everything was different.
+gaps:
+我 小 [时候|shíhou] 有 一 只 狗。 = When I was little, I had a dog. ~ 时, 候
+我 [以前|yǐqián] 骑 车 上学。 = I used to cycle to school. ~ 以, 前
+我们 以前 [有|yǒu] 一 只 猫。 = We used to have a cat. | We had a cat. ~ 是, 在
+
+--- lesson zh-b1-story | Telling a story | 8
+note:
+**…的 时候** (de shíhou) means when or while: **我们 吃饭 的 时候** (while we were eating). **了** marks what happened.
+words:
+的 时候 {de shíhou} = while | when
+突然 发生 了 {tūrán fāshēng le} = suddenly it happened
+最后 {zuìhòu} = in the end | finally
+一 开始 {yì kāishǐ} = at first | at the beginning
+故事 {gùshi} = story | a story
+讲 {jiǎng} = to tell | tell
+发生 {fāshēng} = to happen | happen
+注意到 {zhùyìdào} = to notice | notice
+声音 {shēngyīn} = sound | noise | voice
+惊喜 {jīngxǐ} = surprise | a surprise
+害怕 {hàipà} = to be afraid | to be scared
+终于 {zhōngyú} = at last | finally
+sentences:
+我 出去 的 时候， 下雨 了。 {wǒ chūqù de shíhou, xiàyǔ le.} = It was raining when I went out. | It started raining when I went out.
+我们 吃饭 的 时候， 电话 响 了。 {wǒmen chīfàn de shíhou, diànhuà xiǎng le.} = While we were eating, the phone rang.
+一 开始 我 什么 都 不 懂。 {yì kāishǐ wǒ shénme dōu bù dǒng.} = At first I did not understand anything. | At first I didn't understand anything.
+突然 我们 听到 一 个 声音。 {tūrán wǒmen tīngdào yí ge shēngyīn.} = Suddenly we heard a noise. | All of a sudden we heard a sound.
+我 注意到 我 没有 钥匙。 {wǒ zhùyìdào wǒ méiyǒu yàoshi.} = I noticed that I didn't have any keys. | I noticed that I had no keys.
+发生 了 什么？ {fāshēng le shénme?} = What happened?
+gaps:
+我 看书 的 [时候|shíhou]， 他 在 睡觉。 = While I was reading, he was sleeping. | While I was reading, he slept. ~ 时, 候
+我 到 的 时候， 她 [在|zài] 做饭。 = When I arrived, she was cooking. ~ 是, 有
+发生 了 [什么|shénme]？ = What happened? ~ 哪, 谁
+
+--- lesson zh-b1-changes | Then and now | 8
+note:
+**不 再** (bú zài) means no longer, and **还** (hái) means still.
+words:
+不 再 {bú zài} = no longer | not any more
+还 {hái} = still
+变 {biàn} = to change | change
+搬家 {bānjiā} = to move | move house
+长大 {zhǎngdà} = to grow up | grow up
+习惯 {xíguàn} = habit | a habit
+地区 {dìqū} = area | neighbourhood | an area
+现代 {xiàndài} = modern
+安静 {ānjìng} = calm | quiet
+吵 {chǎo} = noisy
+人口 {rénkǒu} = the population | population
+如今 {rújīn} = nowadays | these days
+sentences:
+我 以前 抽烟， 现在 不 抽 了。 {wǒ yǐqián chōuyān, xiànzài bù chōu le.} = I used to smoke, but not any more. | I used to smoke but I don't now.
+我 还 住 在 同 一 个 地区。 {wǒ hái zhù zài tóng yí ge dìqū.} = I still live in the same area. | I still live in the same neighbourhood.
+去年 我们 搬 到 了 城 里。 {qùnián wǒmen bān dào le chéng lǐ.} = Last year we moved to town. | Last year we moved to the city.
+如今 几乎 每 个 人 都 有 手机。 {rújīn jīhū měi ge rén dōu yǒu shǒujī.} = Nowadays almost everyone has a mobile. | These days nearly everyone has a cell phone.
+村子 变 了 很 多。 {cūnzi biàn le hěn duō.} = The village has changed a lot.
+我 的 地区 以前 更 安静。 {wǒ de dìqū yǐqián gèng ānjìng.} = My area used to be quieter. | My neighbourhood was calmer before.
+gaps:
+我 不 [再|zài] 在 那儿 工作 了。 = I no longer work there. ~ 在, 从
+我 [还|hái] 在 学 中文。 = I am still learning Chinese. | I still learn Chinese. ~ 也, 又
+我们 [搬家|bānjiā] 了。 = We have moved. | We moved house. ~ 搬, 家
+
+=== unit future | The future | Predictions, conditions and arrangements.
+
+--- lesson zh-b1-will | What will happen | 8
+note:
+**会** (huì) is for predictions: **明天 会 下雨**. **要** and **打算** (dǎsuàn) are for plans.
+words:
+明年 {míngnián} = next year
+很 快 就 {hěn kuài jiù} = soon enough
+我 会 {wǒ huì} = I will | I am going to
+你 会 {nǐ huì} = you will
+他 打算 {tā dǎsuàn} = he is going to | he plans to | he will
+再 说 吧 {zài shuō ba} = we will see | we'll see
+将来 {jiānglái} = the future | future
+也许 {yěxǔ} = maybe | perhaps
+可能 {kěnéng} = probably | maybe | possibly
+答应 {dāying} = to promise | promise
+明天 下午 {míngtiān xiàwǔ} = tomorrow afternoon
+一定 {yídìng} = surely | certainly | definitely
+sentences:
+明年 我 要 去 日本。 {míngnián wǒ yào qù Rìběn.} = Next year I will travel to Japan. | Next year I'm going to travel to Japan.
+我 答应 你 我 会 打 电话。 {wǒ dāying nǐ wǒ huì dǎ diànhuà.} = I promise that I will call. | I promise I'll call.
+明天 也许 会 下雨。 {míngtiān yěxǔ huì xiàyǔ.} = Maybe it will rain tomorrow. | It might rain tomorrow.
+很 快 我 就 会 有 更 多 时间。 {hěn kuài wǒ jiù huì yǒu gèng duō shíjiān.} = Soon I will have more time.
+我 不 能 来 参加 聚会。 {wǒ bù néng lái cānjiā jùhuì.} = I won't be able to come to the party. | I can't come to the party.
+你 跟 我们 一起 去 吗？ {nǐ gēn wǒmen yìqǐ qù ma?} = Are you coming with us? | Will you come with us?
+gaps:
+明天 [会|huì] 很 冷。 = It will be cold tomorrow. ~ 回, 了
+我 [会|huì] 帮 你。 = I will help you. ~ 回, 汇
+再 说 [吧|ba]。 = We'll see. ~ 吗, 把
+
+--- lesson zh-b1-ifthen | If this, then that | 8
+note:
+**如果** (rúguǒ) … **就** (jiù) means if … then: **如果 下雨， 我 就 待 在 家**.
+words:
+如果 {rúguǒ} = if | about
+万一 {wànyī} = in case | if by chance
+一 … 就 {yī … jiù} = as soon as
+赢 {yíng} = to win | win
+机会 {jīhuì} = chance | a chance
+彩票 {cǎipiào} = lottery | a lottery ticket
+存 钱 {cún qián} = to save | save
+浪费 {làngfèi} = to waste | waste
+钱 {qián} = money
+目标 {mùbiāo} = goal | aim | a goal
+实现 {shíxiàn} = to achieve | to reach | achieve
+努力 {nǔlì} = effort | hard work | to work hard
+sentences:
+如果 我 有 时间， 我 就 帮 你。 {rúguǒ wǒ yǒu shíjiān, wǒ jiù bāng nǐ.} = If I have time, I will help you.
+如果 我 存 钱， 就 能 去 旅行。 {rúguǒ wǒ cún qián, jiù néng qù lǚxíng.} = If I save, I can travel.
+如果 你 不 学习， 就 通不过 考试。 {rúguǒ nǐ bù xuéxí, jiù tōngbuguò kǎoshì.} = If you don't study, you won't pass the test.
+如果 出 太阳， 我们 就 去 湖边。 {rúguǒ chū tàiyáng, wǒmen jiù qù húbiān.} = We'll go to the lake if the sun shines.
+我 一 到 就 给 你 打 电话。 {wǒ yí dào jiù gěi nǐ dǎ diànhuà.} = I will call as soon as I arrive. | I'll call as soon as I get there.
+别 浪费 你 的 钱。 {bié làngfèi nǐ de qián.} = Don't waste your money. | Don't waste all your money.
+gaps:
+[如果|rúguǒ] 下雨， 我 就 待 在 家。 = If it rains, I'll stay home. ~ 因为, 所以
+如果 我 有 时间， 我 [就|jiù] 来。 = If I have time, I'll come. ~ 才, 还
+[如果|rúguǒ] 你 想， 可以 一起 去。 = If you want, you can come along. ~ 但是, 或者
+
+--- lesson zh-b1-planning | Making arrangements | 8
+note:
+**我们 见 个 面 吧？** means shall we meet? To accept: **好 啊**, **没 问题**.
+words:
+见面 {jiànmiàn} = to meet | to see each other
+日历 {rìlì} = calendar | a calendar
+那 好 吧 {nà hǎo ba} = all right then | OK then
+当然 {dāngrán} = absolutely | of course | definitely
+邀请 {yāoqǐng} = to invite | invite | invitation
+请帖 {qǐngtiě} = invitation | an invitation
+取消 {qǔxiāo} = to cancel | cancel
+有 空 {yǒu kòng} = available | free
+计划 {jìhuà} = plan | a plan
+确认 {quèrèn} = to confirm | confirm
+下 个 星期 {xià ge xīngqī} = next week
+告诉 我 {gàosu wǒ} = let me know | tell me
+sentences:
+我们 星期五 六 点 见面， 好 吗？ {wǒmen xīngqīwǔ liù diǎn jiànmiàn, hǎo ma?} = Shall we meet on Friday at six?
+对不起， 我 不 行。 {duìbuqǐ, wǒ bù xíng.} = Sorry, I can't.
+如果 你 的 计划 变 了， 告诉 我。 {rúguǒ nǐ de jìhuà biàn le, gàosu wǒ.} = Let me know if your plans change.
+我 想 邀请 你 来 我 的 聚会。 {wǒ xiǎng yāoqǐng nǐ lái wǒ de jùhuì.} = I want to invite you to my party.
+我 得 取消 会议。 {wǒ děi qǔxiāo huìyì.} = I have to cancel the meeting.
+没 问题， 下 个 星期 见。 {méi wèntí, xià ge xīngqī jiàn.} = That's fine, see you next week. | OK, see you next week.
+gaps:
+我们 什么 时候 [见面|jiànmiàn]？ = When shall we meet? ~ 见, 面
+我 得 [取消|qǔxiāo] 会议。 = I have to cancel the meeting. ~ 取, 消
+[下|xià] 个 星期 见。 = See you next week. ~ 吓, 夏
+
+=== unit wishes | Reasons and wishes | Because, that, and word order in clauses.
+
+--- lesson zh-b1-because | Because and that | 9
+note:
+**因为** (yīnwèi) … **所以** (suǒyǐ) means because … so. **虽然** (suīrán) … **但是** means although … but. There is no word for "that": **我 希望 你 好** is I hope that you are well.
+words:
+因为 {yīnwèi} = because | since
+所以 {suǒyǐ} = so | therefore
+为了 {wèile} = because | in order to
+虽然 {suīrán} = although | but
+因此 {yīncǐ} = therefore | that's why
+还是 {háishi} = still | anyway
+我 希望 {wǒ xīwàng} = I hope
+原谅 我 {yuánliàng wǒ} = forgive me | I'm sorry
+原因 {yuányīn} = the reason | reason
+准时 {zhǔnshí} = on time | punctual
+快 点 {kuài diǎn} = hurry up | to hurry
+错过 {cuòguò} = to miss | miss
+sentences:
+我 待 在 家， 因为 我 累 了。 {wǒ dāi zài jiā, yīnwèi wǒ lèi le.} = I am staying at home because I am tired. | I'm staying home because I'm tired.
+我 希望 你 一切 都 好。 {wǒ xīwàng nǐ yíqiè dōu hǎo.} = I hope that you are well. | I hope you're well. | I hope everything is well with you.
+虽然 很 贵， 但是 我 喜欢。 {suīrán hěn guì, dànshì wǒ xǐhuan.} = Although it is expensive, I like it.
+我 很 累， 所以 走 了。 {wǒ hěn lèi, suǒyǐ zǒu le.} = I was tired, so I left. | I was tired, that's why I left.
+他 错过 了 公交车， 因为 他 来 晚 了。 {tā cuòguò le gōngjiāochē, yīnwèi tā lái wǎn le.} = He missed the bus because he was late.
+下雨 了， 但是 我 还是 要 出去。 {xiàyǔ le, dànshì wǒ háishi yào chūqù.} = It's raining, but I'm going out anyway. | It is raining, but I am still going out.
+gaps:
+我 不 来， [因为|yīnwèi] 我 病 了。 = I'm not coming because I'm ill. ~ 所以, 如果
+他 说 他 [不|bù] 能 来。 = He says that he can't come. ~ 没, 别
+[虽然|suīrán] 很 贵， 我 还是 买 了。 = Although it was expensive, I bought it. ~ 因为, 如果
+
+--- lesson zh-b1-feelings | Feelings | 9
+note:
+**为 … 骄傲** (wèi … jiāo'ào) is proud of, and **生 … 的 气** (shēng … de qì) is angry with: **她 在 生 我 的 气**.
+words:
+我 很 高兴 {wǒ hěn gāoxìng} = I am happy | I'm glad
+我 很 烦 {wǒ hěn fán} = I get annoyed | I'm annoyed
+我 担心 {wǒ dānxīn} = I am worried | I worry
+难过 {nánguò} = sad | sorry
+幸福 {xìngfú} = happy | happiness
+生气 {shēngqì} = angry | to get angry
+紧张 {jǐnzhāng} = nervous
+恐惧 {kǒngjù} = the fear | fear
+骄傲 {jiāo'ào} = proud
+无聊 {wúliáo} = boring | bored
+期待 {qīdài} = to look forward to | eager
+微笑 {wēixiào} = smile | a smile
+sentences:
+你 在 这儿， 我 很 高兴。 {nǐ zài zhèr, wǒ hěn gāoxìng.} = I am glad that you are here. | I'm glad you're here.
+我 很 担心， 因为 你 不 睡觉。 {wǒ hěn dānxīn, yīnwèi nǐ bú shuìjiào.} = I am worried because you don't sleep.
+我 为 你 骄傲。 {wǒ wèi nǐ jiāo'ào.} = I am very proud of you.
+我 怕 大 狗。 {wǒ pà dà gǒu.} = I am afraid of big dogs.
+我 姐姐 在 生 我 的 气。 {wǒ jiějie zài shēng wǒ de qì.} = My sister is angry with me.
+我 很 期待 放假。 {wǒ hěn qīdài fàngjià.} = I am looking forward to the holiday. | I'm looking forward to the vacation.
+gaps:
+我 [怕|pà] 蜘蛛。 = I'm afraid of spiders. ~ 爬, 拍
+她 在 生 我 [的|de] 气。 = She is angry with me. ~ 得, 地
+我 [为|wèi] 你 骄傲。 = I am proud of you. ~ 位, 喂
+
+--- lesson zh-b1-advice | Giving advice | 9
+note:
+**你 应该** (nǐ yīnggāi) means you should. **如果 我 是 你** means if I were you.
+words:
+你 应该 {nǐ yīnggāi} = you should
+如果 我 是 你 {rúguǒ wǒ shì nǐ} = if I were you
+我 就 会 {wǒ jiù huì} = I would
+建议 {jiànyì} = advice | suggestion
+小 窍门 {xiǎo qiàomén} = tip | a tip
+放松 {fàngsōng} = to relax | relax
+睡 够 {shuì gòu} = to sleep enough
+小心 {xiǎoxīn} = to be careful | be careful
+避免 {bìmiǎn} = to avoid | avoid
+压力 {yālì} = the stress | stress | pressure
+照顾 自己 {zhàogù zìjǐ} = to take care of oneself | to look after yourself
+很 重要 {hěn zhòngyào} = it is important | it's important
+sentences:
+你 应该 多 休息。 {nǐ yīnggāi duō xiūxi.} = You should rest more.
+睡 够 很 重要。 {shuì gòu hěn zhòngyào.} = It is important to sleep enough. | It's important to get enough sleep.
+你 应该 去 看 医生。 {nǐ yīnggāi qù kàn yīshēng.} = You should go to the doctor.
+如果 我 是 你， 我 就 不 去。 {rúguǒ wǒ shì nǐ, wǒ jiù bú qù.} = If I were you, I wouldn't go.
+谢谢 你 的 建议。 {xièxie nǐ de jiànyì.} = Thanks for the advice. | Thanks for the tip. | Thank you for your advice.
+应该 避免 压力。 {yīnggāi bìmiǎn yālì.} = One should avoid stress. | You should avoid stress.
+gaps:
+你 [应该|yīnggāi] 多 喝 水。 = You should drink more water. ~ 应, 该
+运动 很 [重要|zhòngyào]。 = It is important to exercise. | Exercise is important. ~ 重, 要
+如果 我 是 你， 我 [就|jiù] 不 做。 = If I were you, I wouldn't do it. ~ 才, 还
+
+=== unit opinions | Opinions | Agreeing, disagreeing and reporting.
+
+--- lesson zh-b1-think | What I think | 8
+note:
+**我 觉得** (wǒ juéde) gives a feeling or opinion, **我 认为** (rènwéi) a firmer view, and **我 想** means I think about or I want.
+words:
+我 觉得 {wǒ juéde} = I think | I feel
+我 认为 {wǒ rènwéi} = I think | I believe
+在 我 看来 {zài wǒ kànlái} = in my opinion
+我 同意 {wǒ tóngyì} = I agree
+我 不 同意 {wǒ bù tóngyì} = I disagree | I don't agree
+不过 {búguò} = however | but
+即使 {jíshǐ} = even if | even though
+毕竟 {bìjìng} = you see | namely
+真相 {zhēnxiàng} = the truth | truth
+谎话 {huǎnghuà} = lie | a lie
+看 情况 {kàn qíngkuàng} = it depends
+显然 {xiǎnrán} = obviously | clearly
+sentences:
+我 觉得 你 说 得 对。 {wǒ juéde nǐ shuō de duì.} = I think that you are right. | I think you're right.
+在 我 看来， 这 是 个 好 主意。 {zài wǒ kànlái, zhè shì ge hǎo zhǔyi.} = In my opinion it is a good idea.
+我 不 同意 你 的 看法。 {wǒ bù tóngyì nǐ de kànfǎ.} = I don't agree with you. | I disagree with you.
+即使 很 贵， 我 也 想 要。 {jíshǐ hěn guì, wǒ yě xiǎng yào.} = Even if it is expensive, I want it.
+我 不 认为 那 是 真 的。 {wǒ bú rènwéi nà shì zhēn de.} = I don't think it is true. | I don't think it's true.
+看 你 有 多少 时间。 {kàn nǐ yǒu duōshao shíjiān.} = It depends on how much time you have.
+gaps:
+我 [同意|tóngyì]。 = I agree. ~ 同, 意
+看 [情况|qíngkuàng]。 = It depends. ~ 情, 况
+我 [觉得|juéde] 会 下雨。 = I think it's going to rain. ~ 觉, 得
+
+--- lesson zh-b1-media | News and media | 8
+note:
+**根据** (gēnjù) means according to: **根据 报告**.
+words:
+新闻 {xīnwén} = the news | news
+报纸 {bàozhǐ} = the newspaper | newspaper
+电视 {diànshì} = television | TV
+社交 媒体 {shèjiāo méitǐ} = social media
+文章 {wénzhāng} = the article | article
+根据 报告 {gēnjù bàogào} = according to the report
+他 说 {tā shuō} = he says
+发表 {fābiǎo} = to publish | publish
+信息 {xìnxī} = information
+广播 {guǎngbō} = broadcast | radio
+采访 {cǎifǎng} = interview | an interview
+相信 {xiāngxìn} = to trust | to believe
+sentences:
+根据 报告， 会 变 冷。 {gēnjù bàogào, huì biàn lěng.} = According to the report, it will be cold.
+我 每天 早上 看 报纸。 {wǒ měitiān zǎoshang kàn bàozhǐ.} = I read the newspaper every morning.
+我 朋友 说 他 不 来。 {wǒ péngyou shuō tā bù lái.} = My friend says that he is not coming.
+我 不 相信 我 读 到 的 一切。 {wǒ bù xiāngxìn wǒ dú dào de yíqiè.} = I don't trust everything I read.
+我 看 了 一 个 有意思 的 采访。 {wǒ kàn le yí ge yǒuyìsi de cǎifǎng.} = I saw an interesting interview.
+她 在 社交 媒体 上 发 照片。 {tā zài shèjiāo méitǐ shàng fā zhàopiàn.} = She posts pictures on social media.
+gaps:
+他 说 他 [很|hěn] 累。 = He says he is tired. ~ 是, 有
+我 [相信|xiāngxìn] 你。 = I trust you. | I believe you. ~ 相, 信
+[根据|gēnjù] 报纸， 这 是 真 的。 = According to the paper it is true. ~ 根, 据
+
+--- lesson zh-b1-environment | The environment | 8
+note:
+**为了** (wèile) means in order to: **为了 保护 环境， 我 坐 公交车**.
+words:
+环境 {huánjìng} = the environment | environment
+污染 {wūrǎn} = pollution
+回收 {huíshōu} = to recycle | recycle
+保护 {bǎohù} = to protect | protect
+塑料 {sùliào} = plastic
+能源 {néngyuán} = energy
+地球 {dìqiú} = the planet | the earth
+气候 变化 {qìhòu biànhuà} = climate change
+饮用水 {yǐnyòngshuǐ} = drinking water
+办法 {bànfǎ} = solution | a way
+公共 交通 {gōnggòng jiāotōng} = public transport | public transportation
+以便 {yǐbiàn} = so that
+sentences:
+我们 必须 保护 环境。 {wǒmen bìxū bǎohù huánjìng.} = We must protect the environment.
+塑料 应该 回收。 {sùliào yīnggāi huíshōu.} = You should recycle plastic. | Plastic should be recycled.
+气候 变化 是 个 大 问题。 {qìhòu biànhuà shì ge dà wèntí.} = Climate change is a big problem.
+为了 保护 环境， 我 坐 公交车。 {wèile bǎohù huánjìng, wǒ zuò gōngjiāochē.} = I take the bus to protect the environment.
+为了 节约 能源， 我 关 灯。 {wèile jiéyuē néngyuán, wǒ guān dēng.} = I turn off the light to save energy.
+没有 简单 的 办法。 {méiyǒu jiǎndān de bànfǎ.} = There is no easy solution.
+gaps:
+我们 必须 多 [回收|huíshōu]。 = We must recycle more. ~ 回, 收
+我 来 [帮|bāng] 你。 = I'm coming to help you. ~ 邦, 绑
+[没有|méiyǒu] 简单 的 办法。 = There is no easy solution. ~ 不, 不是
+
+=== unit life | Life and work | Interviews, complaints and polite requests.
+
+--- lesson zh-b1-interview | A job interview | 9
+note:
+The length of time goes after the verb: **我 在 这儿 工作 了 三 年** means I have worked here for three years.
+words:
+三 年 {sān nián} = for three years | three years
+经验 {jīngyàn} = experience
+简历 {jiǎnlì} = CV | a resume
+职位 {zhíwèi} = the position | the job
+技能 {jìnéng} = skills
+可靠 {kěkào} = reliable
+有 动力 {yǒu dònglì} = motivated
+团队 {tuánduì} = team | a team
+申请 {shēnqǐng} = to apply | to apply for
+雇用 {gùyòng} = to hire | to employ | hire
+面试 {miànshì} = job interview | an interview
+教育 {jiàoyù} = education | training | an education
+sentences:
+我 在 酒店 工作 了 三 年。 {wǒ zài jiǔdiàn gōngzuò le sān nián.} = I have worked in a hotel for three years. | I've been working at a hotel for three years.
+我 有 跟 客户 打交道 的 经验。 {wǒ yǒu gēn kèhù dǎjiāodao de jīngyàn.} = I have experience with customers.
+我 想 申请 这 个 职位。 {wǒ xiǎng shēnqǐng zhè ge zhíwèi.} = I want to apply for the position. | I would like to apply for the job.
+我 很 可靠， 也 很 有 动力。 {wǒ hěn kěkào, yě hěn yǒu dònglì.} = I am reliable and motivated.
+我 喜欢 团队 工作。 {wǒ xǐhuan tuánduì gōngzuò.} = I like working in a team. | I like teamwork.
+你 什么 时候 可以 开始？ {nǐ shénme shíhou kěyǐ kāishǐ?} = When can you start?
+gaps:
+我 在 这儿 工作 [了|le] 很 久。 = I have worked here for a long time. ~ 着, 的
+我 有 这 方面 的 [经验|jīngyàn]。 = I have experience of that. ~ 经, 验
+他们 [雇用|gùyòng] 了 我。 = They have hired me. ~ 雇, 用
+
+--- lesson zh-b1-problems | Solving problems | 9
+note:
+To complain politely: **不好意思， … 有 问题** and **你 能 … 吗？**
+words:
+投诉 {tóusù} = complaint | a complaint
+退款 {tuìkuǎn} = refund | a refund
+坏 了 {huài le} = broken
+不 能 用 {bù néng yòng} = it does not work | it doesn't work
+能 不 能 {néng bu néng} = could you | can you
+退 {tuì} = to return | to give back
+错误 {cuòwù} = mistake | fault | an error
+修 {xiū} = to fix | to repair
+保修 {bǎoxiū} = the guarantee | the warranty
+服务 {fúwù} = the service | service
+不好意思 {bù hǎoyìsi} = excuse me | sorry
+立刻 {lìkè} = immediately | at once
+sentences:
+不好意思， 淋浴 坏 了。 {bù hǎoyìsi, línyù huài le.} = Excuse me, the shower is broken.
+你 能 帮 我 吗？ {nǐ néng bāng wǒ ma?} = Could you help me? | Can you help me?
+我 想 退 这 双 鞋。 {wǒ xiǎng tuì zhè shuāng xié.} = I want to return these shoes. | I would like to return these shoes.
+我 想 退款。 {wǒ xiǎng tuìkuǎn.} = I want my money back. | I would like a refund.
+椅子 坏 了。 {yǐzi huài le.} = The chair is broken.
+他们 还 没 修 好。 {tāmen hái méi xiū hǎo.} = They haven't fixed it yet.
+gaps:
+你 能 再 [说|shuō] 一 次 吗？ = Could you repeat? | Could you say it again? ~ 话, 税
+我 想 [退|tuì] 这个。 = I want to return this. ~ 腿, 推
+还 [没|méi] 好。 = It isn't ready yet. ~ 不, 别
+
+--- lesson zh-b1-wouldlike | Dreams | 9
+note:
+**要是** (yàoshi) … **就** means if … would: **要是 我 有 钱， 我 就 去 旅行**. Chinese has no separate "would"; the context says it.
+words:
+我 很 想 {wǒ hěn xiǎng} = I would like | I'd like | I'd love to
+你 可以 {nǐ kěyǐ} = you could | you can
+环游 世界 {huányóu shìjiè} = to travel around the world | travel the world
+梦想 {mèngxiǎng} = dream | a dream
+全 世界 {quán shìjiè} = the whole world
+有 一 天 {yǒu yì tiān} = one day | a day
+不 可能 {bù kěnéng} = impossible
+有 可能 {yǒu kěnéng} = possible | it is possible
+自由 {zìyóu} = freedom | the freedom
+敢 {gǎn} = to dare | dare
+圆 梦 {yuán mèng} = to make a dream come true | to fulfil a dream
+在 国外 {zài guówài} = abroad
+sentences:
+我 很 想 在 国外 生活。 {wǒ hěn xiǎng zài guówài shēnghuó.} = I would like to live abroad. | I'd love to live abroad.
+要是 我 有 更 多 钱， 我 就 环游 世界。 {yàoshi wǒ yǒu gèng duō qián, wǒ jiù huányóu shìjiè.} = If I had more money, I would travel around the world.
+有 一 天 我 会 实现 我 的 梦想。 {yǒu yì tiān wǒ huì shíxiàn wǒ de mèngxiǎng.} = One day I will make my dream come true.
+你 可以 关 门 吗？ {nǐ kěyǐ guān mén ma?} = Could you close the door?
+我 会 在 海边 买 一 个 房子。 {wǒ huì zài hǎibiān mǎi yí ge fángzi.} = I would buy a house by the sea. | I will buy a house by the sea.
+没有 什么 是 不 可能 的。 {méiyǒu shénme shì bù kěnéng de.} = Nothing is impossible.
+gaps:
+[要是|yàoshi] 我 有 时间， 我 就 来。 = If I had time, I would come. ~ 但是, 还是
+我 很 [想|xiǎng] 去 旅行。 = I would love to travel. ~ 相, 象
+那 [一定|yídìng] 很 好玩。 = That would be fun. | That must be fun. ~ 一, 定

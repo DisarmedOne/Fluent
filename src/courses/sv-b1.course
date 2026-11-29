@@ -1,0 +1,447 @@
+# Swedish B1. Adds units to sv.course.
+
+=== placement
+? "Förr bodde jag i Lund" means…
+- I will live in Lund.
+* I used to live in Lund.
+- I want to live in Lund.
+- Live in Lund!
+unit: memories
+why: Förr means in the past, and bodde is the past tense.
+? Choose the right order: "…because I am not tired."
+- eftersom jag är inte trött
+* eftersom jag inte är trött
+- eftersom inte jag är trött är
+- eftersom är jag inte trött
+unit: wishes
+why: In a clause with eftersom, inte comes before the verb.
+
+=== unit memories | Memories | Telling stories about the past.
+
+--- lesson sv-b1-childhood | When I was little | 8
+note:
+**När jag var liten** means when I was little. **Brukade** means used to.
+words:
+när jag var liten = when I was little | when I was small
+jag lekte = I played | I used to play
+jag brukade = I used to
+jag gick i skolan = I went to school
+förr = in the past | before | formerly
+en by = village | a village
+ett minne = memory | a memory
+barndomen = childhood | the childhood
+en leksak = toy | a toy
+varje sommar = every summer
+på den tiden = back then | at that time
+lekplatsen = the playground | playground
+sentences:
+När jag var liten bodde jag i en by. = When I was little, I lived in a village.
+Varje sommar åkte vi till havet. = Every summer we went to the sea.
+Min mormor hade en stor trädgård. = My grandmother had a big garden.
+Förr spelade jag ofta fotboll. = I often used to play football. | In the past I often played soccer.
+Jag har många minnen från barndomen. = I have many memories from my childhood. | I have many memories of childhood.
+På den tiden var allt annorlunda. = Back then everything was different.
+gaps:
+När jag [var] liten hade jag en hund. = When I was little, I had a dog. ~ är, vara
+Jag [brukade] cykla till skolan. = I used to cycle to school. ~ brukar, bruka
+Vi [hade] en katt. = We had a cat. ~ ha, haft
+
+--- lesson sv-b1-story | Telling a story | 8
+note:
+**När** is when; **medan** is while. If the sentence starts with a time clause, the next verb comes first.
+words:
+medan = while
+plötsligt hände det = suddenly it happened
+till slut = in the end | finally
+i början = at first | at the beginning
+en berättelse = story | a story
+att berätta = to tell | tell
+att hända = to happen | happen
+att märka = to notice | notice
+ett ljud = sound | noise | a sound
+en överraskning = surprise | a surprise
+att vara rädd = to be afraid | to be scared
+äntligen = at last | finally
+sentences:
+Det regnade när jag gick ut. = It was raining when I went out.
+Medan vi åt ringde telefonen. = While we were eating, the phone rang.
+I början förstod jag ingenting. = At first I did not understand anything. | At first I didn't understand anything.
+Plötsligt hörde vi ett ljud. = Suddenly we heard a noise. | All of a sudden we heard a sound.
+Jag märkte att jag inte hade några nycklar. = I noticed that I didn't have any keys. | I noticed that I had no keys.
+Vad hände? = What happened?
+gaps:
+[Medan] jag läste sov han. = While I was reading, he slept. ~ Under, Därför
+När jag kom [lagade] hon mat. = When I arrived, she was cooking. ~ lagar, laga
+Vad har [hänt]? = What has happened? ~ hände, hända
+
+--- lesson sv-b1-changes | Then and now | 8
+note:
+**Inte längre** means no longer, and **fortfarande** means still.
+words:
+inte längre = no longer | not any more
+fortfarande = still
+att förändras = to change | change
+att flytta = to move | move house
+att växa upp = to grow up | grow up
+en vana = habit | a habit
+ett område = area | neighbourhood | an area
+modern = modern
+lugn = calm | quiet
+bullrig = noisy
+befolkningen = the population | population
+nuförtiden = nowadays | these days
+sentences:
+Förr rökte jag, men inte längre. = I used to smoke, but not any more.
+Jag bor fortfarande i samma område. = I still live in the same area. | I still live in the same neighbourhood.
+Förra året flyttade vi till stan. = Last year we moved to town. | Last year we moved to the city.
+Nuförtiden har nästan alla en mobil. = Nowadays almost everyone has a mobile. | These days nearly everyone has a cell phone.
+Byn har förändrats mycket. = The village has changed a lot.
+Mitt område var lugnare förr. = My area used to be quieter. | My neighbourhood was calmer before.
+gaps:
+Jag jobbar inte där [längre]. = I no longer work there. ~ lång, mer än
+Jag lär mig [fortfarande] svenska. = I still learn Swedish. ~ redan, aldrig
+Vi har [flyttat] till Umeå. = We have moved to Umeå. ~ flytta, flyttade
+
+=== unit future | The future | Predictions, conditions and arrangements.
+
+--- lesson sv-b1-will | What will happen | 8
+note:
+**Ska** is for plans, **kommer att** for predictions: **det kommer att regna**.
+words:
+nästa år = next year
+snart nog = soon enough
+jag kommer att = I will | I am going to
+du kommer att = you will
+han ska = he will | he is going to
+vi får se = we will see | we'll see
+framtiden = the future | future
+kanske = maybe | perhaps
+förmodligen = probably
+att lova = to promise | promise
+imorgon eftermiddag = tomorrow afternoon
+säkert = surely | certainly | safe
+sentences:
+Nästa år ska jag resa till Japan. = Next year I will travel to Japan. | Next year I'm going to travel to Japan.
+Jag lovar att jag ska ringa. = I promise that I will call. | I promise I'll call.
+Det kanske regnar imorgon. = Maybe it will rain tomorrow. | It might rain tomorrow.
+Snart kommer jag att ha mer tid. = Soon I will have more time.
+Jag kommer inte att kunna komma på festen. = I won't be able to come to the party.
+Följer du med oss? = Are you coming with us? | Will you come with us?
+gaps:
+Det [kommer] att bli kallt. = It will be cold. ~ komma, kom
+Jag [ska] hjälpa dig. = I will help you. ~ skola, skulle ha
+Vi får [se]. = We'll see. ~ ser, sett
+
+--- lesson sv-b1-ifthen | If this, then that | 8
+note:
+**Om** means if. When the sentence starts with **om**, the main part begins with the verb: **om det regnar, stannar jag**.
+words:
+om = if | about
+ifall = in case | if
+så fort = as soon as
+att vinna = to win | win
+en chans = chance | a chance
+ett lotteri = lottery | a lottery
+att spara = to save | save
+att slösa = to waste | waste
+pengar = money
+ett mål = goal | aim | a goal
+att uppnå = to achieve | to reach | achieve
+en ansträngning = effort | an effort
+sentences:
+Om jag har tid hjälper jag dig. = If I have time, I will help you.
+Om jag sparar kan jag resa. = If I save, I can travel.
+Om du inte pluggar klarar du inte provet. = If you don't study, you won't pass the test.
+Vi åker till sjön om solen skiner. = We'll go to the lake if the sun shines.
+Jag ringer så fort jag kommer fram. = I will call as soon as I arrive. | I'll call as soon as I get there.
+Slösa inte alla dina pengar. = Don't waste all your money.
+gaps:
+Om det [regnar] stannar jag. = If it rains, I'll stay. ~ regna, regnat
+Om jag har tid [kommer] jag. = If I have time, I'll come. ~ jag kommer, komma
+[Om] du vill kan du följa med. = If you want, you can come along. ~ Men, Eller
+
+--- lesson sv-b1-planning | Making arrangements | 8
+note:
+**Ska vi ses?** means shall we meet? To accept: **absolut**, **det går bra**.
+words:
+att ses = to meet | to see each other
+en kalender = calendar | a calendar
+okej då = all right then | OK then
+absolut = absolutely | definitely
+att bjuda = to invite | to offer | invite
+en inbjudan = invitation | an invitation
+att ställa in = to cancel | cancel
+tillgänglig = available
+en plan = plan | a plan
+att bekräfta = to confirm | confirm
+nästa vecka = next week
+säg till = let me know | tell me
+sentences:
+Ska vi ses på fredag klockan sex? = Shall we meet on Friday at six?
+Förlåt, jag kan inte. = Sorry, I can't.
+Säg till om dina planer ändras. = Let me know if your plans change.
+Jag vill bjuda dig på min fest. = I want to invite you to my party.
+Jag måste ställa in mötet. = I have to cancel the meeting.
+Det går bra, vi ses nästa vecka. = That's fine, see you next week. | OK, see you next week.
+gaps:
+Ska [vi] ses? = Shall we meet? ~ oss, vår
+Jag måste ställa [in] mötet. = I have to cancel the meeting. ~ ut, av
+Vi ses [nästa] vecka. = See you next week. ~ nära, näst
+
+=== unit wishes | Reasons and wishes | Because, that, and word order in clauses.
+
+--- lesson sv-b1-because | Because and that | 9
+note:
+After **eftersom** (because) and **att** (that), **inte** comes **before** the verb: **eftersom jag inte vill**.
+words:
+eftersom = because | since
+att jag = that I
+för att = because | in order to
+fast = although | but
+därför = therefore | that's why
+ändå = anyway | still
+jag hoppas = I hope
+förlåt mig = forgive me | I'm sorry
+anledningen = the reason | reason
+i tid = on time | in time
+att skynda sig = to hurry | hurry up
+att missa = to miss | miss
+sentences:
+Jag stannar hemma eftersom jag är trött. = I am staying at home because I am tired. | I'm staying home because I'm tired.
+Jag hoppas att du mår bra. = I hope that you are well. | I hope you're well.
+Fast det är dyrt tycker jag om det. = Although it is expensive, I like it.
+Jag var trött, därför gick jag. = I was tired, that's why I left.
+Han missade bussen eftersom han var sen. = He missed the bus because he was late.
+Det regnar, men jag går ut ändå. = It's raining, but I'm going out anyway. | It is raining, but I am still going out.
+gaps:
+Jag kommer inte eftersom jag [är] sjuk. = I'm not coming because I'm ill. ~ vara, varit
+Han säger att han [inte] kan. = He says that he can't. ~ nej, ingen
+Jag hoppas [att] du kommer. = I hope you come. ~ om, som
+
+--- lesson sv-b1-feelings | Feelings | 9
+note:
+**Glad över** happy about, **stolt över** proud of, **arg på** angry with.
+words:
+jag är glad = I am happy | I'm glad
+jag blir irriterad = I get annoyed
+jag oroar mig = I am worried | I worry
+ledsen = sad | sorry
+lycklig = happy | lucky
+arg = angry
+nervös = nervous
+rädslan = the fear | fear
+stolt = proud
+tråkig = boring
+ivrig = eager | excited
+ett leende = smile | a smile
+sentences:
+Jag är glad att du är här. = I am glad that you are here. | I'm glad you're here.
+Jag oroar mig eftersom du inte sover. = I am worried because you don't sleep.
+Jag är väldigt stolt över dig. = I am very proud of you.
+Jag är rädd för stora hundar. = I am afraid of big dogs.
+Min syster är arg på mig. = My sister is angry with me.
+Jag ser fram emot semestern. = I am looking forward to the holiday. | I'm looking forward to the vacation.
+gaps:
+Jag är rädd [för] spindlar. = I'm afraid of spiders. ~ av, på
+Hon är arg [på] mig. = She is angry with me. ~ med, av
+Jag ser fram [emot] helgen. = I'm looking forward to the weekend. ~ till, mot
+
+--- lesson sv-b1-advice | Giving advice | 9
+note:
+**Du borde** means you should. **Om jag var du** means if I were you.
+words:
+du borde = you should
+om jag var du = if I were you
+jag skulle = I would
+ett råd = advice | a piece of advice
+ett tips = tip | a tip
+att koppla av = to relax | relax
+att sova tillräckligt = to sleep enough
+att vara försiktig = to be careful | be careful
+att undvika = to avoid | avoid
+stressen = the stress | stress
+att ta hand om sig = to take care of oneself | to look after yourself
+det är viktigt = it is important | it's important
+sentences:
+Du borde vila mer. = You should rest more.
+Det är viktigt att sova tillräckligt. = It is important to sleep enough. | It's important to get enough sleep.
+Du borde gå till läkaren. = You should go to the doctor.
+Om jag var du skulle jag inte gå. = If I were you, I wouldn't go.
+Tack för tipset. = Thanks for the tip.
+Man bör undvika stress. = One should avoid stress. | You should avoid stress.
+gaps:
+Du [borde] dricka mer. = You should drink more. ~ böra, bört
+Det är viktigt [att] träna. = It is important to exercise. ~ för, till
+Jag [skulle] inte göra det. = I wouldn't do that. ~ ska, skola
+
+=== unit opinions | Opinions | Agreeing, disagreeing and reporting.
+
+--- lesson sv-b1-think | What I think | 8
+note:
+Swedish has three words for think: **tycker** (opinion), **tror** (belief), **tänker** (using your head).
+words:
+jag tycker = I think | in my view
+jag tror = I think | I believe
+enligt mig = in my opinion
+jag håller med = I agree
+jag håller inte med = I disagree | I don't agree
+dock = however
+även om = even if | even though
+nämligen = you see | namely
+sanningen = the truth | truth
+en lögn = lie | a lie
+det beror på = it depends
+självklart = of course | obviously
+sentences:
+Jag tror att du har rätt. = I think that you are right. | I think you're right.
+Enligt mig är det en bra idé. = In my opinion it is a good idea.
+Jag håller inte med dig. = I don't agree with you. | I disagree with you.
+Även om det är dyrt vill jag ha det. = Even if it is expensive, I want it.
+Jag tror inte att det är sant. = I don't think it is true. | I don't think it's true.
+Det beror på hur mycket tid du har. = It depends on how much time you have.
+gaps:
+Jag håller [med]. = I agree. ~ till, för
+Det beror [på]. = It depends. ~ av, om
+Jag [tror] att det regnar. = I think it's raining. ~ tänka, trott
+
+--- lesson sv-b1-media | News and media | 8
+note:
+**Enligt** means according to.
+words:
+nyheterna = the news | news
+tidningen = the newspaper | newspaper
+tv = television | TV
+sociala medier = social media
+artikeln = the article | article
+enligt rapporten = according to the report
+han säger = he says
+att publicera = to publish | publish
+information = information
+en sändning = broadcast | a broadcast
+en intervju = interview | an interview
+att lita på = to trust | trust
+sentences:
+Enligt rapporten blir det kallt. = According to the report, it will be cold.
+Jag läser tidningen varje morgon. = I read the newspaper every morning.
+Min vän säger att han inte kommer. = My friend says that he is not coming.
+Jag litar inte på allt jag läser. = I don't trust everything I read.
+Jag såg en intressant intervju. = I saw an interesting interview.
+Hon lägger upp bilder på sociala medier. = She posts pictures on social media.
+gaps:
+Han säger att han [är] trött. = He says he is tired. ~ vara, varit
+Jag litar [på] dig. = I trust you. ~ i, till
+[Enligt] tidningen är det sant. = According to the paper it is true. ~ Utan, Under
+
+--- lesson sv-b1-environment | The environment | 8
+note:
+**Så att** means so that. **För att** + verb means in order to.
+words:
+miljön = the environment | environment
+föroreningar = pollution
+att återvinna = to recycle | recycle
+att skydda = to protect | protect
+plast = plastic
+energi = energy
+planeten = the planet | planet
+klimatförändringen = climate change
+dricksvatten = drinking water
+en lösning = solution | a solution
+kollektivtrafiken = public transport | public transportation
+så att = so that
+sentences:
+Vi måste skydda miljön. = We must protect the environment.
+Man ska återvinna plast. = You should recycle plastic. | Plastic should be recycled.
+Klimatförändringen är ett stort problem. = Climate change is a big problem.
+Jag tar bussen för att skydda miljön. = I take the bus to protect the environment.
+Jag släcker lampan för att spara energi. = I turn off the light to save energy.
+Det finns ingen enkel lösning. = There is no easy solution.
+gaps:
+Vi måste [återvinna] mer. = We must recycle more. ~ återvinner, återvunnit
+Jag kommer för [att] hjälpa. = I'm coming to help. ~ om, och
+Det finns [ingen] enkel lösning. = There is no easy solution. ~ inget, inte
+
+=== unit life | Life and work | Interviews, complaints and polite requests.
+
+--- lesson sv-b1-interview | A job interview | 9
+note:
+**I tre år** means for three years: **jag har jobbat här i tre år**.
+words:
+i tre år = for three years
+erfarenhet = experience
+ett cv = CV | a resume
+tjänsten = the position | the job
+färdigheter = skills
+pålitlig = reliable
+motiverad = motivated
+ett lag = team | a team
+att söka jobbet = to apply for the job
+att anställa = to hire | to employ | hire
+en anställningsintervju = job interview
+en utbildning = education | training | an education
+sentences:
+Jag har arbetat på ett hotell i tre år. = I have worked in a hotel for three years. | I've been working at a hotel for three years.
+Jag har erfarenhet av kunder. = I have experience with customers.
+Jag vill söka tjänsten. = I want to apply for the position. | I would like to apply for the job.
+Jag är pålitlig och motiverad. = I am reliable and motivated.
+Jag tycker om att arbeta i lag. = I like working in a team. | I like teamwork.
+När kan du börja? = When can you start?
+gaps:
+Jag [har] arbetat här länge. = I have worked here for a long time. ~ ha, är
+Jag har erfarenhet [av] det. = I have experience of that. ~ om, till
+De har [anställt] mig. = They have hired me. ~ anställa, anställde
+
+--- lesson sv-b1-problems | Solving problems | 9
+note:
+To complain politely: **ursäkta, det är ett problem med…** and **skulle ni kunna…?**
+words:
+ett klagomål = complaint | a complaint
+en återbetalning = refund | a refund
+trasig = broken
+det fungerar inte = it does not work | it doesn't work
+skulle du kunna = could you
+att lämna tillbaka = to return | to give back
+ett fel = mistake | fault | an error
+att laga = to fix | to repair | to make
+garantin = the guarantee | the warranty
+servicen = the service | service
+ursäkta mig = excuse me
+genast = immediately | at once
+sentences:
+Ursäkta, duschen är trasig. = Excuse me, the shower is broken.
+Skulle du kunna hjälpa mig? = Could you help me?
+Jag vill lämna tillbaka de här skorna. = I want to return these shoes. | I would like to return these shoes.
+Jag vill ha pengarna tillbaka. = I want my money back. | I would like a refund.
+Stolen är trasig. = The chair is broken.
+De har inte lagat den än. = They haven't fixed it yet.
+gaps:
+[Skulle] du kunna upprepa? = Could you repeat? ~ Skola, Skall
+Jag vill lämna [tillbaka] den. = I want to return it. ~ bakom, igår
+Det är inte klart [än]. = It isn't ready yet. ~ redan, nu
+
+--- lesson sv-b1-wouldlike | Dreams | 9
+note:
+**Skulle** + verb means would. **Om jag hade pengar skulle jag resa.**
+words:
+jag skulle vilja = I would like | I'd like
+du skulle kunna = you could
+att resa = to travel | travel
+en dröm = dream | a dream
+hela världen = the whole world
+en dag = one day | a day
+omöjlig = impossible
+möjlig = possible
+friheten = freedom | the freedom
+att våga = to dare | dare
+att förverkliga = to fulfil | to make come true
+utomlands = abroad
+sentences:
+Jag skulle vilja bo utomlands. = I would like to live abroad. | I'd love to live abroad.
+Om jag hade mer pengar skulle jag resa jorden runt. = If I had more money, I would travel around the world.
+En dag ska jag förverkliga min dröm. = One day I will make my dream come true.
+Skulle du kunna stänga dörren? = Could you close the door?
+Jag skulle köpa ett hus vid havet. = I would buy a house by the sea.
+Ingenting är omöjligt. = Nothing is impossible.
+gaps:
+Om jag [hade] tid skulle jag komma. = If I had time, I would come. ~ har, haft
+Jag [skulle] gärna resa. = I would love to travel. ~ ska, skola
+Det [vore] kul. = That would be fun. ~ vara, varit

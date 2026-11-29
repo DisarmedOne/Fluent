@@ -1,0 +1,465 @@
+# Dutch B1. Adds units to nl.course.
+
+=== placement
+? "Vroeger woonde ik in Gouda" means…
+- I will live in Gouda.
+* I used to live in Gouda.
+- I want to live in Gouda.
+- Live in Gouda!
+unit: memories
+why: Vroeger means in the past, and woonde is the simple past.
+? Choose the right word: "Ik blijf thuis omdat ik ziek ___."
+- heb
+* ben
+- is
+- zijn
+unit: wishes
+why: After omdat the verb goes to the end.
+
+=== unit memories | Memories | The simple past and telling stories.
+
+--- lesson nl-b1-childhood | When I was a child | 8
+note:
+The simple past adds **-te(n)** or **-de(n)**: **ik woonde**, **wij speelden**. Some change vowel: **ik was, ik ging, ik had**.
+
+For a period in the past use **toen**: **toen ik klein was**.
+words:
+toen ik klein was = when I was little | when I was small
+ik speelde = I played | I used to play
+ik woonde = I lived | I used to live
+ik ging = I went | I used to go
+vroeger = in the past | formerly | before
+het dorp = village | the village
+de herinnering = memory | the memory
+de jeugd = youth | childhood | the youth
+het speelgoed = toys | toy | the toys
+elke zomer = every summer
+destijds = back then | at that time
+de speeltuin = playground | the playground
+sentences:
+Toen ik klein was, woonde ik in een dorp. = When I was little, I lived in a village.
+Elke zomer gingen we naar zee. = Every summer we went to the sea.
+Mijn oma had een grote tuin. = My grandmother had a big garden.
+Vroeger speelde ik vaak voetbal. = I often used to play football. | In the past I often played soccer.
+Ik heb veel herinneringen aan mijn jeugd. = I have many memories of my childhood.
+Destijds was alles anders. = Back then everything was different.
+gaps:
+Toen ik klein [was], had ik een hond. = When I was little, I had a dog. ~ ben, waren
+Vroeger [woonde] ik in Delft. = I used to live in Delft. ~ woonden, woonst
+Wij [hadden] een kat. = We had a cat. ~ had, hadde
+
+--- lesson nl-b1-story | Telling a story | 8
+note:
+**Toen** is for one moment in the past; **als** or **wanneer** is for things that happen again and again.
+
+After **terwijl** the verb goes to the end.
+words:
+terwijl = while
+ineens = suddenly | all of a sudden
+uiteindelijk = in the end | eventually | finally
+in het begin = at first | at the beginning
+het verhaal = story | the story
+vertellen = to tell | tell
+gebeuren = to happen | happen
+merken = to notice | notice
+het geluid = sound | noise | the sound
+de verrassing = surprise | the surprise
+bang zijn = to be afraid | to be scared
+opeens = all at once | suddenly
+sentences:
+Het regende toen ik naar buiten ging. = It was raining when I went outside.
+Terwijl we aten, ging de telefoon. = While we were eating, the phone rang.
+In het begin begreep ik er niets van. = At first I did not understand any of it. | At first I didn't understand anything.
+Ineens hoorden we een geluid. = Suddenly we heard a noise. | All of a sudden we heard a sound.
+Ik merkte dat ik geen sleutels had. = I noticed that I had no keys.
+Wat is er gebeurd? = What happened? | What has happened?
+gaps:
+[Toen] ik aankwam, sliep hij. = When I arrived, he was sleeping. ~ Als, Wanneer
+Terwijl ik [las], sliep hij. = While I was reading, he slept. ~ lees, lezen
+Wat is er [gebeurd]? = What happened? ~ gebeuren, gebeurt
+
+--- lesson nl-b1-changes | Then and now | 8
+note:
+**Niet meer** means no longer, and **nog steeds** means still.
+words:
+niet meer = no longer | not any more
+nog steeds = still
+veranderen = to change | change
+verhuizen = to move house | to move
+opgroeien = to grow up | grow up
+de gewoonte = habit | custom | the habit
+de wijk = neighbourhood | neighborhood | district
+modern = modern
+rustig = quiet | calm
+druk verkeer = busy traffic | heavy traffic
+de bevolking = population | the population
+tegenwoordig = nowadays | these days
+sentences:
+Vroeger rookte ik, maar nu niet meer. = I used to smoke, but not any more.
+Ik woon nog steeds in dezelfde wijk. = I still live in the same neighbourhood.
+Vorig jaar zijn we naar de stad verhuisd. = Last year we moved to the city.
+Tegenwoordig heeft bijna iedereen een telefoon. = Nowadays almost everyone has a phone. | These days nearly everyone has a phone.
+Het dorp is erg veranderd. = The village has changed a lot.
+Mijn wijk was vroeger rustiger. = My neighbourhood used to be quieter. | My neighborhood was calmer before.
+gaps:
+Ik werk daar niet [meer]. = I no longer work there. ~ nog, steeds
+Ik leer nog [steeds] Nederlands. = I still learn Dutch. ~ meer, altijd weer
+We zijn naar Breda [verhuisd]. = We moved to Breda. ~ verhuizen, geverhuisd
+
+=== unit future | The future | Predictions, conditions and arrangements.
+
+--- lesson nl-b1-will | What will happen | 8
+note:
+**Zullen** + verb makes a promise or prediction: **ik zal bellen**. **Gaan** + verb is for plans.
+
+With a time word, the present is often enough.
+words:
+volgend jaar = next year
+binnenkort = soon | shortly
+ik zal = I will | I shall
+jij zult = you will
+hij zal = he will
+wij zullen = we will
+de toekomst = future | the future
+misschien = maybe | perhaps
+waarschijnlijk = probably | likely
+beloven = to promise | promise
+morgenmiddag = tomorrow afternoon
+zeker = certainly | sure
+sentences:
+Volgend jaar ga ik naar Japan reizen. = Next year I am going to travel to Japan.
+Ik beloof je dat ik zal bellen. = I promise you that I will call. | I promise I'll call you.
+Misschien gaat het morgen regenen. = Maybe it will rain tomorrow. | Perhaps it'll rain tomorrow.
+Binnenkort heb ik meer tijd. = Soon I will have more time.
+Ik zal niet naar het feest kunnen komen. = I won't be able to come to the party.
+Ga je met ons mee? = Are you coming with us? | Will you come with us?
+gaps:
+Ik [zal] je helpen. = I will help you. ~ zult, zullen
+Wij [zullen] zien. = We will see. ~ zal, zult
+Hij gaat morgen [koken]. = He is going to cook tomorrow. ~ kookt, gekookt
+
+--- lesson nl-b1-ifthen | If this, then that | 8
+note:
+**Als** means if. The verb goes to the end, and the next part starts with a verb: **als het regent, blijf ik thuis**.
+words:
+als = if | when | as
+mocht = should | if by chance
+zodra = as soon as
+winnen = to win | win
+de kans = chance | opportunity | the chance
+de loterij = lottery | the lottery
+sparen = to save | save
+uitgeven = to spend | to publish | spend
+het geld = money | the money
+het doel = goal | aim | target
+bereiken = to reach | to achieve | achieve
+de moeite = effort | trouble | the effort
+sentences:
+Als ik tijd heb, help ik je. = If I have time, I will help you. | When I have time, I help you.
+Als ik spaar, kan ik reizen. = If I save, I can travel.
+Als je niet leert, slaag je niet. = If you don't study, you won't pass.
+We gaan naar het meer als de zon schijnt. = We'll go to the lake if the sun shines.
+Ik bel je zodra ik aankom. = I will call you as soon as I arrive.
+Geef niet al je geld uit. = Don't spend all your money.
+gaps:
+Als het [regent], blijf ik hier. = If it rains, I'll stay here. ~ regenen, geregend
+Als ik tijd heb, [kom] ik. = If I have time, I'll come. ~ ik kom, komen
+[Zodra] ik klaar ben, bel ik. = As soon as I'm ready, I'll call. ~ Omdat niet, Maar
+
+--- lesson nl-b1-planning | Making arrangements | 8
+note:
+**Afspreken** means to arrange to meet: **zullen we om zes uur afspreken?**
+
+To accept: **prima**, **is goed**, **afgesproken**.
+words:
+afspreken = to arrange to meet | to agree | to meet up
+de agenda = diary | agenda | calendar
+afgesproken = agreed | deal
+prima = fine | great
+uitnodigen = to invite | invite
+de uitnodiging = invitation | the invitation
+afzeggen = to cancel | to call off | cancel
+beschikbaar = available
+het plan = plan | the plan
+bevestigen = to confirm | confirm
+volgende week = next week
+laten weten = to let know
+sentences:
+Zullen we vrijdag om zes uur afspreken? = Shall we meet on Friday at six?
+Sorry, ik heb geen tijd. = Sorry, I don't have time. | I'm sorry, I have no time.
+Laat me weten als je plan verandert. = Let me know if your plan changes.
+Ik nodig je uit voor mijn feestje. = I'm inviting you to my party. | I invite you to my party.
+Ik moet de vergadering afzeggen. = I have to cancel the meeting.
+Prima, tot volgende week. = Great, see you next week. | Fine, until next week.
+gaps:
+[Zullen] we koffie drinken? = Shall we have coffee? ~ Zal, Zult
+Ik nodig je [uit]. = I'm inviting you. ~ aan, op
+[Laat] me weten. = Let me know. ~ Laten, Laatste
+
+=== unit wishes | Reasons and wishes | omdat, dat and polite wishes.
+
+--- lesson nl-b1-because | Because and that | 9
+note:
+**Omdat** (because) and **dat** (that) send the verb to the **end**: **ik blijf hier omdat ik moe ben**.
+
+**Want** also means because, but keeps normal order.
+words:
+omdat = because
+dat = that
+want = because | for
+hoewel = although | even though
+daarom = that's why | therefore
+toch = still | anyway | after all
+ik hoop = I hope
+het spijt me = I am sorry | I'm sorry
+de reden = reason | the reason
+op tijd = on time | in time
+zich haasten = to hurry | hurry up
+missen = to miss | miss
+sentences:
+Ik blijf thuis omdat ik moe ben. = I am staying at home because I am tired. | I'm staying home because I'm tired.
+Ik hoop dat het goed met je gaat. = I hope that you are well. | I hope you're well.
+Hoewel het duur is, vind ik het mooi. = Although it is expensive, I like it.
+Ik was moe, daarom ben ik weggegaan. = I was tired, that's why I left.
+Hij heeft de bus gemist omdat hij te laat was. = He missed the bus because he was late.
+Het regent, maar ik ga toch naar buiten. = It's raining, but I'm going out anyway. | It is raining, but I'm still going outside.
+gaps:
+Ik kom niet omdat ik ziek [ben]. = I'm not coming because I'm ill. ~ is, zijn
+Ik denk [dat] hij gelijk heeft. = I think that he is right. ~ omdat niet, wat voor
+Ik blijf, [want] het is koud. = I'm staying, because it is cold. ~ omdat, hoewel
+
+--- lesson nl-b1-feelings | Feelings | 9
+note:
+**Zin hebben in** means to feel like. **Trots op** is proud of, and **blij met** is happy with.
+words:
+ik ben blij = I am happy | I'm glad
+ik erger me = I am annoyed | I get annoyed
+ik maak me zorgen = I am worried | I'm worried
+verdrietig = sad
+gelukkig = happy | lucky | fortunately
+boos = angry | cross
+zenuwachtig = nervous
+de angst = fear | anxiety | the fear
+trots = proud
+saai = boring
+enthousiast = enthusiastic | excited
+de glimlach = smile | the smile
+sentences:
+Ik ben blij dat je er bent. = I am glad that you are here. | I'm glad you're here.
+Ik maak me zorgen omdat je niet slaapt. = I am worried because you don't sleep.
+Ik ben heel trots op je. = I am very proud of you.
+Ik ben bang voor grote honden. = I am afraid of big dogs.
+Mijn zus is boos op me. = My sister is angry with me.
+Ik heb zin in de vakantie. = I am looking forward to the holiday. | I'm looking forward to the vacation.
+gaps:
+Ik heb zin [in] koffie. = I feel like coffee. ~ op, aan
+Ik ben bang [voor] honden. = I'm afraid of dogs. ~ van de, bij
+Hij is trots [op] zijn zoon. = He is proud of his son. ~ over, met
+
+--- lesson nl-b1-advice | Giving advice | 9
+note:
+**Je zou … moeten** means you should. **Als ik jou was** means if I were you.
+
+**Om … te** + verb means in order to or to.
+words:
+je zou moeten = you should
+als ik jou was = if I were you
+ik zou = I would
+het advies = advice | the advice
+de tip = tip | the tip
+ontspannen = to relax | relaxed
+genoeg slapen = to sleep enough
+oppassen = to be careful | to watch out
+vermijden = to avoid | avoid
+de stress = stress | the stress
+goed voor jezelf zorgen = to take good care of yourself
+het is belangrijk = it is important | it's important
+sentences:
+Je zou meer moeten rusten. = You should rest more.
+Het is belangrijk om genoeg te slapen. = It is important to sleep enough. | It's important to get enough sleep.
+Je zou naar de dokter moeten gaan. = You should go to the doctor.
+Als ik jou was, zou ik niet gaan. = If I were you, I wouldn't go.
+Bedankt voor de tip. = Thanks for the tip.
+Je kunt stress beter vermijden. = You had better avoid stress. | It's better to avoid stress.
+gaps:
+Je [zou] meer moeten drinken. = You should drink more. ~ zal, zouden
+Het is belangrijk [om] te sporten. = It is important to exercise. ~ voor, aan
+Ik [zou] dat niet doen. = I wouldn't do that. ~ zul, zouden
+
+=== unit opinions | Opinions | Agreeing, disagreeing and reporting.
+
+--- lesson nl-b1-think | What I think | 8
+note:
+**Ik vind dat** and **ik denk dat** send the verb to the end.
+
+**Volgens mij** means in my opinion, and is followed directly by the verb.
+words:
+ik denk = I think
+ik vind = I think | I find
+volgens mij = in my opinion | I think
+ik ben het eens = I agree
+ik ben het oneens = I disagree
+echter = however
+zelfs als = even if
+namelijk = you see | namely
+de waarheid = truth | the truth
+de leugen = lie | the lie
+het hangt ervan af = it depends
+natuurlijk = of course | naturally
+sentences:
+Ik denk dat je gelijk hebt. = I think that you are right. | I think you're right.
+Volgens mij is dat een goed idee. = In my opinion that is a good idea. | I think that's a good idea.
+Ik ben het niet met je eens. = I don't agree with you. | I disagree with you.
+Zelfs als het duur is, wil ik het. = Even if it is expensive, I want it.
+Ik denk niet dat dat waar is. = I don't think that is true. | I don't think it's true.
+Het hangt ervan af hoeveel tijd je hebt. = It depends on how much time you have.
+gaps:
+Ik vind dat het goed [is]. = I think it is good. ~ zijn, ben
+Volgens [mij] is hij aardig. = In my opinion he is nice. ~ ik, mijn
+Ik ben het [eens]. = I agree. ~ een, alleen
+
+--- lesson nl-b1-media | News and media | 8
+note:
+To report speech: **hij zegt dat hij komt**.
+
+**Volgens** + noun means according to.
+words:
+het nieuws = news | the news
+de krant = newspaper | the newspaper
+de televisie = television | TV
+sociale media = social media
+het artikel = article | the article
+volgens het rapport = according to the report
+hij zegt = he says
+publiceren = to publish | publish
+de informatie = information | the information
+de uitzending = broadcast | programme | show
+het interview = interview | the interview
+vertrouwen = to trust | trust | confidence
+sentences:
+Volgens het rapport wordt het koud. = According to the report, it is going to be cold.
+Ik lees elke ochtend de krant. = I read the newspaper every morning.
+Mijn vriend zegt dat hij niet komt. = My friend says that he is not coming.
+Ik vertrouw niet alles wat ik lees. = I don't trust everything I read.
+Ik heb een interessante uitzending gezien. = I saw an interesting programme. | I watched an interesting show.
+Ze zet foto's op sociale media. = She posts photos on social media. | She puts photos on social media.
+gaps:
+Hij zegt dat hij moe [is]. = He says he is tired. ~ ben, zijn
+[Volgens] de krant is het waar. = According to the newspaper it is true. ~ Zonder, Tijdens niet
+Ik vertrouw [hem]. = I trust him. ~ hij, zijn
+
+--- lesson nl-b1-environment | The environment | 8
+note:
+**Zodat** (so that) sends the verb to the end. **Om … te** means in order to.
+words:
+het milieu = environment | the environment
+de vervuiling = pollution | the pollution
+recyclen = to recycle | recycle
+beschermen = to protect | protect
+het plastic = plastic | the plastic
+de energie = energy | the energy
+de aarde = earth | the earth
+de klimaatverandering = climate change
+het drinkwater = drinking water
+de oplossing = solution | the solution
+het openbaar vervoer = public transport | public transportation
+zodat = so that
+sentences:
+We moeten het milieu beschermen. = We must protect the environment.
+Je moet plastic recyclen. = You have to recycle plastic. | Plastic should be recycled.
+Klimaatverandering is een groot probleem. = Climate change is a big problem.
+Ik neem de bus om het milieu te beschermen. = I take the bus to protect the environment.
+Ik doe het licht uit om energie te besparen. = I turn off the light to save energy.
+Er is geen makkelijke oplossing. = There is no easy solution.
+gaps:
+We moeten meer [recyclen]. = We must recycle more. ~ gerecycled, recyclet
+Ik kom [om] te helpen. = I'm coming to help. ~ voor, zodat
+Er is [geen] makkelijke oplossing. = There is no easy solution. ~ niet, nee
+
+=== unit life | Life and work | Interviews, complaints and polite requests.
+
+--- lesson nl-b1-interview | A job interview | 9
+note:
+**Al** + present means have been doing for: **ik werk hier al drie jaar**.
+words:
+al drie jaar = for three years already | for three years
+de ervaring = experience | the experience
+het cv = CV | resume
+de functie = position | role | function
+de vaardigheden = skills | abilities
+betrouwbaar = reliable | trustworthy
+gemotiveerd = motivated
+het team = team | the team
+solliciteren = to apply | apply for a job
+aannemen = to hire | to accept | to assume
+het sollicitatiegesprek = job interview
+de opleiding = education | training | course
+sentences:
+Ik werk al drie jaar in een hotel. = I have been working in a hotel for three years. | I've worked in a hotel for three years.
+Ik heb ervaring met klanten. = I have experience with customers.
+Ik wil graag op deze functie solliciteren. = I would like to apply for this position. | I'd like to apply for this job.
+Ik ben betrouwbaar en gemotiveerd. = I am reliable and motivated.
+Ik werk graag in een team. = I like working in a team. | I like teamwork.
+Wanneer kunt u beginnen? = When can you start?
+gaps:
+Ik werk hier [al] een jaar. = I have worked here for a year. ~ voor, sinds
+Ik wil [graag] solliciteren. = I would like to apply. ~ leuk, goed
+Wij hebben haar [aangenomen]. = We have hired her. ~ aannemen, geaannemen
+
+--- lesson nl-b1-problems | Solving problems | 9
+note:
+To complain politely: **neem me niet kwalijk, er is een probleem met…** and **zou u … kunnen?**
+
+**Nog niet** means not yet.
+words:
+de klacht = complaint | the complaint
+de terugbetaling = refund | the refund
+kapot = broken
+dat gaat niet = that does not work | that's not possible
+zou u kunnen = could you
+terugbrengen = to bring back | to return | return
+de fout = mistake | error | the mistake
+repareren = to repair | to fix
+de garantie = guarantee | warranty
+de service = service | the service
+neem me niet kwalijk = excuse me | pardon me
+meteen = immediately | at once
+sentences:
+Neem me niet kwalijk, de douche is kapot. = Excuse me, the shower is broken.
+Zou u me kunnen helpen? = Could you help me?
+Ik wil deze schoenen terugbrengen. = I would like to return these shoes. | I want to return these shoes.
+Ik wil graag mijn geld terug. = I would like my money back. | I'd like a refund.
+De stoel is kapot. = The chair is broken.
+Ze hebben het nog niet gerepareerd. = They haven't repaired it yet. | They have not fixed it yet.
+gaps:
+[Zou] u dat kunnen herhalen? = Could you repeat that? ~ Zal, Zouden
+Ik breng het overhemd [terug]. = I am returning the shirt. ~ weg naar, achter
+Het is nog [niet] klaar. = It isn't ready yet. ~ geen, nee
+
+--- lesson nl-b1-wouldlike | Dreams | 9
+note:
+**Zou** + verb at the end means would. **Als ik geld had, zou ik reizen.**
+words:
+ik zou willen = I would like | I would want
+je zou kunnen = you could
+reizen = to travel | travel
+de droom = dream | the dream
+de hele wereld = the whole world
+op een dag = one day | some day
+onmogelijk = impossible
+mogelijk = possible
+de vrijheid = freedom | liberty
+durven = to dare | dare
+waarmaken = to fulfil | to make come true
+het buitenland = abroad | foreign countries
+sentences:
+Ik zou graag in het buitenland wonen. = I would like to live abroad. | I'd love to live abroad.
+Als ik meer geld had, zou ik de wereld rondreizen. = If I had more money, I would travel around the world.
+Op een dag zal ik mijn droom waarmaken. = One day I will make my dream come true.
+Zou je de deur dicht kunnen doen? = Could you close the door?
+Ik zou een huis aan zee kopen. = I would buy a house by the sea.
+Niets is onmogelijk. = Nothing is impossible.
+gaps:
+Als ik tijd [had], kwam ik. = If I had time, I would come. ~ heb, hebben
+Ik [zou] graag reizen. = I would like to travel. ~ zal, zult
+Dat [zou] leuk zijn. = That would be nice. ~ zul, zullen

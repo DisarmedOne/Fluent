@@ -1,0 +1,446 @@
+# Finnish for English speakers.
+course fi | Finnish | Suomi | fi-FI
+about: Spoken by about 5 million people in Finland. It is not related to English or Swedish, but it is spelled exactly as it sounds and has no articles or genders.
+hello: Hei!
+
+=== placement
+? How do you say "thank you"?
+- hei
+* kiitos
+- anteeksi
+- ole hyvä
+unit: first
+why: Kiitos is thank you.
+? "Minun nimeni on Elsa" means…
+- I like Elsa.
+* My name is Elsa.
+- I call Elsa.
+- I am hot, Elsa.
+unit: first
+why: Nimi is name, and nimeni is my name.
+? Choose the right word: "Haluaisin ___, kiitos."
+* kahvin
+- kahvissa
+- kahvilla
+- kahvista
+unit: cafe
+why: After haluaisin, the thing you order takes -n.
+? "Paljonko se maksaa?" means…
+- Where is it?
+- What time is it?
+* How much is it?
+- How are you?
+unit: cafe
+why: Maksaa is costs.
+? "Siskoni on pitkä." Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: Sisko is sister.
+? Choose the right word: "Me ___ suomea."
+- puhun
+* puhumme
+- puhuu
+- puhuvat
+unit: daily
+why: Me (we) takes the ending -mme.
+? Choose the right word: "Minä ___ juo olutta."
+- ei
+* en
+- et
+- eivät
+unit: daily
+why: Not is a verb in Finnish, and with minä it is en.
+? "Missä asema on?" asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: Missä is where.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson fi-hello | Hello and goodbye | 5
+note:
+Finnish is spelled the way it sounds, with the stress always on the first syllable. **Ä** and **ö** are separate letters, and double letters are said longer.
+
+**Hei** works at any time of day, with almost anyone. **Moi** is even more casual.
+words:
+hei = hello | hi
+näkemiin = goodbye | bye
+huomenta = good morning
+hyvää yötä = good night
+kiitos = thank you | thanks
+ole hyvä = here you are | you're welcome
+kyllä = yes
+ei = no
+sentences:
+Hei, huomenta! = Hello, good morning! | Hi, good morning!
+Näkemiin ja kiitos! = Goodbye and thank you! | Bye and thanks!
+Kyllä, kiitos. = Yes, please. | Yes, thank you.
+Ei, kiitos. = No, thank you. | No, thanks.
+Hyvää yötä, Elsa. = Good night, Elsa.
+Hei, Oskar! Mitä kuuluu? = Hello, Oskar! How are you? | Hi, Oskar! How are you?
+gaps:
+Mitä [kuuluu]? = How are you? ~ kuulu, kuulee
+Ei, [kiitos]. = No, thank you. ~ hei, kyllä
+Hyvää [yötä]. = Good night. ~ yö, yöt
+
+--- lesson fi-name | Who are you? | 6
+note:
+Verbs change with the person: **minä olen, sinä olet, hän on**. **Hän** means both he and she.
+words:
+minä = I
+sinä = you
+minä olen = I am | I'm
+sinä olet = you are | you're
+minun nimeni on = my name is
+mikä sinun nimesi on? = what is your name? | what's your name?
+hauska tutustua = nice to meet you | pleased to meet you
+ja = and
+sentences:
+Minun nimeni on Elsa. = My name is Elsa. | I am called Elsa. | I'm Elsa. | I am Elsa.
+Mikä sinun nimesi on? = What is your name? | What's your name?
+Minä olen Oskar. = I am Oskar. | I'm Oskar.
+Oletko sinä Elsa? = Are you Elsa?
+Hauska tutustua, Elsa. = Nice to meet you, Elsa. | Pleased to meet you, Elsa.
+Minä olen Elsa ja sinä olet Oskar. = I am Elsa and you are Oskar. | I'm Elsa and you're Oskar.
+gaps:
+Minä [olen] Elsa. = I am Elsa. ~ olet, on
+Mikä sinun [nimesi] on? = What is your name? ~ nimeni, nimi
+Minun nimeni on Elsa [ja] sinun nimesi on Oskar. = My name is Elsa and your name is Oskar. ~ mutta, tai
+
+--- lesson fi-from | Where are you from? | 6
+note:
+**Olen kotoisin** + **-sta/-stä** means I come from: **olen kotoisin Suomesta**. Endings follow the word's vowels: a word with **a, o, u** takes **-sta**, others **-stä**.
+
+Languages and nationalities are written in lower case: **suomi**, **englanti**.
+words:
+mistä = where from | from where
+olen kotoisin = I come from | I am from | I'm from
+Suomi = Finland
+Englanti = England
+englanniksi = in English
+suomea = Finnish | Finnish language
+myös = also | too
+mutta = but
+sentences:
+Olen kotoisin Suomesta. = I come from Finland. | I am from Finland. | I'm from Finland.
+Mistä sinä olet kotoisin? = Where do you come from? | Where are you from?
+Olen kotoisin Englannista. = I come from England. | I am from England. | I'm from England.
+Oskar on suomalainen. = Oskar is Finnish.
+Olen englantilainen, mutta puhun suomea. = I am English, but I speak Finnish. | I'm English, but I speak Finnish.
+Minäkin olen kotoisin Suomesta. = I also come from Finland. | I'm from Finland too. | I come from Finland too.
+gaps:
+Olen kotoisin [Englannista]. = I come from England. ~ Englanti, Englannissa
+Mistä sinä [olet] kotoisin? = Where do you come from? ~ olen, on
+Puhun suomea, [mutta] en ruotsia. = I speak Finnish, but not Swedish. ~ ja, tai
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson fi-order | Ordering | 6
+note:
+There is no "a" or "the": **kahvi** is coffee, a coffee or the coffee.
+
+**Haluaisin** is a polite I would like. The thing you order takes **-n**: **haluaisin kahvin**.
+words:
+kahvi = coffee
+tee = tea
+vesi = water
+maito = milk
+haluaisin = I would like | I'd like
+kanssa = with
+ilman = without
+lasku = the bill | the check | bill
+sentences:
+Haluaisin kahvin, kiitos. = I would like a coffee, please. | I'd like a coffee, please.
+Tee maidon kanssa, kiitos. = A tea with milk, please. | Tea with milk, please.
+Kahvi ilman sokeria, kiitos. = A coffee without sugar, please. | Coffee without sugar, please.
+Saisinko vettä? = Can I have some water? | May I have some water?
+Lasku, kiitos. = The bill, please. | The check, please.
+Saako olla muuta? = Anything else? | Something else?
+gaps:
+Tee [maidon] kanssa. = A tea with milk. ~ maito, maitoa
+Haluaisin [kahvin]. = I would like a coffee. ~ kahvissa, kahvista
+Kahvi [ilman] sokeria. = A coffee without sugar. ~ kanssa, kanssani
+
+--- lesson fi-numbers | Numbers and prices | 7
+note:
+One to ten: **yksi, kaksi, kolme, neljä, viisi, kuusi, seitsemän, kahdeksan, yhdeksän, kymmenen**. After a number the noun takes **-a** or **-ä**: **kaksi kahvia**, **viisi euroa**.
+words:
+yksi = one
+kaksi = two
+kolme = three
+neljä = four
+viisi = five
+kuusi = six
+seitsemän = seven
+kahdeksan = eight
+yhdeksän = nine
+kymmenen = ten
+paljonko se maksaa? = how much is it? | how much does it cost? | how much is that?
+euro = euro | a euro
+sentences:
+Paljonko kahvi maksaa? = How much is the coffee? | How much does the coffee cost?
+Se maksaa kaksikymmentä euroa. = It costs twenty euros. | That is twenty euros.
+Kaksi kahvia, kiitos. = Two coffees, please.
+Kolme teetä ja yksi vesi. = Three teas and a water. | Three teas and one water.
+Se tekee kymmenen euroa. = That will be ten euros. | That is ten euros.
+Haluan viisi. = I want five. | I would like five.
+gaps:
+Se [maksaa] kymmenen euroa. = It costs ten euros. ~ maksan, maksat
+Kolme teetä [ja] yksi vesi. = Three teas and a water. ~ tai, mutta
+Kuusi, seitsemän, [kahdeksan]. = Six, seven, eight. ~ yhdeksän, viisi
+
+--- lesson fi-likes | What you like | 6
+note:
+**Pidän** (I like) takes **-sta/-stä**: **pidän kahvista**. Not is a verb with its own endings: **en pidä** (I don't like), **et pidä** (you don't like).
+words:
+pidän = I like
+en pidä = I do not like | I don't like
+leipä = bread
+juusto = cheese
+viini = wine
+olut = beer
+paljon = very much | a lot | much
+pidätkö? = do you like?
+sentences:
+Pidän kahvista. = I like coffee.
+En pidä teestä. = I do not like tea. | I don't like tea.
+Pidän juustosta paljon. = I like cheese a lot. | I really like cheese. | I like cheese very much.
+Pidätkö viinistä? = Do you like wine?
+Pidän kissoista. = I like cats.
+Kyllä, todella paljon. = Yes, very much. | Yes, a lot.
+gaps:
+Minä [en] pidä oluesta. = I don't like beer. ~ et, ei
+[Pidätkö] leivästä? = Do you like bread? ~ Pidän, Pitää
+Pidän [juustosta]. = I like cheese. ~ juusto, juustoa
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson fi-family | Family | 6
+note:
+My is **minun**, and the noun takes **-ni**: **minun äitini**. Your is **sinun** with **-si**: **sinun äitisi**.
+
+In speech you will often hear **mun äiti**; Fluent teaches the written forms.
+words:
+äiti = mum | mom | mother
+isä = dad | father
+veli = brother
+sisko = sister
+poika = son | boy
+tytär = daughter
+minun = my
+sinun = your
+sentences:
+Minun äitini nimi on Anna. = My mum is called Anna. | My mother's name is Anna. | My mom is called Anna.
+Mikä sinun isäsi nimi on? = What is your dad called? | What is your father's name? | What's your dad's name?
+Minulla on veli ja sisko. = I have a brother and a sister. | I've got a brother and a sister.
+Minun vanhempani ovat kotoisin Tampereelta. = My parents come from Tampere. | My parents are from Tampere.
+Minun tyttäreni on todella kiltti. = My daughter is very kind. | My daughter is very nice.
+Elsa on Oskarin sisko. = Elsa is Oskar's sister.
+gaps:
+Minun [veljeni] nimi on Oskar. = My brother is called Oskar. ~ veli, veljesi
+Minun [vanhempani] ovat täällä. = My parents are here. ~ vanhemmat, vanhempasi
+Minulla [on] sisko. = I have a sister. ~ olen, olet
+
+--- lesson fi-describe | Describing people | 6
+note:
+Adjectives come before the noun and take the same ending: **kiltti mies**, **kiltit miehet**. After **ovat** (are), plural adjectives take **-a/-ä**: **lapset ovat nuoria**.
+words:
+pitkä = tall | long
+lyhyt = short
+kiltti = kind | nice
+nuori = young
+vanha = old
+todella = very | really
+mies = man | a man
+nainen = woman | a woman
+sentences:
+Minun veljeni on pitkä. = My brother is tall.
+Minun siskoni on lyhyt. = My sister is short.
+Nainen on todella kiltti. = The woman is very nice. | The woman is very kind.
+Lapset ovat nuoria. = The children are young. | The kids are young.
+Minun isäni on vanha. = My father is old. | My dad is old.
+Hän on kiltti mies. = He is a nice man. | He's a kind man. | He is a kind man.
+gaps:
+Lapset ovat [nuoria]. = The children are young. ~ nuori, nuoret
+Talo on [iso]. = The house is big. ~ isot, isoja
+Hän on [pitkä] mies. = He is a tall man. ~ pitkät, pitkiä
+
+--- lesson fi-have | Having and ages | 6
+note:
+Finnish has no verb for have: **minulla on** means I have, literally "at me is". For age: **olen kaksikymmentä vuotta vanha**.
+words:
+minulla on = I have | I've got
+sinulla on = you have | you've got
+hänellä on = he has | she has
+koira = dog | a dog
+kissa = cat | a cat
+talo = house | a house
+kaksikymmentä vuotta = twenty years | twenty years old
+kuinka vanha sinä olet? = how old are you?
+sentences:
+Minulla on koira. = I have a dog. | I've got a dog.
+Onko sinulla kissa? = Do you have a cat? | Have you got a cat?
+Elsalla on iso talo. = Elsa has a big house.
+Olen kaksikymmentä vuotta vanha. = I am twenty years old. | I am twenty. | I'm twenty.
+Kuinka vanha sinä olet? = How old are you?
+Minun poikani on kymmenen vuotta vanha. = My son is ten years old. | My son is ten.
+gaps:
+Oskarilla [on] kissa. = Oskar has a cat. ~ olen, ovat
+Minä [olen] kaksikymmentä vuotta vanha. = I am twenty. ~ on, olet
+[Minulla] on koira. = I have a dog. ~ Minä, Minun
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson fi-speak | Talking about yourself | 7
+note:
+Verbs take a personal ending: **puhun, puhut, puhuu, puhumme**. In is an ending too: **Helsingissä** (in Helsinki).
+words:
+puhua = to speak | speak
+tehdä töitä = to work | work
+oppia = to learn | learn
+minä puhun = I speak
+minä teen töitä = I work
+minä opin = I learn | I am learning
+me = we
+kotona = at home
+sentences:
+Puhun englantia ja suomea. = I speak English and Finnish.
+Puhutko suomea? = Do you speak Finnish?
+Minun isäni on töissä Helsingissä. = My father works in Helsinki. | My dad works in Helsinki.
+Me puhumme englantia. = We speak English.
+Opiskelen suomea. = I am learning Finnish. | I'm learning Finnish. | I learn Finnish. | I study Finnish.
+Elsa ja Oskar ovat töissä kahvilassa. = Elsa and Oskar work in a café. | Elsa and Oskar work at a cafe.
+gaps:
+Hän [puhuu] suomea. = He speaks Finnish. ~ puhun, puhua
+Me [puhumme] suomea. = We speak Finnish. ~ puhuu, puhua
+Minun siskoni asuu [Turussa]. = My sister lives in Turku. ~ Turku, Turkuun
+
+--- lesson fi-days | Days and time | 6
+note:
+Days: maanantai, tiistai, keskiviikko, torstai, perjantai, lauantai, sunnuntai. Add **-na** for on: **maanantaina**.
+
+Word order is free-er than in English: **tänään teen töitä** and **teen töitä tänään** both work.
+words:
+tänään = today
+huomenna = tomorrow
+maanantaina = on Monday
+perjantaina = on Friday
+lauantaina = on Saturday
+sunnuntaina = on Sunday
+aina = always
+joskus = sometimes
+sentences:
+Tänään on maanantai. = Today is Monday. | It is Monday today. | It's Monday today.
+Huomenna on lauantai. = Tomorrow is Saturday.
+Teen töitä perjantaina. | Perjantaina teen töitä. = I work on Friday. | I am working on Friday.
+Sunnuntaina minä opiskelen. = On Sunday I study. | I study on Sunday.
+Puhun aina suomea Elsan kanssa. = I always speak Finnish with Elsa.
+Joskus teen töitä lauantaisin. = Sometimes I work on Saturdays. | I sometimes work on Saturdays.
+gaps:
+Tänään [on] maanantai. = Today is Monday. ~ olen, ovat
+Teen töitä [perjantaina]. = I work on Friday. ~ perjantai, perjantaista
+Puhun [aina] suomea. = I always speak Finnish. ~ koskaan, tänään
+
+--- lesson fi-eat | Eating and living | 7
+note:
+**Asun** is I live somewhere. Many Finns end the week in the **sauna**.
+words:
+syödä = to eat | eat
+juoda = to drink | drink
+asua = to live | live
+minä syön = I eat
+minä juon = I drink
+minä asun = I live
+kaupunki = city | a city | town
+kala = fish
+sentences:
+Syön leipää ja juustoa. = I eat bread and cheese. | I am eating bread and cheese. | I'm eating bread and cheese.
+En juo olutta. = I do not drink beer. | I don't drink beer.
+Asun isossa kaupungissa. = I live in a big city. | I live in a big town.
+Missä sinä asut? = Where do you live?
+Perjantaina syömme kalaa. = On Friday we eat fish. | We eat fish on Friday. | We eat fish on Fridays.
+Minun vanhempani asuvat Oulussa. = My parents live in Oulu.
+gaps:
+Minä [asun] Lahdessa. = I live in Lahti. ~ asut, asuu
+Me [syömme] kalaa. = We eat fish. ~ syön, syödä
+Minä [en] juo maitoa. = I don't drink milk. ~ ei, et
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson fi-where | Where is it? | 6
+note:
+**Missä … on?** asks where something is. Place endings do the work of English prepositions: **vasemmalla** means on the left.
+words:
+missä on? = where is? | where is it?
+asema = the station | station
+hotelli = the hotel | hotel
+vessa = the toilet | toilet | the bathroom
+vasemmalla = on the left | left | to the left
+oikealla = on the right | right | to the right
+lähellä = near | nearby | close
+kaukana = far away | far
+sentences:
+Missä asema on? = Where is the station? | Where's the station?
+Missä vessa on? = Where is the toilet? | Where's the toilet? | Where is the bathroom?
+Hotelli on oikealla. = The hotel is on the right. | The hotel is to the right.
+Asema on lähellä. = The station is near. | The station is nearby. | The station is close.
+Onko se kaukana? = Is it far?
+Vessa on vasemmalla. = The toilet is on the left. | The bathroom is on the left.
+gaps:
+Missä hotelli [on]? = Where is the hotel? ~ olen, ovat
+Hotelli on [oikealla]. = The hotel is on the right. ~ oikea, oikeaan
+Onko se [kaukana]? = Is it far? ~ kauas, kaukaa
+
+--- lesson fi-need | Wanting and needing | 6
+note:
+After **haluan** (want), **voin** (can) and **täytyy** (must), the next verb stays in its basic form: **haluan matkustaa**.
+words:
+haluan = I want
+voin = I can
+tarvitsen = I need
+matkustaa = to go | to travel | go
+lippu = ticket | a ticket
+juna = train | a train
+bussi = bus | a bus
+taksi = a taxi | taxi
+sentences:
+Tarvitsen lipun. = I need a ticket.
+Haluan matkustaa Helsinkiin. = I want to go to Helsinki. | I want to travel to Helsinki.
+Voinko maksaa kortilla? = Can I pay by card? | May I pay by card?
+Tarvitsen taksin. = I need a taxi.
+Juna lähtee kello kymmenen. = The train leaves at ten. | The train leaves at ten o'clock.
+Missä bussi on? = Where is the bus? | Where's the bus?
+gaps:
+Haluan [mennä] kotiin. = I want to go home. ~ menen, meni
+[Voinko] maksaa täällä? = Can I pay here? ~ Voin, Voida
+Minä [tarvitsen] apua. = I need help. ~ tarvitset, tarvita
+
+--- lesson fi-plans | Making plans | 7
+note:
+Finnish has no future tense: the present covers it. **Huomenna menen rannalle** means tomorrow I am going to the beach. **Aion** means I intend to.
+words:
+aion = I will | I am going to | I'm going to | I intend to
+aiomme = we will | we are going to | we're going to
+rannalle = to the beach | the beach
+museo = the museum | museum
+tänä iltana = tonight | this evening
+yhdessä = together
+kivaa! = how fun! | great! | how nice!
+tule nyt! = come on!
+sentences:
+Aion mennä rannalle. = I am going to go to the beach. | I'm going to the beach. | I will go to the beach.
+Aiomme syödä yhdessä. = We are going to eat together. | We're going to eat together. | We will eat together.
+Menetkö museoon? = Are you going to the museum? | Will you go to the museum?
+Tänä iltana aion opiskella. = Tonight I am going to study. | I'm going to study tonight.
+Huomenna menemme rannalle. = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We will go to the beach tomorrow.
+Kivaa! Tule nyt! = How fun! Come on! | Great! Come on!
+gaps:
+Aion [uida]. = I am going to swim. ~ uin, ui
+Huomenna me [matkustamme]. = Tomorrow we will travel. ~ matkustan, matkustaa
+Menemme [museoon]. = We are going to the museum. ~ museo, museossa

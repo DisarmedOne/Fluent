@@ -1,0 +1,843 @@
+# Dutch A2. Adds units to nl.course.
+
+=== placement
+? "Ik sta om zeven uur op" means…
+- I go to bed at seven.
+* I get up at seven.
+- I have breakfast at seven.
+- I leave at seven.
+unit: routine
+why: Opstaan is to get up. The prefix op moves to the end.
+? Choose the right word: "Gisteren ___ ik naar de film gegaan."
+- heb
+* ben
+- was
+- zal
+unit: past
+why: Verbs of movement use zijn in the past: ik ben gegaan.
+
+=== unit routine | Daily routine | Separable verbs, the time and how often.
+
+--- lesson nl-a2-morning | My morning | 7
+note:
+Some verbs **split**: **opstaan** becomes **ik sta … op**.
+
+Reflexive verbs take **me, je, zich**: **ik was me**.
+words:
+ik sta op = I get up
+ik douche = I take a shower | I shower
+ik kleed me aan = I get dressed
+ik word wakker = I wake up
+ik ga naar bed = I go to bed
+het ontbijt = breakfast | the breakfast
+de lunch = lunch | the lunch
+het avondeten = dinner | the dinner | supper
+vroeg = early
+laat = late
+eerst = first | at first
+daarna = after that | afterwards | then
+sentences:
+Ik sta vroeg op. = I get up early.
+Eerst douche ik, daarna kleed ik me aan. = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+Hoe laat word je wakker? = What time do you wake up? | When do you wake up?
+Op zaterdag ga ik laat naar bed. = On Saturday I go to bed late. | I go to bed late on Saturdays.
+Het ontbijt is klaar. = Breakfast is ready.
+Mijn broer staat om zeven uur op. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+Ik sta vroeg [op]. = I get up early. ~ aan, uit
+Ik kleed [me] aan. = I get dressed. ~ je, zich
+Hij [staat] om acht uur op. = He gets up at eight. ~ sta, staan
+
+--- lesson nl-a2-time | Telling the time | 7
+note:
+**Hoe laat is het?** What time is it?
+
+Careful: **half vier** is half past **three**.
+words:
+het uur = hour | the hour
+de minuut = minute | the minute
+de klok = clock | the clock
+half vier = half past three | three thirty
+kwart over = quarter past
+kwart voor = quarter to
+de middag = afternoon | midday | the afternoon
+middernacht = midnight
+de week = week | the week
+de maand = month | the month
+nu = now
+straks = later | in a moment | soon
+sentences:
+Hoe laat is het? = What time is it? | What's the time?
+Het is half vier. = It is half past three. | It's half past three. | It's three thirty.
+Het is kwart over een. = It is a quarter past one. | It's quarter past one.
+Het is kwart voor vijf. = It is a quarter to five. | It's quarter to five.
+De les begint om negen uur. = The class starts at nine. | The lesson starts at nine o'clock.
+Ik heb nu geen tijd. = I don't have time now. | I do not have time right now.
+gaps:
+De film begint [om] acht uur. = The film starts at eight. ~ op, in
+Het is [half] drie. = It is half past two. ~ kwart, uur
+Hoe [laat] is het? = What time is it? ~ lang, tijd
+
+--- lesson nl-a2-often | How often | 6
+note:
+**Nooit** never, **vaak** often, **meestal** usually.
+
+**Er** appears in many sentences: **er zijn veel mensen**.
+words:
+nooit = never
+bijna altijd = almost always | nearly always
+vaak = often
+elke dag = every day | each day
+een keer = once | one time
+nog een keer = again | once more
+het weekend = weekend | the weekend
+de sport = sport | sports
+hardlopen = to run | to jog | running
+lezen = to read | read
+uitrusten = to rest | rest
+meestal = usually | mostly
+sentences:
+Ik eet nooit vlees. = I never eat meat.
+Ik sport elke dag. = I do sport every day. | I exercise every day. | I work out every day.
+In het weekend rust ik uit. = At the weekend I rest. | I rest on the weekend.
+Meestal lees ik voor het slapen. = I usually read before sleeping. | Usually I read before I sleep.
+Ik ga vaak 's ochtends hardlopen. = I often go running in the morning.
+Zeg het nog een keer, alsjeblieft. = Say it again, please. | Say that again, please.
+gaps:
+Ik drink [nooit] koffie. = I never drink coffee. ~ altijd, vaak
+Ik sport [elke] dag. = I do sport every day. ~ elk, alle
+Meestal [lees] ik 's avonds. = I usually read in the evening. ~ leest, lezen
+
+=== unit home | At home | Rooms, furniture and chores.
+
+--- lesson nl-a2-rooms | Rooms | 7
+note:
+**Er is** and **er zijn** mean there is and there are.
+
+**Boven** is upstairs and **beneden** downstairs.
+words:
+de keuken = kitchen | the kitchen
+de woonkamer = living room | the living room
+de slaapkamer = bedroom | the bedroom
+de eetkamer = dining room | the dining room
+de badkamer = bathroom | the bathroom
+de tuin = garden | the garden | yard
+de deur = door | the door
+het raam = window | the window
+de trap = stairs | staircase | the stairs
+boven = upstairs | above
+beneden = downstairs | below
+er is = there is
+sentences:
+Boven zijn er twee slaapkamers. = There are two bedrooms upstairs. | Upstairs there are two bedrooms.
+De keuken is beneden. = The kitchen is downstairs.
+Mijn appartement heeft een kleine tuin. = My flat has a small garden. | My apartment has a small garden.
+Doe het raam open, alsjeblieft. = Open the window, please.
+Is er hier een badkamer? = Is there a bathroom here?
+De woonkamer is heel groot. = The living room is very big.
+gaps:
+Er [zijn] drie deuren. = There are three doors. ~ is, ben
+De keuken [is] beneden. = The kitchen is downstairs. ~ zijn, bent
+[Het] raam is open. = The window is open. ~ De, Een het
+
+--- lesson nl-a2-furniture | Furniture | 7
+note:
+Dutch has vivid place verbs: things **staan** (stand), **liggen** (lie) or **hangen** (hang).
+
+**Op** on, **onder** under, **naast** next to, **achter** behind.
+words:
+de tafel = table | the table
+de stoel = chair | the chair
+het bed = bed | the bed
+de bank = sofa | couch | bank
+de kast = cupboard | wardrobe | the cupboard
+de lamp = lamp | the lamp
+de koelkast = fridge | refrigerator | the fridge
+op = on | on top of
+onder = under | underneath | below
+naast = next to | beside
+voor = in front of | for | before
+achter = behind
+sentences:
+De kat ligt onder de tafel. = The cat is under the table. | The cat is lying under the table.
+De lamp staat op de kast. = The lamp is on the cupboard. | The lamp is on top of the wardrobe.
+De stoel staat naast het bed. = The chair is next to the bed. | The chair is beside the bed.
+Er is melk in de koelkast. = There is milk in the fridge.
+De hond slaapt achter de bank. = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+Er staat niets voor de deur. = There is nothing in front of the door.
+gaps:
+Het boek [ligt] op tafel. = The book is on the table. ~ staat open, zit in
+De fles [staat] op tafel. = The bottle is on the table. ~ ligt open, zit aan
+De kat is [onder] de stoel. = The cat is under the chair. ~ boven, achterin
+
+--- lesson nl-a2-chores | Chores | 7
+note:
+**Moeten** means must: **ik moet schoonmaken**.
+
+**Even** softens a request: **kun je even helpen?**
+words:
+schoonmaken = to clean | clean
+wassen = to wash | wash
+koken = to cook | cook | to boil
+strijken = to iron | iron
+het afval = rubbish | trash | waste | garbage
+de kleren = clothes | the clothes
+de afwas = dishes | washing-up | the dishes
+ik moet = I must | I have to
+je moet = you must | you have to
+helpen = to help | help
+de vloer = floor | the floor
+vies = dirty | yucky
+sentences:
+Ik moet de keuken schoonmaken. = I have to clean the kitchen. | I must clean the kitchen.
+Kun je me helpen met de afwas? = Can you help me with the dishes?
+Je moet het afval buiten zetten. = You have to take out the rubbish. | You have to take out the trash.
+Mijn vader kookt heel goed. = My father cooks very well. | My dad cooks very well.
+De vloer is vies. = The floor is dirty.
+Op zondag was ik de kleren. = On Sunday I wash the clothes. | I wash the clothes on Sundays.
+gaps:
+Ik [moet] koken. = I have to cook. ~ moeten, moest morgen
+Ik moet [schoonmaken]. = I have to clean. ~ schoonmaak, schoongemaakt
+Kun je [me] helpen? = Can you help me? ~ ik, mijn
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson nl-a2-clothes | Clothes | 7
+note:
+**Dragen** means to wear and to carry.
+
+**Passen** means to try on, and also to fit.
+words:
+het overhemd = shirt | the shirt
+het T-shirt = t-shirt | tshirt
+de broek = trousers | pants | the trousers
+de rok = skirt | the skirt
+de jurk = dress | the dress
+de schoenen = shoes | the shoes
+de jas = coat | jacket | the coat
+de hoed = hat | the hat
+de trui = sweater | jumper | the sweater
+dragen = to wear | to carry | wear
+passen = to try on | to fit | try on
+de maat = size | the size | mate
+sentences:
+Ze draagt een mooie jurk. = She is wearing a pretty dress. | She's wearing a beautiful dress.
+Mag ik deze trui passen? = May I try on this sweater? | Can I try this jumper on?
+Ik heb een nieuwe jas nodig. = I need a new coat.
+Welke maat heeft u? = What size are you? | What size do you have?
+Deze schoenen zitten heel lekker. = These shoes are very comfortable.
+De broek is te lang. = The trousers are too long. | The pants are too long.
+gaps:
+Deze schoenen [zijn] duur. = These shoes are expensive. ~ is, bent
+Ze [draagt] een rok. = She is wearing a skirt. ~ dragen, draag
+Mag ik dit [passen]? = May I try this on? ~ pas, gepast
+
+--- lesson nl-a2-colours | Colours | 6
+note:
+After **is**, colours take no ending: **de jas is rood**.
+
+Before a de-word they add **-e**: **de rode jas**.
+words:
+rood = red
+blauw = blue
+groen = green
+geel = yellow
+zwart = black
+wit = white
+grijs = grey | gray
+bruin = brown
+oranje = orange
+roze = pink
+mooi = beautiful | pretty | nice
+lelijk = ugly
+sentences:
+De jurk is rood. = The dress is red.
+Ik wil graag de zwarte schoenen. = I would like the black shoes. | I'd like the black shoes.
+Mijn lievelingskleur is groen. = My favourite colour is green. | My favorite color is green.
+De lucht is blauw. = The sky is blue.
+Ik vind de grijze jas niet mooi. = I don't like the grey coat. | I do not like the gray coat.
+Wat een mooie rok! = What a pretty skirt! | What a beautiful skirt!
+gaps:
+De [rode] jas is nieuw. = The red coat is new. ~ rood, roden
+De jas is [wit]. = The coat is white. ~ witte, witten
+Wat een [mooie] jurk! = What a beautiful dress! ~ mooi, mooien
+
+--- lesson nl-a2-paying | At the shop | 7
+note:
+**Deze** goes with de-words and **dit** with het-words; **die** and **dat** mean that.
+
+**Te** means too: **te duur**.
+words:
+de winkel = shop | store | the shop
+de prijs = price | prize | the price
+duur = expensive
+goedkoop = cheap | inexpensive
+de pinpas = debit card | bank card
+het contante geld = cash
+het wisselgeld = change | the change
+de tas = bag | the bag
+het bonnetje = receipt | the receipt
+zoeken = to look for | to search | search
+betalen = to pay | pay
+te duur = too expensive
+sentences:
+Dat is te duur. = That is too expensive. | It's too expensive.
+Kan ik hier pinnen? = Can I pay by card here? | Can I use my debit card here?
+Ik betaal contant. = I am paying in cash. | I'm paying cash. | I pay in cash.
+Ik zoek een goedkoop overhemd. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+Mag ik het bonnetje? = May I have the receipt? | Can I have the receipt?
+Hier is uw wisselgeld. = Here is your change.
+gaps:
+[Deze] tas is duur. = This bag is expensive. ~ Dit, Deez
+[Dit] huis is oud. = This house is old. ~ Deze, Die een
+Ik [zoek] een jas. = I am looking for a coat. ~ zoekt, zoeken
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson nl-a2-market | At the market | 7
+note:
+After amounts, name the food directly: **een kilo appels**.
+
+**Hoeveel is het bij elkaar?** asks for the total.
+words:
+de appel = apple | the apple
+de citroen = lemon | the lemon
+de banaan = banana | the banana
+de tomaat = tomato | the tomato
+de aardappel = potato | the potato
+de ui = onion | the onion
+het ei = egg | the egg
+het vlees = meat | the meat
+de rijst = rice | the rice
+de kilo = kilo | kilogram | the kilo
+de liter = litre | liter | the litre
+vers = fresh
+sentences:
+Een kilo appels, alsjeblieft. = A kilo of apples, please.
+De eieren zijn vers. = The eggs are fresh.
+Ik heb uien en tomaten nodig. = I need onions and tomatoes.
+Hoeveel is het bij elkaar? = How much is it all together? | How much altogether?
+Ik eet geen vlees. = I don't eat meat. | I do not eat meat.
+Ik koop een liter melk. = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+De eieren [zijn] vers. = The eggs are fresh. ~ is, ben
+Ik eet [geen] vlees. = I eat no meat. ~ niet, nee
+Ik [koop] een citroen. = I am buying a lemon. ~ koopt, kopen
+
+--- lesson nl-a2-restaurant | At a restaurant | 7
+note:
+The waiter may ask **Wat mag het zijn?** Answer **voor mij de soep**.
+
+**Het voorgerecht** is the starter, **het toetje** dessert.
+words:
+het restaurant = restaurant | the restaurant
+de ober = waiter | the waiter
+de menukaart = menu | the menu
+de soep = soup | the soup
+de salade = salad | the salad
+het toetje = dessert | the dessert | pudding
+de reservering = reservation | booking | the reservation
+de fooi = tip | the tip
+voor mij = for me
+lekker = tasty | delicious | nice
+zout = salty | salt
+zoet = sweet
+sentences:
+Ik heb een reservering voor twee. = I have a reservation for two. | I have a booking for two.
+Mag ik de menukaart? = May I have the menu? | Can I have the menu?
+Voor mij de soep, alsjeblieft. = The soup for me, please. | For me, the soup, please.
+Als toetje wil ik graag een ijsje. = For dessert I would like an ice cream. | I'd like ice cream for dessert.
+Dit is echt lekker. = This is really delicious. | This is really tasty.
+De soep is te zout. = The soup is too salty.
+gaps:
+Ik heb [een] reservering. = I have a reservation. ~ geen een, de een
+Dit is [voor] mij. = This is for me. ~ aan, om
+De soep [is] lekker. = The soup is tasty. ~ zijn, ben
+
+--- lesson nl-a2-tastes | Likes and tastes | 7
+note:
+**Liever** means rather: **ik drink liever thee**. **Het liefst** means most of all.
+
+**Smaken** is about taste: **het smaakt goed**.
+words:
+ik ben dol op = I love | I'm crazy about
+liever = rather | preferably
+haten = to hate | hate
+de chocola = chocolate | the chocolate
+het ijs = ice cream | ice | the ice cream
+de suiker = sugar | the sugar
+het zout = salt | the salt
+pittig = spicy | hot
+bitter = bitter
+proeven = to taste | taste | to try
+het eten = food | meal | the food
+smaken = to taste | taste
+sentences:
+Ik ben dol op chocola. = I love chocolate. | I'm crazy about chocolate.
+Ik eet liever vis dan vlees. = I prefer eating fish to meat. | I would rather eat fish than meat.
+Wil je de saus proeven? = Do you want to taste the sauce? | Would you like to try the sauce?
+Indisch eten is pittig. = Indonesian food is spicy. | Indonesian cuisine is spicy.
+Ik doe geen suiker in mijn koffie. = I don't put sugar in my coffee. | I don't take sugar in my coffee.
+Dit ijs smaakt raar. = This ice cream tastes strange. | This ice cream tastes funny.
+gaps:
+Ik drink [liever] thee. = I prefer to drink tea. ~ lief, liefde
+Ik ben dol [op] ijs. = I love ice cream. ~ van, aan
+De saus [smaakt] goed. = The sauce tastes good. ~ smaken, smaak
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson nl-a2-body | The body | 7
+note:
+To say something hurts: **mijn hoofd doet pijn**, or use **-pijn**: **ik heb hoofdpijn**.
+
+For more than one: **mijn voeten doen pijn**.
+words:
+het hoofd = head | the head
+de hand = hand | the hand
+de voet = foot | the foot
+de arm = arm | the arm
+het been = leg | the leg
+het oog = eye | the eye
+de mond = mouth | the mouth
+de tand = tooth | the tooth
+de rug = back | the back
+de buik = stomach | belly | tummy
+doet pijn = hurts
+het lichaam = body | the body
+sentences:
+Mijn hoofd doet pijn. = My head hurts. | I have a headache.
+Mijn voeten doen pijn. = My feet hurt.
+Ik heb groene ogen. = I have green eyes.
+Mijn rug doet erg pijn. = My back hurts a lot.
+Was je handen voor het eten. = Wash your hands before eating. | Wash your hands before you eat.
+Het kind heeft buikpijn. = The child has a stomach ache. | The child has a tummy ache.
+gaps:
+Mijn arm [doet] pijn. = My arm hurts. ~ doen, doe
+Mijn benen [doen] pijn. = My legs hurt. ~ doet, doe
+Ik [heb] hoofdpijn. = I have a headache. ~ ben, heeft
+
+--- lesson nl-a2-ill | Feeling ill | 7
+note:
+Use **hebben** for **koorts**, **honger**, **dorst** and **slaap**.
+
+For temperature: **ik heb het koud**.
+words:
+ziek = ill | sick
+de koorts = fever | the fever
+de hoest = cough | the cough
+de verkoudheid = cold | the cold
+moe = tired
+beter = better
+slechter = worse
+ik heb het koud = I am cold | I'm cold
+ik heb het warm = I am warm | I'm warm | I'm hot
+honger hebben = to be hungry | be hungry
+dorst hebben = to be thirsty | be thirsty
+gezond = healthy
+sentences:
+Ik ben ziek. = I am ill. | I'm sick.
+Ik heb koorts en ik hoest. = I have a fever and I am coughing. | I've got a fever and a cough.
+Vandaag voel ik me beter. = I feel better today. | Today I feel better.
+Ze is heel moe. = She is very tired.
+Heb je dorst? = Are you thirsty?
+Ik blijf thuis omdat ik verkouden ben. = I am staying at home because I have a cold. | I'm staying home because I have a cold.
+gaps:
+Ik [heb] honger. = I am hungry. ~ ben, is
+Hij [is] ziek. = He is ill. ~ heeft, bent
+Ik heb [het] koud. = I am cold. ~ de, een
+
+--- lesson nl-a2-doctor | At the doctor | 7
+note:
+In the Netherlands you go to **de huisarts** (the family doctor) first.
+
+**U moet** is you must (polite).
+words:
+de huisarts = doctor | GP | family doctor
+de apotheek = pharmacy | chemist | the pharmacy
+het recept = prescription | recipe | the prescription
+de pil = pill | tablet | the pill
+het ziekenhuis = hospital | the hospital
+de afspraak = appointment | agreement | the appointment
+de gezondheid = health | the health
+u moet = you must | you have to
+rust goed uit = rest well | get some rest
+sinds gisteren = since yesterday
+twee keer per dag = twice a day
+het spoedgeval = emergency | the emergency
+sentences:
+Ik wil een afspraak maken bij de huisarts. = I want to make an appointment with the doctor.
+Waar is de dichtstbijzijnde apotheek? = Where is the nearest pharmacy? | Where's the closest chemist?
+Neem deze pil twee keer per dag. = Take this pill twice a day.
+Ik voel me sinds gisteren niet goed. = I haven't felt well since yesterday. | I have felt unwell since yesterday.
+U moet uitrusten en veel water drinken. = You must rest and drink lots of water. | You have to rest and drink plenty of water.
+Het is een spoedgeval. = It is an emergency. | It's an emergency.
+gaps:
+Ik heb [een] afspraak. = I have an appointment. ~ het, een de
+Ik ben [sinds] gisteren ziek. = I have been ill since yesterday. ~ voor, van
+U [moet] veel drinken. = You must drink a lot. ~ moeten, moest
+
+=== unit past | Talking about the past | The perfect tense: what you did.
+
+--- lesson nl-a2-did | What I did | 8
+note:
+Spoken Dutch uses the perfect: **hebben** + a past form at the **end**: **ik heb gewerkt**.
+
+Regular forms are **ge** + stem + **t** or **d**.
+words:
+gisteren = yesterday
+gisteravond = last night | yesterday evening
+vorige week = last week
+vorig jaar = last year
+gewerkt = worked
+gekocht = bought
+gekookt = cooked
+gespeeld = played
+geleerd = learned | learnt | studied
+gemaakt = made | done
+gezegd = said
+gewoond = lived
+sentences:
+Gisteren heb ik veel gewerkt. = Yesterday I worked a lot. | I worked a lot yesterday.
+Ik heb een cadeau voor je gekocht. = I bought a present for you. | I have bought you a gift.
+Wat heb je gisteren gedaan? = What did you do yesterday?
+We hebben voetbal gespeeld. = We played football. | We played soccer.
+Ik heb twee jaar in Leiden gewoond. = I lived in Leiden for two years.
+Gisteravond heb ik gekookt. = Last night I cooked. | I cooked yesterday evening.
+gaps:
+Ik [heb] gekookt. = I cooked. ~ ben, heeft
+Hij heeft veel [geleerd]. = He learned a lot. ~ leren, leert
+Jij [hebt] voetbal gespeeld. = You played football. ~ bent, heb
+
+--- lesson nl-a2-irregular | Strong past forms | 8
+note:
+Many common verbs change their vowel and end in **-en**: **gegeten**, **gedronken**, **gezien**, **geschreven**.
+
+These use **hebben**.
+words:
+gegeten = eaten | ate
+gedronken = drunk | drank
+gezien = seen | saw
+gelezen = read it
+geschreven = written | wrote
+genomen = taken | took
+gevonden = found
+begrepen = understood
+gesproken = spoken | spoke
+geslapen = slept
+plotseling = suddenly
+toen = then | when
+sentences:
+Ik heb een goede film gezien. = I saw a good film. | I watched a good movie.
+We hebben pizza gegeten. = We ate pizza. | We have eaten pizza.
+Ik heb de vraag niet begrepen. = I didn't understand the question. | I did not understand the question.
+Heb je goed geslapen? = Did you sleep well?
+Ik heb mijn oma een brief geschreven. = I wrote my grandma a letter. | I wrote a letter to my grandmother.
+Plotseling heb ik de sleutel gevonden. = Suddenly I found the key.
+gaps:
+Ik heb brood [gegeten]. = I ate bread. ~ eten, geëet
+Hij heeft thee [gedronken]. = He drank tea. ~ drinken, gedrinkt
+Heb je het boek [gelezen]? = Have you read the book? ~ lezen, geleest
+
+--- lesson nl-a2-wentwas | Going, coming, being | 8
+note:
+Verbs of movement and change use **zijn**: **ik ben gegaan**, **zij is gekomen**.
+
+For was and had, use **ik was** and **ik had**.
+words:
+ik ben gegaan = I went
+ik ben gefietst = I cycled
+ik ben gekomen = I came
+ik ben gebleven = I stayed
+ik was = I was
+ik had = I had
+ik ben geboren = I was born
+aangekomen = arrived
+de vakantie = holiday | vacation | the holiday
+grappig = funny
+de hele dag = all day | the whole day
+het was = it was
+sentences:
+Zaterdag ben ik naar het museum gegaan. = On Saturday I went to the museum. | I went to the museum on Saturday.
+Het feest was heel gezellig. = The party was great fun. | The party was very nice.
+We zijn laat aangekomen. = We arrived late.
+Ik ben de hele dag thuis gebleven. = I stayed at home all day.
+Ik had veel werk. = I had a lot of work.
+Waar ben je op vakantie geweest? = Where did you go on holiday? | Where were you on vacation?
+gaps:
+Ik [ben] naar Utrecht gegaan. = I went to Utrecht. ~ heb, is
+Zij [is] laat gekomen. = She came late. ~ heeft, ben
+We [waren] op vakantie. = We were on holiday. ~ was, hebben
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson nl-a2-station | At the station | 7
+note:
+A return ticket is **een retour** and one way is **een enkeltje**.
+
+**Overstappen** means to change trains.
+words:
+het vliegveld = airport | the airport
+het vliegtuig = plane | airplane | the plane
+het perron = platform | the platform
+de bagage = luggage | baggage | the luggage
+de koffer = suitcase | the suitcase
+het paspoort = passport | the passport
+de dienstregeling = timetable | schedule
+de vertraging = delay | the delay
+het retourtje = return ticket | round-trip ticket
+vertrekken = to leave | to depart | leave
+aankomen = to arrive | arrive
+overstappen = to change trains | to transfer | change
+sentences:
+Hoe laat komt de trein aan? = What time does the train arrive? | When does the train arrive?
+Een retourtje Den Haag, alsjeblieft. = A return ticket to The Hague, please.
+Mijn koffer is heel zwaar. = My suitcase is very heavy.
+De trein heeft vertraging. = The train is delayed. | The train is late.
+Ik ben mijn paspoort kwijt. = I have lost my passport. | I've lost my passport.
+Moet ik overstappen? = Do I have to change? | Do I need to change trains?
+gaps:
+De trein vertrekt [om] acht uur. = The train leaves at eight. ~ op, in
+De trein [heeft] vertraging. = The train is delayed. ~ is, hebben
+Het vliegtuig komt laat [aan]. = The plane arrives late. ~ op, uit
+
+--- lesson nl-a2-hotel | At the hotel | 7
+note:
+**Ik zou graag** is a very polite I would like.
+
+**Inbegrepen** means included.
+words:
+de kamer = room | the room
+de sleutel = key | the key
+de receptie = reception | the reception
+de douche = shower | the shower
+de handdoek = towel | the towel
+inbegrepen = included
+de nacht = night | the night
+de tweepersoonskamer = double room | the double room
+de eenpersoonskamer = single room | the single room
+reserveren = to book | to reserve | book
+ik zou graag = I would like
+vrij = free | available | rather
+sentences:
+Ik wil graag een tweepersoonskamer reserveren. = I would like to book a double room. | I'd like to reserve a double room.
+Is het ontbijt inbegrepen? = Is breakfast included?
+Hier is uw sleutel. = Here is your key. | Here's your key.
+Er zijn geen handdoeken in de badkamer. = There are no towels in the bathroom.
+We blijven drie nachten. = We are staying three nights. | We're staying for three nights.
+Heeft u een kamer vrij? = Do you have a free room? | Do you have a room available?
+gaps:
+Ik zou [graag] een kamer willen. = I would like a room. ~ leuk, lekker
+Hier is [uw] sleutel. = Here is your key. ~ u, jou
+Er zijn [geen] handdoeken. = There are no towels. ~ niet, nee
+
+--- lesson nl-a2-directions | Directions | 7
+note:
+For polite directions add **u**: **gaat u rechtdoor**, **neemt u de eerste straat**.
+
+**Afslaan** means to turn.
+words:
+rechtdoor = straight ahead | straight on
+de hoek = corner | angle | the corner
+de straat = street | road | the street
+het plein = square | the square
+het stoplicht = traffic light | traffic lights
+de brug = bridge | the bridge
+ga = go
+sla af = turn | turn off
+oversteken = to cross | cross
+de plattegrond = map | city map | floor plan
+ik ben verdwaald = I am lost | I'm lost
+tien minuten lopen = a ten-minute walk | ten minutes on foot
+sentences:
+Ga steeds rechtdoor. = Go straight ahead. | Keep going straight on.
+Sla bij de hoek linksaf. = Turn left at the corner.
+Ga de brug over. = Go over the bridge. | Cross the bridge.
+Ik ben verdwaald. Heeft u een plattegrond? = I am lost. Do you have a map? | I'm lost. Do you have a city map?
+Het plein is tien minuten lopen. = The square is a ten-minute walk. | The square is ten minutes on foot.
+Sla bij het stoplicht rechtsaf. = Turn right at the traffic light. | Turn right at the traffic lights.
+gaps:
+[Ga] rechtdoor. = Go straight ahead. ~ Gaan, Gaat je
+Ga de brug [over]. = Cross the bridge. ~ aan, bij
+Neem [de] eerste straat. = Take the first street. ~ het, een de
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson nl-a2-jobs | Jobs | 7
+note:
+With jobs, Dutch drops the article: **ik ben leraar**.
+words:
+de leraar = teacher | the teacher
+de verpleegkundige = nurse | the nurse
+de ingenieur = engineer | the engineer
+de kok = cook | chef | the cook
+de advocaat = lawyer | the lawyer
+de agent = police officer | officer | agent
+de student = student | the student
+de baas = boss | the boss
+het bedrijf = company | firm | business
+het kantoor = office | the office
+het salaris = salary | pay | wage
+het beroep = profession | job | occupation
+sentences:
+Ik ben ingenieur. = I am an engineer. | I'm an engineer.
+Mijn baas is heel aardig. = My boss is very nice. | My boss is very kind.
+Wat voor werk doe je? = What do you do for a living? | What kind of work do you do?
+Ik werk op een kantoor. = I work in an office.
+Het bedrijf zoekt een kok. = The company is looking for a cook.
+Het salaris is niet erg hoog. = The salary is not very high. | The pay isn't very high.
+gaps:
+Ik ben [leraar]. = I am a teacher. ~ een leraren, het leraar
+Ik werk [op] een kantoor. = I work in an office. ~ aan, om
+Het bedrijf [zoekt] een kok. = The company is looking for a cook. ~ zoeken, zoek
+
+--- lesson nl-a2-office | At the office | 7
+note:
+To show what is happening now: **ik ben aan het werk** or **ik zit te werken**.
+
+**Net** means just now: **ik heb net gebeld**.
+words:
+de e-mail = email | e-mail | the email
+de computer = computer | the computer
+de vergadering = meeting | the meeting
+het verslag = report | the report
+het telefoontje = phone call | call | the call
+druk = busy
+net = just now | just | net
+sturen = to send | send
+afmaken = to finish | finish
+beginnen = to start | to begin | start
+het doet het niet = it does not work | it doesn't work
+morgenochtend = tomorrow morning
+sentences:
+Ik heb om tien uur een vergadering. = I have a meeting at ten. | I have a meeting at ten o'clock.
+Ik ben een verslag aan het schrijven. = I am writing a report. | I'm writing a report.
+Ik heb net de e-mail gestuurd. = I have just sent the email. | I just sent the email.
+Mijn computer doet het niet. = My computer does not work. | My computer isn't working.
+Ik heb het nu druk. = I am busy now. | I'm busy right now.
+Morgen maken we het project af. = Tomorrow we are finishing the project. | We'll finish the project tomorrow.
+gaps:
+Ik ben aan [het] werk. = I am at work. ~ de, een
+We [beginnen] om negen uur. = We start at nine. ~ begint, begin
+Ik heb het [druk]. = I am busy. ~ drukke, drukken
+
+--- lesson nl-a2-study | School and study | 7
+note:
+**Weten** is to know a fact; **kennen** is to know a person or place.
+
+**Ik weet het niet** means I don't know.
+words:
+de school = school | the school
+de universiteit = university | the university
+het examen = exam | test | the exam
+het huiswerk = homework | the homework
+het boek = book | the book
+het schrift = notebook | exercise book
+de pen = pen | the pen
+de vraag = question | the question
+het antwoord = answer | the answer
+weten = to know | know
+kennen = to know | to be familiar with
+slagen = to pass | to succeed | pass
+sentences:
+Ik heb morgen een examen. = I have an exam tomorrow. | I've got a test tomorrow.
+Heb je je huiswerk gemaakt? = Have you done your homework? | Did you do your homework?
+Ik weet het antwoord niet. = I don't know the answer.
+Ik ken je leraar. = I know your teacher.
+Ik studeer aan de universiteit. = I study at university. | I'm studying at the university.
+Ik wil voor het examen slagen. = I want to pass the exam.
+gaps:
+Ik [weet] het niet. = I don't know. ~ ken, weten
+Ik [ken] Daan. = I know Daan. ~ weet, kennen
+Ik studeer [aan] de universiteit. = I study at the university. ~ op het, om
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson nl-a2-weather | The weather | 7
+note:
+Weather uses **het**: **het is koud**, **het regent**, **het sneeuwt**.
+
+**De zon schijnt** means the sun is shining.
+words:
+het weer = weather | the weather
+de zon schijnt = the sun is shining | it is sunny
+het is koud = it is cold | it's cold
+het is warm = it is warm | it is hot | it's hot
+het waait = it is windy | it's windy
+het regent = it rains | it is raining
+het sneeuwt = it snows | it is snowing
+de wolk = cloud | the cloud
+de regen = rain | the rain
+de sneeuw = snow | the snow
+de paraplu = umbrella | the umbrella
+de graad = degree | the degree
+sentences:
+Vandaag is het heel warm. = It is very hot today. | It's really warm today.
+Morgen gaat het regenen. = It is going to rain tomorrow. | It's going to rain tomorrow.
+Neem een paraplu mee, het regent. = Take an umbrella, it's raining.
+In de winter sneeuwt het soms. = In winter it sometimes snows.
+Het is twintig graden. = It is twenty degrees. | It's twenty degrees.
+Ik hou er niet van als het waait. = I don't like it when it is windy.
+gaps:
+Het [is] koud. = It is cold. ~ heeft, ben
+Vandaag [regent] het veel. = It is raining a lot today. ~ regen, regenen
+[De] zon schijnt. = The sun is shining. ~ Het, Een de
+
+--- lesson nl-a2-seasons | Months and seasons | 7
+note:
+Months and seasons take **in**: **in juli**, **in de zomer**.
+
+Months are written in lower case.
+words:
+de lente = spring | the spring
+de zomer = summer | the summer
+de herfst = autumn | fall
+de winter = winter | the winter
+januari = January
+maart = March
+mei = May
+juli = July
+september = September
+december = December
+de verjaardag = birthday | the birthday
+de datum = date | the date
+sentences:
+Mijn verjaardag is in juli. = My birthday is in July.
+In de zomer gaan we naar zee. = In summer we go to the sea.
+Vandaag is het drie mei. = Today is the third of May. | Today is May the third.
+In de herfst vallen de bladeren. = The leaves fall in autumn. | In the fall the leaves fall.
+Wanneer ben je jarig? = When is your birthday?
+De lente is mijn lievelingsseizoen. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+Het is warm [in] de zomer. = It is hot in summer. ~ op, om
+Mijn verjaardag is [in] maart. = My birthday is in March. ~ op, aan
+Wanneer [ben] je jarig? = When is your birthday? ~ is, bent
+
+--- lesson nl-a2-nature | Nature and animals | 7
+note:
+To compare, add **-er** and use **dan**: **groter dan**.
+
+**Even … als** means just as … as.
+words:
+de berg = mountain | the mountain
+de rivier = river | the river
+de zee = sea | the sea
+het bos = forest | wood | the forest
+de boom = tree | the tree
+de bloem = flower | the flower
+het paard = horse | the horse
+de vogel = bird | the bird
+de koe = cow | the cow
+het meer = lake | the lake | more
+groter dan = bigger than | taller than
+kleiner dan = smaller than
+sentences:
+De rivier is langer dan het meer. = The river is longer than the lake.
+Ik wandel graag in het bos. = I like walking in the forest. | I like to walk in the woods.
+Er zitten veel vogels in de boom. = There are many birds in the tree.
+Het paard is groter dan de hond. = The horse is bigger than the dog.
+Deze bloem is heel mooi. = This flower is very beautiful. | This flower is very pretty.
+De zee is niet zo koud als het meer. = The sea is not as cold as the lake.
+gaps:
+De zee is groter [dan] het meer. = The sea is bigger than the lake. ~ als een, van
+Dat is [een] bloem. = That is a flower. ~ het, de een
+De berg is [hoger] dan het huis. = The mountain is higher than the house. ~ hoog, hoogst

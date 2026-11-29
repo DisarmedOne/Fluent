@@ -1,0 +1,793 @@
+# Finnish A2. Adds units to fi.course.
+
+=== placement
+? "Nousen ylös kello seitsemän" means…
+- I go to bed at seven.
+* I get up at seven.
+- I go upstairs at seven.
+- I leave at seven.
+unit: routine
+why: Nousta ylös is to get up.
+? Choose the right word: "Eilen ___ elokuvissa."
+- käyn
+- aion käydä
+* kävin
+- käydä
+unit: past
+why: Kävin is the past of käyn.
+
+=== unit routine | Daily routine | The day, the time and how often.
+
+--- lesson fi-a2-morning | My morning | 7
+note:
+Many everyday verbs end in **-n** for I: **herään, nousen, käyn suihkussa**.
+words:
+nousen ylös = I get up
+käyn suihkussa = I take a shower | I shower
+puen päälleni = I get dressed
+herään = I wake up
+menen nukkumaan = I go to bed
+aamiainen = breakfast
+lounas = lunch
+päivällinen = dinner
+aikaisin = early
+myöhään = late
+ensin = first
+sitten = then | after that
+sentences:
+Nousen ylös aikaisin. = I get up early.
+Ensin käyn suihkussa, sitten puen päälleni. = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+Milloin sinä heräät? = When do you wake up? | What time do you wake up?
+Lauantaisin menen nukkumaan myöhään. = On Saturdays I go to bed late. | I go to bed late on Saturdays.
+Aamiainen on valmis. = Breakfast is ready.
+Veljeni nousee ylös kello seitsemän. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+Puen [päälleni]. = I get dressed. ~ päällesi, päälle
+Hän nousee [ylös] aikaisin. = She gets up early. ~ alas, ulos
+Hän menee [nukkumaan]. = He goes to bed. ~ nukkua, nukkuu
+
+--- lesson fi-a2-time | Telling the time | 7
+note:
+**Paljonko kello on?** What time is it? **Puoli neljä** is half past **three**.
+words:
+tunti = hour | an hour
+minuutti = minute | a minute
+kello = clock | watch | a clock
+puoli neljä = half past three | three thirty
+varttia yli = quarter past
+varttia vaille = quarter to
+keskipäivä = midday | noon
+keskiyö = midnight
+viikko = week | a week
+kuukausi = month | a month
+nyt = now
+pian = soon
+sentences:
+Paljonko kello on? = What time is it? | What's the time?
+Kello on puoli neljä. = It is half past three. | It's half past three. | It's three thirty.
+Kello on varttia yli yksi. = It is a quarter past one. | It's quarter past one.
+Kello on varttia vaille viisi. = It is a quarter to five. | It's quarter to five.
+Tunti alkaa kello yhdeksän. = The lesson starts at nine. | The class starts at nine o'clock.
+Minulla ei ole nyt aikaa. = I don't have time now. | I do not have time right now.
+gaps:
+Kello [on] kolme. = It is three o'clock. ~ olen, ovat
+Elokuva alkaa [kello] kahdeksan. = The film starts at eight. ~ tunti, aika
+Hän tulee [viikon] päästä. = She is coming in a week. ~ viikko, viikolla
+
+--- lesson fi-a2-often | How often | 6
+note:
+**En koskaan** never, **usein** often, **yleensä** usually: **yleensä luen**.
+words:
+en koskaan = never
+melkein aina = almost always | nearly always
+usein = often
+joka päivä = every day | each day
+kerran = once | one time
+vielä kerran = once more | again
+viikonloppuna = at the weekend | on the weekend | weekend
+urheilu = sport | sports
+juosta = to run | run
+lukea = to read | read
+levätä = to rest | rest
+yleensä = usually | I usually
+sentences:
+En koskaan syö lihaa. = I never eat meat.
+Treenaan joka päivä. = I exercise every day. | I work out every day. | I train every day.
+Viikonloppuna lepään. = At the weekend I rest. | I rest on the weekend.
+Luen yleensä ennen kuin nukun. = I usually read before I sleep. | I usually read before sleeping.
+Juoksen usein aamulla. = I often run in the morning.
+Sano se vielä kerran, kiitos. = Say it again, please. | Say that once more, please.
+gaps:
+En [koskaan] juo kahvia. = I never drink coffee. ~ aina, usein
+Treenaan [joka] päivä. = I train every day. ~ kaikki, jokin
+Luen [yleensä]. = I usually read. ~ yleinen, yleisesti
+
+=== unit home | At home | Rooms, furniture and chores.
+
+--- lesson fi-a2-rooms | Rooms | 7
+note:
+**On** also means there is and there are: **talossa on kolme ovea**.
+words:
+keittiö = the kitchen | kitchen
+olohuone = the living room | living room
+makuuhuone = the bedroom | bedroom
+ruokasali = the dining room | dining room
+kylpyhuone = the bathroom | bathroom
+puutarha = the garden | garden
+ovi = the door | door
+ikkuna = the window | window
+portaat = the stairs | the staircase
+asunto = flat | apartment | a flat
+yläkerrassa = upstairs | up there
+alakerrassa = downstairs | down there
+sentences:
+Yläkerrassa on kaksi makuuhuonetta. = There are two bedrooms upstairs.
+Keittiö on alakerrassa. = The kitchen is downstairs.
+Asuntoni on pieni. = My flat is small. | My apartment is small.
+Avaa ikkuna, kiitos. = Open the window, please.
+Onko täällä vessa? = Is there a toilet here? | Is there a bathroom here?
+Olohuone on todella iso. = The living room is very big.
+gaps:
+Talossa [on] kolme ovea. = There are three doors in the house. | The house has three doors. ~ olen, ovat
+Puutarha on [pieni]. = The garden is small. ~ pienet, pieniä
+Talot ovat [pieniä]. = The houses are small. ~ pieni, pienet
+
+--- lesson fi-a2-furniture | Furniture | 7
+note:
+Place endings do a lot: **pöydällä** on the table, **jääkaapissa** in the fridge.
+
+Words for place come **after** the noun: **pöydän alla** under the table, **sängyn vieressä** next to the bed, **oven edessä** in front of the door, **sohvan takana** behind the sofa.
+words:
+pöytä = table | a table
+tuoli = chair | a chair
+sänky = bed | a bed
+sohva = sofa | couch | a sofa
+kaappi = cupboard | a cupboard
+lamppu = lamp | a lamp
+jääkaappi = fridge | a fridge | refrigerator
+päällä = on | on top of
+alla = under | underneath
+vieressä = next to | beside
+edessä = in front of
+takana = behind
+sentences:
+Kissa on pöydän alla. = The cat is under the table. | The cat is lying under the table.
+Lamppu on kaapin päällä. = The lamp is on the cupboard.
+Tuoli on sängyn vieressä. = The chair is next to the bed. | The chair is beside the bed.
+Jääkaapissa on maitoa. = There is milk in the fridge.
+Koira nukkuu sohvan takana. = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+Oven edessä ei ole mitään. = There is nothing in front of the door.
+gaps:
+Kirja on [pöydällä]. = The book is on the table. ~ pöytä, pöydästä
+Kissa on tuolin [alla]. = The cat is under the chair. ~ yllä, alle
+Maitoa on [jääkaapissa]. = There is milk in the fridge. ~ jääkaappi, jääkaappiin
+
+--- lesson fi-a2-chores | Chores | 7
+note:
+**Minun täytyy** + basic verb means I must: **minun täytyy siivota**.
+words:
+siivota = to clean | to tidy | clean
+pestä pyykkiä = to do laundry | to wash clothes
+laittaa ruokaa = to cook | cook
+silittää = to iron | iron
+roskat = the rubbish | the trash | the garbage
+vaatteet = the clothes | clothes
+tiskit = the dishes | the washing-up
+minun täytyy = I must | I have to
+täytyy = one must | you have to | it is necessary
+auttaa = to help | help
+lattia = the floor | floor
+likainen = dirty
+sentences:
+Minun täytyy siivota keittiö. = I have to clean the kitchen. | I must clean the kitchen.
+Voitko auttaa minua tiskien kanssa? = Can you help me with the dishes?
+Roskat täytyy viedä ulos. = The rubbish has to be taken out. | You have to take out the trash.
+Isäni laittaa todella hyvää ruokaa. = My father cooks very well. | My dad cooks very well.
+Lattia on likainen. = The floor is dirty.
+Sunnuntaisin pesen pyykkiä. = On Sundays I do the laundry. | I do the laundry on Sundays.
+gaps:
+Minun täytyy [siivota]. = I have to clean. ~ siivoan, siivosi
+Voitko auttaa [minua]? = Can you help me? ~ minä, minun
+Lattia on [likainen]. = The floor is dirty. ~ likaiset, likaisia
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson fi-a2-clothes | Clothes | 7
+note:
+**Hänellä on päällä** means she is wearing: **hänellä on mekko päällä**.
+words:
+paita = shirt | a shirt
+t-paita = t-shirt | a t-shirt
+housut = trousers | pants
+hame = skirt | a skirt
+mekko = dress | a dress
+kengät = shoes
+takki = jacket | a jacket
+pipo = hat | cap | a hat
+villapaita = sweater | jumper | a sweater
+pitää päällä = to wear | wear
+sovittaa = to try on | to try | try on
+koko = size
+sentences:
+Hänellä on kaunis mekko päällä. = She is wearing a nice dress. | She's wearing a pretty dress.
+Saanko sovittaa tätä villapaitaa? = May I try on this sweater? | Can I try this jumper on?
+Tarvitsen uuden takin. = I need a new jacket.
+Mikä koko sinulla on? = What size are you? | What size do you have?
+Nämä kengät ovat todella mukavat. = These shoes are very comfortable.
+Housut ovat liian pitkät. = The trousers are too long. | The pants are too long.
+gaps:
+Kengät [ovat] kalliit. = The shoes are expensive. ~ on, olen
+Tarvitsen uuden [pipon]. = I need a new hat. ~ pipo, pipossa
+[Nämä] kengät ovat kivat. = These shoes are nice. ~ Tämä, Tuo
+
+--- lesson fi-a2-colours | Colours | 6
+note:
+Colours change like other adjectives: **punainen talo**, **punaiset kengät**.
+words:
+punainen = red
+sininen = blue
+vihreä = green
+keltainen = yellow
+musta = black
+valkoinen = white
+harmaa = grey | gray
+ruskea = brown
+oranssi = orange
+vaaleanpunainen = pink
+kaunis = nice | pretty | beautiful
+ruma = ugly
+sentences:
+Mekko on punainen. = The dress is red.
+Haluan ne mustat kengät. = I want the black shoes. | I would like the black shoes.
+Lempivärini on vihreä. = My favourite colour is green. | My favorite color is green.
+Taivas on sininen. = The sky is blue.
+En pidä harmaasta takista. = I don't like the grey jacket. | I do not like the gray jacket.
+Mikä kaunis hame! = What a nice skirt! | What a pretty skirt!
+gaps:
+Talo on [punainen]. = The house is red. ~ punaiset, punaisia
+Kengät ovat [mustat]. = The shoes are black. ~ musta, mustaa
+Hame on [valkoinen]. = The skirt is white. ~ valkoiset, valkoisia
+
+--- lesson fi-a2-paying | At the shop | 7
+note:
+**Tämä** means this, **tuo** that, and **nämä** these.
+words:
+kauppa = shop | store | a shop
+hinta = the price | price
+kallis = expensive
+halpa = cheap | inexpensive
+pankkikortti = bank card | a debit card
+käteinen = cash
+vaihtoraha = change | the change
+kassi = bag | a bag
+kuitti = the receipt | receipt
+etsiä = to look for | to search for
+maksaa = to pay | pay
+liian kallis = too expensive
+sentences:
+Se on liian kallis. = That is too expensive. | It's too expensive.
+Käykö kortti? = Do you take cards? | Do you accept cards?
+Maksan käteisellä. = I am paying in cash. | I'm paying cash. | I pay in cash.
+Etsin halpaa paitaa. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+Saisinko kuitin? = Can I have the receipt? | May I have the receipt?
+Tässä on vaihtorahasi. = Here is your change.
+gaps:
+Etsin [takkia]. = I am looking for a jacket. ~ takki, takin
+[Tämä] laukku on kallis. = This bag is expensive. ~ Nämä, Näitä
+[Tämä] talo on vanha. = This house is old. ~ Nämä, Tässä
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson fi-a2-market | At the market | 7
+note:
+After amounts, the food takes **-a/-ä**: **kilo omenoita**, **litra maitoa**.
+words:
+omena = apple | an apple
+sitruuna = lemon | a lemon
+banaani = banana | a banana
+tomaatti = tomato | a tomato
+peruna = potato | potatoes
+sipuli = onion | an onion
+kananmuna = egg | an egg
+liha = meat
+riisi = rice
+kilo = kilo | a kilo
+litra = litre | a litre | liter
+tuore = fresh
+sentences:
+Kilo omenoita, kiitos. = A kilo of apples, please.
+Kananmunat ovat tuoreita. = The eggs are fresh.
+Tarvitsen sipulia ja tomaatteja. = I need onions and tomatoes.
+Paljonko se tekee yhteensä? = How much is it altogether? | What does it come to?
+En syö lihaa. = I don't eat meat. | I do not eat meat.
+Ostan litran maitoa. = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+Kananmunat ovat [tuoreita]. = The eggs are fresh. ~ tuore, tuoreen
+Ostan [omenan]. = I buy an apple. ~ omena, omenassa
+Minä [ostan] sitruunan. = I am buying a lemon. ~ ostaa, ostat
+
+--- lesson fi-a2-restaurant | At a restaurant | 7
+note:
+**Alkuruoka** is the starter, **pääruoka** the main course, **jälkiruoka** dessert.
+words:
+ravintola = restaurant | a restaurant
+tarjoilija = the waiter | waiter
+ruokalista = the menu | menu
+keitto = soup
+salaatti = salad | lettuce
+jälkiruoka = dessert
+pöytävaraus = reservation | booking | a booking
+tippi = tip
+minulle = for me | to me
+hyvä = tasty | good | delicious
+suolainen = salty | salt
+makea = sweet | cute
+sentences:
+Minulla on pöytävaraus kahdelle. = I have a reservation for two. | I have a booking for two.
+Saisinko ruokalistan? = Can I have the menu? | May I have the menu?
+Keitto minulle, kiitos. = The soup for me, please.
+Jälkiruoaksi haluan jäätelöä. = For dessert I want ice cream. | I would like ice cream for dessert.
+Tämä on todella hyvää. = This is really tasty. | This is really delicious.
+Keitto on liian suolaista. = The soup is too salty.
+gaps:
+Minulla [on] pöytävaraus. = I have a booking. ~ olen, olet
+[Saisinko] ruokalistan? = Can I have the menu? ~ Saan, Sain
+Keitto on [hyvää]. = The soup is tasty. ~ hyviä, hyvän
+
+--- lesson fi-a2-tastes | Likes and tastes | 7
+note:
+**Rakastan** means I love. **Mieluummin** means rather.
+words:
+rakastan = I love
+mieluummin = rather | preferably
+vihata = to hate | hate
+suklaa = chocolate
+jäätelö = ice cream
+sokeri = sugar
+suola = the salt | salt
+tulinen = spicy | strong | hot
+kitkerä = bitter
+maistaa = to taste | taste
+ruoka = the food | food
+maku = the taste | the flavour
+sentences:
+Rakastan suklaata. = I love chocolate.
+Syön mieluummin kalaa kuin lihaa. = I would rather eat fish than meat. | I prefer eating fish to meat.
+Haluatko maistaa kastiketta? = Do you want to taste the sauce? | Would you like to try the sauce?
+Intialainen ruoka on tulista. = Indian food is spicy.
+En ota sokeria kahviin. = I don't have sugar in my coffee. | I don't take sugar in my coffee.
+Tämä jäätelö maistuu oudolta. = This ice cream tastes strange. | This ice cream tastes funny.
+gaps:
+Minä [rakastan] jäätelöä. = I love ice cream. ~ rakastaa, rakastat
+Juon [mieluummin] teetä. = I prefer to drink tea. ~ mieli, mielellä
+Kastike on [tulista]. = The sauce is spicy. ~ tulinen, tulisen
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson fi-a2-body | The body | 7
+note:
+**Sattuu** means it hurts, and **särkee** it aches: **päätäni särkee** means my head hurts.
+words:
+pää = the head | head
+käsi = the hand | hand
+jalkaterä = foot | the foot
+käsivarsi = the arm | arm
+jalka = leg | the leg | foot
+silmä = the eye | eye
+suu = the mouth | mouth
+hammas = the tooth | tooth
+selkä = the back | back
+vatsa = the stomach | stomach | tummy
+sattuu = it hurts | hurts
+keho = the body | body
+sentences:
+Päätäni särkee. = My head hurts. | I have a headache.
+Jalkoihini sattuu. = My feet hurt.
+Minulla on vihreät silmät. = I have green eyes.
+Selkääni sattuu kovasti. = My back hurts a lot.
+Pese kädet ennen kuin syöt. = Wash your hands before you eat. | Wash your hands before eating.
+Lapsen vatsaan sattuu. = The child has a stomach ache. | The child's tummy hurts.
+gaps:
+Selkääni [sattuu]. = My back hurts. ~ sattua, sattui
+[Päätäni] särkee. = My head hurts. ~ Pää, Päässä
+Minulla on [vatsakipu]. = I have a stomach ache. ~ vatsa, vatsassa
+
+--- lesson fi-a2-ill | Feeling ill | 7
+note:
+**Olen vilustunut** means I have a cold. **Minulla on kylmä** means I am cold.
+words:
+sairas = ill | sick
+kuume = fever
+yskä = cough | a cough
+vilustunut = having a cold
+väsynyt = tired
+parempi = better
+huonompi = worse
+minulla on kylmä = I am cold | I'm freezing
+minulla on kuuma = I am warm | I'm hot
+nälkäinen = hungry
+janoinen = thirsty
+terve = healthy | well
+sentences:
+Olen sairas. = I am ill. | I'm sick.
+Minulla on kuumetta ja yskää. = I have a fever and a cough. | I've got a fever and a cough.
+Tänään voin paremmin. = I feel better today. | Today I feel better.
+Hän on todella väsynyt. = She is very tired.
+Oletko janoinen? = Are you thirsty?
+Jään kotiin, koska olen vilustunut. = I am staying at home because I have a cold. | I'm staying home because I have a cold.
+gaps:
+Minä [olen] sairas. = I am ill. ~ on, olet
+Hänellä [on] kuumetta. = He has a fever. ~ olen, olet
+Me olemme [nälkäisiä]. = We are hungry. ~ nälkäinen, nälkäistä
+
+--- lesson fi-a2-doctor | At the doctor | 7
+note:
+In Finland you usually start at a **terveyskeskus** (health centre).
+words:
+lääkäri = the doctor | doctor
+apteekki = the pharmacy | pharmacy | the chemist
+resepti = the prescription | prescription
+tabletti = tablet | pill | a pill
+sairaala = the hospital | hospital
+aika = appointment | time | an appointment
+terveys = health | the health
+sinun täytyy = you must | you have to
+levätä kunnolla = rest properly | get proper rest
+eilisestä asti = since yesterday
+kahdesti päivässä = twice a day
+hätätapaus = emergency | an emergency
+sentences:
+Haluan varata ajan lääkärille. = I want to book an appointment with the doctor.
+Missä on lähin apteekki? = Where is the nearest pharmacy? | Where's the closest chemist?
+Ota tämä tabletti kahdesti päivässä. = Take this pill twice a day. | Take this tablet twice a day.
+Olen voinut huonosti eilisestä asti. = I have felt ill since yesterday. | I've felt bad since yesterday.
+Sinun täytyy levätä ja juoda paljon vettä. = You must rest and drink lots of water. | You have to rest and drink plenty of water.
+Tämä on hätätapaus. = It is an emergency. | It's an emergency.
+gaps:
+Haluan varata [ajan]. = I want to book an appointment. ~ aika, ajassa
+Olen ollut sairas eilisestä [asti]. = I have been ill since yesterday. ~ ennen, jälkeen
+Sinun täytyy [juoda] vettä. = You have to drink water. ~ juot, joi
+
+=== unit past | Talking about the past | What you did.
+
+--- lesson fi-a2-did | What I did | 8
+note:
+The past adds **-i-** before the ending: **teen → tein**, **ostan → ostin**, **asun → asuin**.
+words:
+eilen = yesterday
+eilen illalla = last night | yesterday evening
+viime viikolla = last week
+viime vuonna = last year
+tein töitä = I worked
+ostin = I bought
+laitoin ruokaa = I cooked
+pelasin = I played
+opiskelin = I studied
+katsoin = I watched | I looked
+soitin = I called | I phoned
+asuin = I lived
+sentences:
+Eilen tein paljon töitä. = Yesterday I worked a lot. | I worked a lot yesterday.
+Eilen illalla soitin äidilleni. = Last night I called my mum. | I phoned my mother last night.
+Viime vuonna asuin Rovaniemellä. = Last year I lived in Rovaniemi.
+Ostin sinulle lahjan. = I bought a present for you. | I bought you a gift.
+Opiskelitko eilen illalla? = Did you study last night?
+Viime viikolla pelasimme jalkapalloa. = Last week we played football. | We played soccer last week.
+gaps:
+Eilen [ostin] leipää. = Yesterday I bought bread. ~ ostan, ostaa
+He [tekivät] töitä lauantaina. = They worked on Saturday. ~ tekevät, tehdä
+Sinä [laitoit] hyvää ruokaa. = You cooked good food. ~ laitat, laittaa
+
+--- lesson fi-a2-irregular | Strong past forms | 8
+note:
+Learn these: **söin** (ate), **join**, **näin**, **otin**, **kirjoitin**, **nukuin**, **sain**.
+words:
+söin = I ate
+join = I drank
+näin = I saw
+otin = I took
+kirjoitin = I wrote
+nukuin = I slept
+sain = I got | I was given
+ymmärsin = I understood
+löysin = I found
+sanoin = I said
+yhtäkkiä = suddenly
+silloin = then | at that time
+sentences:
+Näin hyvän elokuvan. = I saw a good film. | I watched a good movie.
+Söimme pizzaa. = We ate pizza.
+En ymmärtänyt kysymystä. = I didn't understand the question. | I did not understand the question.
+Nukuitko hyvin? = Did you sleep well?
+Kirjoitin kirjeen isoäidilleni. = I wrote a letter to my grandmother. | I wrote a letter to my grandma.
+Yhtäkkiä löysin avaimen. = Suddenly I found the key.
+gaps:
+Minä [söin] leipää. = I ate bread. ~ syön, syödä
+Hän [joi] teetä. = He drank tea. ~ juo, juoda
+[Näitkö] elokuvan? = Did you see the film? ~ Näetkö, Nähdä
+
+--- lesson fi-a2-wentwas | Going and being | 8
+note:
+**Olin** is I was, **minulla oli** is I had, **menin** is I went and **matkustin** I travelled.
+words:
+menin = I went | I walked
+matkustin = I travelled | I went
+tulin = I came
+jäin = I stayed
+olin = I was
+minulla oli = I had
+olen syntynyt = I was born
+saavuin = I arrived
+loma = the holiday | the vacation | holiday
+hauska = fun | funny
+koko päivän = all day | the whole day
+se oli = it was
+sentences:
+Lauantaina menin museoon. = On Saturday I went to the museum. | I went to a museum on Saturday.
+Juhlat olivat todella hauskat. = The party was a lot of fun. | The party was very fun.
+Saavuimme myöhään. = We arrived late.
+Jäin kotiin koko päiväksi. = I stayed at home all day.
+Minulla oli paljon tekemistä. = I had a lot to do.
+Minne matkustit lomalla? = Where did you go on holiday? | Where did you travel on vacation?
+gaps:
+Me [matkustimme] Ruotsiin. = We went to Sweden. ~ matkustamme, matkustaa
+Hän [oli] sairas eilen. = She was ill yesterday. ~ on, olla
+Minulla [oli] ennen koira. = I had a dog before. ~ on, olla
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson fi-a2-station | At the station | 7
+note:
+A return ticket is a **meno-paluulippu**.
+words:
+lentokenttä = the airport | airport
+lentokone = the plane | the airplane
+laituri = the platform | platform
+matkatavarat = the luggage | the baggage
+matkalaukku = suitcase | a suitcase
+passi = the passport | passport
+aikataulu = the timetable | the schedule
+myöhästyminen = delay | a delay
+meno-paluu = return | round trip
+lähteä = to depart | to leave | depart
+saapua = to arrive | arrive
+vaihtaa junaa = to change trains | change trains
+sentences:
+Milloin juna saapuu? = What time does the train arrive? | When does the train arrive?
+Meno-paluulippu, kiitos. = A return ticket, please. | A round-trip ticket, please.
+Matkalaukkuni on todella painava. = My suitcase is very heavy.
+Juna on myöhässä. = The train is delayed. | The train is late.
+Olen hukannut passini. = I have lost my passport. | I've lost my passport.
+Täytyykö minun vaihtaa junaa? = Do I have to change trains? | Do I need to change?
+gaps:
+Juna [lähtee] kello kahdeksan. = The train leaves at eight. ~ lähteä, lähti
+Olen hukannut [passini]. = I have lost my passport. ~ passi, passisi
+Täytyykö minun [vaihtaa]? = Do I have to change? ~ vaihdan, vaihtoi
+
+--- lesson fi-a2-hotel | At the hotel | 7
+note:
+**Sisältyy hintaan** means is included in the price.
+words:
+huone = room | a room
+avain = the key | key
+vastaanotto = the reception | reception
+suihku = the shower | shower
+pyyhe = towel | a towel
+sisältyy = is included | included
+yö = night | a night
+kahden hengen huone = double room | a double room
+yhden hengen huone = single room | a single room
+varata = to book | to reserve | book
+mielelläni = gladly | I would like to | I'd be glad to
+vapaa = free | available | vacant
+sentences:
+Haluaisin varata kahden hengen huoneen. = I would like to book a double room. | I'd like to book a double room.
+Sisältyykö aamiainen hintaan? = Is breakfast included?
+Tässä on avaimesi. = Here is your key. | Here's your key.
+Kylpyhuoneessa ei ole pyyhkeitä. = There are no towels in the bathroom.
+Jäämme kolmeksi yöksi. = We are staying three nights. | We're staying for three nights.
+Onko teillä vapaata huonetta? = Do you have a free room? | Do you have a room available?
+gaps:
+Haluan varata [huoneen]. = I want to book a room. ~ huone, huoneessa
+Tässä on [avaimesi]. = Here is your key. ~ avain, avaimeni
+Kylpyhuoneessa ei ole [pyyhkeitä]. = There are no towels in the bathroom. ~ pyyhe, pyyhkeet
+
+--- lesson fi-a2-directions | Directions | 7
+note:
+The command is the verb stem: **mene, käänny, ota**.
+words:
+suoraan eteenpäin = straight ahead | straight on
+kulma = the corner | corner
+katu = the street | street
+tori = the square | square
+liikennevalot = the traffic light | the traffic lights
+silta = the bridge | bridge
+mene = go | walk
+käänny = turn
+ylitä = cross | go over
+kartta = map | a map
+olen eksynyt = I am lost | I have got lost
+kymmenen minuutin päässä = ten minutes away
+sentences:
+Mene suoraan eteenpäin. = Go straight ahead. | Walk straight on.
+Käänny vasemmalle kulmassa. = Turn left at the corner.
+Ylitä silta. = Go over the bridge. | Cross the bridge.
+Olen eksynyt. Onko sinulla karttaa? = I am lost. Do you have a map? | I've got lost. Have you got a map?
+Tori on kymmenen minuutin päässä. = The square is ten minutes away.
+Käänny oikealle liikennevaloissa. = Turn right at the traffic light. | Turn right at the traffic lights.
+gaps:
+[Käänny] oikealle. = Turn right. ~ Käännyn, Kääntyi
+Mene suoraan [eteenpäin]. = Go straight ahead. ~ eteen, edessä
+Ota [ensimmäinen] katu. = Take the first street. ~ yksi, ensin
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson fi-a2-jobs | Jobs | 7
+note:
+Jobs need no article: **olen opettaja**.
+words:
+opettaja = teacher | a teacher
+sairaanhoitaja = nurse | a nurse
+insinööri = engineer | an engineer
+kokki = cook | chef | a chef
+lakimies = lawyer | a lawyer
+poliisi = police officer | police | a policeman
+opiskelija = student | a student
+pomo = the boss | boss
+yritys = company | firm | a company
+toimisto = office | an office
+palkka = the salary | the pay
+ammatti = profession | job | occupation
+sentences:
+Olen insinööri. = I am an engineer. | I'm an engineer.
+Pomoni on todella mukava. = My boss is very nice. | My boss is very pleasant.
+Mitä teet työksesi? = What do you do for a living? | What do you work with?
+Olen töissä toimistossa. = I work in an office.
+Yritys etsii kokkia. = The company is looking for a cook.
+Palkka ei ole kovin korkea. = The salary is not very high. | The pay isn't that high.
+gaps:
+Olen [opettaja]. = I am a teacher. ~ opettajan, opettajaa
+Olen töissä [toimistossa]. = I work in an office. ~ toimisto, toimistoon
+Yritys [etsii] kokkia. = The company is looking for a cook. ~ etsiä, etsin
+
+--- lesson fi-a2-office | At the office | 7
+note:
+**Olen kirjoittamassa** means I am in the middle of writing. **Olen juuri** + past form means I have just: **olen juuri lähettänyt**.
+words:
+sähköposti = email | an email
+tietokone = computer | a computer
+kokous = meeting | a meeting
+raportti = the report | report
+puhelu = call | conversation | a call
+kiireinen = busy
+olen tekemässä = I am in the middle of | I'm busy doing
+olen juuri = I have just
+lähettää = to send | send
+lopettaa = to finish | to end | finish
+aloittaa = to start | to begin | start
+huomenna aamulla = early tomorrow | tomorrow morning
+sentences:
+Minulla on kokous kello kymmenen. = I have a meeting at ten. | I have a meeting at ten o'clock.
+Olen kirjoittamassa raporttia. = I am writing a report. | I'm writing a report.
+Olen juuri lähettänyt sähköpostin. = I have just sent the email. | I just sent the email.
+Tietokoneeni ei toimi. = My computer does not work. | My computer isn't working.
+Olen kiireinen juuri nyt. = I am busy right now. | I'm busy at the moment.
+Huomenna saamme projektin valmiiksi. = Tomorrow we are finishing the project. | We'll finish the project tomorrow.
+gaps:
+Olen [juuri] tullut. = I have just arrived. ~ jopa, vielä
+Me [aloitamme] kello yhdeksän. = We start at nine. ~ aloittaa, aloitin
+Minulla on [kokous]. = I have a meeting. ~ kokouksen, kokoukseen
+
+--- lesson fi-a2-study | School and study | 7
+note:
+**Tietää** is to know a fact; **tuntea** is to know a person.
+words:
+koulu = the school | school
+yliopisto = the university | university
+koe = test | exam | a test
+läksyt = homework | the homework
+kirja = book | a book
+vihko = notebook | a notebook
+kynä = pen | pencil | a pen
+kysymys = question | a question
+vastaus = answer | an answer
+tietää = to know | know
+tuntea = to know | to feel | to be acquainted with
+päästä läpi = to pass | pass
+sentences:
+Minulla on koe huomenna. = I have a test tomorrow. | I've got an exam tomorrow.
+Oletko tehnyt läksyt? = Have you done your homework? | Did you do your homework?
+En tiedä vastausta. = I don't know the answer.
+Tunnen opettajasi. = I know your teacher.
+Opiskelen yliopistossa. = I study at university. | I'm studying at the university.
+Haluan päästä kokeesta läpi. = I want to pass the test. | I want to pass the exam.
+gaps:
+En [tiedä]. = I don't know. ~ tunne, tietää
+Minä [tunnen] Elsan. = I know Elsa. ~ tiedän, tuntea
+Haluan [oppia] uimaan. = I want to learn to swim. ~ opin, oppii
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson fi-a2-weather | The weather | 7
+note:
+**Sataa** it is raining, **sataa lunta** it is snowing, **tuulee** it is windy. There is no "it": the verb stands alone.
+words:
+sää = the weather | weather
+aurinko paistaa = the sun is shining | it is sunny
+on kylmä = it is cold | it's cold
+on lämmin = it is warm | it is hot | it's hot
+tuulee = it is windy | it's windy
+sataa = it is raining | it rains
+sataa lunta = it is snowing | it snows
+pilvi = cloud | a cloud
+sade = the rain | rain
+lumi = the snow | snow
+sateenvarjo = umbrella | an umbrella
+aste = degree | a degree
+sentences:
+Tänään on todella lämmin. = It is very hot today. | It's really warm today.
+Huomenna sataa. = It is going to rain tomorrow. | It will rain tomorrow.
+Ota sateenvarjo mukaan, sataa. = Take an umbrella, it's raining.
+Talvella sataa usein lunta. = In winter it often snows.
+On kaksikymmentä astetta. = It is twenty degrees. | It's twenty degrees.
+En pidä siitä, kun tuulee. = I don't like it when it is windy.
+gaps:
+Ulkona [on] kylmä. = It is cold outside. ~ olen, ovat
+Tänään [sataa] paljon. = It is raining a lot today. ~ sade, sateet
+Ulkona sataa [lunta]. = It is snowing outside. ~ lumi, lumessa
+
+--- lesson fi-a2-seasons | Months and seasons | 7
+note:
+Seasons take **-lla/-llä**: **kesällä** (in summer). Months end in **-kuu** and take **-ssa**: **heinäkuussa** (in July).
+words:
+kevät = spring | the spring
+kesä = summer | the summer
+syksy = autumn | fall
+talvi = winter | the winter
+tammikuu = January
+maaliskuu = March
+toukokuu = May
+heinäkuu = July
+syyskuu = September
+joulukuu = December
+syntymäpäivä = birthday | a birthday
+päivämäärä = date | a date
+sentences:
+Syntymäpäiväni on heinäkuussa. = My birthday is in July.
+Kesällä menemme meren rannalle. = In summer we go to the sea.
+Tänään on kolmas toukokuuta. = Today is the third of May. | Today is May the third.
+Syksyllä lehdet putoavat. = The leaves fall in autumn. | In the autumn the leaves fall.
+Milloin sinulla on syntymäpäivä? = When is your birthday?
+Kevät on lempivuodenaikani. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+On lämmintä [kesällä]. = It is warm in summer. ~ kesä, kesään
+Syntymäpäiväni on [maaliskuussa]. = My birthday is in March. ~ maaliskuu, maaliskuuta
+Milloin sinulla [on] syntymäpäivä? = When is your birthday? ~ olet, olen
+
+--- lesson fi-a2-nature | Nature and animals | 7
+note:
+To compare, add **-mpi** and use **kuin**: **kylmempi kuin**. Some change: **iso → isompi**, **hyvä → parempi**.
+words:
+vuori = mountain | a mountain
+joki = river | a river
+meri = the sea | sea
+metsä = forest | wood | a forest
+puu = tree | a tree
+kukka = flower | a flower
+hevonen = horse | a horse
+lintu = bird | a bird
+lehmä = cow | a cow
+järvi = lake | a lake
+isompi kuin = bigger than | larger than
+pienempi kuin = smaller than
+sentences:
+Joki on pidempi kuin järvi. = The river is longer than the lake.
+Pidän kävelemisestä metsässä. = I like walking in the forest. | I like to walk in the woods.
+Puussa on monta lintua. = There are many birds in the tree.
+Hevonen on isompi kuin koira. = The horse is bigger than the dog.
+Tämä kukka on todella kaunis. = This flower is very beautiful. | This flower is very pretty.
+Meri ei ole yhtä kylmä kuin järvi. = The sea is not as cold as the lake.
+gaps:
+Meri on isompi [kuin] järvi. = The sea is bigger than the lake. ~ niin, myös
+Se on [kukka]. = That is a flower. ~ kukan, kukkaa
+Vuori on [korkeampi] kuin talo. = The mountain is higher than the house. ~ korkea, korkein

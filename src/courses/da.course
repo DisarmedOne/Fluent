@@ -1,0 +1,446 @@
+# Danish for English speakers.
+course da | Danish | Dansk | da-DK
+about: Spoken by about 6 million people in Denmark. Written Danish is close to Norwegian; the sound takes practice, so listen a lot.
+hello: Hej!
+
+=== placement
+? How do you say "thank you"?
+- hej
+* tak
+- undskyld
+- værsgo
+unit: first
+why: Tak is thank you.
+? "Jeg hedder Elsa" means…
+- I like Elsa.
+* My name is Elsa.
+- I call Elsa.
+- I am hot, Elsa.
+unit: first
+why: Jeg hedder is I am called.
+? Choose the right word: "Jeg vil gerne have ___ kaffe."
+* en
+- et
+- det
+- den et
+unit: cafe
+why: A cup of coffee is en kaffe.
+? "Hvad koster det?" means…
+- Where is it?
+- What time is it?
+* How much is it?
+- How are you?
+unit: cafe
+why: Koster is costs.
+? "Min søster er høj." Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: Søster is sister.
+? Choose the right word: "Vi ___ dansk."
+- tale
+* taler
+- talt
+- talte i går
+unit: daily
+why: The present ends in -r for every person.
+? Choose the right order: "Today I am working."
+- I dag jeg arbejder.
+* I dag arbejder jeg.
+- Jeg i dag arbejder.
+- Arbejder i dag jeg.
+unit: daily
+why: The verb comes second.
+? "Hvor ligger stationen?" asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: Hvor is where.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson da-hello | Hello and goodbye | 5
+note:
+Danish has three extra letters: **æ**, **ø** and **å**. There is no everyday word for please: politeness comes through **tak**.
+
+**Hej** works at any time of day, with almost anyone.
+words:
+hej = hello | hi
+farvel = goodbye | bye
+god morgen = good morning
+godnat = good night
+tak = thank you | thanks
+værsgo = here you are | you're welcome
+ja = yes
+nej = no
+sentences:
+Hej, god morgen! = Hello, good morning! | Hi, good morning!
+Farvel og tak! = Goodbye and thank you! | Bye and thanks!
+Ja tak. = Yes, please. | Yes, thank you.
+Nej tak. = No, thank you. | No, thanks.
+Godnat, Elsa. = Good night, Elsa.
+Hej, Oskar! Hvordan har du det? = Hello, Oskar! How are you? | Hi, Oskar! How are you?
+gaps:
+Hvordan [har] du det? = How are you? ~ have, haft
+Nej [tak]. = No, thank you. ~ hej, ja
+God [morgen]. = Good morning. ~ morgenen, morgner
+
+--- lesson da-name | Who are you? | 6
+note:
+**Er** means am, are and is. Verbs have one form for everyone: **jeg er, du er, hun er**.
+words:
+jeg = I
+du = you
+jeg er = I am | I'm
+du er = you are | you're
+jeg hedder = my name is | I am called
+hvad hedder du? = what is your name? | what's your name?
+hyggeligt at møde dig = nice to meet you | pleased to meet you
+og = and
+sentences:
+Jeg hedder Elsa. = My name is Elsa. | I am called Elsa. | I'm Elsa. | I am Elsa.
+Hvad hedder du? = What is your name? | What's your name?
+Jeg er Oskar. = I am Oskar. | I'm Oskar.
+Er du Elsa? = Are you Elsa?
+Hyggeligt at møde dig, Elsa. = Nice to meet you, Elsa. | Pleased to meet you, Elsa.
+Jeg er Elsa, og du er Oskar. = I am Elsa and you are Oskar. | I'm Elsa and you're Oskar.
+gaps:
+Jeg [er] Elsa. = I am Elsa. ~ være, været
+Hvad [hedder] du? = What is your name? ~ hedde, heddet
+Jeg hedder Elsa, [og] du hedder Oskar. = My name is Elsa and your name is Oskar. ~ men, eller
+
+--- lesson da-from | Where are you from? | 6
+note:
+**Jeg kommer fra** means I come from. **Hvor kommer du fra?** asks where you are from.
+
+Languages and nationalities are written in lower case: **dansk**, **engelsk**.
+words:
+fra = from
+jeg kommer fra = I come from | I am from | I'm from
+Danmark = Denmark
+England = England
+engelsk = English
+dansk = Danish
+også = also | too
+men = but
+sentences:
+Jeg kommer fra Danmark. = I come from Denmark. | I am from Denmark. | I'm from Denmark.
+Hvor kommer du fra? = Where do you come from? | Where are you from?
+Jeg kommer fra England. = I come from England. | I am from England. | I'm from England.
+Oskar er dansk. = Oskar is Danish.
+Jeg er englænder, men jeg taler dansk. = I am English, but I speak Danish. | I'm English, but I speak Danish.
+Jeg kommer også fra Danmark. = I also come from Denmark. | I'm from Denmark too. | I come from Denmark too.
+gaps:
+Jeg kommer [fra] England. = I come from England. ~ af, til
+Hvor [kommer] du fra? = Where do you come from? ~ komme, kommet
+Jeg taler dansk, [men] ikke svensk. = I speak Danish, but not Swedish. ~ om, at
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson da-order | Ordering | 6
+note:
+Nouns are **en**-words (most) or **et**-words. "The" goes on the **end**: **en kaffe → kaffen**, **et hus → huset**.
+
+**Jeg vil gerne have** is a polite I would like.
+words:
+kaffe = coffee
+te = tea
+vand = water
+mælk = milk
+jeg vil gerne have = I would like | I'd like
+med = with
+uden = without
+regningen = the bill | the check | bill
+sentences:
+Jeg vil gerne have en kaffe, tak. = I would like a coffee, please. | I'd like a coffee, please.
+En te med mælk, tak. = A tea with milk, please. | Tea with milk, please.
+En kaffe uden sukker, tak. = A coffee without sugar, please. | Coffee without sugar, please.
+Kan jeg få lidt vand? = Can I have some water? | May I have some water?
+Regningen, tak. = The bill, please. | The check, please.
+Ellers andet? = Anything else? | Something else?
+gaps:
+En te [med] mælk. = A tea with milk. ~ uden, af
+Jeg vil have [en] kaffe. = I want a coffee. ~ et, det
+Det er [et] stort hus. = It is a big house. ~ en, den
+
+--- lesson da-numbers | Numbers and prices | 7
+note:
+One to ten: **en, to, tre, fire, fem, seks, syv, otte, ni, ti**. Danes pay in **kroner**.
+words:
+et = one
+to = two
+tre = three
+fire = four
+fem = five
+seks = six
+syv = seven
+otte = eight
+ni = nine
+ti = ten
+hvad koster det? = how much is it? | how much does it cost? | how much is that?
+en krone = krone | a krone | crown
+sentences:
+Hvad koster kaffen? = How much is the coffee? | How much does the coffee cost?
+Det koster tyve kroner. = It costs twenty kroner. | That is twenty kroner.
+To kaffe, tak. = Two coffees, please.
+Tre te og et vand. = Three teas and a water. | Three teas and one water.
+Det bliver ti kroner. = That will be ten kroner. | That is ten kroner.
+Jeg vil have fem. = I want five. | I would like five.
+gaps:
+Det [koster] ti kroner. = It costs ten kroner. ~ koste, kostet
+Tre te [og] et vand. = Three teas and a water. ~ eller, om
+Seks, syv, [otte]. = Six, seven, eight. ~ ni, fem
+
+--- lesson da-likes | What you like | 6
+note:
+**Jeg kan lide** means I like. **Ikke** (not) comes after the verb.
+words:
+jeg kan lide = I like
+jeg kan ikke lide = I do not like | I don't like
+brød = bread
+ost = cheese
+vin = wine
+øl = beer
+meget = very much | a lot | much
+kan du lide? = do you like?
+sentences:
+Jeg kan lide kaffe. = I like coffee.
+Jeg kan ikke lide te. = I do not like tea. | I don't like tea.
+Jeg kan rigtig godt lide ost. = I like cheese a lot. | I really like cheese. | I like cheese very much.
+Kan du lide vin? = Do you like wine?
+Jeg kan lide katte. = I like cats.
+Ja, meget. = Yes, very much. | Yes, a lot.
+gaps:
+Jeg kan [ikke] lide øl. = I don't like beer. ~ nej, ingen
+Kan du [lide] brød? = Do you like bread? ~ lider, lidt
+Jeg kan godt [lide] ost. = I like cheese. ~ lider, lidt
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson da-family | Family | 6
+note:
+Danish names grandparents precisely: **mormor** is mum's mum, **farmor** dad's mum.
+
+My agrees with the noun: **min** (en-words), **mit** (et-words), **mine** (plural).
+words:
+mor = mum | mom | mother
+far = dad | father
+bror = brother
+søster = sister
+søn = son
+datter = daughter
+min = my
+din = your
+sentences:
+Min mor hedder Anna. = My mum is called Anna. | My mother's name is Anna. | My mom is called Anna.
+Hvad hedder din far? = What is your dad called? | What is your father's name? | What's your dad's name?
+Jeg har en bror og en søster. = I have a brother and a sister. | I've got a brother and a sister.
+Mine forældre kommer fra Aarhus. = My parents come from Aarhus. | My parents are from Aarhus.
+Min datter er meget sød. = My daughter is very sweet. | My daughter is very nice. | My daughter is very kind.
+Elsa er Oskars søster. = Elsa is Oskar's sister.
+gaps:
+[Min] bror hedder Oskar. = My brother is called Oskar. ~ Mit, Mine
+[Mine] forældre er her. = My parents are here. ~ Min, Mit
+Jeg [har] en søster. = I have a sister. ~ have, haft
+
+--- lesson da-describe | Describing people | 6
+note:
+Adjectives add **-t** with et-words and **-e** in the plural: **stor, stort, store**.
+words:
+høj = tall | high
+lav = short | low
+sød = sweet | kind | nice
+ung = young
+gammel = old
+meget glad = very happy
+en mand = man | a man
+en kvinde = woman | a woman
+sentences:
+Min bror er høj. = My brother is tall.
+Min søster er lav. = My sister is short.
+Kvinden er meget sød. = The woman is very nice. | The woman is very kind.
+Børnene er unge. = The children are young. | The kids are young.
+Min far er gammel. = My father is old. | My dad is old.
+Han er en sød mand. = He is a nice man. | He's a kind man. | He is a kind man.
+gaps:
+Børnene er [unge]. = The children are young. ~ ung, ungt
+Huset er [stort]. = The house is big. ~ stor, store
+Han er en [høj] mand. = He is a tall man. ~ højt, høje
+
+--- lesson da-have | Having and ages | 6
+note:
+**Har** means have and has. For age use **er**: **jeg er tyve år**.
+words:
+jeg har = I have | I've got
+du har = you have | you've got
+han har = he has | he's got
+en hund = dog | a dog
+en kat = cat | a cat
+et hus = house | a house
+tyve år = twenty years | twenty years old
+hvor gammel er du? = how old are you?
+sentences:
+Jeg har en hund. = I have a dog. | I've got a dog.
+Har du en kat? = Do you have a cat? | Have you got a cat?
+Elsa har et stort hus. = Elsa has a big house.
+Jeg er tyve år. = I am twenty years old. | I am twenty. | I'm twenty.
+Hvor gammel er du? = How old are you?
+Min søn er ti år. = My son is ten years old. | My son is ten.
+gaps:
+Oskar [har] en kat. = Oskar has a cat. ~ have, haft
+Jeg [er] tyve år. = I am twenty. ~ har, være
+Det er [en] hund. = It is a dog. ~ et, det
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson da-speak | Talking about yourself | 7
+note:
+The present adds **-r** or **-er** and is the same for every person: **jeg taler, du taler, vi taler**.
+words:
+at tale = to speak | speak
+at arbejde = to work | work
+at lære = to learn | learn
+jeg taler = I speak
+jeg arbejder = I work
+jeg lærer = I learn | I am learning
+vi = we
+i = in
+sentences:
+Jeg taler engelsk og dansk. = I speak English and Danish.
+Taler du dansk? = Do you speak Danish?
+Min far arbejder i København. = My father works in Copenhagen. | My dad works in Copenhagen.
+Vi taler engelsk. = We speak English.
+Jeg lærer dansk. = I am learning Danish. | I'm learning Danish. | I learn Danish.
+Elsa og Oskar arbejder på en café. = Elsa and Oskar work in a café. | Elsa and Oskar work at a cafe.
+gaps:
+Han [arbejder] på en café. = He works in a café. ~ arbejde, arbejdet
+Vi [taler] dansk. = We speak Danish. ~ tale, talt
+Min søster bor [i] Odense. = My sister lives in Odense. ~ til, af
+
+--- lesson da-days | Days and time | 6
+note:
+Days: mandag, tirsdag, onsdag, torsdag, fredag, lørdag, søndag. **På mandag** means on Monday.
+
+The verb stays second: **i dag arbejder jeg**.
+words:
+i dag = today
+i morgen = tomorrow
+på mandag = on Monday
+på fredag = on Friday
+på lørdag = on Saturday
+på søndag = on Sunday
+altid = always
+nogle gange = sometimes
+sentences:
+I dag er det mandag. = Today is Monday. | It is Monday today. | It's Monday today.
+I morgen er det lørdag. = Tomorrow is Saturday.
+Jeg arbejder på fredag. | På fredag arbejder jeg. = I work on Friday. | I am working on Friday.
+På søndag studerer jeg. = On Sunday I study. | I study on Sunday.
+Jeg taler altid dansk med Elsa. = I always speak Danish with Elsa.
+Nogle gange arbejder jeg om lørdagen. = Sometimes I work on Saturdays. | I sometimes work on Saturdays.
+gaps:
+I dag [arbejder] jeg. = Today I work. ~ jeg arbejder, arbejde
+Jeg arbejder [på] fredag. = I work on Friday. ~ i, til
+Jeg taler [altid] dansk. = I always speak Danish. ~ aldrig, i dag
+
+--- lesson da-eat | Eating and living | 7
+note:
+**Bor** is to live somewhere. **Smørrebrød** is the Danish open sandwich, on dark rye bread.
+words:
+at spise = to eat | eat
+at drikke = to drink | drink
+at bo = to live | live
+jeg spiser = I eat
+jeg drikker = I drink
+jeg bor = I live
+en by = city | a city | town
+fisk = fish
+sentences:
+Jeg spiser brød med ost. = I eat bread with cheese. | I am eating bread with cheese. | I'm eating bread with cheese.
+Jeg drikker ikke øl. = I do not drink beer. | I don't drink beer.
+Jeg bor i en stor by. = I live in a big city. | I live in a big town.
+Hvor bor du? = Where do you live?
+På fredag spiser vi fisk. = On Friday we eat fish. | We eat fish on Friday. | We eat fish on Fridays.
+Mine forældre bor i Aalborg. = My parents live in Aalborg.
+gaps:
+Jeg [bor] i Roskilde. = I live in Roskilde. ~ bo, boet
+Vi [spiser] fisk. = We eat fish. ~ spise, spist
+Jeg drikker [ikke] mælk. = I don't drink milk. ~ ingen, nej
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson da-where | Where is it? | 6
+note:
+**Hvor ligger…?** asks where a place is. **Hvor er der…?** asks where there is one.
+words:
+hvor ligger? = where is? | where is it?
+stationen = the station | station
+hotellet = the hotel | hotel
+toilettet = the toilet | toilet | the bathroom
+til venstre = on the left | left | to the left
+til højre = on the right | right | to the right
+tæt på = near | nearby | close
+langt væk = far away | far
+sentences:
+Hvor ligger stationen? = Where is the station? | Where's the station?
+Hvor er toilettet? = Where is the toilet? | Where's the toilet? | Where is the bathroom?
+Hotellet ligger til højre. = The hotel is on the right. | The hotel is to the right.
+Stationen ligger tæt på. = The station is near. | The station is nearby. | The station is close.
+Er det langt? = Is it far?
+Toilettet er til venstre. = The toilet is on the left. | The bathroom is on the left.
+gaps:
+Hvor [ligger] hotellet? = Where is the hotel? ~ ligge, ligget
+Hotellet er til [højre]. = The hotel is on the right. ~ høj, højest
+Er det [langt]? = Is it far? ~ lang, lange
+
+--- lesson da-need | Wanting and needing | 6
+note:
+After **vil** (want), **kan** (can) and **skal** (must, will), the next verb has no **at**.
+words:
+jeg vil = I want
+jeg kan = I can
+jeg har brug for = I need
+at rejse = to go | to travel | go
+en billet = ticket | a ticket
+et tog = train | a train
+en bus = bus | a bus
+en taxa = a taxi | taxi
+sentences:
+Jeg har brug for en billet. = I need a ticket.
+Jeg vil rejse til København. = I want to go to Copenhagen. | I want to travel to Copenhagen.
+Kan jeg betale med kort? = Can I pay by card? | May I pay by card?
+Jeg har brug for en taxa. = I need a taxi.
+Toget kører klokken ti. = The train leaves at ten. | The train leaves at ten o'clock.
+Hvor er bussen? = Where is the bus? | Where's the bus?
+gaps:
+Jeg vil [rejse] hjem. = I want to go home. ~ rejser, rejste
+[Kan] jeg betale her? = Can I pay here? ~ Kunne, Kunnet
+Jeg har [brug] for hjælp. = I need help. ~ bruge, brugt
+
+--- lesson da-plans | Making plans | 7
+note:
+**Skal** + verb talks about plans: **jeg skal svømme**.
+words:
+jeg skal = I will | I am going to | I'm going to
+vi skal = we will | we are going to | we're going to
+stranden = the beach | beach
+museet = the museum | museum
+i aften = tonight | this evening
+sammen = together
+hvor sjovt! = how fun! | great! | how nice!
+kom nu! = come on!
+sentences:
+Jeg skal ned på stranden. = I am going to go to the beach. | I'm going to the beach. | I will go to the beach.
+Vi skal spise sammen. = We are going to eat together. | We're going to eat together. | We will eat together.
+Skal du på museum? = Are you going to the museum? | Will you go to the museum?
+I aften skal jeg studere. = Tonight I am going to study. | I'm going to study tonight.
+I morgen skal vi på stranden. = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We will go to the beach tomorrow.
+Hvor sjovt! Kom nu! = How fun! Come on! | Great! Come on!
+gaps:
+Jeg skal [svømme]. = I am going to swim. ~ svømmer, svømmede
+I morgen [skal] vi rejse. = Tomorrow we will travel. ~ vi skal, skulle
+Vi går [på] museet. = We are going to the museum. ~ af, under

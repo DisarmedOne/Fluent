@@ -1,0 +1,793 @@
+# Arabic A2. Adds units to ar.course. Vowel marks still shown.
+
+=== placement
+? "أَنْهَضُ فِي السَّابِعَة" means…
+- I go to bed at seven.
+* I get up at seven.
+- I go upstairs at seven.
+- I leave at seven.
+unit: routine
+why: أَنْهَضُ (anhaḍu) is I get up.
+? Choose the right word: "أَمْسِ ___ إلَى السِّينَمَا."
+- أَذْهَبُ
+- سَأَذْهَبُ
+* ذَهَبْتُ
+- اِذْهَبْ
+unit: past
+why: ذَهَبْتُ (dhahabtu) is the past of أَذْهَبُ.
+
+=== unit routine | Daily routine | The day, the time and how often.
+
+--- lesson ar-a2-morning | My morning | 7
+note:
+Most everyday verbs start with **أَ** for I: **أَنْهَضُ** (I get up), **أَسْتَحِمُّ** (I shower), **أَلْبَسُ** (I put on).
+words:
+أَنْهَضُ = I get up
+أَسْتَحِمُّ = I take a shower | I shower
+أَلْبَسُ مَلَابِسِي = I get dressed
+أَسْتَيْقِظُ = I wake up
+أَنَامُ = I go to bed | I sleep
+الفُطُور = breakfast
+الغَدَاء = lunch
+العَشَاء = dinner | supper
+مُبَكِّرًا = early
+مُتَأَخِّرًا = late
+أَوَّلًا = first
+ثُمَّ = then | after that
+sentences:
+أَنْهَضُ مُبَكِّرًا. = I get up early.
+أَوَّلًا أَسْتَحِمُّ ثُمَّ أَلْبَسُ مَلَابِسِي. = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+مَتَى تَسْتَيْقِظُ؟ = When do you wake up? | What time do you wake up?
+أَنَامُ مُتَأَخِّرًا يَوْمَ السَّبْت. = On Saturdays I go to bed late. | I go to bed late on Saturdays.
+الفُطُور جَاهِز. = Breakfast is ready.
+أَخِي يَنْهَضُ فِي السَّابِعَة. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+أَلْبَسُ [مَلَابِسِي]. = I get dressed. ~ مَلَابِسَكَ, لِبَاس
+هِيَ [تَنْهَضُ] مُبَكِّرًا. = She gets up early. ~ أَنْهَضُ, يَنْهَضُ
+هُوَ [يَنَامُ] الآن. = He is going to bed now. | He is sleeping now. ~ أَنَامُ, نَامَ
+
+--- lesson ar-a2-time | Telling the time | 7
+note:
+**كَمِ السَّاعَة؟** What time is it? **الثَّالِثَة وَالنِّصْف** is half past **three**: the hour uses the word for "third".
+words:
+سَاعَة = hour | an hour
+دَقِيقَة = minute | a minute
+سَاعَة الحَائِط = clock | a clock | a wall clock
+الثَّالِثَة وَالنِّصْف = half past three | three thirty
+وَالرُّبْع = quarter past | and a quarter
+إلَّا رُبْعًا = quarter to
+مُنْتَصَف النَّهَار = midday | noon
+مُنْتَصَف اللَّيْل = midnight
+أُسْبُوع = week | a week
+شَهْر = month | a month
+الآن = now
+قَرِيبًا = soon
+sentences:
+كَمِ السَّاعَة؟ = What time is it? | What's the time?
+السَّاعَة الثَّالِثَة وَالنِّصْف. = It is half past three. | It's half past three. | It's three thirty.
+السَّاعَة الوَاحِدَة وَالرُّبْع. = It is a quarter past one. | It's quarter past one.
+السَّاعَة الخَامِسَة إلَّا رُبْعًا. = It is a quarter to five. | It's quarter to five.
+يَبْدَأُ الدَّرْسُ فِي التَّاسِعَة. = The lesson starts at nine. | The class starts at nine o'clock.
+لَيْسَ عِنْدِي وَقْت الآن. = I don't have time now. | I do not have time right now.
+gaps:
+[السَّاعَة] الثَّالِثَة. = It is three o'clock. ~ سَاعَات, سَاعَتِي
+يَبْدَأُ الفِيلْم [فِي] الثَّامِنَة. = The film starts at eight. ~ مِنْ, عَلَى
+سَتَأْتِي بَعْدَ [أُسْبُوع]. = She is coming in a week. ~ أَسَابِيع, شُهُور
+
+--- lesson ar-a2-often | How often | 6
+note:
+**أَبَدًا** with **لَا** means never: **لَا آكُلُ اللَّحْمَ أَبَدًا**. **عَادَةً** means usually.
+words:
+أَبَدًا = never | ever
+دَائِمًا تَقْرِيبًا = almost always | nearly always
+غَالِبًا = often
+كُلَّ يَوْم = every day | each day
+مَرَّة = once | one time
+مَرَّة أُخْرَى = once more | again
+عُطْلَة نِهَايَة الأُسْبُوع = the weekend | weekend
+الرِّيَاضَة = sport | sports
+الجَرْي = running | to run
+القِرَاءَة = reading | to read
+الرَّاحَة = rest | to rest
+عَادَةً = usually | I usually
+sentences:
+لَا آكُلُ اللَّحْمَ أَبَدًا. = I never eat meat.
+أَتَمَرَّنُ كُلَّ يَوْم. = I exercise every day. | I work out every day. | I train every day.
+فِي عُطْلَة نِهَايَة الأُسْبُوع أَرْتَاحُ. = At the weekend I rest. | I rest on the weekend.
+عَادَةً أَقْرَأُ قَبْلَ النَّوْم. = I usually read before I sleep. | I usually read before sleeping.
+غَالِبًا أَجْرِي فِي الصَّبَاح. = I often run in the morning.
+قُلْهَا مَرَّة أُخْرَى مِنْ فَضْلِك. = Say it again, please. | Say that once more, please.
+gaps:
+لَا أَشْرَبُ القَهْوَة [أَبَدًا]. = I never drink coffee. ~ دَائِمًا, غَالِبًا
+أَتَمَرَّنُ [كُلَّ] يَوْم. = I train every day. ~ كُلِّي, جَمِيع
+[عَادَةً] أَقْرَأُ. = I usually read. ~ عَادِي, عَوْدَة
+
+=== unit home | At home | Rooms, furniture and chores.
+
+--- lesson ar-a2-rooms | Rooms | 7
+note:
+**يُوجَدُ** (yūjadu) means there is and there are.
+words:
+المَطْبَخ = the kitchen | kitchen
+غُرْفَة الجُلُوس = the living room | living room
+غُرْفَة النَّوْم = the bedroom | bedroom
+غُرْفَة الطَّعَام = the dining room | dining room
+غُرْفَة الاِسْتِحْمَام = the bathroom | bathroom
+الحَدِيقَة = the garden | garden
+البَاب = the door | door
+النَّافِذَة = the window | window
+الدَّرَج = the stairs | the staircase
+شَقَّة = flat | apartment | a flat
+فِي الطَّابِق العُلْوِيّ = upstairs
+فِي الطَّابِق السُّفْلِيّ = downstairs
+sentences:
+يُوجَدُ غُرْفَتَا نَوْم فِي الطَّابِق العُلْوِيّ. = There are two bedrooms upstairs.
+المَطْبَخ فِي الطَّابِق السُّفْلِيّ. = The kitchen is downstairs.
+شَقَّتِي صَغِيرَة. = My flat is small. | My apartment is small.
+اِفْتَحِ النَّافِذَة مِنْ فَضْلِك. = Open the window, please.
+هَلْ يُوجَدُ حَمَّام هُنَا؟ = Is there a toilet here? | Is there a bathroom here?
+غُرْفَة الجُلُوس كَبِيرَة جِدًّا. = The living room is very big.
+gaps:
+[يُوجَدُ] ثَلَاثَة أَبْوَاب. = There are three doors. ~ وَجَدَ, مَوْجُود
+الحَدِيقَة [صَغِيرَة]. = The garden is small. ~ صَغِير, صِغَار
+البَيْت [صَغِير]. = The house is small. ~ صَغِيرَة, صِغَار
+
+--- lesson ar-a2-furniture | Furniture | 7
+note:
+**عَلَى** on, **تَحْتَ** under, **بِجَانِب** next to, **أَمَامَ** in front of, **خَلْفَ** behind.
+
+They come before the noun: **تَحْتَ الطَّاوِلَة** (under the table).
+words:
+طَاوِلَة = table | a table
+كُرْسِيّ = chair | a chair
+سَرِير = bed | a bed
+أَرِيكَة = sofa | couch | a sofa
+خِزَانَة = cupboard | a cupboard | wardrobe
+مِصْبَاح = lamp | a lamp
+ثَلَّاجَة = fridge | a fridge | refrigerator
+عَلَى = on
+تَحْتَ = under | underneath
+بِجَانِب = next to | beside
+أَمَامَ = in front of
+خَلْفَ = behind
+sentences:
+القِطَّة تَحْتَ الطَّاوِلَة. = The cat is under the table.
+المِصْبَاح عَلَى الخِزَانَة. = The lamp is on the cupboard.
+الكُرْسِيّ بِجَانِب السَّرِير. = The chair is next to the bed. | The chair is beside the bed.
+يُوجَدُ حَلِيب فِي الثَّلَّاجَة. = There is milk in the fridge.
+الكَلْب نَائِم خَلْفَ الأَرِيكَة. = The dog is sleeping behind the sofa. | The dog sleeps behind the couch.
+لَا يُوجَدُ شَيْء أَمَامَ البَاب. = There is nothing in front of the door.
+gaps:
+الكِتَاب [عَلَى] الطَّاوِلَة. = The book is on the table. ~ تَحْتَ, خَلْفَ
+القِطَّة [تَحْتَ] الكُرْسِيّ. = The cat is under the chair. ~ فَوْقَ, عَلَى
+الحَلِيب [فِي] الثَّلَّاجَة. = The milk is in the fridge. ~ عَلَى, مِنْ
+
+--- lesson ar-a2-chores | Chores | 7
+note:
+**يَجِبُ أَنْ** (yajibu an) means must: **يَجِبُ أَنْ أُنَظِّفَ المَطْبَخ**.
+words:
+التَّنْظِيف = cleaning | to clean
+غَسْل المَلَابِس = washing clothes | to do laundry
+الطَّبْخ = cooking | to cook
+الكَيّ = ironing | to iron
+القُمَامَة = the rubbish | the trash | the garbage
+المَلَابِس = the clothes | clothes
+الصُّحُون = the dishes | the washing-up
+يَجِبُ أَنْ = I must | I have to | must
+لَا بُدَّ = one must | you have to
+المُسَاعَدَة = help | to help
+الأَرْض = the floor | the ground
+وَسِخ = dirty
+sentences:
+يَجِبُ أَنْ أُنَظِّفَ المَطْبَخ. = I have to clean the kitchen. | I must clean the kitchen.
+هَلْ تُسَاعِدُنِي فِي غَسْل الصُّحُون؟ = Can you help me with the dishes? | Will you help me wash the dishes?
+لَا بُدَّ أَنْ نُخْرِجَ القُمَامَة. = We have to take out the rubbish. | The rubbish has to be taken out. | We have to take out the trash.
+أَبِي يَطْبُخُ جَيِّدًا جِدًّا. = My father cooks very well. | My dad cooks very well.
+الأَرْض وَسِخَة. = The floor is dirty.
+يَوْمَ الأَحَد أَغْسِلُ المَلَابِس. = On Sundays I wash the clothes. | I do the laundry on Sundays.
+gaps:
+يَجِبُ أَنْ [أُنَظِّفَ]. = I have to clean. ~ نَظَّفْتُ, يُنَظِّفُ
+هَلْ [تُسَاعِدُنِي]؟ = Can you help me? ~ تُسَاعِدُهُ, أُسَاعِدُكَ
+الأَرْض [وَسِخَة]. = The floor is dirty. ~ وَسِخ, أَوْسَاخ
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson ar-a2-clothes | Clothes | 7
+note:
+**أَلْبَسُ** means I wear or put on: **هِيَ تَلْبَسُ فُسْتَانًا** (she is wearing a dress).
+words:
+قَمِيص = shirt | a shirt
+تِي شِيرْت = t-shirt | a t-shirt
+بِنْطَال = trousers | pants
+تَنُّورَة = skirt | a skirt
+فُسْتَان = dress | a dress
+حِذَاء = shoes | a pair of shoes
+جَاكِيت = jacket | a jacket
+قُبَّعَة = hat | cap | a hat
+كَنْزَة = sweater | jumper | a sweater
+اللُّبْس = wearing | to wear
+التَّجْرِبَة = trying on | to try on
+مَقَاس = size
+sentences:
+هِيَ تَلْبَسُ فُسْتَانًا جَمِيلًا. = She is wearing a nice dress. | She's wearing a pretty dress.
+هَلْ يُمْكِنُ أَنْ أُجَرِّبَ هَذِهِ الكَنْزَة؟ = May I try on this sweater? | Can I try this jumper on?
+أَحْتَاجُ جَاكِيتًا جَدِيدًا. = I need a new jacket.
+مَا مَقَاسُكَ؟ = What size are you? | What is your size?
+هَذَا الحِذَاء مُرِيح جِدًّا. = These shoes are very comfortable.
+البِنْطَال أَطْوَل مِنَ اللَّازِم. = The trousers are too long. | The pants are too long.
+gaps:
+الحِذَاء [غَالٍ]. = The shoes are expensive. ~ غَالِيَة, غَلَاء
+أَحْتَاجُ [قُبَّعَة] جَدِيدَة. = I need a new hat. ~ قُبَّعَات, قُبَّعَتِي
+[هَذَا] الحِذَاء جَمِيل. = These shoes are nice. ~ هَذِهِ, هَؤُلَاءِ
+
+--- lesson ar-a2-colours | Colours | 6
+note:
+Main colours have their own feminine form: **أَحْمَر** becomes **حَمْرَاء**: **فُسْتَان أَحْمَر**, **تَنُّورَة حَمْرَاء**.
+words:
+أَحْمَر = red
+أَزْرَق = blue
+أَخْضَر = green
+أَصْفَر = yellow
+أَسْوَد = black
+أَبْيَض = white
+رَمَادِيّ = grey | gray
+بُنِّيّ = brown
+بُرْتُقَالِيّ = orange
+وَرْدِيّ = pink
+جَمِيل = nice | pretty | beautiful
+قَبِيح = ugly
+sentences:
+الفُسْتَان أَحْمَر. = The dress is red.
+أُرِيدُ الحِذَاء الأَسْوَد. = I want the black shoes. | I would like the black shoes.
+لَوْنِي المُفَضَّل الأَخْضَر. = My favourite colour is green. | My favorite color is green.
+السَّمَاء زَرْقَاء. = The sky is blue.
+لَا أُحِبُّ الجَاكِيت الرَّمَادِيّ. = I don't like the grey jacket. | I do not like the gray jacket.
+يَا لَهَا مِنْ تَنُّورَة جَمِيلَة! = What a nice skirt! | What a pretty skirt!
+gaps:
+السَّيَّارَة [حَمْرَاء]. = The car is red. ~ أَحْمَر, حُمْر
+الكَلْب [أَسْوَد]. = The dog is black. ~ سَوْدَاء, سُود
+التَّنُّورَة [بَيْضَاء]. = The skirt is white. ~ أَبْيَض, بِيض
+
+--- lesson ar-a2-paying | At the shop | 7
+note:
+**هَذَا** (this) goes with masculine words, **هَذِهِ** with feminine ones and with things in the plural.
+words:
+مَتْجَر = shop | store | a shop
+السِّعْر = the price | price
+غَالٍ = expensive
+رَخِيص = cheap | inexpensive
+بِطَاقَة بَنْكِيَّة = bank card | a debit card
+نَقْدًا = cash | in cash
+البَاقِي = the change | change
+كِيس = bag | a bag
+الإيصَال = the receipt | receipt
+البَحْث عَنْ = looking for | to look for
+الدَّفْع = paying | to pay
+غَالٍ جِدًّا = too expensive | very expensive
+sentences:
+هَذَا غَالٍ جِدًّا. = That is too expensive. | It's too expensive. | That is very expensive.
+هَلْ تَقْبَلُونَ البِطَاقَة؟ = Do you take cards? | Do you accept cards?
+سَأَدْفَعُ نَقْدًا. = I am paying in cash. | I'm paying cash. | I will pay in cash.
+أَبْحَثُ عَنْ قَمِيص رَخِيص. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+هَلْ يُمْكِنُ أَنْ آخُذَ الإيصَال؟ = Can I have the receipt? | May I have the receipt?
+هَذَا هُوَ البَاقِي. = Here is your change. | This is your change.
+gaps:
+أَبْحَثُ [عَنْ] جَاكِيت. = I am looking for a jacket. ~ مِنْ, فِي
+[هَذِهِ] الحَقِيبَة غَالِيَة. = This bag is expensive. ~ هَذَا, هَؤُلَاءِ
+[هَذَا] البَيْت قَدِيم. = This house is old. ~ هَذِهِ, هَؤُلَاءِ
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson ar-a2-market | At the market | 7
+note:
+After the numbers three to ten, the noun is plural: **ثَلَاث تُفَّاحَات**. **كِيلُو** is a kilo.
+words:
+تُفَّاحَة = apple | an apple
+لَيْمُونَة = lemon | a lemon
+مَوْزَة = banana | a banana
+طَمَاطِم = tomato | tomatoes
+بَطَاطِس = potato | potatoes
+بَصَل = onion | onions
+بَيْضَة = egg | an egg
+لَحْم = meat
+أَرُزّ = rice
+كِيلُو = kilo | a kilo
+لِتْر = litre | a litre | liter
+طَازَج = fresh
+sentences:
+كِيلُو تُفَّاح مِنْ فَضْلِك. = A kilo of apples, please.
+البَيْض طَازَج. = The eggs are fresh.
+أَحْتَاجُ بَصَلًا وَطَمَاطِم. = I need onions and tomatoes.
+كَمِ المَجْمُوع؟ = How much is it altogether? | What does it come to?
+لَا آكُلُ اللَّحْم. = I don't eat meat. | I do not eat meat.
+أَشْتَرِي لِتْر حَلِيب. = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+البَيْض [طَازَج]. = The eggs are fresh. ~ طَازَجَة, طَزَاجَة
+أَشْتَرِي [تُفَّاحَة]. = I buy an apple. ~ تُفَّاحَات, تُفَّاحِي
+أَنَا [أَشْتَرِي] لَيْمُونَة. = I am buying a lemon. ~ يَشْتَرِي, اِشْتَرَيْتُ
+
+--- lesson ar-a2-restaurant | At a restaurant | 7
+note:
+**المُقَبِّلَات** are the starters, **الطَّبَق الرَّئِيسِيّ** the main course, **الحَلْوَى** dessert.
+words:
+مَطْعَم = restaurant | a restaurant
+النَّادِل = the waiter | waiter
+قَائِمَة الطَّعَام = the menu | menu
+شُورْبَة = soup
+سَلَطَة = salad
+حَلْوَى = dessert | sweets
+حَجْز = reservation | booking | a booking
+بَقْشِيش = tip
+لِي = for me | to me
+لَذِيذ = tasty | good | delicious
+مَالِح = salty
+حُلْو = sweet
+sentences:
+عِنْدِي حَجْز لِشَخْصَيْن. = I have a reservation for two. | I have a booking for two.
+هَلْ يُمْكِنُ أَنْ آخُذَ قَائِمَة الطَّعَام؟ = Can I have the menu? | May I have the menu?
+الشُّورْبَة لِي مِنْ فَضْلِك. = The soup for me, please.
+لِلْحَلْوَى أُرِيدُ مُثَلَّجَات. = For dessert I want ice cream. | I would like ice cream for dessert.
+هَذَا لَذِيذ حَقًّا. = This is really tasty. | This is really delicious.
+الشُّورْبَة مَالِحَة جِدًّا. = The soup is too salty. | The soup is very salty.
+gaps:
+عِنْدِي [حَجْز]. = I have a booking. ~ حُجُوزَات, مَحْجُوز
+هَلْ يُمْكِنُ أَنْ [آخُذَ] القَائِمَة؟ = Can I have the menu? ~ يَأْخُذُ, أَخَذْتُ
+الشُّورْبَة [لَذِيذَة]. = The soup is tasty. ~ لَذِيذ, لَذَائِذ
+
+--- lesson ar-a2-tastes | Likes and tastes | 7
+note:
+**أَعْشَقُ** means I love or adore. **أُفَضِّلُ** means I prefer.
+words:
+أَعْشَقُ = I love | I adore
+أُفَضِّلُ = I prefer | rather
+أَكْرَهُ = I hate
+شُوكُولَاتَة = chocolate
+مُثَلَّجَات = ice cream
+سُكَّر = sugar
+المِلْح = the salt | salt
+حَارّ = spicy | hot
+مُرّ = bitter
+التَّذَوُّق = tasting | to taste
+الطَّعَام = the food | food
+الطَّعْم = the taste | the flavour
+sentences:
+أَعْشَقُ الشُّوكُولَاتَة. = I love chocolate.
+أُفَضِّلُ السَّمَك عَلَى اللَّحْم. = I prefer fish to meat. | I would rather eat fish than meat.
+هَلْ تُرِيدُ أَنْ تَتَذَوَّقَ الصَّلْصَة؟ = Do you want to taste the sauce? | Would you like to try the sauce?
+الطَّعَام الهِنْدِيّ حَارّ. = Indian food is spicy.
+لَا أَضَعُ سُكَّرًا فِي القَهْوَة. = I don't take sugar in my coffee. | I don't put sugar in my coffee.
+طَعْمُ هَذِهِ المُثَلَّجَات غَرِيب. = This ice cream tastes strange. | This ice cream tastes funny.
+gaps:
+[أَعْشَقُ] المُثَلَّجَات. = I love ice cream. ~ يَعْشَقُ, عَشِقَ
+[أُفَضِّلُ] الشَّاي. = I prefer tea. ~ فَضَّلَ, يُفَضِّلُ
+الصَّلْصَة [حَارَّة]. = The sauce is spicy. ~ حَارّ, حَرَارَة
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson ar-a2-body | The body | 7
+note:
+To say something hurts: **رَأْسِي يُؤْلِمُنِي**, my head hurts me.
+words:
+الرَّأْس = the head | head
+اليَد = the hand | hand
+القَدَم = the foot | foot
+الذِّرَاع = the arm | arm
+السَّاق = the leg | leg
+العَيْن = the eye | eye
+الفَم = the mouth | mouth
+السِّنّ = the tooth | tooth
+الظَّهْر = the back | back
+البَطْن = the stomach | stomach | tummy
+يُؤْلِمُنِي = hurts me | it hurts
+الجِسْم = the body | body
+sentences:
+رَأْسِي يُؤْلِمُنِي. = My head hurts. | I have a headache.
+قَدَمَايَ تُؤْلِمَانِنِي. = My feet hurt.
+عَيْنَايَ خَضْرَاوَان. = I have green eyes. | My eyes are green.
+ظَهْرِي يُؤْلِمُنِي كَثِيرًا. = My back hurts a lot.
+اِغْسِلْ يَدَيْكَ قَبْلَ الأَكْل. = Wash your hands before you eat. | Wash your hands before eating.
+بَطْنُ الطِّفْل يُؤْلِمُهُ. = The child has a stomach ache. | The child's tummy hurts.
+gaps:
+ظَهْرِي [يُؤْلِمُنِي]. = My back hurts. ~ أَلَم, يُؤْلِمُكَ
+ذِرَاعِي [تُؤْلِمُنِي]. = My arm hurts. ~ تُؤْلِمُكَ, آلَام
+[بَطْنِي] يُؤْلِمُنِي. = My stomach hurts. ~ بَطْنُكَ, بُطُون
+
+--- lesson ar-a2-ill | Feeling ill | 7
+note:
+**عِنْدِي زُكَام** means I have a cold. **أَشْعُرُ بِالبَرْد** means I am cold.
+words:
+مَرِيض = ill | sick
+حُمَّى = fever
+سُعَال = cough | a cough
+زُكَام = a cold | cold
+مُتْعَب = tired
+أَفْضَل = better
+أَسْوَأ = worse
+أَشْعُرُ بِالبَرْد = I am cold | I'm cold
+أَشْعُرُ بِالحَرّ = I am hot | I'm hot | I am warm
+جَائِع = hungry
+عَطْشَان = thirsty
+بِصِحَّة جَيِّدَة = healthy | well
+sentences:
+أَنَا مَرِيض. | أَنَا مَرِيضَة. = I am ill. | I'm sick.
+عِنْدِي حُمَّى وَسُعَال. = I have a fever and a cough. | I've got a fever and a cough.
+اليَوْمَ أَشْعُرُ بِتَحَسُّن. = I feel better today. | Today I feel better.
+هِيَ مُتْعَبَة جِدًّا. = She is very tired.
+هَلْ أَنْتَ عَطْشَان؟ = Are you thirsty?
+أَبْقَى فِي البَيْت لِأَنَّ عِنْدِي زُكَامًا. = I am staying at home because I have a cold. | I'm staying home because I have a cold.
+gaps:
+أَنَا [مَرِيض|مَرِيضَة]. = I am ill. ~ مَرَض, مَرْضَى
+عِنْدَهُ [حُمَّى]. = He has a fever. ~ حُمَّاهُ, سُعَالِي
+نَحْنُ [جَائِعُونَ]. = We are hungry. ~ جَائِع, جُوع
+
+--- lesson ar-a2-doctor | At the doctor | 7
+note:
+A pharmacy, **صَيْدَلِيَّة**, often gives advice for small problems before you see a doctor.
+words:
+الطَّبِيب = the doctor | doctor
+الصَّيْدَلِيَّة = the pharmacy | pharmacy | the chemist
+الوَصْفَة الطِّبِّيَّة = the prescription | prescription
+حَبَّة = pill | tablet | a pill
+المُسْتَشْفَى = the hospital | hospital
+مَوْعِد = appointment | an appointment
+الصِّحَّة = health | the health
+يَجِبُ عَلَيْكَ = you must | you have to
+الرَّاحَة الجَيِّدَة = proper rest | rest properly
+مُنْذُ أَمْس = since yesterday
+مَرَّتَيْنِ فِي اليَوْم = twice a day
+حَالَة طَارِئَة = emergency | an emergency
+sentences:
+أُرِيدُ مَوْعِدًا مَعَ الطَّبِيب. = I want an appointment with the doctor. | I want to book an appointment with the doctor.
+أَيْنَ أَقْرَبُ صَيْدَلِيَّة؟ = Where is the nearest pharmacy? | Where's the closest chemist?
+خُذْ هَذِهِ الحَبَّة مَرَّتَيْنِ فِي اليَوْم. = Take this pill twice a day. | Take this tablet twice a day.
+أَشْعُرُ بِتَعَب مُنْذُ أَمْس. = I have felt ill since yesterday. | I've felt bad since yesterday.
+يَجِبُ عَلَيْكَ أَنْ تَرْتَاحَ وَتَشْرَبَ مَاءً كَثِيرًا. = You must rest and drink lots of water. | You have to rest and drink plenty of water.
+هَذِهِ حَالَة طَارِئَة. = It is an emergency. | It's an emergency. | This is an emergency.
+gaps:
+أُرِيدُ [مَوْعِدًا]. = I want an appointment. ~ مَوَاعِيد, وَعَدَ
+أَنَا مَرِيض [مُنْذُ] أَمْس. = I have been ill since yesterday. ~ بَعْدَ, قَبْلَ
+يَجِبُ أَنْ [تَشْرَبَ] المَاء. = You have to drink water. ~ أَشْرَبُ, شَرِبْتَ
+
+=== unit past | Talking about the past | What you did.
+
+--- lesson ar-a2-did | What I did | 8
+note:
+The past uses endings: **عَمِلْتُ** (I worked), **عَمِلْتَ** (you worked), **عَمِلَ** (he worked), **عَمِلْنَا** (we worked).
+words:
+أَمْس = yesterday
+مَسَاء أَمْس = last night | yesterday evening
+الأُسْبُوع المَاضِي = last week
+السَّنَة المَاضِيَة = last year
+عَمِلْتُ = I worked
+اِشْتَرَيْتُ = I bought
+طَبَخْتُ = I cooked
+لَعِبْتُ = I played
+دَرَسْتُ = I studied
+شَاهَدْتُ = I watched | I saw
+اِتَّصَلْتُ = I called | I phoned
+سَكَنْتُ = I lived
+sentences:
+أَمْس عَمِلْتُ كَثِيرًا. = Yesterday I worked a lot. | I worked a lot yesterday.
+مَسَاء أَمْس اِتَّصَلْتُ بِأُمِّي. = Last night I called my mum. | I phoned my mother last night.
+السَّنَة المَاضِيَة سَكَنْتُ فِي الإسْكَنْدَرِيَّة. = Last year I lived in Alexandria.
+اِشْتَرَيْتُ لَكَ هَدِيَّة. = I bought a present for you. | I bought you a gift.
+هَلْ دَرَسْتَ مَسَاء أَمْس؟ = Did you study last night?
+الأُسْبُوع المَاضِي لَعِبْنَا كُرَة القَدَم. = Last week we played football. | We played soccer last week.
+gaps:
+أَمْس [اِشْتَرَيْتُ] خُبْزًا. = Yesterday I bought bread. ~ أَشْتَرِي, سَأَشْتَرِي
+هُمْ [عَمِلُوا] يَوْمَ السَّبْت. = They worked on Saturday. ~ يَعْمَلُونَ, سَيَعْمَلُونَ
+أَنْتَ [طَبَخْتَ] طَعَامًا لَذِيذًا. = You cooked good food. ~ تَطْبُخُ, سَتَطْبُخُ
+
+--- lesson ar-a2-irregular | Strong past forms | 8
+note:
+Some verbs change their middle in the past: **أَكَلْتُ** (I ate), **قُلْتُ** (I said), **نِمْتُ** (I slept).
+words:
+أَكَلْتُ = I ate
+شَرِبْتُ = I drank
+رَأَيْتُ = I saw
+أَخَذْتُ = I took
+كَتَبْتُ = I wrote
+نِمْتُ = I slept
+حَصَلْتُ عَلَى = I got | I received
+فَهِمْتُ = I understood
+وَجَدْتُ = I found
+قُلْتُ = I said
+فَجْأَةً = suddenly
+عِنْدَئِذٍ = then | at that time
+sentences:
+رَأَيْتُ فِيلْمًا جَيِّدًا. = I saw a good film. | I watched a good movie.
+أَكَلْنَا بِيتْزَا. = We ate pizza.
+لَمْ أَفْهَمِ السُّؤَال. = I didn't understand the question. | I did not understand the question.
+هَلْ نِمْتَ جَيِّدًا؟ = Did you sleep well?
+كَتَبْتُ رِسَالَة إلَى جَدَّتِي. = I wrote a letter to my grandmother. | I wrote a letter to my grandma.
+فَجْأَةً وَجَدْتُ المِفْتَاح. = Suddenly I found the key.
+gaps:
+[أَكَلْتُ] خُبْزًا. = I ate bread. ~ آكُلُ, سَآكُلُ
+هُوَ [شَرِبَ] الشَّاي. = He drank tea. ~ يَشْرَبُ, سَيَشْرَبُ
+هَلْ [رَأَيْتَ] الفِيلْم؟ = Did you see the film? ~ تَرَى, سَتَرَى
+
+--- lesson ar-a2-wentwas | Going and being | 8
+note:
+**كَانَ** is was: **كُنْتُ** I was, **كَانَتْ** she was. **كَانَ عِنْدِي** means I had.
+words:
+ذَهَبْتُ = I went
+سَافَرْتُ = I travelled | I went
+جِئْتُ = I came
+بَقِيتُ = I stayed
+كُنْتُ = I was
+كَانَ عِنْدِي = I had
+وُلِدْتُ = I was born
+وَصَلْتُ = I arrived
+العُطْلَة = the holiday | the vacation
+مُمْتِع = fun | enjoyable
+طُوَال اليَوْم = all day | the whole day
+كَانَ = it was | was
+sentences:
+يَوْمَ السَّبْت ذَهَبْتُ إلَى المَتْحَف. = On Saturday I went to the museum. | I went to a museum on Saturday.
+كَانَتِ الحَفْلَة مُمْتِعَة جِدًّا. = The party was a lot of fun. | The party was very fun.
+وَصَلْنَا مُتَأَخِّرِينَ. = We arrived late.
+بَقِيتُ فِي البَيْت طُوَال اليَوْم. = I stayed at home all day.
+كَانَ عِنْدِي الكَثِير لِأَفْعَلَهُ. = I had a lot to do.
+إلَى أَيْنَ سَافَرْتَ فِي العُطْلَة؟ = Where did you go on holiday? | Where did you travel on vacation?
+gaps:
+[سَافَرْنَا] إلَى النَّرْوِيج. = We went to Norway. ~ نُسَافِرُ, سَنُسَافِرُ
+[كَانَتْ] مَرِيضَة أَمْس. = She was ill yesterday. ~ تَكُونُ, سَتَكُونُ
+[كَانَ] عِنْدِي كَلْب مِنْ قَبْل. = I had a dog before. ~ يَكُونُ, سَيَكُونُ
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson ar-a2-station | At the station | 7
+note:
+A return ticket is a **تَذْكِرَة ذَهَاب وَإيَاب**.
+words:
+المَطَار = the airport | airport
+الطَّائِرَة = the plane | the airplane
+الرَّصِيف = the platform | platform
+الأَمْتِعَة = the luggage | the baggage
+حَقِيبَة سَفَر = suitcase | a suitcase
+جَوَاز السَّفَر = the passport | passport
+جَدْوَل المَوَاعِيد = the timetable | the schedule
+تَأْخِير = delay | a delay
+ذَهَاب وَإيَاب = return | round trip
+المُغَادَرَة = departure | to depart | to leave
+الوُصُول = arrival | to arrive
+تَغْيِير القِطَار = to change trains | change trains
+sentences:
+مَتَى يَصِلُ القِطَار؟ = What time does the train arrive? | When does the train arrive?
+تَذْكِرَة ذَهَاب وَإيَاب مِنْ فَضْلِك. = A return ticket, please. | A round-trip ticket, please.
+حَقِيبَتِي ثَقِيلَة جِدًّا. = My suitcase is very heavy.
+القِطَار مُتَأَخِّر. = The train is delayed. | The train is late.
+أَضَعْتُ جَوَاز سَفَرِي. = I have lost my passport. | I've lost my passport.
+هَلْ يَجِبُ أَنْ أُغَيِّرَ القِطَار؟ = Do I have to change trains? | Do I need to change?
+gaps:
+القِطَار [يُغَادِرُ] فِي الثَّامِنَة. = The train leaves at eight. ~ غَادَرَ, أُغَادِرُ
+أَضَعْتُ [جَوَاز] سَفَرِي. = I have lost my passport. ~ جَوَازَات, جَائِز
+هَلْ يَجِبُ أَنْ [أُغَيِّرَ]؟ = Do I have to change? ~ غَيَّرْتُ, يُغَيِّرُ
+
+--- lesson ar-a2-hotel | At the hotel | 7
+note:
+**مَشْمُول** (mashmūl) means included.
+words:
+غُرْفَة = room | a room
+المِفْتَاح = the key | key
+الاِسْتِقْبَال = the reception | reception
+الدُّش = the shower | shower
+مِنْشَفَة = towel | a towel
+مَشْمُول = included | is included
+لَيْلَة = night | a night
+غُرْفَة مُزْدَوَجَة = double room | a double room
+غُرْفَة مُفْرَدَة = single room | a single room
+الحَجْز = booking | to book | to reserve
+أَوَدُّ = I would like to | I'd like to
+مُتَاح = free | available | vacant
+sentences:
+أَوَدُّ أَنْ أَحْجِزَ غُرْفَة مُزْدَوَجَة. = I would like to book a double room. | I'd like to book a double room.
+هَلِ الفُطُور مَشْمُول؟ = Is breakfast included?
+هَذَا مِفْتَاحُكَ. = Here is your key. | Here's your key. | This is your key.
+لَا تُوجَدُ مَنَاشِف فِي الحَمَّام. = There are no towels in the bathroom.
+سَنَبْقَى ثَلَاث لَيَالٍ. = We are staying three nights. | We're staying for three nights.
+هَلْ عِنْدَكُمْ غُرْفَة مُتَاحَة؟ = Do you have a free room? | Do you have a room available?
+gaps:
+أُرِيدُ أَنْ أَحْجِزَ [غُرْفَة]. = I want to book a room. ~ غُرَف, غُرْفَتِي
+هَذَا [مِفْتَاحُكَ]. = Here is your key. ~ مِفْتَاحِي, مَفَاتِيح
+لَا تُوجَدُ [مَنَاشِف]. = There are no towels. ~ مِنْشَفَة, مِنْشَفَتِي
+
+--- lesson ar-a2-directions | Directions | 7
+note:
+Commands: **اِذْهَبْ** (go), **لُفَّ** (turn), **اُعْبُرْ** (cross).
+words:
+إلَى الأَمَام مُبَاشَرَةً = straight ahead | straight on
+الزَّاوِيَة = the corner | corner
+الشَّارِع = the street | street
+المَيْدَان = the square | square
+إشَارَة المُرُور = the traffic light | the traffic lights
+الجِسْر = the bridge | bridge
+اِذْهَبْ = go | walk
+لُفَّ = turn
+اُعْبُرْ = cross | go over
+خَرِيطَة = map | a map
+أَنَا تَائِه = I am lost | I'm lost
+عَلَى بُعْدِ عَشْر دَقَائِق = ten minutes away
+sentences:
+اِذْهَبْ إلَى الأَمَام مُبَاشَرَةً. = Go straight ahead. | Walk straight on.
+لُفَّ يَسَارًا عِنْدَ الزَّاوِيَة. = Turn left at the corner.
+اُعْبُرِ الجِسْر. = Go over the bridge. | Cross the bridge.
+أَنَا تَائِه. هَلْ عِنْدَكَ خَرِيطَة؟ = I am lost. Do you have a map? | I'm lost. Have you got a map?
+المَيْدَان عَلَى بُعْدِ عَشْر دَقَائِق. = The square is ten minutes away.
+لُفَّ يَمِينًا عِنْدَ إشَارَة المُرُور. = Turn right at the traffic light. | Turn right at the traffic lights.
+gaps:
+[لُفَّ] يَمِينًا. = Turn right. ~ يَلُفُّ, لَفَفْتُ
+اِذْهَبْ إلَى [الأَمَام] مُبَاشَرَةً. = Go straight ahead. ~ الخَلْف, الوَرَاء
+خُذِ الشَّارِع [الأَوَّل]. = Take the first street. ~ أَوَّل, أُولَى
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson ar-a2-jobs | Jobs | 7
+note:
+Jobs need no "a": **أَنَا مُعَلِّم** (I am a teacher). A woman adds **ـة**: **مُعَلِّمَة**.
+words:
+مُعَلِّم = teacher | a teacher
+مُمَرِّضَة = nurse | a nurse
+مُهَنْدِس = engineer | an engineer
+طَبَّاخ = cook | chef | a chef
+مُحَامٍ = lawyer | a lawyer
+شُرْطِيّ = police officer | police | a policeman
+طَالِب = student | a student
+المُدِير = the boss | the manager | boss
+شَرِكَة = company | firm | a company
+مَكْتَب = office | an office
+الرَّاتِب = the salary | the pay
+مِهْنَة = profession | job | occupation
+sentences:
+أَنَا مُهَنْدِس. | أَنَا مُهَنْدِسَة. = I am an engineer. | I'm an engineer.
+مُدِيرِي لَطِيف جِدًّا. = My boss is very nice. | My boss is very pleasant.
+مَا عَمَلُكَ؟ = What do you do for a living? | What is your job?
+أَعْمَلُ فِي مَكْتَب. = I work in an office.
+الشَّرِكَة تَبْحَثُ عَنْ طَبَّاخ. = The company is looking for a cook.
+الرَّاتِب لَيْسَ عَالِيًا جِدًّا. = The salary is not very high. | The pay isn't that high.
+gaps:
+أَنَا [مُعَلِّم|مُعَلِّمَة]. = I am a teacher. ~ تَعْلِيم, عِلْم
+أَعْمَلُ فِي [مَكْتَب]. = I work in an office. ~ مَكَاتِب, كِتَاب
+الشَّرِكَة [تَبْحَثُ] عَنْ طَبَّاخ. = The company is looking for a cook. ~ يَبْحَثُ, أَبْحَثُ
+
+--- lesson ar-a2-office | At the office | 7
+note:
+**الآن** (now) with the present says what is happening: **أَكْتُبُ تَقْرِيرًا الآن**. **لِلتَّوّ** means just.
+words:
+بَرِيد إلِكْتُرُونِيّ = email | an email
+حَاسُوب = computer | a computer
+اِجْتِمَاع = meeting | a meeting
+التَّقْرِير = the report | report
+مُكَالَمَة = call | a call | conversation
+مَشْغُول = busy | occupied
+أَنَا الآن = right now I am | I am in the middle of
+لِلتَّوّ = just | I have just
+الإرْسَال = sending | to send
+الإنْهَاء = finishing | to finish
+البَدْء = starting | to start
+صَبَاح الغَد = tomorrow morning | early tomorrow
+sentences:
+عِنْدِي اِجْتِمَاع فِي العَاشِرَة. = I have a meeting at ten. | I have a meeting at ten o'clock.
+أَكْتُبُ تَقْرِيرًا الآن. = I am writing a report. | I'm writing a report now.
+أَرْسَلْتُ البَرِيد لِلتَّوّ. = I have just sent the email. | I just sent the email.
+حَاسُوبِي لَا يَعْمَلُ. = My computer does not work. | My computer isn't working.
+أَنَا مَشْغُول الآن. | أَنَا مَشْغُولَة الآن. = I am busy right now. | I'm busy at the moment.
+غَدًا نُنْهِي المَشْرُوع. = Tomorrow we are finishing the project. | We'll finish the project tomorrow.
+gaps:
+وَصَلْتُ [لِلتَّوّ]. = I have just arrived. ~ أَمْس, غَدًا
+[نَبْدَأُ] فِي التَّاسِعَة. = We start at nine. ~ بَدَأْنَا, أَبْدَأُ
+عِنْدِي [اِجْتِمَاع]. = I have a meeting. ~ اِجْتِمَاعَات, جَمَعَ
+
+--- lesson ar-a2-study | School and study | 7
+note:
+**أَعْرِفُ** (aʿrifu) means I know, both a fact and a person.
+words:
+المَدْرَسَة = the school | school
+الجَامِعَة = the university | university
+اِمْتِحَان = test | exam | a test
+الوَاجِب = the homework | homework
+كِتَاب = book | a book
+دَفْتَر = notebook | a notebook
+قَلَم = pen | pencil | a pen
+سُؤَال = question | a question
+جَوَاب = answer | an answer
+المَعْرِفَة = knowledge | to know
+التَّعَرُّف = getting to know | to get to know
+النَّجَاح = success | to pass
+sentences:
+عِنْدِي اِمْتِحَان غَدًا. = I have a test tomorrow. | I've got an exam tomorrow.
+هَلْ عَمِلْتَ الوَاجِب؟ = Have you done your homework? | Did you do your homework?
+لَا أَعْرِفُ الجَوَاب. = I don't know the answer.
+أَعْرِفُ مُعَلِّمَكَ. = I know your teacher.
+أَدْرُسُ فِي الجَامِعَة. = I study at university. | I'm studying at the university.
+أُرِيدُ أَنْ أَنْجَحَ فِي الاِمْتِحَان. = I want to pass the test. | I want to pass the exam.
+gaps:
+لَا [أَعْرِفُ]. = I don't know. ~ عَرَفَ, يَعْرِفُ
+[أَعْرِفُ] إلْسَا. = I know Elsa. ~ تَعْرِفُ, عِرْفَان
+أُرِيدُ أَنْ [أَتَعَلَّمَ] السِّبَاحَة. = I want to learn to swim. ~ تَعَلَّمْتُ, يَتَعَلَّمُ
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson ar-a2-weather | The weather | 7
+note:
+**تُمْطِرُ** it is raining, **تُثْلِجُ** it is snowing: there is no "it", the verb does the work.
+words:
+الطَّقْس = the weather | weather
+الشَّمْس مُشْرِقَة = the sun is shining | it is sunny
+الجَوّ بَارِد = it is cold | it's cold
+الجَوّ حَارّ = it is hot | it's hot | it is warm
+الرِّيَاح قَوِيَّة = it is windy | it's windy
+تُمْطِرُ = it is raining | it rains
+تُثْلِجُ = it is snowing | it snows
+غَيْمَة = cloud | a cloud
+المَطَر = the rain | rain
+الثَّلْج = the snow | snow
+مِظَلَّة = umbrella | an umbrella
+دَرَجَة = degree | a degree
+sentences:
+الجَوّ حَارّ جِدًّا اليَوْم. = It is very hot today. | It's really warm today.
+سَتُمْطِرُ غَدًا. = It is going to rain tomorrow. | It will rain tomorrow.
+خُذْ مِظَلَّة، إنَّهَا تُمْطِرُ. = Take an umbrella, it's raining.
+فِي الشِّتَاء تُثْلِجُ كَثِيرًا. = In winter it often snows. | It snows a lot in winter.
+دَرَجَة الحَرَارَة عِشْرُونَ. = It is twenty degrees. | The temperature is twenty.
+لَا أُحِبُّ الرِّيَاح القَوِيَّة. = I don't like strong wind. | I don't like it when it is windy.
+gaps:
+الجَوّ [بَارِد]. = It is cold. ~ بَارِدَة, بُرُودَة
+اليَوْمَ [تُمْطِرُ] كَثِيرًا. = It is raining a lot today. ~ مَطَر, أَمْطَار
+فِي الخَارِج [تُثْلِجُ]. = It is snowing outside. ~ ثَلْج, ثُلُوج
+
+--- lesson ar-a2-seasons | Months and seasons | 7
+note:
+Arabic has two sets of month names; the international set is **يَنَايِر، فِبْرَايِر، مَارِس…** In summer is **فِي الصَّيْف**.
+words:
+الرَّبِيع = spring | the spring
+الصَّيْف = summer | the summer
+الخَرِيف = autumn | fall
+الشِّتَاء = winter | the winter
+يَنَايِر = January
+مَارِس = March
+مَايُو = May
+يُولْيُو = July
+سِبْتَمْبِر = September
+دِيسَمْبِر = December
+عِيد مِيلَاد = birthday | a birthday
+تَارِيخ = date | a date
+sentences:
+عِيد مِيلَادِي فِي يُولْيُو. = My birthday is in July.
+فِي الصَّيْف نَذْهَبُ إلَى البَحْر. = In summer we go to the sea.
+اليَوْمَ الثَّالِث مِنْ مَايُو. = Today is the third of May. | Today is May the third.
+فِي الخَرِيف تَسْقُطُ الأَوْرَاق. = The leaves fall in autumn. | In the autumn the leaves fall.
+مَتَى عِيد مِيلَادِكَ؟ = When is your birthday?
+الرَّبِيع فَصْلِي المُفَضَّل. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+الجَوّ حَارّ [فِي] الصَّيْف. = It is hot in summer. ~ مِنْ, إلَى
+عِيد مِيلَادِي فِي [مَارِس]. = My birthday is in March. ~ مَايُو, يُولْيُو
+مَتَى [عِيد] مِيلَادِكَ؟ = When is your birthday? ~ أَعْيَاد, عَادَ
+
+--- lesson ar-a2-nature | Nature and animals | 7
+note:
+To compare, use the pattern **أَفْعَل** with **مِنْ**: **أَكْبَر مِنْ** (bigger than), **أَبْرَد مِنْ** (colder than).
+words:
+جَبَل = mountain | a mountain
+نَهْر = river | a river
+البَحْر = the sea | sea
+غَابَة = forest | wood | a forest
+شَجَرَة = tree | a tree
+زَهْرَة = flower | a flower
+حِصَان = horse | a horse
+طَائِر = bird | a bird
+بَقَرَة = cow | a cow
+بُحَيْرَة = lake | a lake
+أَكْبَر مِنْ = bigger than | larger than
+أَصْغَر مِنْ = smaller than
+sentences:
+النَّهْر أَطْوَل مِنَ البُحَيْرَة. = The river is longer than the lake.
+أُحِبُّ المَشْي فِي الغَابَة. = I like walking in the forest. | I like to walk in the woods.
+هُنَاكَ طُيُور كَثِيرَة فِي الشَّجَرَة. = There are many birds in the tree.
+الحِصَان أَكْبَر مِنَ الكَلْب. = The horse is bigger than the dog.
+هَذِهِ الزَّهْرَة جَمِيلَة جِدًّا. = This flower is very beautiful. | This flower is very pretty.
+البَحْر لَيْسَ بَارِدًا مِثْلَ البُحَيْرَة. = The sea is not as cold as the lake.
+gaps:
+البَحْر أَكْبَر [مِنَ] البُحَيْرَة. = The sea is bigger than the lake. ~ فِي, إلَى
+هَذِهِ [زَهْرَة]. = That is a flower. ~ زُهُور, زَهْرِي
+الجَبَل [أَعْلَى] مِنَ البَيْت. = The mountain is higher than the house. ~ عَالٍ, عُلُوّ

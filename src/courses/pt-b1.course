@@ -1,0 +1,447 @@
+# Portuguese B1. Adds units to pt.course.
+
+=== placement
+? "Quando eu era criança, morava em Natal" talks about…
+- one finished event
+* how things used to be
+- a plan
+- an order
+unit: memories
+why: Era and morava are the imperfect.
+? Choose the right word: "Quero que você ___."
+- vem
+- vir
+* venha
+- virá
+unit: wishes
+why: After quero que, Portuguese uses the subjunctive.
+
+=== unit memories | Memories | The imperfect: how things used to be.
+
+--- lesson pt-b1-childhood | When I was little | 8
+note:
+The **imperfect**: -ar verbs take **-ava** (brinc**ava**), -er and -ir take **-ia** (com**ia**). **Ser** is **era**.
+words:
+quando eu era criança = when I was a child
+eu brincava = I used to play | I played
+eu morava = I used to live
+eu ia = I used to go
+eu era = I was
+eu tinha = I had | I used to have
+o povoado = village | the village
+a lembrança = memory | souvenir | the memory
+a infância = childhood | the childhood
+o brinquedo = toy | the toy
+todo verão = every summer
+antigamente = in the past | in the old days
+sentences:
+Quando eu era criança, morava num povoado. = When I was a child, I lived in a village.
+Todo verão eu ia à praia. = Every summer I used to go to the beach.
+Minha avó tinha um jardim grande. = My grandmother had a big garden.
+Eu jogava muito futebol. = I used to play a lot of football. | I often played soccer.
+Tenho muitas lembranças da minha infância. = I have many memories of my childhood.
+Antigamente tudo era diferente. = In the past everything was different. | Back then everything was different.
+gaps:
+Eu [brincava] muito. = I used to play a lot. ~ brinco, brincarei
+Ela [era] tímida. = She was shy. ~ é, será
+Nós [íamos] à escola a pé. = We used to walk to school. ~ vamos, iremos
+
+--- lesson pt-b1-story | Telling a story | 8
+note:
+The imperfect sets the scene; the preterite moves it on: **chovia quando saí**.
+words:
+enquanto = while
+de uma hora para outra = all of a sudden
+no final = in the end | at the end
+no começo = at first | at the beginning
+a história = story | history | the story
+contar = to tell | to count | tell
+acontecer = to happen | happen
+perceber = to notice | to realise | to realize
+o barulho = noise | the noise
+a surpresa = surprise | the surprise
+ter medo = to be afraid | to be scared
+finalmente = finally | at last
+sentences:
+Chovia quando eu saí. = It was raining when I went out.
+Enquanto comíamos, o telefone tocou. = While we were eating, the phone rang.
+No começo eu não entendia nada. = At first I did not understand anything. | At first I didn't understand anything.
+De repente ouvimos um barulho. = Suddenly we heard a noise. | All of a sudden we heard a noise.
+Percebi que não tinha as chaves. = I realised that I didn't have the keys. | I noticed that I did not have the keys.
+O que aconteceu? = What happened?
+gaps:
+[Enquanto] eu lia, ele dormia. = While I was reading, he was sleeping. ~ Durante, Porque
+Quando cheguei, ela [cozinhava]. = When I arrived, she was cooking. ~ cozinha, cozinhará
+O que [aconteceu]? = What happened? ~ acontecer, acontece
+
+--- lesson pt-b1-changes | Then and now | 8
+note:
+**Não … mais** means no longer. **Ainda** means still.
+words:
+não mais = no longer | not any more
+ainda = still | yet
+mudar = to change | to move | change
+mudar de casa = to move house
+crescer = to grow up | to grow
+o costume = habit | custom | the habit
+o bairro = neighbourhood | neighborhood | district
+moderno = modern
+tranquilo = quiet | calm
+barulhento = noisy
+a população = population | the population
+naquela época = back then | at that time
+sentences:
+Antes eu fumava, mas não fumo mais. = I used to smoke, but I don't smoke any more.
+Ainda moro no mesmo bairro. = I still live in the same neighbourhood.
+Ano passado nos mudamos para a cidade. = Last year we moved to the city.
+Naquela época não tinha internet. = Back then there was no internet. | At that time there was no internet.
+O povoado mudou muito. = The village has changed a lot.
+Meu bairro era mais tranquilo. = My neighbourhood used to be quieter. | My neighborhood was calmer.
+gaps:
+Não trabalho [mais] lá. = I no longer work there. ~ ainda, já
+Eu [ainda] estudo português. = I still study Portuguese. ~ mais, nunca
+Antes eu [morava] no campo. = I used to live in the country. ~ moro, morarei
+
+=== unit future | The future | Plans, conditions and arrangements.
+
+--- lesson pt-b1-will | What will happen | 8
+note:
+In everyday speech the future is **ir** + verb: **vou viajar**. After **quando** and **se** Portuguese has a special future subjunctive: **quando eu puder**.
+words:
+ano que vem = next year
+daqui a pouco = soon | in a little while
+vou ter = I will have | I'm going to have
+vou fazer = I will do | I'm going to do
+vou poder = I will be able to
+vai chegar = will arrive | he will arrive
+eu vou ser = I will be
+o futuro = future | the future
+talvez = maybe | perhaps
+provavelmente = probably
+prometer = to promise | promise
+amanhã à tarde = tomorrow afternoon
+sentences:
+Ano que vem vou viajar para Portugal. = Next year I will travel to Portugal. | Next year I'm going to travel to Portugal.
+Prometo que vou ligar. = I promise I will call. | I promise I'll call.
+Talvez chova amanhã. = Maybe it will rain tomorrow. | Perhaps it'll rain tomorrow.
+Daqui a pouco vou ter mais tempo. = Soon I will have more time.
+Não vou poder ir à festa. = I won't be able to go to the party.
+Você vai com a gente? = Are you coming with us? | Will you come with us?
+gaps:
+Amanhã [vou] fazer compras. = Tomorrow I will do the shopping. ~ vai, vão
+Eles [vão] chegar às oito. = They will arrive at eight. ~ vai, vou
+Eu vou [ter] tempo. = I will have time. ~ tenho, tive
+
+--- lesson pt-b1-ifthen | If this, then that | 8
+note:
+After **se** and **quando** about the future: **se eu tiver**, **se você for**, **quando eu puder**.
+words:
+se = if
+caso = in case
+assim que = as soon as
+ganhar = to win | to earn | win
+a chance = chance | the chance
+a loteria = lottery | the lottery
+economizar = to save | save
+gastar = to spend | spend
+o dinheiro = money | the money
+o objetivo = goal | aim | objective
+conseguir = to manage | to get | to achieve
+o esforço = effort | the effort
+sentences:
+Se eu tiver tempo, vou te ajudar. = If I have time, I will help you.
+Se eu economizar, vou poder viajar. = If I save, I will be able to travel.
+Se você não estudar, não vai passar. = If you don't study, you won't pass.
+Vamos à praia se fizer sol. = We'll go to the beach if it is sunny.
+Te ligo assim que eu chegar. = I will call you as soon as I arrive.
+Não gaste todo o dinheiro. = Don't spend all the money. | Don't spend all your money.
+gaps:
+Se eu [tiver] tempo, vou. = If I have time, I'll go. ~ tenho, tinha
+Quando eu [puder], te ligo. = When I can, I'll call you. ~ posso, podia
+[Se] você quiser, venha. = If you want, come. ~ Mas, Então
+
+--- lesson pt-b1-planning | Making arrangements | 8
+note:
+**Combinar** means to arrange. To accept: **combinado**, **tá bom**, **fechado**.
+words:
+combinar = to arrange | to agree | to combine
+a agenda = diary | planner | schedule
+combinado = agreed | deal
+tá bom = OK | all right
+convidar = to invite | invite
+o convite = invitation | the invitation
+cancelar = to cancel | cancel
+disponível para sair = free to go out
+o plano = plan | the plan
+confirmar = to confirm | confirm
+semana que vem = next week
+me avisa = let me know
+sentences:
+Vamos combinar na sexta às seis? = Shall we arrange to meet on Friday at six? | Shall we meet on Friday at six?
+Desculpa, não posso. = Sorry, I can't.
+Me avisa se mudar de plano. = Let me know if your plans change. | Let me know if you change your plans.
+Quero te convidar para a minha festa. = I want to invite you to my party.
+Tenho que cancelar a reunião. = I have to cancel the meeting.
+Combinado, até semana que vem. = Deal, see you next week. | OK, see you next week.
+gaps:
+Quero te [convidar]. = I want to invite you. ~ convido, convite
+Tenho [que] cancelar. = I have to cancel. ~ a, com
+[Até] amanhã. = See you tomorrow. ~ Em, Com
+
+=== unit wishes | Wishes and feelings | The subjunctive after wishes, feelings and advice.
+
+--- lesson pt-b1-wishes | I want you to | 9
+note:
+After **quero que** and **espero que**, use the **subjunctive**: **que você venha, seja, tenha, faça**.
+words:
+quero que = I want you to | I want that
+é preciso que = it is necessary that
+espero que = I hope that | I hope
+tomara que = I hope | hopefully
+que você venha = that you come
+que você seja = that you are
+que você tenha = that you have
+a sorte = luck | the luck
+aproveitar = to enjoy | to make the most of
+feliz = happy
+boa sorte = good luck
+parabéns = congratulations | happy birthday
+sentences:
+Quero que você venha comigo. = I want you to come with me.
+É preciso que você seja pontual. = You have to be on time. | You must be on time.
+Espero que você esteja bem. = I hope you are well. | I hope you're well.
+Boa sorte na prova! = Good luck with your exam! | Good luck in the exam!
+Parabéns, estou muito feliz por você. = Congratulations, I am very happy for you.
+Tomara que faça sol. = I hope it's sunny. | Hopefully it will be sunny.
+gaps:
+Quero que você [venha]. = I want you to come. ~ vem, vir
+Espero que você [seja] feliz. = I hope you are happy. ~ é, ser
+Tomara que ele [faça] isso. = I hope he does that. ~ faz, fazer
+
+--- lesson pt-b1-feelings | Feelings | 9
+note:
+After feelings with **que**, use the subjunctive: **que bom que você esteja aqui**.
+words:
+fico feliz que = I am glad that | I'm happy that
+me preocupa que = it worries me that
+me irrita que = it annoys me that
+triste = sad
+contente = happy | pleased | glad
+bravo = angry
+preocupado = worried
+o medo = fear | the fear
+orgulhoso = proud
+entediado = bored
+animado = excited | cheerful | lively
+o sorriso = smile | the smile
+sentences:
+Fico feliz que você esteja aqui. = I'm glad you're here.
+Me preocupa que você não durma. = It worries me that you don't sleep.
+Estou muito orgulhoso de você. = I am very proud of you.
+Tenho medo de cachorros grandes. = I am afraid of big dogs.
+Minha irmã está brava comigo. = My sister is angry with me.
+Estou animado com a viagem. = I am excited about the trip.
+gaps:
+Fico feliz que você [venha]. = I'm glad you're coming. ~ vem, vir
+Tenho medo [de] voar. = I am afraid of flying. ~ a, para
+Ela está [orgulhosa] de você. = She is proud of you. ~ orgulhoso, orgulhosos
+
+--- lesson pt-b1-advice | Giving advice | 9
+note:
+**Aconselho você a** + verb. **Você deveria** means you should. **No seu lugar** means if I were you.
+words:
+eu aconselho = I advise | I recommend
+é importante = it is important | it's important
+você deveria = you should
+no seu lugar = if I were you
+o conselho = advice | tip | the advice
+descansar mais = to rest more
+dormir o suficiente = to sleep enough
+tomar cuidado = to be careful | to take care
+evitar = to avoid | avoid
+o estresse = stress | the stress
+se cuidar = to look after yourself | to take care of yourself
+a saúde mental = mental health
+sentences:
+Aconselho você a descansar. = I advise you to rest.
+É importante dormir bem. = It is important to sleep well. | It's important to sleep well.
+Você deveria ir ao médico. = You should go to the doctor.
+No seu lugar, eu não iria. = If I were you, I wouldn't go.
+Obrigado pelo conselho. = Thanks for the advice.
+É preciso evitar o estresse. = You have to avoid stress.
+gaps:
+Você [deveria] dormir mais. = You should sleep more. ~ deveriam, dever
+É importante [beber] água. = It is important to drink water. ~ bebo, bebendo
+Tome [cuidado]. = Be careful. ~ cuidar, cuidadoso
+
+=== unit opinions | Opinions | Agreeing, disagreeing and explaining why.
+
+--- lesson pt-b1-think | What I think | 8
+note:
+**Acho que** takes the normal form; **não acho que** takes the subjunctive.
+words:
+acho que = I think that | I think
+na minha opinião = in my opinion
+concordo = I agree
+discordo = I disagree | I don't agree
+no entanto = however | nevertheless
+mesmo que = even if | even though
+porque = because
+por isso = that's why | therefore
+a verdade = truth | the truth
+a mentira = lie | the lie
+depende = it depends
+claro = of course | clear
+sentences:
+Acho que você tem razão. = I think you are right. | I think you're right.
+Na minha opinião, é uma boa ideia. = In my opinion, it's a good idea.
+Não concordo com você. = I don't agree with you. | I disagree with you.
+Mesmo que seja caro, eu quero. = Even if it is expensive, I want it.
+Não acho que seja verdade. = I don't think it's true.
+Eu estava cansado, por isso fui embora. = I was tired, that's why I left.
+gaps:
+Acho que [é] verdade. = I think it's true. ~ seja, ser
+Não acho que [seja] fácil. = I don't think it's easy. ~ é, ser
+Concordo [com] você. = I agree with you. ~ de, a
+
+--- lesson pt-b1-media | News and media | 8
+note:
+To report speech: **ele diz que** + statement. **Segundo** means according to.
+words:
+as notícias = news | the news
+o jornal = newspaper | the newspaper
+a televisão = television | TV | the television
+as redes sociais = social media | social networks
+a matéria = article | story | subject
+segundo o relatório = according to the report
+ele diz que = he says that
+publicar = to publish | to post
+a informação = information | the information
+a entrevista = interview | the interview
+confiar em = to trust | trust
+o programa = programme | program | show
+sentences:
+Segundo as notícias, vai fazer frio. = According to the news, it will be cold.
+Leio o jornal toda manhã. = I read the newspaper every morning.
+Meu amigo diz que não vem. = My friend says he isn't coming.
+Não confio em tudo que leio. = I don't trust everything I read.
+Vi uma entrevista muito interessante. = I saw a very interesting interview.
+Ela publica fotos nas redes sociais. = She posts photos on social media.
+gaps:
+Ele disse que [estava] cansado. = He said he was tired. ~ estará, esteja
+Ele diz [que] sim. = He says yes. ~ de, a
+Não confio [em] tudo. = I don't trust everything. ~ a, com
+
+--- lesson pt-b1-environment | The environment | 8
+note:
+**Precisamos** and **devemos** talk about duties. **Para que** takes the subjunctive.
+words:
+o meio ambiente = environment | the environment
+a poluição = pollution | the pollution
+reciclar = to recycle | recycle
+proteger = to protect | protect
+o plástico = plastic | the plastic
+a energia = energy | the energy
+o planeta = planet | the planet
+a mudança climática = climate change
+a água potável = drinking water
+a solução = solution | the solution
+o transporte público = public transport | public transportation
+para que = so that | in order that
+sentences:
+Devemos proteger o meio ambiente. = We must protect the environment.
+É preciso reciclar o plástico. = Plastic must be recycled. | We have to recycle plastic.
+A mudança climática é um problema grave. = Climate change is a serious problem.
+Uso transporte público para poluir menos. = I use public transport to pollute less.
+Apago a luz para economizar energia. = I turn off the light to save energy.
+Não há uma solução fácil. = There is no easy solution.
+gaps:
+Devemos [reciclar] mais. = We must recycle more. ~ reciclamos, reciclando
+A poluição [é] um problema. = Pollution is a problem. ~ tem, são
+Vim [para] ajudar. = I came to help. ~ por, de
+
+=== unit life | Life and work | Interviews, complaints and polite requests.
+
+--- lesson pt-b1-interview | A job interview | 9
+note:
+**Há** or **faz** + time means for: **trabalho aqui há três anos**.
+words:
+há três anos = for three years | three years ago
+a experiência = experience | the experience
+o currículo = CV | resume | curriculum
+a vaga = job opening | vacancy | position
+as habilidades = skills | the skills
+responsável = responsible
+pontual = punctual | on time
+a equipe = team | the team
+se candidatar = to apply | apply
+contratar = to hire | hire
+a entrevista de emprego = job interview
+a formação = education | training | degree
+sentences:
+Trabalho num hotel há três anos. = I have been working in a hotel for three years. | I've worked in a hotel for three years.
+Tenho experiência com clientes. = I have experience with customers.
+Quero me candidatar à vaga. = I want to apply for the position. | I would like to apply for the job.
+Sou responsável e pontual. = I am responsible and punctual.
+Gosto de trabalhar em equipe. = I like working in a team. | I like teamwork.
+Quando você pode começar? = When can you start?
+gaps:
+Trabalho aqui [há] um ano. = I have worked here for a year. ~ por, em
+Gosto [de] trabalhar. = I like working. ~ a, em
+A empresa me [contratou]. = The company hired me. ~ contratar, contratei
+
+--- lesson pt-b1-problems | Solving problems | 9
+note:
+To complain politely: **com licença, tem um problema com…** and **poderia…?**
+words:
+a reclamação = complaint | the complaint
+o reembolso = refund | the refund
+quebrado = broken
+não funciona = it does not work | it doesn't work
+poderia = could you | I could | could
+devolver = to return | to give back
+o erro = mistake | error | the mistake
+consertar = to fix | to repair
+a garantia = guarantee | warranty
+o serviço = service | the service
+com licença = excuse me
+imediatamente = immediately | at once
+sentences:
+Com licença, o chuveiro não funciona. = Excuse me, the shower doesn't work.
+Poderia me ajudar, por favor? = Could you help me, please?
+Quero devolver estes sapatos. = I want to return these shoes. | I would like to return these shoes.
+Eu gostaria de um reembolso. = I would like a refund. | I'd like a refund.
+A cadeira está quebrada. = The chair is broken.
+Ainda não consertaram. = They haven't fixed it yet.
+gaps:
+[Poderia] repetir? = Could you repeat? ~ Poder, Podendo
+A TV está [quebrada]. = The TV is broken. ~ quebrado, quebrar
+Ainda [não] funciona. = It still doesn't work. ~ nem, sem
+
+--- lesson pt-b1-wouldlike | Polite requests and dreams | 9
+note:
+The **conditional** means would: **gostaria, iria, poderia**.
+words:
+eu adoraria = I would love to
+eu viajaria = I would travel
+eu compraria = I would buy
+você poderia = you could
+o sonho = dream | the dream
+o mundo inteiro = the whole world
+um dia = one day | some day
+impossível = impossible
+possível = possible
+a liberdade = freedom | liberty
+ousar = to dare | dare
+realizar = to fulfil | to achieve | to carry out
+sentences:
+Eu adoraria morar no exterior. = I would love to live abroad. | I'd love to live abroad.
+Com mais dinheiro, eu viajaria pelo mundo. = With more money, I would travel the world.
+Um dia vou realizar meu sonho. = One day I will fulfil my dream.
+Você poderia fechar a porta? = Could you close the door?
+Eu compraria uma casa perto do mar. = I would buy a house near the sea.
+Nada é impossível. = Nothing is impossible.
+gaps:
+Eu [adoraria] ir. = I would love to go. ~ adorar, adorando
+Você [poderia] me ajudar? = Could you help me? ~ poder, podendo
+Eu [viajaria] com você. = I would travel with you. ~ viajar, viajando

@@ -1,0 +1,791 @@
+# Portuguese A2. Adds units to pt.course.
+
+=== placement
+? "Eu me levanto às sete" means…
+- I go to bed at seven.
+* I get up at seven.
+- I have breakfast at seven.
+- I leave at seven.
+unit: routine
+why: Levantar-se is to get up.
+? Choose the right word: "Ontem eu ___ ao cinema."
+- vou
+- irei
+* fui
+- ia ir
+unit: past
+why: Fui is I went.
+
+=== unit routine | Daily routine | Reflexive verbs, the time and how often.
+
+--- lesson pt-a2-morning | My morning | 7
+note:
+Reflexive verbs take **me** or **se**: **eu me levanto**.
+words:
+eu me levanto = I get up
+eu tomo banho = I take a shower | I shower | I take a bath
+eu me visto = I get dressed
+eu acordo = I wake up
+eu vou dormir = I go to sleep | I go to bed
+o café da manhã = breakfast | the breakfast
+o almoço = lunch | the lunch
+o jantar = dinner | the dinner
+cedo = early
+tarde = late | afternoon
+primeiro = first
+depois = after | then | later
+sentences:
+Eu me levanto cedo. = I get up early.
+Primeiro tomo banho, depois me visto. = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+A que horas você acorda? = What time do you wake up?
+No sábado vou dormir tarde. = On Saturday I go to bed late. | I go to bed late on Saturdays.
+O café da manhã está pronto. = Breakfast is ready.
+Meu irmão se levanta às sete. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+Eu [me] levanto cedo. = I get up early. ~ te, se
+Ele [se] veste. = He gets dressed. ~ me, te
+No sábado [acordo] tarde. = On Saturday I wake up late. ~ acorda, acordam
+
+--- lesson pt-a2-time | Telling the time | 7
+note:
+**Que horas são?** Answer **são três horas**, but **é uma hora**. **E meia** is half past.
+words:
+a hora = hour | time | the hour
+o minuto = minute | the minute
+o relógio = clock | watch | the watch
+e meia = half past
+e quinze = quarter past | fifteen past
+quinze para = quarter to
+meio-dia = noon | midday
+meia-noite = midnight
+a semana = week | the week
+o mês = month | the month
+agora = now
+antes = before
+sentences:
+Que horas são? = What time is it? | What's the time?
+São três e meia. = It is half past three. | It's half past three. | It's three thirty.
+É uma e quinze. = It is a quarter past one. | It's quarter past one. | It's one fifteen.
+São quinze para as cinco. = It is a quarter to five. | It's quarter to five.
+A aula começa às nove. = The class starts at nine. | The lesson starts at nine o'clock.
+Agora não tenho tempo. = I don't have time now. | I do not have time right now.
+gaps:
+[São] três horas. = It is three o'clock. ~ É, Está
+[É] uma hora. = It is one o'clock. ~ São, Tem
+São duas e [meia]. = It is half past two. ~ meio, hora
+
+--- lesson pt-a2-often | How often | 6
+note:
+With **nunca** before the verb, no **não** is needed.
+words:
+nunca = never
+quase sempre = almost always | nearly always
+muitas vezes = often | many times
+todo dia = every day
+uma vez = once | one time
+de novo = again
+o fim de semana = weekend | the weekend
+o esporte = sport | sports
+correr = to run | run
+ler = to read | read
+descansar = to rest | rest
+geralmente = usually | generally
+sentences:
+Nunca como carne. = I never eat meat.
+Faço esporte todo dia. = I do sport every day. | I exercise every day. | I play sports every day.
+No fim de semana eu descanso. = At the weekend I rest. | I rest on the weekend.
+Geralmente leio antes de dormir. = I usually read before sleeping. | Usually I read before I sleep.
+Corro muitas vezes de manhã. = I often run in the morning.
+Fala de novo, por favor. = Say it again, please.
+gaps:
+[Nunca] bebo café. = I never drink coffee. ~ Sempre, Hoje
+Corro [todo] dia. = I run every day. ~ toda, todas
+Leio antes [de] dormir. = I read before sleeping. ~ a, para
+
+=== unit home | At home | Rooms, furniture and chores.
+
+--- lesson pt-a2-rooms | Rooms | 7
+note:
+In Brazil **tem** is the everyday there is: **tem um banheiro**.
+words:
+a cozinha = kitchen | the kitchen
+a sala de estar = living room | the living room
+o quarto = bedroom | room | the bedroom
+a sala de jantar = dining room | the dining room
+o apartamento = apartment | flat | the apartment
+o quintal = backyard | yard | garden
+a porta = door | the door
+a janela = window | the window
+a escada = stairs | staircase | the stairs
+lá em cima = upstairs
+lá embaixo = downstairs
+tem = there is | there are
+sentences:
+Tem dois quartos lá em cima. = There are two bedrooms upstairs.
+A cozinha fica lá embaixo. = The kitchen is downstairs.
+Meu apartamento é pequeno. = My flat is small. | My apartment is small.
+Abre a janela, por favor. = Open the window, please.
+Tem um banheiro aqui? = Is there a bathroom here? | Is there a toilet here?
+A sala de estar é muito grande. = The living room is very big.
+gaps:
+A cozinha [fica] lá embaixo. = The kitchen is downstairs. ~ ficam, fico
+O quintal é [pequeno]. = The backyard is small. ~ pequena, pequenos
+Tem [uma] escada. = There is a staircase. ~ um, uns
+
+--- lesson pt-a2-furniture | Furniture | 7
+note:
+**Em cima de** on top of, **embaixo de** under, **ao lado de** next to, **na frente de** in front of, **atrás de** behind.
+words:
+a mesa = table | the table
+a cadeira = chair | the chair
+a cama = bed | the bed
+o sofá = sofa | couch | the sofa
+o guarda-roupa = wardrobe | closet
+a luminária = lamp | the lamp
+a geladeira = fridge | refrigerator | the fridge
+em cima de = on top of | on | above
+embaixo de = under | underneath | below
+ao lado de = next to | beside
+na frente de = in front of
+atrás de = behind
+sentences:
+O gato está embaixo da mesa. = The cat is under the table.
+A luminária está em cima do guarda-roupa. = The lamp is on top of the wardrobe. | The lamp is on the wardrobe.
+A cadeira está ao lado da cama. = The chair is next to the bed. | The chair is beside the bed.
+Tem leite na geladeira. = There is milk in the fridge.
+O cachorro dorme atrás do sofá. = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+Não tem nada na frente da porta. = There is nothing in front of the door.
+gaps:
+O gato está embaixo [da] cadeira. = The cat is under the chair. ~ do, na
+O cachorro está atrás [do] sofá. = The dog is behind the sofa. ~ da, no
+Tem leite [na] geladeira. = There is milk in the fridge. ~ no, em
+
+--- lesson pt-a2-chores | Chores | 7
+note:
+**Tenho que** + verb means I have to. **Preciso** + verb means I need to.
+words:
+limpar = to clean | clean
+lavar = to wash | wash
+cozinhar = to cook | cook
+passar roupa = to iron
+o lixo = rubbish | trash | garbage | the trash
+a roupa = clothes | clothing | the clothes
+a louça = dishes | crockery | the dishes
+tenho que = I have to | I must
+é preciso = it is necessary | one has to
+ajudar = to help | help
+o chão = floor | ground | the floor
+sujo = dirty
+sentences:
+Tenho que limpar a cozinha. = I have to clean the kitchen. | I must clean the kitchen.
+Você pode me ajudar com a louça? = Can you help me with the dishes?
+É preciso levar o lixo para fora. = The trash has to be taken out. | You have to take out the rubbish.
+Meu pai cozinha muito bem. = My father cooks very well. | My dad cooks very well.
+O chão está sujo. = The floor is dirty.
+Eu lavo roupa no domingo. = I wash clothes on Sunday. | I do the laundry on Sunday.
+gaps:
+Tenho [que] limpar. = I have to clean. ~ a, com
+É preciso [lavar] a louça. = The dishes need washing. ~ lavo, lavado
+O chão [está] sujo. = The floor is dirty. ~ tem, estão
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson pt-a2-clothes | Clothes | 7
+note:
+**Usar** means to wear and to use. **Experimentar** is to try on.
+words:
+a camisa = shirt | the shirt
+a camiseta = t-shirt | tshirt | the t-shirt
+a calça = trousers | pants | the pants
+a saia = skirt | the skirt
+o vestido = dress | the dress
+os sapatos = shoes | the shoes
+o casaco = coat | jacket | the coat
+o chapéu = hat | the hat
+a jaqueta = jacket | the jacket
+usar = to wear | to use | wear
+experimentar = to try on | to try | try on
+o tamanho = size | the size
+sentences:
+Ela está usando um vestido bonito. = She is wearing a pretty dress. | She's wearing a nice dress.
+Posso experimentar esta jaqueta? = Can I try on this jacket? | May I try this jacket on?
+Preciso de um casaco novo. = I need a new coat.
+Qual é o seu tamanho? = What is your size? | What size are you?
+Estes sapatos são muito confortáveis. = These shoes are very comfortable.
+A calça está comprida demais. = The trousers are too long. | The pants are too long.
+gaps:
+Estes sapatos [são] caros. = These shoes are expensive. ~ é, está
+Ela [usa] uma saia. = She wears a skirt. ~ uso, usam
+Preciso [de] um chapéu. = I need a hat. ~ a, com
+
+--- lesson pt-a2-colours | Colours | 6
+note:
+Colours agree: **a camisa vermelha**. **Rosa, laranja** and **cinza** do not change.
+words:
+vermelho = red
+azul = blue
+verde = green
+amarelo = yellow
+preto = black
+branco = white
+cinza = grey | gray
+marrom = brown
+laranja = orange
+rosa = pink
+bonito = pretty | nice | beautiful
+feio = ugly
+sentences:
+A camisa é vermelha. = The shirt is red.
+Eu queria os sapatos pretos. = I would like the black shoes. | I'd like the black shoes.
+Minha cor favorita é verde. = My favourite colour is green. | My favorite color is green.
+O céu é azul. = The sky is blue.
+Não gosto do casaco cinza. = I don't like the grey coat. | I do not like the gray coat.
+Que saia bonita! = What a pretty skirt! | What a nice skirt!
+gaps:
+A camisa é [vermelha]. = The shirt is red. ~ vermelho, vermelhos
+Os sapatos são [pretos]. = The shoes are black. ~ preto, pretas
+A saia é [branca]. = The skirt is white. ~ branco, brancos
+
+--- lesson pt-a2-paying | At the shop | 7
+note:
+**Este** and **esse** are this and that. **Caro demais** means too expensive.
+words:
+a loja = shop | store | the shop
+o preço = price | the price
+caro = expensive
+barato = cheap | inexpensive
+o cartão = card | the card
+o dinheiro vivo = cash
+o troco = change | the change
+a sacola = bag | the bag
+o recibo = receipt | the receipt
+procurar = to look for | to search | search
+pagar = to pay | pay
+caro demais = too expensive
+sentences:
+É caro demais. = It is too expensive. | It's too expensive.
+Vocês aceitam cartão? = Do you take cards? | Do you accept cards?
+Vou pagar em dinheiro. = I am going to pay in cash. | I'll pay in cash. | I'm going to pay cash.
+Estou procurando uma camisa barata. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+Pode me dar o recibo? = Can you give me the receipt? | Could you give me the receipt?
+Aqui está o seu troco. = Here is your change.
+gaps:
+Estou [procurando] um casaco. = I am looking for a coat. ~ procuro, procurar
+[Esta] sacola é cara. = This bag is expensive. ~ Este, Estes
+Vou pagar [com] cartão. = I'll pay by card. ~ em, de
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson pt-a2-market | At the market | 7
+note:
+For amounts: **um quilo de maçãs**, **um litro de leite**.
+words:
+a maçã = apple | the apple
+o limão = lemon | lime | the lemon
+a banana = banana | the banana
+o tomate = tomato | the tomato
+a batata = potato | the potato
+a cebola = onion | the onion
+o ovo = egg | the egg
+a carne = meat | the meat
+o arroz = rice | the rice
+o quilo = kilo | kilogram | the kilo
+o litro = litre | liter | the litre
+fresco = fresh | cool
+sentences:
+Um quilo de maçãs, por favor. = A kilo of apples, please.
+Os ovos estão frescos. = The eggs are fresh.
+Preciso de cebolas e tomates. = I need onions and tomatoes.
+Quanto fica tudo? = How much is it all? | How much altogether? | How much is everything?
+Eu não como carne. = I don't eat meat. | I do not eat meat.
+Vou comprar um litro de leite. = I am going to buy a litre of milk. | I'll buy a liter of milk. | I'm going to buy a litre of milk.
+gaps:
+Um quilo [de] tomates. = A kilo of tomatoes. ~ do, em
+Os ovos [estão] frescos. = The eggs are fresh. ~ está, estou
+Compro [uma] maçã. = I buy an apple. ~ um, uns
+
+--- lesson pt-a2-restaurant | At a restaurant | 7
+note:
+The waiter is **o garçom**. Call him with **por favor!**
+words:
+o restaurante = restaurant | the restaurant
+o garçom = waiter | the waiter
+o cardápio = menu | the menu
+a sopa = soup | the soup
+a salada = salad | the salad
+a sobremesa = dessert | the dessert
+a reserva = reservation | booking | the reservation
+a gorjeta = tip | the tip
+para mim = for me
+delicioso = delicious | tasty
+salgado = salty | savoury
+doce = sweet | candy
+sentences:
+Tenho uma reserva para dois. = I have a reservation for two. | I have a booking for two.
+Pode trazer o cardápio, por favor? = Could you bring the menu, please? | Can you bring the menu, please?
+Para mim, a sopa, por favor. = The soup for me, please. | For me, the soup, please.
+De sobremesa quero um sorvete. = For dessert I want an ice cream. | I'd like ice cream for dessert.
+Está muito delicioso. = It is really delicious. | It's very tasty.
+A sopa está salgada demais. = The soup is too salty.
+gaps:
+Tenho [uma] reserva. = I have a reservation. ~ um, uns
+[Para] mim, a salada. = The salad for me. ~ Por, De
+A sopa está [salgada]. = The soup is salty. ~ salgado, salgados
+
+--- lesson pt-a2-tastes | Likes and tastes | 7
+note:
+**Adoro** means I love. **Prefiro** means I prefer.
+words:
+eu adoro = I love | I adore
+eu prefiro = I prefer
+odiar = to hate | hate
+o chocolate = chocolate | the chocolate
+o sorvete = ice cream | the ice cream
+o açúcar = sugar | the sugar
+o sal = salt | the salt
+apimentado = spicy | peppery | hot
+amargo = bitter
+provar = to taste | to try | to prove
+a comida = food | the food
+o sabor = flavour | flavor | taste
+sentences:
+Adoro chocolate. = I love chocolate.
+Prefiro peixe a carne. = I prefer fish to meat.
+Você quer provar o molho? = Do you want to try the sauce? | Would you like to taste the sauce?
+A comida baiana é apimentada. = Food from Bahia is spicy. | Bahian food is spicy.
+Não ponho açúcar no café. = I don't put sugar in my coffee. | I don't take sugar in my coffee.
+Este sorvete tem um sabor estranho. = This ice cream tastes strange. | This ice cream has a strange flavour.
+gaps:
+Eu [adoro] sorvete. = I love ice cream. ~ adora, adoram
+Eu [prefiro] chá. = I prefer tea. ~ prefere, preferir
+O molho é [apimentado]. = The sauce is spicy. ~ apimentada, apimentados
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson pt-a2-body | The body | 7
+note:
+Say **estou com dor de cabeça**, or **minha cabeça dói**.
+words:
+a cabeça = head | the head
+a mão = hand | the hand
+o pé = foot | the foot
+o braço = arm | the arm
+a perna = leg | the leg
+o olho = eye | the eye
+a boca = mouth | the mouth
+o dente = tooth | the tooth
+as costas = back | the back
+a barriga = stomach | belly | tummy
+dói = it hurts | hurts
+o corpo = body | the body
+sentences:
+Minha cabeça dói. = My head hurts.
+Meus pés doem. = My feet hurt.
+Tenho olhos verdes. = I have green eyes.
+Estou com muita dor nas costas. = My back hurts a lot. | I have a lot of back pain.
+Lave as mãos antes de comer. = Wash your hands before eating. | Wash your hands before you eat.
+A criança está com dor de barriga. = The child has a stomach ache. | The child has a tummy ache.
+gaps:
+Minha perna [dói]. = My leg hurts. ~ doem, doer
+Meus dentes [doem]. = My teeth hurt. ~ dói, doer
+Estou com dor [de] cabeça. = I have a headache. ~ a, em
+
+--- lesson pt-a2-ill | Feeling ill | 7
+note:
+**Estar com** covers many states: **estou com febre, frio, fome, sede**.
+words:
+doente = ill | sick
+a febre = fever | the fever
+a tosse = cough | the cough
+o resfriado = cold | the cold
+cansado = tired
+melhor = better | best
+pior = worse | worst
+estar com frio = to be cold | be cold
+estar com calor = to be hot | be hot
+estar com fome = to be hungry | be hungry
+estar com sede = to be thirsty | be thirsty
+estar com sono = to be sleepy | be sleepy
+sentences:
+Estou doente. = I am ill. | I'm sick.
+Estou com febre e tosse. = I have a fever and a cough. | I've got a fever and a cough.
+Hoje me sinto melhor. = I feel better today. | Today I feel better.
+Ela está muito cansada. = She is very tired.
+Você está com sede? = Are you thirsty?
+Não vou sair porque estou resfriado. = I'm not going out because I have a cold.
+gaps:
+Estou [com] frio. = I am cold. ~ de, em
+Eu [estou] doente. = I am ill. ~ está, tenho
+Ela está [cansada]. = She is tired. ~ cansado, cansados
+
+--- lesson pt-a2-doctor | At the doctor | 7
+note:
+**Você precisa** means you need to. **Deveria** is softer: you should.
+words:
+o médico = doctor | the doctor
+a farmácia = pharmacy | chemist | the pharmacy
+a receita = prescription | recipe | the prescription
+o comprimido = tablet | pill | the tablet
+o hospital = hospital | the hospital
+a consulta = appointment | consultation | the appointment
+a saúde = health | the health
+você precisa = you need to | you must
+descanse = rest | get some rest
+desde ontem = since yesterday
+duas vezes por dia = twice a day
+a emergência = emergency | the emergency
+sentences:
+Preciso marcar uma consulta com o médico. = I need to make an appointment with the doctor.
+Onde fica a farmácia mais próxima? = Where is the nearest pharmacy? | Where's the closest chemist?
+Tome este comprimido duas vezes por dia. = Take this tablet twice a day.
+Estou me sentindo mal desde ontem. = I have felt ill since yesterday. | I've been feeling bad since yesterday.
+Você precisa descansar e beber muita água. = You need to rest and drink lots of water. | You must rest and drink plenty of water.
+É uma emergência. = It is an emergency. | It's an emergency.
+gaps:
+Preciso marcar [uma] consulta. = I need to make an appointment. ~ um, uns
+Estou mal [desde] ontem. = I have been ill since yesterday. ~ por, para
+Você [precisa] beber água. = You need to drink water. ~ preciso, precisam
+
+=== unit past | Talking about the past | The preterite: what you did.
+
+--- lesson pt-a2-did | What I did | 8
+note:
+The past for -ar verbs: **falei, falou, falamos, falaram**.
+words:
+ontem = yesterday
+ontem à noite = last night | yesterday evening
+semana passada = last week
+ano passado = last year
+falei = I spoke | I talked
+trabalhei = I worked
+comprei = I bought
+cozinhei = I cooked
+visitei = I visited
+assisti = I watched
+liguei = I called
+estudei = I studied
+sentences:
+Ontem trabalhei muito. = Yesterday I worked a lot. | I worked a lot yesterday.
+Ontem à noite liguei para minha mãe. = Last night I called my mother. | I called my mum last night.
+Ano passado visitei Salvador. = Last year I visited Salvador. | I visited Salvador last year.
+Comprei um presente para você. = I bought a present for you. | I bought you a gift.
+Você estudou ontem à noite? = Did you study last night?
+Semana passada falei com o diretor. = Last week I spoke to the director. | I talked to the director last week.
+gaps:
+Ontem [comprei] pão. = Yesterday I bought bread. ~ compro, comprar
+Eles [trabalharam] no sábado. = They worked on Saturday. ~ trabalham, trabalhei
+Você [cozinhou] muito bem. = You cooked very well. ~ cozinhei, cozinhar
+
+--- lesson pt-a2-ate | -er and -ir in the past | 8
+note:
+**-er**: **comi, comeu**. **-ir**: **parti, partiu**.
+words:
+comi = I ate
+bebi = I drank
+vivi = I lived
+escrevi = I wrote
+abri = I opened
+saí = I went out | I left
+aprendi = I learned | I learnt
+voltei = I came back | I returned
+recebi = I received
+vendi = I sold
+então = then | so
+de repente = suddenly
+sentences:
+Ontem comi feijoada. = Yesterday I ate feijoada. | I had feijoada yesterday.
+Vivi em Recife dois anos. = I lived in Recife for two years.
+Escrevi uma carta para minha avó. = I wrote a letter to my grandmother.
+Ontem à noite saí com meus amigos. = Last night I went out with my friends.
+A que horas você voltou? = What time did you come back? | What time did you get back?
+De repente abri a porta. = Suddenly I opened the door.
+gaps:
+Ontem [comi] peixe. = Yesterday I ate fish. ~ como, comer
+Ela [escreveu] a mensagem. = She wrote the message. ~ escrevi, escrever
+Eles [venderam] a casa. = They sold the house. ~ vendem, vendi
+
+--- lesson pt-a2-wentwas | Went, was, had | 8
+note:
+**Ir** and **ser** share the past: **fui, foi, fomos, foram**. **Ter**: **tive**. **Fazer**: **fiz**.
+words:
+fui = I went | I was
+foi = he went | it was | she went
+fomos = we went | we were
+tive = I had
+fiz = I did | I made
+estive = I was
+vi = I saw
+disse = I said | I told
+pude = I could | I managed to
+as férias = holiday | holidays | vacation
+divertido = fun | funny
+o dia inteiro = all day | the whole day
+sentences:
+Fui à praia no sábado. = I went to the beach on Saturday.
+A festa foi muito divertida. = The party was a lot of fun. | The party was very fun.
+O que você fez ontem? = What did you do yesterday?
+Não pude dormir. = I couldn't sleep. | I was not able to sleep.
+Fiquei em casa o dia inteiro. = I stayed at home all day.
+Vi um filme no cinema. = I saw a film at the cinema. | I watched a movie at the cinema.
+gaps:
+Ontem [fui] ao museu. = Yesterday I went to the museum. ~ vou, irei
+Nós [fomos] ao Rio. = We went to Rio. ~ vamos, foram
+Eu [tive] muito trabalho. = I had a lot of work. ~ tenho, teve
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson pt-a2-station | At the station | 7
+note:
+A return ticket is **ida e volta**.
+words:
+o aeroporto = airport | the airport
+o avião = plane | airplane | the plane
+a plataforma = platform | the platform
+a bagagem = luggage | baggage | the luggage
+a mala = suitcase | the suitcase
+o passaporte = passport | the passport
+o horário = timetable | schedule | time
+o atraso = delay | the delay
+ida e volta = return | round trip
+partir = to leave | to depart | leave
+chegar = to arrive | arrive
+perder = to lose | to miss | miss
+sentences:
+A que horas chega o trem? = What time does the train arrive?
+Uma passagem de ida e volta, por favor. = A return ticket, please. | A round-trip ticket, please.
+Minha mala está muito pesada. = My suitcase is very heavy.
+O avião está atrasado. = The plane is delayed. | The flight is late.
+Perdi meu passaporte. = I have lost my passport. | I lost my passport.
+De qual plataforma sai o trem? = Which platform does the train leave from?
+gaps:
+O trem [sai] às oito. = The train leaves at eight. ~ saem, saio
+O avião [está] atrasado. = The plane is delayed. ~ estão, tem
+[Perdi] o ônibus. = I missed the bus. ~ Perder, Perdeu
+
+--- lesson pt-a2-hotel | At the hotel | 7
+note:
+**Gostaria de** is a very polite I would like.
+words:
+a chave = key | the key
+a recepção = reception | the reception
+o chuveiro = shower | the shower
+a toalha = towel | the towel
+incluído = included
+a noite = night | the night
+o quarto de casal = double room | the double room
+o quarto de solteiro = single room | the single room
+reservar = to book | to reserve | book
+eu gostaria de = I would like to | I'd like to
+disponível = available
+a estadia = stay | the stay
+sentences:
+Eu gostaria de reservar um quarto de casal. = I would like to book a double room. | I'd like to reserve a double room.
+O café da manhã está incluído? = Is breakfast included?
+Aqui está a sua chave. = Here is your key. | Here's your key.
+Não tem toalha no banheiro. = There is no towel in the bathroom. | There are no towels in the bathroom.
+Vamos ficar três noites. = We are going to stay three nights. | We're staying for three nights.
+Tem um quarto disponível? = Is there a room available? | Do you have a room available?
+gaps:
+Gostaria [de] reservar. = I would like to book. ~ a, para
+O café está [incluído]. = Breakfast is included. ~ incluída, incluídos
+Aqui está [a] chave. = Here is the key. ~ o, os
+
+--- lesson pt-a2-directions | Directions | 7
+note:
+Polite commands: **siga** go on, **vire** turn, **pegue** take, **atravesse** cross.
+words:
+em frente = straight ahead | straight on | in front
+a esquina = corner | the corner
+a rua = street | the street
+a praça = square | the square
+o semáforo = traffic light | traffic lights
+a ponte = bridge | the bridge
+siga = go on | follow | continue
+vire = turn
+atravesse = cross
+o mapa = map | the map
+estou perdido = I am lost | I'm lost
+a dez minutos = ten minutes away
+sentences:
+Siga em frente. = Go straight ahead. | Carry straight on.
+Vire à esquerda na esquina. = Turn left at the corner.
+Atravesse a ponte. = Cross the bridge.
+Estou perdido. Você tem um mapa? = I am lost. Do you have a map? | I'm lost. Do you have a map?
+A praça fica a dez minutos. = The square is ten minutes away.
+Vire à direita no semáforo. = Turn right at the traffic light. | Turn right at the traffic lights.
+gaps:
+[Siga] em frente. = Go straight ahead. ~ Sigo, Seguir
+Vire [à] direita. = Turn right. ~ em, de
+Pegue [a] primeira rua. = Take the first street. ~ o, os
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson pt-a2-jobs | Jobs | 7
+note:
+With jobs the article drops: **sou professor**.
+words:
+o professor = teacher | the teacher
+o enfermeiro = nurse | the nurse
+o engenheiro = engineer | the engineer
+o cozinheiro = cook | chef | the cook
+o advogado = lawyer | the lawyer
+o policial = police officer | policeman | the police officer
+o estudante = student | the student
+o chefe = boss | the boss
+a empresa = company | firm | the company
+o escritório = office | the office
+o salário = salary | pay | wage
+a profissão = profession | job | occupation
+sentences:
+Sou engenheiro. = I am an engineer. | I'm an engineer.
+Meu chefe é muito simpático. = My boss is very nice. | My boss is very friendly.
+Com o que você trabalha? = What do you do for a living? | What do you work as?
+Trabalho num escritório. = I work in an office.
+A empresa procura um cozinheiro. = The company is looking for a cook.
+O salário não é muito alto. = The salary is not very high. | The pay isn't very high.
+gaps:
+Sou [professor]. = I am a teacher. ~ uma professor, o professores
+Trabalho [num] escritório. = I work in an office. ~ numa, em
+Meu chefe [é] simpático. = My boss is nice. ~ estão, são
+
+--- lesson pt-a2-office | At the office | 7
+note:
+**Estar** + **-ando / -endo** shows what is happening now. **Acabei de** means I have just.
+words:
+o e-mail = email | the email
+o computador = computer | the computer
+a reunião = meeting | the meeting
+o relatório = report | the report
+a ligação = call | phone call | connection
+ocupado = busy
+estou trabalhando = I am working | I'm working
+acabei de = I have just | I just
+enviar = to send | send
+terminar = to finish | to end | finish
+começar = to start | to begin | start
+amanhã de manhã = tomorrow morning
+sentences:
+Tenho uma reunião às dez. = I have a meeting at ten. | I have a meeting at ten o'clock.
+Estou escrevendo um relatório. = I am writing a report. | I'm writing a report.
+Acabei de enviar o e-mail. = I have just sent the email. | I just sent the email.
+Meu computador não funciona. = My computer does not work. | My computer isn't working.
+No momento estou ocupado. = I am busy at the moment. | I'm busy right now.
+Amanhã terminamos o projeto. = Tomorrow we are finishing the project. | We'll finish the project tomorrow.
+gaps:
+Estou [trabalhando]. = I am working. ~ trabalhar, trabalho
+Acabei [de] chegar. = I have just arrived. ~ a, para
+Tenho [uma] ligação. = I have a call. ~ um, uns
+
+--- lesson pt-a2-study | School and study | 7
+note:
+**Saber** is to know a fact; **conhecer** is to know a person or place.
+words:
+a escola = school | the school
+a universidade = university | the university
+a prova = exam | test | proof
+o dever de casa = homework
+o livro = book | the book
+o caderno = notebook | exercise book
+a caneta = pen | the pen
+a pergunta = question | the question
+a resposta = answer | the answer
+saber = to know | know
+conhecer = to know | to meet | to be familiar with
+passar na prova = to pass the exam
+sentences:
+Tenho uma prova amanhã. = I have an exam tomorrow. | I've got a test tomorrow.
+Você fez o dever de casa? = Have you done your homework? | Did you do your homework?
+Não sei a resposta. = I don't know the answer.
+Conheço o seu professor. = I know your teacher.
+Estudo na universidade. = I study at university. | I'm studying at the university.
+Quero passar na prova. = I want to pass the exam.
+gaps:
+Não [sei] a resposta. = I don't know the answer. ~ conheço, saber
+[Conheço] a Ana. = I know Ana. ~ Sei, Saber
+Aprendo [a] nadar. = I am learning to swim. ~ de, para
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson pt-a2-weather | The weather | 7
+note:
+**Está calor**, **está frio**, **está ventando**, **está chovendo**.
+words:
+o tempo = weather | time | the weather
+está sol = it is sunny | it's sunny
+está frio = it is cold | it's cold
+está calor = it is hot | it's hot
+está ventando = it is windy | it's windy
+está chovendo = it is raining | it's raining
+está nevando = it is snowing | it's snowing
+a nuvem = cloud | the cloud
+a chuva = rain | the rain
+a neve = snow | the snow
+o guarda-chuva = umbrella | the umbrella
+o grau = degree | the degree
+sentences:
+Hoje está muito calor. = It is very hot today. | Today it's really hot.
+Amanhã vai chover. = It is going to rain tomorrow. | It's going to rain tomorrow.
+Leva o guarda-chuva, está chovendo. = Take the umbrella, it's raining.
+No sul às vezes neva. = In the south it sometimes snows.
+Está fazendo vinte graus. = It is twenty degrees. | It's twenty degrees.
+Não gosto quando está ventando. = I don't like it when it is windy.
+gaps:
+[Está] frio. = It is cold. ~ Estou, Tem
+Amanhã [vai] chover. = It is going to rain tomorrow. ~ vão, vou
+[A] chuva é forte. = The rain is heavy. ~ O, Os
+
+--- lesson pt-a2-seasons | Months and seasons | 7
+note:
+Use **no** and **na** with seasons: **no verão**, **na primavera**. Months take **em**.
+words:
+a primavera = spring | the spring
+o verão = summer | the summer
+o outono = autumn | fall
+o inverno = winter | the winter
+janeiro = January
+março = March
+maio = May
+julho = July
+setembro = September
+dezembro = December
+o aniversário = birthday | anniversary | the birthday
+a data = date | the date
+sentences:
+Meu aniversário é em julho. = My birthday is in July.
+No verão vamos à praia. = In summer we go to the beach.
+Hoje é três de maio. = Today is the third of May. | Today is May the third.
+No outono as folhas caem. = The leaves fall in autumn. | In the fall the leaves fall.
+Quando é o seu aniversário? = When is your birthday?
+A primavera é minha estação favorita. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+Faz calor [no] verão. = It is hot in summer. ~ na, em
+Meu aniversário é [em] março. = My birthday is in March. ~ no, na
+Dois [de] janeiro. = The second of January. ~ em, no
+
+--- lesson pt-a2-nature | Nature and animals | 7
+note:
+To compare: **mais … que**, **menos … que**.
+words:
+a montanha = mountain | the mountain
+o rio = river | the river
+o mar = sea | the sea
+a floresta = forest | the forest
+a árvore = tree | the tree
+a flor = flower | the flower
+o cavalo = horse | the horse
+o pássaro = bird | the bird
+a vaca = cow | the cow
+o lago = lake | the lake
+mais que = more than
+menos que = less than
+sentences:
+O rio é mais comprido que o lago. = The river is longer than the lake.
+Gosto de caminhar na floresta. = I like walking in the forest. | I like to walk in the woods.
+Tem muitos pássaros na árvore. = There are many birds in the tree.
+O cavalo é maior que o cachorro. = The horse is bigger than the dog.
+Esta flor é muito bonita. = This flower is very beautiful. | This flower is very pretty.
+O mar está menos frio que o lago. = The sea is less cold than the lake. | The sea is not as cold as the lake.
+gaps:
+O mar é maior [que] o lago. = The sea is bigger than the lake. ~ de, como
+Tem [uma] flor. = There is a flower. ~ um, uns
+A montanha é [mais] alta. = The mountain is higher. ~ muito, tanta

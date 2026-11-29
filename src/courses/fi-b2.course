@@ -1,0 +1,361 @@
+# Finnish B2. Adds units to fi.course.
+
+=== placement
+? "Talo myydään" means…
+- The house sold.
+* The house is being sold.
+- The house must sell.
+- They are at the house.
+unit: passive
+why: The -daan ending makes the passive.
+? Choose the right word: "Jos olisin tiennyt sen, ___ jäänyt."
+- olen
+* olisin
+- olin
+- jään
+unit: hypothetical
+why: Olisin jäänyt is "I would have stayed".
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson fi-b2-passive | It is being done | 9
+note:
+The passive has one form for everyone: **talo rakennetaan** (is built), **talo rakennettiin** (was built). Finnish rarely says who did it.
+words:
+sanotaan että = it is said that
+rakennettiin = was built
+myydään = is sold
+suunniteltu = designed
+keksitty = invented
+tutkittu = investigated | researched
+kautta = through | by means of
+hallitus = the government | government
+laki = law | a law
+ottaa käyttöön = to introduce | introduce
+toimenpide = measure | a measure
+keksintö = invention | an invention
+sentences:
+Museo remontoidaan tänä vuonna. = The museum is being renovated this year.
+Tämä talo rakennettiin vuonna 1900. = This house was built in 1900.
+Uusi laki otetaan käyttöön ensi vuonna. = The new law will be introduced next year. | The new law is being introduced next year.
+Sanotaan, että hän aikoo lopettaa. = It is said that he is going to quit. | People say he is leaving.
+Sillan suunnitteli suomalainen. = The bridge was designed by a Finn.
+Toimenpiteestä keskustellaan yhä. = The measure is still being discussed.
+gaps:
+Talo [myydään] nyt. = The house is being sold now. ~ myy, myi
+Pyörä [korjattiin] eilen. = The bike was repaired yesterday. ~ korjaa, korjata
+Silta [rakennettiin] viime vuonna. = The bridge was built last year. ~ rakentaa, rakensi
+
+--- lesson fi-b2-relative | The one who | 9
+note:
+**Joka** means who, which and that, and it takes endings: **jonka** (whose), **jota** (whom, which), **josta** (about which).
+words:
+se joka = the one who | whoever
+kaikki mitä = everything that
+mikä = which
+jonka = whose | whom
+joku joka = someone who
+ei mitään mikä = nothing that
+naapuri = the neighbour | the neighbor
+kollega = colleague | a colleague
+aihe = subject | topic | a subject
+keskustella = to discuss | discuss
+ilmeisesti = apparently
+sillä välin = meanwhile | in the meantime
+sentences:
+Nainen, joka seisoo tuolla, on kollegani. = The woman who is standing there is my colleague.
+Kirja, jota luen, on jännittävä. = The book I'm reading is exciting. | The book that I am reading is exciting.
+Se on kaikki, mitä tiedän. = That is all I know. | That's everything I know.
+Mies, jonka kanssa teen töitä, on mukava. = The man I work with is nice.
+Aihe, josta puhumme, on vaikea. = The subject we are talking about is difficult.
+Etsin jotakuta, joka puhuu japania. = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+Lapsi, [joka] leikkii, on serkkuni. = The child who is playing is my cousin. ~ jonka, jota
+Mies, [jonka] auto on punainen, asuu täällä. = The man whose car is red lives here. ~ joka, jossa
+Kaikki, [mitä] hän sanoo, pitää paikkansa. = Everything he says is right. ~ joka, että
+
+--- lesson fi-b2-process | How things are made | 9
+note:
+Process texts use the passive: **maito lämmitetään**.
+words:
+tuotanto = the production | production
+raaka-aine = raw material | a raw material
+tehdas = factory | a factory
+käsitellä = to process | process
+kuljettaa = to transport | transport
+sen jälkeen = after that | subsequently
+lopuksi = finally | lastly
+laatu = the quality | quality
+tarkastaa = to check | to inspect | check
+kuluttaja = the consumer | consumer
+toimittaa = to deliver | deliver
+tuote = product | a product
+sentences:
+Ensin raaka-aineet kuljetetaan. = First the raw materials are transported.
+Sen jälkeen ne käsitellään tehtaassa. = Next they are processed in the factory.
+Laatu tarkastetaan huolellisesti. = The quality is carefully checked.
+Lopuksi tuotteet toimitetaan. = Finally the products are delivered.
+Kuluttaja maksaa hinnan. = The consumer pays the price.
+Miten juusto tehdään? = How is cheese made?
+gaps:
+Paketit [toimitetaan] huomenna. = The parcels will be delivered tomorrow. ~ toimittaa, toimitti
+Miten tämä [tehdään]? = How is this made? ~ tehdä, teki
+Omenat [pestään] ensin. = The apples are washed first. ~ pestä, pesi
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson fi-b2-regret | If only | 9
+note:
+Unreal past: **jos olisin tiennyt, olisin jäänyt**. **Kunpa olisin** means if only I had.
+words:
+kunpa olisin = if only I had
+katua = to regret | regret
+erehtyä = to be mistaken | to make a mistake
+muuten = otherwise | or else
+päätös = the decision | decision
+valinta = choice | election | a choice
+jälkikäteen = in hindsight | afterwards
+estää = to prevent | prevent
+tilaisuus = opportunity | occasion | an opportunity
+epäillä = to doubt | doubt
+seuraukset = the consequences
+etukäteen = in advance
+sentences:
+Jos olisin tiennyt sen, olisin jäänyt. = If I had known that, I would have stayed.
+Kunpa olisin kuunnellut! = If only I had listened!
+Kadun päätöstäni. = I regret my decision.
+Jälkikäteen se oli hyvä valinta. = In hindsight it was a good choice.
+Olisimme voineet estää ongelman. = We could have prevented the problem.
+Sinun olisi pitänyt soittaa minulle aikaisemmin. = You should have called me earlier. | You should have phoned me sooner.
+gaps:
+Kunpa [olisin] tiennyt! = If only I had known! ~ olen, olin
+Minä [kadun] sitä. = I regret it. ~ katua, katui
+Sinun olisi [pitänyt] soittaa. = You should have called. ~ pitää, piti
+
+--- lesson fi-b2-guess | Probably and perhaps | 9
+note:
+**Varmaan** and **kai** give a guess: **hän on varmaan sairas**. **Kuulemma** means reportedly.
+words:
+näyttää siltä että = it seems as if | it looks like
+osoittautuu että = it turns out that
+oletettavasti = presumably | probably
+selvästi = obviously | evidently | clearly
+on todennäköistä että = it is likely that
+sulkea pois = to rule out | to exclude
+olettaa = to assume | to suppose
+vaikutelma = impression | an impression
+tietää varmasti = to know for sure
+kuulemma = reportedly | it is said
+epätodennäköinen = unlikely
+mahdollisesti = possibly
+sentences:
+Hän on varmaan jumissa liikenteessä. = He is probably stuck in traffic. | He's probably stuck in traffic.
+Näyttää siltä, että alkaa sataa. = It looks as if it is going to rain. | It looks like it's going to rain.
+Osoittautui, että hän oli oikeassa. = It turned out that she was right. | It turns out that she was right.
+Minulla on sellainen vaikutelma, että hän on väsynyt. = I have the impression that he is tired.
+Emme voi sulkea mitään pois. = We can't rule anything out. | We cannot exclude anything.
+Se vaikuttaa hyvin epätodennäköiseltä. = That seems very unlikely.
+gaps:
+[Osoittautuu], että se on totta. = It turns out to be true. ~ Osoittaa, Osoitti
+On todennäköistä, [että] hän tulee. = He is likely to come. ~ jos, kuin
+Hän on [varmaan] kotona. = She is probably at home. ~ varma, varmuus
+
+--- lesson fi-b2-reported | He said that | 9
+note:
+In reported speech the tense can stay or step back: **hän sanoi, että hän oli väsynyt**. A question ending **-ko/-kö** means whether.
+words:
+hän sanoi, että = he said that
+hän kysyi = she asked | he asked
+väittää = to claim | to assert | claim
+myöntää = to admit | to confess | admit
+kiistää = to deny | deny
+selittää = to explain | explain
+varoittaa = to warn | warn
+lausunto = statement | a statement
+hänen mukaansa = according to him
+lähde = source | spring | a source
+huhu = rumour | rumor | reputation
+viesti = message | announcement | a message
+sentences:
+Hän sanoi, että hän oli väsynyt. = He said that he was tired. | He said he was tired.
+Hän kysyi, haluanko tulla mukaan. = She asked if I wanted to come along. | She asked whether I wanted to come.
+Ministeri kiistää huhun. = The minister denies the rumour. | The minister denies the rumor.
+Hän myönsi, että hän oli ollut väärässä. = He admitted that he had been wrong.
+Voitko selittää, mitä on tapahtunut? = Can you explain what has happened? | Can you explain what happened?
+Poliisi varoittaa liukkaista teistä. = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+Hän kysyi, [onko] minulla aikaa. = She asked if I had time. ~ on, oli
+Hän sanoi, [että] hän tulisi. = He said he would come. ~ mitä, joka
+Olen [selittänyt] sen. = I have explained it. ~ selittää, selitin
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson fi-b2-argue | Making an argument | 9
+note:
+Linking words: **yhtäältä … toisaalta**, **lisäksi**, **sen sijaan**.
+words:
+yhtäältä = on the one hand
+toisaalta = on the other hand
+lisäksi = moreover | besides | in addition
+sen sijaan = by contrast | instead
+siitä huolimatta = despite that | nevertheless
+argumentti = argument | an argument
+kanta = position | point of view
+etu = advantage | an advantage
+haitta = disadvantage | drawback | a disadvantage
+vakuuttaa = to convince | to persuade | convince
+tehdä johtopäätös = to conclude | to draw the conclusion
+väittely = debate | a debate
+sentences:
+Yhtäältä se on käytännöllinen, toisaalta kallis. = On the one hand it is practical, on the other hand expensive.
+Lisäksi se vie paljon aikaa. = Moreover, it takes a long time. | Besides, it takes a long time.
+Tuo argumentti ei vakuuta minua. = That argument does not convince me. | That argument doesn't convince me.
+Ymmärrän kantasi. = I understand your position. | I understand your point of view.
+Jokaisella edulla on myös haittansa. = Every advantage also has a disadvantage.
+Voimme tehdä johtopäätöksen, että se toimii. = We can conclude that it works.
+gaps:
+[Yhtäältä] se on hyvä. = On the one hand it's good. ~ Yhdessä, Yksin
+[Lisäksi] on myöhä. = Besides, it's late. ~ Lisää, Lisätä
+Hän on [vakuuttanut] minut. = He has convinced me. ~ vakuuttaa, vakuutti
+
+--- lesson fi-b2-worklife | Work life | 9
+note:
+Finnish work emails are informal: **Hei Anna** and **Ystävällisin terveisin**.
+words:
+hyvä asiakas = dear customer
+ystävällisin terveisin = kind regards | best regards
+määräaika = deadline | a deadline
+työmäärä = the workload | workload
+neuvottelu = negotiation | consultation
+vastuu = the responsibility | responsibility
+ylennys = promotion | a promotion
+irtisanominen = dismissal | resignation | notice
+ammattiliitto = the union | the trade union
+tehdä etätöitä = to work from home
+neuvotella = to negotiate | negotiate
+liite = attachment | appendix | an attachment
+sentences:
+Raportti on liitteenä. = The report is in the attachment. | The report is attached.
+Työmäärä on ollut viime aikoina suuri. = The workload has been high lately.
+Teen etätöitä kaksi päivää viikossa. = I work from home two days a week.
+Meidän täytyy neuvotella palkasta. = We have to negotiate the salary. | We must negotiate about pay.
+Hänellä on suuri vastuu. = She has a lot of responsibility. | She has a big responsibility.
+Voimmeko siirtää määräaikaa? = Can we move the deadline?
+gaps:
+Ystävällisin [terveisin] = Kind regards ~ terve, tervehdys
+Teen [etätöitä]. = I work from home. ~ etätyö, etänä
+Meidän täytyy [neuvotella]. = We have to negotiate. ~ neuvottelen, neuvotteli
+
+--- lesson fi-b2-world | The wider world | 9
+note:
+For trends: **nousta**, **laskea**, **kasvaa**, **vähentyä**.
+words:
+yhteiskunta = society | the society
+vaalit = the election | elections
+talous = the economy | economy
+työttömyys = unemployment
+asuntomarkkinat = the housing market
+maahanmuutto = immigration
+tasa-arvo = gender equality | equality
+kasvu = increase | rise | growth
+väheneminen = decrease | reduction | a decrease
+nousta = to rise | to increase | rise
+laskea = to fall | to decrease | reduce
+politiikka = politics | policy
+sentences:
+Hinnat ovat nousseet useita kuukausia. = Prices have been rising for several months. | Prices have risen for several months.
+Työttömyys on laskenut. = Unemployment has fallen. | Unemployment has gone down.
+Kahden viikon päästä on vaalit. = There is an election in two weeks. | In two weeks there is an election.
+Hallituksen politiikka on muuttunut. = The government's policy has changed.
+Opiskelijoiden määrä on kasvanut paljon. = The number of students has grown a lot. | There has been a large increase in the number of students.
+Asuntomarkkinat ovat suuri ongelma. = The housing market is a big problem.
+gaps:
+Hinnat ovat [nousseet]. = Prices have risen. ~ nousta, nousevat
+Liikenne on [kasvanut]. = Traffic has increased. ~ kasvaa, kasvoi
+Määrä [laskee]. = The number is falling. ~ laskea, laski
+
+=== unit idioms | Natural Finnish | Everyday expressions and little words.
+
+--- lesson fi-b2-sayings | Everyday sayings | 9
+note:
+**Sisu** is Finnish grit: carrying on when things get hard.
+words:
+sopiva = just right | just enough | the right amount
+kodikas = cosy | cozy
+ei hätää = no problem | don't worry
+se sopii hyvin = that suits me | that works well
+ei aavistustakaan = no idea
+ota rauhallisesti = take it easy
+antaa apua = to lend a hand | to help out
+pärjätä = to manage | to get by
+olla rahaton = to be broke
+pitää silmällä = to keep track | to keep an eye on
+poiketa = to drop by | to pop round
+onnea = good luck
+sentences:
+Tänään on sopivan lämmin. = It is just warm enough today. | The temperature is just right today.
+Kuinka kodikasta, että olet täällä! = How nice that you are here! | It's so cosy that you're here!
+Ei hätää, kaikki on hyvin. = No problem, it's fine. | Don't worry, it's fine.
+Minulla ei ole aavistustakaan. = I have no idea.
+Olen ihan rahaton tässä kuussa. = I am completely broke this month. | I'm totally broke this month.
+Poikkean tänä iltana. = I'll drop by tonight. | I'll pop round this evening.
+gaps:
+Ota [rauhallisesti]. = Take it easy. ~ rauha, rauhallinen
+Minulla ei ole [aavistustakaan]. = I have no idea. ~ aavistus, aavistaa
+[Onnea]! = Good luck! ~ Onni, Onnellinen
+
+--- lesson fi-b2-particles | Little words | 9
+note:
+Small words and endings like **-han**, **kai** and **vaan** carry a lot of meaning and rarely translate directly.
+words:
+tiedäthän = you know | as you know
+kai = I suppose | surely
+varmaan = probably
+niinku = like | I mean
+ai = oh | I see
+juuri niin = exactly | precisely
+niin muuten = by the way
+oikeastaan = actually | really
+joka tapauksessa = anyway | in any case
+melko = quite | rather | fairly
+ihan sama = never mind | whatever
+ei todellakaan = absolutely not | no way
+sentences:
+Tiedäthän, miten se on. = You know how it is, after all. | You know how it is.
+Ihan sama, se ei ole tärkeää. = Never mind, it is not important. | Whatever, it's not important.
+Niin muuten, oletko nähnyt Oskaria? = By the way, have you seen Oskar?
+Oikeastaan minua ei huvita. = Actually, I don't feel like it.
+Se oli melko vaikeaa. = It was quite difficult. | It was fairly hard.
+Joka tapauksessa nähdään huomenna. = Anyway, we'll see each other tomorrow. | Anyway, see you tomorrow.
+gaps:
+[Oikeastaan] en tiedä. = Actually, I don't know. ~ Oikea, Oikein
+Lähden [joka] tapauksessa. = I'm going anyway. ~ jokin, kaikki
+Se oli [melko] hyvä. = It was quite good. ~ melu, meloa
+
+--- lesson fi-b2-culture | Finnish life | 9
+note:
+**Jokamiehenoikeus**, everyman's right, lets everyone roam in nature, with care.
+words:
+sauna = sauna | the sauna
+korvapuusti = cinnamon bun | a cinnamon bun
+juhannus = Midsummer
+jokamiehenoikeus = the right to roam | everyman's right
+karjalanpiirakka = Karelian pie | Karelian pasty
+mustikat = blueberries | bilberries
+mökki = cottage | cabin | summer cottage
+avanto = ice hole | a hole in the ice
+sisu = grit | perseverance
+saaristo = the archipelago | archipelago
+hyvää ruokahalua = enjoy your meal
+jono = queue | line | a queue
+sentences:
+Mennäänkö saunaan? = Shall we go to the sauna?
+Rakastan vastaleivottuja korvapuusteja. = I love freshly baked cinnamon buns.
+Juhannuksena poltamme kokon. = At Midsummer we burn a bonfire. | At Midsummer we light a bonfire.
+Kesällä asumme mökillä. = In summer we live in a cottage. | In the summer we stay at the cabin.
+Karjalanpiirakat ovat hyviä. = Karelian pies are tasty.
+Turun saaristo on kaunis. = The Turku archipelago is beautiful.
+gaps:
+Mennäänkö [saunaan]? = Shall we go to the sauna? ~ sauna, saunassa
+Seisomme [jonossa]. = We are queueing. ~ jono, jonoon
+Hyvää [ruokahalua]! = Enjoy your meal! ~ ruoka, ruokaa

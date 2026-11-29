@@ -1,0 +1,444 @@
+# Brazilian Portuguese for English speakers.
+course pt | Portuguese | Português | pt-BR
+about: Spoken by more than 250 million people, most of them in Brazil. Fluent teaches Brazilian Portuguese.
+hello: Olá!
+
+=== placement
+? How do you say "thank you" (said by a man)?
+- de nada
+* obrigado
+- tchau
+- desculpa
+unit: first
+why: A man says obrigado, a woman obrigada.
+? "Eu me chamo Ana" means…
+- I like Ana.
+* My name is Ana.
+- I call Ana.
+- Ana is here.
+unit: first
+why: Eu me chamo is I call myself.
+? Choose the right word: "Eu queria ___ café."
+* um
+- uma
+- a
+- umas
+unit: cafe
+why: Café is masculine.
+? "Quanto custa?" means…
+- Where is it?
+- What time is it?
+* How much is it?
+- How are you?
+unit: cafe
+why: Quanto is how much.
+? "Minha irmã é alta." Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: Irmã is sister.
+? Choose the right word: "Nós ___ português."
+- falo
+- fala
+* falamos
+- falam
+unit: daily
+why: With nós, verbs end in -mos.
+? Choose the right word: "Eu ___ no Rio."
+- mora
+* moro
+- moramos
+- moram
+unit: daily
+why: With eu, verbs end in -o.
+? "Onde fica a estação?" asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: Onde is where.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson pt-hello | Hello and goodbye | 5
+note:
+In Brazil, **r** at the start of a word sounds like an English h, and **ão** is a nasal sound like ow through the nose.
+
+Thank you depends on who is speaking: a man says **obrigado**, a woman **obrigada**.
+words:
+olá = hello
+tchau = bye | goodbye
+bom dia = good morning
+boa noite = good night | good evening
+obrigado = thank you | thanks
+por favor = please
+sim = yes
+não = no
+sentences:
+Olá, bom dia! = Hello, good morning! | Hi, good morning!
+Tchau e obrigado! = Bye and thank you! | Bye and thanks!
+Sim, por favor. = Yes, please.
+Não, obrigado. = No, thank you. | No, thanks.
+Boa noite, Ana. = Good night, Ana. | Good evening, Ana.
+Oi, Pedro! Tudo bem? = Hi, Pedro! How are you? | Hello, Pedro! How are you? | Hi, Pedro! How's it going?
+gaps:
+[Bom] dia! = Good morning! ~ Boa, Bem
+[Boa] noite! = Good night! ~ Bom, Bem
+Tudo [bem]? = How are you? ~ bom, boa
+
+--- lesson pt-name | Who are you? | 6
+note:
+**Sou** means I am. **Você** is the everyday you in Brazil, and takes the same verb as he and she.
+words:
+eu = I
+você = you
+sou = I am | I'm
+você é = you are | you're
+eu me chamo = my name is | I am called
+como você se chama? = what is your name? | what's your name?
+prazer = nice to meet you | pleased to meet you
+e = and
+sentences:
+Eu me chamo Ana. = My name is Ana. | I am called Ana. | I'm Ana. | I am Ana.
+Como você se chama? = What is your name? | What's your name?
+Sou o Pedro. | Eu sou o Pedro. = I am Pedro. | I'm Pedro.
+Você é a Ana? = Are you Ana?
+Prazer, Ana. = Nice to meet you, Ana. | Pleased to meet you, Ana.
+Eu sou a Ana e você é o Pedro. = I am Ana and you are Pedro. | I'm Ana and you're Pedro.
+gaps:
+Eu [sou] a Ana. = I am Ana. ~ é, são
+Você [é] o Pedro. = You are Pedro. ~ sou, somos
+Eu me [chamo] Pedro. = My name is Pedro. ~ chama, chamas
+
+--- lesson pt-from | Where are you from? | 6
+note:
+**Sou de** means I am from. Countries take an article: **do Brasil**, **da Inglaterra**.
+words:
+de = of | from
+de onde você é? = where are you from?
+o Brasil = Brazil
+a Inglaterra = England
+inglês = English
+português = Portuguese
+também = also | too
+mas = but
+sentences:
+Sou do Brasil. = I am from Brazil. | I'm from Brazil.
+De onde você é? = Where are you from?
+Sou da Inglaterra. = I am from England. | I'm from England.
+O Pedro é brasileiro. = Pedro is Brazilian.
+Sou inglês, mas falo português. = I am English, but I speak Portuguese. | I'm English, but I speak Portuguese.
+Eu também sou do Brasil. = I am also from Brazil. | I'm from Brazil too. | I am from Brazil too.
+gaps:
+Sou [do] Brasil. = I am from Brazil. ~ da, em
+Sou [da] Inglaterra. = I am from England. ~ do, no
+A Ana é [inglesa]. = Ana is English. ~ inglês, ingleses
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson pt-order | Ordering | 6
+note:
+Nouns are masculine (**o, um**) or feminine (**a, uma**). **Eu queria** is a polite I would like.
+words:
+o café = coffee | the coffee
+o chá = tea | the tea
+a água = water | the water
+o leite = milk | the milk
+eu queria = I would like | I'd like
+com = with
+sem = without
+a conta = the bill | bill | the check
+sentences:
+Eu queria um café, por favor. = I would like a coffee, please. | I'd like a coffee, please.
+Um chá com leite. = A tea with milk. | Tea with milk.
+Um café sem açúcar, por favor. = A coffee without sugar, please. | Coffee without sugar, please.
+Eu queria uma água. = I would like a water. | I'd like some water. | I would like some water.
+A conta, por favor. = The bill, please. | The check, please.
+Mais alguma coisa? = Anything else? | Something else?
+gaps:
+Eu queria [um] café. = I would like a coffee. ~ uma, a
+[A] água está fria. = The water is cold. ~ O, Um
+Um chá [com] leite. = A tea with milk. ~ sem, de
+
+--- lesson pt-numbers | Numbers and prices | 7
+note:
+One to ten: **um, dois, três, quatro, cinco, seis, sete, oito, nove, dez**. Two has a feminine form: **duas**.
+
+Money in Brazil is the **real** (plural **reais**).
+words:
+um = one
+dois = two
+três = three
+quatro = four
+cinco = five
+seis = six
+sete = seven
+oito = eight
+nove = nine
+dez = ten
+quanto custa? = how much is it? | how much does it cost?
+o real = real | the real
+sentences:
+Quanto custa o café? = How much is the coffee? | How much does the coffee cost?
+Custa dois reais. = It costs two reais. | It is two reais. | It's two reais.
+Dois cafés, por favor. = Two coffees, please.
+Três chás e uma água. = Three teas and a water. | Three teas and one water.
+São dez reais. = That is ten reais. | That's ten reais. | It's ten reais.
+Eu queria cinco. = I would like five. | I'd like five.
+gaps:
+[Custa] dois reais. = It costs two reais. ~ Custo, Custam
+[São] dez reais. = That is ten reais. ~ É, Sou
+Seis, sete, [oito]. = Six, seven, eight. ~ nove, cinco
+
+--- lesson pt-likes | What you like | 6
+note:
+**Eu gosto de** means I like. De joins the article: **do**, **da**.
+words:
+eu gosto de = I like
+eu não gosto de = I do not like | I don't like
+o pão = bread | the bread
+o queijo = cheese | the cheese
+o vinho = wine | the wine
+a cerveja = beer | the beer
+muito = very | very much | a lot
+você gosta de? = do you like?
+sentences:
+Eu gosto de café. = I like coffee.
+Eu não gosto de chá. = I do not like tea. | I don't like tea.
+Eu gosto muito de queijo. = I like cheese a lot. | I really like cheese. | I like cheese very much.
+Você gosta de vinho? = Do you like wine?
+Eu gosto de gatos. = I like cats.
+Sim, gosto muito. = Yes, I like it a lot. | Yes, I really like it.
+gaps:
+Eu gosto [de] pão. = I like bread. ~ a, em
+Eu [não] gosto de cerveja. = I don't like beer. ~ sem, nem
+Eu gosto [do] queijo mineiro. = I like the cheese from Minas. ~ de o, da
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson pt-family | Family | 6
+note:
+My agrees with the thing: **meu pai**, **minha mãe**. Plurals add s: **meus pais**.
+words:
+a mãe = mother | the mother | mum | mom
+o pai = father | the father | dad
+o irmão = brother | the brother
+a irmã = sister | the sister
+o filho = son | the son
+a filha = daughter | the daughter
+meu = my
+minha = my
+sentences:
+Minha mãe se chama Clara. = My mother is called Clara. | My mother's name is Clara. | My mum is called Clara.
+Como se chama o seu pai? = What is your father called? | What is your father's name? | What's your father's name?
+Tenho um irmão e uma irmã. = I have a brother and a sister. | I've got a brother and a sister.
+Meus pais são de Salvador. = My parents are from Salvador.
+Minha filha é muito gentil. = My daughter is very kind. | My daughter is very nice.
+A Ana é irmã do Pedro. = Ana is Pedro's sister. | Ana is the sister of Pedro.
+gaps:
+[Minha] mãe é brasileira. = My mother is Brazilian. ~ Meu, Meus
+[Meus] pais são de Recife. = My parents are from Recife. ~ Meu, Minha
+A Ana é irmã [do] Pedro. = Ana is Pedro's sister. ~ da, em
+
+--- lesson pt-describe | Describing people | 6
+note:
+Adjectives agree: **alto, alta**. Those ending in -e stay the same.
+
+**Ser** is for what someone is like.
+words:
+alto = tall | high
+baixo = short | low
+simpático = nice | friendly
+jovem = young
+velho = old
+muito gentil = very kind
+o homem = man | the man
+a mulher = woman | the woman | wife
+sentences:
+Meu irmão é alto. = My brother is tall.
+Minha irmã é alta. = My sister is tall.
+A mulher é muito simpática. = The woman is very nice. | The woman is very friendly.
+As crianças são jovens. = The children are young. | The kids are young.
+Meu pai é velho. = My father is old. | My dad is old.
+Ele é um homem muito gentil. = He is a very kind man. | He's a very kind man.
+gaps:
+Minha irmã é [alta]. = My sister is tall. ~ alto, altos
+As crianças [são] jovens. = The children are young. ~ é, somos
+A mulher é muito [simpática]. = The woman is very nice. ~ simpático, simpáticos
+
+--- lesson pt-have | Having and ages | 6
+note:
+**Ter** means to have: **tenho, tem, temos, têm**.
+
+Portuguese uses it for age: **tenho vinte anos**.
+words:
+tenho = I have | I've got
+você tem = you have | you've got
+ele tem = he has | he's got
+o cachorro = dog | the dog
+o gato = cat | the cat
+a casa = house | the house | home
+vinte anos = twenty years | twenty years old
+quantos anos você tem? = how old are you?
+sentences:
+Tenho um cachorro. = I have a dog. | I've got a dog.
+Você tem um gato? = Do you have a cat? | Have you got a cat?
+A Ana tem uma casa grande. = Ana has a big house.
+Tenho vinte anos. = I am twenty years old. | I am twenty. | I'm twenty.
+Quantos anos você tem? = How old are you?
+Meu filho tem dez anos. = My son is ten years old. | My son is ten.
+gaps:
+Eu [tenho] um gato. = I have a cat. ~ tem, têm
+O Pedro [tem] um cachorro. = Pedro has a dog. ~ tenho, temos
+Tenho vinte [anos]. = I am twenty. ~ ano, dias
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson pt-speak | Talking about yourself | 7
+note:
+**-ar** verbs: **falo, fala, falamos, falam**. In Brazil, você and ele/ela share one form.
+words:
+falar = to speak | speak | to talk
+trabalhar = to work | work
+estudar = to study | study
+falo = I speak | I talk
+trabalho = I work | work | job
+estudo = I study
+nós = we
+em = in | on | at
+sentences:
+Falo inglês e português. = I speak English and Portuguese.
+Você fala português? = Do you speak Portuguese?
+Meu pai trabalha em São Paulo. = My father works in São Paulo. | My dad works in São Paulo.
+Nós falamos inglês. | Falamos inglês. = We speak English.
+Estudo português. = I study Portuguese. | I am studying Portuguese. | I'm studying Portuguese. | I'm learning Portuguese.
+A Ana e o Pedro trabalham num café. = Ana and Pedro work in a café. | Ana and Pedro work in a cafe.
+gaps:
+Eu [falo] português. = I speak Portuguese. ~ fala, falam
+Nós [falamos] inglês. = We speak English. ~ falam, falo
+Eles [trabalham] no Rio. = They work in Rio. ~ trabalha, trabalhamos
+
+--- lesson pt-days | Days and time | 6
+note:
+Weekdays are numbered: **segunda-feira** is Monday. **Na segunda** means on Monday.
+words:
+hoje = today
+amanhã = tomorrow
+segunda-feira = Monday
+sexta-feira = Friday
+sábado = Saturday
+domingo = Sunday
+sempre = always
+às vezes = sometimes
+sentences:
+Hoje é segunda-feira. = Today is Monday. | It is Monday today. | It's Monday today.
+Amanhã é sábado. = Tomorrow is Saturday.
+Trabalho na sexta. = I work on Friday. | I am working on Friday. | I'm working on Friday.
+No domingo eu estudo. = On Sunday I study. | I study on Sunday.
+Sempre falo português com a Ana. = I always speak Portuguese with Ana.
+Às vezes trabalho no sábado. = Sometimes I work on Saturday. | I sometimes work on Saturday.
+gaps:
+Hoje [é] domingo. = Today is Sunday. ~ são, sou
+Trabalho [na] sexta. = I work on Friday. ~ no, em
+[Sempre] falo português. = I always speak Portuguese. ~ Nunca, Hoje
+
+--- lesson pt-eat | Eating and living | 7
+note:
+**-er** and **-ir** verbs: **como, come, comemos, comem**. **Em + a** is **na**, **em + o** is **no**.
+words:
+comer = to eat | eat
+beber = to drink | drink
+morar = to live | live
+eu como = I eat
+eu bebo = I drink
+eu moro = I live
+a cidade = city | the city | town
+o peixe = fish | the fish
+sentences:
+Eu como pão com queijo. = I eat bread with cheese. | I'm eating bread with cheese. | I am eating bread with cheese.
+Não bebo cerveja. = I do not drink beer. | I don't drink beer.
+Moro numa cidade grande. = I live in a big city. | I live in a big town.
+Onde você mora? = Where do you live?
+Na sexta comemos peixe. = On Friday we eat fish. | We eat fish on Friday. | We eat fish on Fridays.
+Meus pais moram em Curitiba. = My parents live in Curitiba.
+gaps:
+Eu [moro] no Rio. = I live in Rio. ~ mora, moram
+Nós [comemos] peixe. = We eat fish. ~ comem, como
+Não [bebo] vinho. = I don't drink wine. ~ bebe, bebem
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson pt-where | Where is it? | 6
+note:
+For places that do not move, Brazilians ask **onde fica?** For toilets: **onde é o banheiro?**
+words:
+onde fica? = where is? | where is it?
+a estação = station | the station
+o hotel = hotel | the hotel
+o banheiro = toilet | bathroom | the bathroom
+à esquerda = on the left | left | to the left
+à direita = on the right | right | to the right
+perto = near | nearby | close
+longe = far | far away
+sentences:
+Onde fica a estação? = Where is the station? | Where's the station?
+Onde é o banheiro, por favor? = Where is the toilet, please? | Where is the bathroom, please? | Where's the bathroom, please?
+O hotel fica à direita. = The hotel is on the right. | The hotel is to the right.
+A estação é perto. = The station is near. | The station is nearby. | The station is close.
+É longe? = Is it far? | Is it far away?
+O banheiro é à esquerda. = The toilet is on the left. | The bathroom is on the left.
+gaps:
+Onde [fica] o hotel? = Where is the hotel? ~ ficam, fico
+O hotel fica à [direita]. = The hotel is on the right. ~ direito, reto
+É [longe]? = Is it far? ~ longo, longa
+
+--- lesson pt-need | Wanting and needing | 6
+note:
+After **quero**, **posso** and **preciso de**, the next verb stays in its basic form.
+words:
+quero = I want
+posso = I can | may I
+preciso = I need
+ir = to go | go
+a passagem = ticket | the ticket | fare
+o trem = train | the train
+o ônibus = bus | the bus
+um táxi = a taxi | taxi
+sentences:
+Preciso de uma passagem. = I need a ticket.
+Quero ir ao Rio. = I want to go to Rio.
+Posso pagar com cartão? = Can I pay by card? | Can I pay with a card? | May I pay by card?
+Preciso de um táxi. = I need a taxi.
+O trem sai às dez. = The train leaves at ten. | The train leaves at ten o'clock.
+Onde está o ônibus? = Where is the bus? | Where's the bus?
+gaps:
+[Quero] ir ao Rio. = I want to go to Rio. ~ Querer, Querem
+[Posso] pagar aqui? = Can I pay here? ~ Pode, Poder
+Preciso [de] ajuda. = I need help. ~ a, com
+
+--- lesson pt-plans | Making plans | 7
+note:
+For plans use **ir** + verb: **vou comer** means I am going to eat. **Vamos!** is let's go.
+words:
+eu vou = I go | I am going | I'm going
+a gente vai = we are going | we're going
+a praia = beach | the beach
+o museu = museum | the museum
+hoje à noite = tonight | this evening
+juntos = together
+que legal! = how nice! | cool! | great!
+vamos lá! = come on! | let's go!
+sentences:
+Eu vou à praia. = I am going to the beach. | I'm going to the beach. | I go to the beach.
+Vamos comer juntos. = We are going to eat together. | We're going to eat together. | Let's eat together.
+Você vai ao museu? = Are you going to the museum? | Do you go to the museum?
+Hoje à noite vou estudar. = Tonight I am going to study. | I'm going to study tonight.
+Amanhã vamos à praia. = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We are going to the beach tomorrow.
+Que legal! Vamos lá! = Cool! Let's go! | Great! Come on!
+gaps:
+Eu [vou] à praia. = I am going to the beach. ~ vai, vão
+Nós [vamos] comer. = We are going to eat. ~ vão, vou
+Vou [ao] museu. = I am going to the museum. ~ a o, na

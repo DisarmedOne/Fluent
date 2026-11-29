@@ -1,12 +1,12 @@
 // Practice: word review when words are due, plus drills that use the sentences of finished lessons.
 import { h, iconEl, api, toast } from '../ui.js';
 import { t, tn } from '../i18n.js';
-import { canSpeak } from '../voice.js';
+import { anySpeech } from '../voice.js';
 
 export default function practice(root, S, ctx) {
   const page = h('div.page', {}, h('p.small', {}, t('Loading…')));
   root.append(page);
-  const voice = ['es', 'fr', 'de'].some(canSpeak);
+  const voice = anySpeech();
 
   Promise.all([api(window.fluent.home()), api(window.fluent.profile())])
     .then(([home, p]) => {

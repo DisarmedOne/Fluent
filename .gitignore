@@ -143,3 +143,5 @@ installer/obj/
 toolchain/
 dev/shots/
 .tts/
+.src/
+g2pW/

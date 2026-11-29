@@ -223,7 +223,7 @@ namespace FluentSetup
                 case Screen.Welcome:
                     y = Label(g, $"Setup{(ops.Payload.Version != "" ? " · version " + ops.Payload.Version : "")}", y);
                     y = Heading(g, "Install Fluent.", y);
-                    y = Body(g, "Fluent teaches Spanish, French and German with short daily lessons. Setup takes under a minute and needs no administrator rights.", y);
+                    y = Body(g, "Fluent teaches 13 languages with short daily lessons. Setup takes under a minute and needs no administrator rights.", y);
                     y += 22;
                     y = Label(g, "Install location", y);
                     y = PathBox(g, ops.Dir, y);

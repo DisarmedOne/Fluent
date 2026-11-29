@@ -1,0 +1,361 @@
+# German B2. Adds units to de.course.
+
+=== placement
+? "Das Haus wird verkauft" means…
+- The house sold.
+* The house is being sold.
+- The house must sell.
+- They are at the house.
+unit: passive
+why: Werden + participle makes the passive.
+? Choose the right word: "Wenn ich das gewusst hätte, ___ ich geblieben."
+- bin
+* wäre
+- war
+- würde
+unit: hypothetical
+why: Ich wäre geblieben is "I would have stayed".
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson de-b2-passive | It is being done | 9
+note:
+**Werden** + participle makes the passive: **das Haus wird gebaut**. In the past: **das Haus wurde gebaut**. **Von** means by.
+words:
+man sagt, dass = it is said that | people say that
+wurde gebaut = was built
+wird verkauft = is sold | is being sold
+entworfen = designed
+erfunden = invented
+untersucht = investigated | researched
+durch = through | by means of
+die Regierung = the government | government
+ein Gesetz = law | a law
+einführen = to introduce | introduce
+eine Maßnahme = measure | a measure
+eine Erfindung = invention | an invention
+sentences:
+Das Museum wird dieses Jahr renoviert. = The museum is being renovated this year.
+Dieses Haus wurde 1900 gebaut. = This house was built in 1900.
+Das neue Gesetz wird nächstes Jahr eingeführt. = The new law will be introduced next year. | The new law is being introduced next year.
+Man sagt, dass er kündigen will. = It is said that he is going to quit. | People say he is leaving.
+Die Brücke wurde von einer Deutschen entworfen. = The bridge was designed by a German woman. | The bridge was designed by a German.
+Die Maßnahme wird noch diskutiert. = The measure is still being discussed.
+gaps:
+Das Haus [wird] jetzt verkauft. = The house is being sold now. ~ ist geworden, werden
+Das Fahrrad wurde [von] meinem Vater repariert. = The bike was repaired by my father. ~ aus, bei
+Die Brücke [wurde] letztes Jahr gebaut. = The bridge was built last year. ~ wird, werde
+
+--- lesson de-b2-relative | The one who | 9
+note:
+Relative pronouns look like **der, die, das** and send the verb to the end: **die Frau, die dort steht**. **Dessen** and **deren** mean whose.
+words:
+derjenige, der = the one who | whoever
+alles, was = everything that
+welcher = which | which one
+dessen = whose
+jemand, der = someone who
+nichts, was = nothing that
+der Nachbar = the neighbour | the neighbor
+ein Kollege = colleague | a colleague
+ein Thema = subject | topic | a subject
+diskutieren = to discuss | discuss
+anscheinend = apparently
+inzwischen = meanwhile | in the meantime
+sentences:
+Die Frau, die dort steht, ist meine Kollegin. = The woman who is standing there is my colleague.
+Das Buch, das ich lese, ist spannend. = The book I'm reading is exciting. | The book that I am reading is exciting.
+Das ist alles, was ich weiß. = That is all I know. | That's everything I know.
+Der Mann, mit dem ich arbeite, ist nett. = The man I work with is nice.
+Das Thema, über das wir sprechen, ist schwierig. = The subject we are talking about is difficult.
+Ich suche jemanden, der Japanisch spricht. = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+Das Kind, [das] spielt, ist mein Cousin. = The child who is playing is my cousin. ~ der, dass
+Der Mann, [dessen] Auto rot ist, wohnt hier. = The man whose car is red lives here. ~ deren, dem
+Alles, [was] er sagt, stimmt. = Everything he says is right. ~ das, dass
+
+--- lesson de-b2-process | How things are made | 9
+note:
+Process texts use the passive: **die Milch wird erhitzt**.
+words:
+die Herstellung = the production | production
+ein Rohstoff = raw material | a raw material
+eine Fabrik = factory | a factory
+verarbeiten = to process | process
+transportieren = to transport | transport
+anschließend = after that | subsequently
+zum Schluss = finally | lastly | at the end
+die Qualität = the quality | quality
+prüfen = to check | to inspect | check
+der Verbraucher = the consumer | consumer
+liefern = to deliver | deliver
+ein Produkt = product | a product
+sentences:
+Zuerst werden die Rohstoffe transportiert. = First the raw materials are transported.
+Anschließend werden sie in der Fabrik verarbeitet. = Next they are processed in the factory.
+Die Qualität wird genau geprüft. = The quality is carefully checked.
+Schließlich werden die Produkte geliefert. = Finally the products are delivered.
+Der Verbraucher zahlt den Preis. = The consumer pays the price.
+Wie wird Käse gemacht? = How is cheese made?
+gaps:
+Die Pakete werden morgen [geliefert]. = The parcels will be delivered tomorrow. ~ liefern, lieferten
+Wie wird das [gemacht]? = How is this made? ~ machen, macht
+Die Äpfel werden zuerst [gewaschen]. = The apples are washed first. ~ waschen, wusch
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson de-b2-regret | If only | 9
+note:
+Unreal past: **wenn ich das gewusst hätte, wäre ich geblieben**. **Hätte ich doch nur…** means if only I had.
+words:
+wenn ich nur = if only I
+bereuen = to regret | regret
+sich irren = to be mistaken | to make a mistake
+sonst = otherwise | or else
+die Entscheidung = the decision | decision
+eine Wahl = choice | election | a choice
+im Nachhinein = in hindsight | afterwards
+verhindern = to prevent | prevent
+eine Gelegenheit = opportunity | occasion | an opportunity
+zweifeln = to doubt | doubt
+die Folgen = the consequences
+im Voraus = in advance
+sentences:
+Wenn ich das gewusst hätte, wäre ich geblieben. = If I had known that, I would have stayed.
+Hätte ich doch nur zugehört! = If only I had listened!
+Ich bereue meine Entscheidung. = I regret my decision.
+Im Nachhinein war es eine gute Wahl. = In hindsight it was a good choice.
+Wir hätten das Problem verhindern können. = We could have prevented the problem.
+Du hättest mich früher anrufen sollen. = You should have called me earlier. | You should have phoned me sooner.
+gaps:
+Hätte ich es doch nur [gewusst]! = If only I had known! ~ wissen, weiß
+Ich [bereue] es. = I regret it. ~ bereuen, bereut
+Du [hättest] anrufen sollen. = You should have called. ~ hast, habt
+
+--- lesson de-b2-guess | Probably and perhaps | 9
+note:
+**Wohl** and **wahrscheinlich** give a guess: **er ist wohl krank**. **Soll** can mean is said to: **er soll reich sein**.
+words:
+es scheint, dass = it seems as if | it looks like
+es stellt sich heraus = it turns out
+vermutlich = presumably | probably
+offensichtlich = obviously | evidently
+es ist wahrscheinlich, dass = it is likely that
+ausschließen = to rule out | to exclude
+annehmen = to assume | to suppose
+ein Eindruck = impression | an impression
+sicher wissen = to know for sure
+angeblich = reportedly | allegedly
+unwahrscheinlich = unlikely
+möglicherweise = possibly
+sentences:
+Er steht wohl im Stau. = He is probably stuck in traffic. | He's probably stuck in traffic.
+Es sieht so aus, als ob es regnet. = It looks as if it is going to rain. | It looks like it's going to rain.
+Es stellt sich heraus, dass sie recht hatte. = It turns out that she was right.
+Ich habe den Eindruck, dass er müde ist. = I have the impression that he is tired.
+Wir können nichts ausschließen. = We can't rule anything out. | We cannot exclude anything.
+Das scheint sehr unwahrscheinlich. = That seems very unlikely.
+gaps:
+Es [stellt] sich heraus, dass es stimmt. = It turns out to be true. ~ stellen, stellte heraus
+Es ist wahrscheinlich, [dass] er kommt. = He is likely to come. ~ das, ob
+Sie ist [wohl] zu Hause. = She is probably at home. ~ wohnt, voll
+
+--- lesson de-b2-reported | He said that | 9
+note:
+Reported speech uses the subjunctive in writing: **er sagte, er sei müde**. In speech people say **er hat gesagt, dass er müde ist**. **Ob** means whether.
+words:
+er sagte, dass = he said that
+sie fragte, ob = she asked whether | she asked if
+behaupten = to claim | to assert | claim
+zugeben = to admit | to confess | admit
+leugnen = to deny | deny
+erklären = to explain | explain
+warnen = to warn | warn
+eine Aussage = statement | a statement
+laut ihm = according to him
+eine Quelle = source | spring | a source
+ein Gerücht = rumour | rumor | a rumour
+eine Nachricht = message | news | a message
+sentences:
+Er sagte, er sei müde. = He said that he was tired. | He said he was tired.
+Sie fragte, ob ich mitkommen wolle. = She asked if I wanted to come along. | She asked whether I wanted to come.
+Der Minister bestreitet das Gerücht. = The minister denies the rumour. | The minister denies the rumor.
+Er gab zu, dass er sich geirrt hatte. = He admitted that he had been wrong.
+Kannst du erklären, was passiert ist? = Can you explain what has happened? | Can you explain what happened?
+Die Polizei warnt vor Glätte. = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+Sie fragte, [ob] ich Zeit hätte. = She asked if I had time. ~ dass, wenn
+Er sagte, er [sei] müde. = He said he was tired. ~ ist, seid
+Ich habe es [erklärt]. = I have explained it. ~ erklären, erklärte
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson de-b2-argue | Making an argument | 9
+note:
+Linking words: **einerseits … andererseits**, **außerdem**, **dagegen**, **trotzdem**.
+words:
+einerseits = on the one hand
+andererseits = on the other hand
+außerdem = moreover | besides | in addition
+dagegen = on the other hand | by contrast | against it
+dennoch = despite that | nevertheless | still
+ein Argument = argument | an argument
+ein Standpunkt = position | point of view
+ein Vorteil = advantage | an advantage
+ein Nachteil = disadvantage | drawback | a disadvantage
+überzeugen = to convince | to persuade | convince
+schlussfolgern = to conclude | conclude
+eine Debatte = debate | a debate
+sentences:
+Einerseits ist es praktisch, andererseits teuer. = On the one hand it is practical, on the other hand expensive.
+Außerdem dauert es lange. = Moreover, it takes a long time. | Besides, it takes a long time.
+Das Argument überzeugt mich nicht. = That argument does not convince me. | That argument doesn't convince me.
+Ich verstehe deinen Standpunkt. = I understand your position. | I understand your point of view.
+Jeder Vorteil hat auch einen Nachteil. = Every advantage also has a disadvantage.
+Wir können schlussfolgern, dass es funktioniert. = We can conclude that it works.
+gaps:
+[Einerseits] ist es gut. = On the one hand it's good. ~ Einseitig, Eins
+[Außerdem] ist es spät. = Besides, it's late. ~ Außer, Außen
+Er hat mich [überzeugt]. = He has convinced me. ~ überzeugen, überzeugte
+
+--- lesson de-b2-worklife | Work life | 9
+note:
+German work emails start **Sehr geehrte Frau Weber,** or **Hallo Anna,** and end with **Viele Grüße** or **Mit freundlichen Grüßen**.
+words:
+sehr geehrter Kunde = dear customer
+mit freundlichen Grüßen = kind regards | best regards | yours sincerely
+eine Frist = deadline | a deadline
+die Arbeitsbelastung = the workload | workload
+eine Beratung = consultation | a consultation
+die Verantwortung = the responsibility | responsibility
+eine Beförderung = promotion | a promotion
+eine Kündigung = dismissal | resignation | notice
+die Gewerkschaft = the union | the trade union
+im Homeoffice arbeiten = to work from home
+verhandeln = to negotiate | negotiate
+ein Anhang = attachment | an attachment
+sentences:
+Der Bericht ist im Anhang. = The report is in the attachment. | The report is attached.
+Die Arbeitsbelastung war in letzter Zeit hoch. = The workload has been high lately.
+Ich arbeite zwei Tage pro Woche im Homeoffice. = I work from home two days a week.
+Wir müssen über das Gehalt verhandeln. = We have to negotiate the salary. | We must negotiate about pay.
+Sie hat viel Verantwortung. = She has a lot of responsibility. | She has a big responsibility.
+Können wir die Frist verschieben? = Can we move the deadline?
+gaps:
+Mit freundlichen [Grüßen] = Kind regards ~ Gruß, Grüße
+Ich arbeite im [Homeoffice]. = I work from home. ~ Büro zu Hause, Haus
+Wir müssen [verhandeln]. = We have to negotiate. ~ verhandelt, verhandelten
+
+--- lesson de-b2-world | The wider world | 9
+note:
+For trends: **steigen**, **sinken**, **ein Anstieg**, **ein Rückgang**.
+words:
+die Gesellschaft = society | the society
+die Wahl = the election | the choice
+die Wirtschaft = the economy | economy
+die Arbeitslosigkeit = unemployment
+der Wohnungsmarkt = the housing market
+die Einwanderung = immigration
+die Gleichberechtigung = equality | gender equality
+ein Anstieg = increase | rise | an increase
+ein Rückgang = decrease | fall | a decrease
+steigen = to rise | to increase | rise
+sinken = to fall | to decrease | sink
+die Politik = politics | policy
+sentences:
+Die Preise steigen seit mehreren Monaten. = Prices have been rising for several months. | Prices have risen for several months.
+Die Arbeitslosigkeit ist gesunken. = Unemployment has fallen. | Unemployment has gone down.
+In zwei Wochen ist Wahl. = There is an election in two weeks. | In two weeks there is an election.
+Die Politik der Regierung hat sich geändert. = The government's policy has changed.
+Es gab einen starken Anstieg der Zahl der Studenten. = There has been a large increase in the number of students.
+Der Wohnungsmarkt ist ein großes Problem. = The housing market is a big problem.
+gaps:
+Die Preise sind [gestiegen]. = Prices have risen. ~ steigen, stiegen
+Es gibt einen Anstieg [des] Verkehrs. = There is an increase in traffic. ~ dem, den
+Die Zahl [sinkt]. = The number is falling. ~ sinken, sank
+
+=== unit idioms | Natural German | Everyday expressions and little words.
+
+--- lesson de-b2-sayings | Everyday sayings | 9
+note:
+**Gemütlich** means cosy and relaxed, and **Feierabend** is the moment the working day ends.
+words:
+genau richtig = just right | just enough | the right amount
+gemütlich = cosy | cozy
+kein Problem = no problem | don't worry
+das passt mir = that suits me | that works for me
+keine Ahnung = no idea
+immer mit der Ruhe = take it easy
+mit anpacken = to lend a hand | to help out
+zurechtkommen = to manage | to get by
+pleite sein = to be broke
+im Auge behalten = to keep an eye on | to keep track of
+vorbeikommen = to drop by | to pop round
+viel Glück = good luck
+sentences:
+Heute ist es genau richtig warm. = It is just warm enough today. | The temperature is just right today.
+Wie schön, dass du da bist! = How nice that you are here!
+Kein Problem, das passt schon. = No problem, it's fine. | Don't worry, it's fine.
+Ich habe keine Ahnung. = I have no idea.
+Diesen Monat bin ich total pleite. = I am completely broke this month. | I'm totally broke this month.
+Ich komme heute Abend vorbei. = I'll drop by tonight. | I'll pop round this evening.
+gaps:
+Immer mit der [Ruhe]. = Take it easy. ~ Ruh, ruhig
+Ich habe keine [Ahnung]. = I have no idea. ~ Ahnen, Ahnungen
+Viel [Glück]! = Good luck! ~ Glücklich, Lücke
+
+--- lesson de-b2-particles | Little words | 9
+note:
+Small words like **doch**, **ja**, **mal** and **halt** carry a lot of meaning and rarely translate directly.
+words:
+doch = after all | yes (in reply to a no question)
+halt = just | simply
+mal = just | sometime
+na ja = well | oh well
+eben = exactly | just
+übrigens = by the way
+eigentlich = actually | really
+jedenfalls = anyway | in any case
+ziemlich = quite | rather | fairly
+egal = never mind | whatever
+auf keinen Fall = absolutely not | no way
+also = so | well
+sentences:
+Du weißt ja, wie das ist. = You know how it is, after all. | You know how it is.
+Egal, das ist nicht wichtig. = Never mind, it is not important. | Whatever, it's not important.
+Übrigens, hast du Oskar gesehen? = By the way, have you seen Oskar?
+Eigentlich habe ich keine Lust. = Actually, I don't feel like it.
+Das war ziemlich schwierig. = It was quite difficult. | It was fairly hard.
+Wir sehen uns jedenfalls morgen. = Anyway, we'll see each other tomorrow. | Anyway, see you tomorrow.
+gaps:
+[Übrigens], was machst du? = By the way, what are you doing? ~ Übrig, Überall
+Ich gehe [jedenfalls]. = I'm going anyway. ~ jeden, jedes Mal
+Das war [ziemlich] gut. = It was quite good. ~ ziemt, zimmer
+
+--- lesson de-b2-culture | German life | 9
+note:
+**Kaffee und Kuchen** on a Sunday afternoon is a tradition, and in winter towns fill with **Weihnachtsmärkte**.
+words:
+Kaffee und Kuchen = coffee and cake
+ein Brötchen = bread roll | a roll
+der Weihnachtsmarkt = the Christmas market | Christmas market
+der Feierabend = end of the working day | time off after work
+die Bratwurst = sausage | bratwurst
+der Glühwein = mulled wine
+ein Schrebergarten = allotment | a garden plot
+das Oktoberfest = Oktoberfest
+die Pfandflasche = deposit bottle | a returnable bottle
+die Wanderung = hike | the hike
+guten Appetit = enjoy your meal
+eine Schlange = queue | line | a queue
+sentences:
+Machen wir Kaffee und Kuchen? = Shall we have coffee and cake?
+Ich liebe frische Brötchen am Sonntag. = I love fresh bread rolls on Sunday.
+Auf dem Weihnachtsmarkt trinken wir Glühwein. = At the Christmas market we drink mulled wine.
+Im Sommer sind wir oft im Schrebergarten. = In summer we are often at the allotment.
+Bringst du die Pfandflaschen zurück? = Will you take the bottles back? | Are you returning the deposit bottles?
+Am Wochenende machen wir eine Wanderung. = At the weekend we go for a hike. | We are going on a hike at the weekend.
+gaps:
+Machen wir Kaffee und [Kuchen]? = Shall we have coffee and cake? ~ Küche, Kuchens
+Wir stehen in der [Schlange]. = We are queueing. ~ Schlangen, Schlag
+Guten [Appetit]! = Enjoy your meal! ~ Appetite, Apotheke

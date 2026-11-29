@@ -24,7 +24,7 @@ export default function settings(root, S, ctx) {
   const voiceRow = () =>
     row(
       t('Voices'),
-      t('Every word and sentence is recorded with Piper, open-source voices that work offline. French voice: SIWIS French Speech Synthesis Database (CC BY 4.0). Spanish and German voices: davefx and Thorsten-Voice (CC0).'),
+      t('Words and sentences are recorded with Piper, open-source voices that work offline. Voice credits are on steelfable.com/fluent.'),
       h('div.row', {}, S.courses.map((c) => h('button.btn.sm.secondary', { onclick: () => say(c.hello, c.id) }, iconEl('speaker'), c.name))),
     );
 

@@ -1,0 +1,447 @@
+# Finnish B1. Adds units to fi.course.
+
+=== placement
+? "Ennen asuin Turussa" means…
+- I will live in Turku.
+* I used to live in Turku.
+- I want to live in Turku.
+- Live in Turku!
+unit: memories
+why: Ennen means before, and asuin is the past tense.
+? Choose the right word: "…koska minä ___ ole väsynyt."
+- ei
+* en
+- et
+- eivät
+unit: wishes
+why: Not takes the person's ending: minä en.
+
+=== unit memories | Memories | Telling stories about the past.
+
+--- lesson fi-b1-childhood | When I was little | 8
+note:
+**Kun olin pieni** means when I was little. **Minulla oli tapana** means I used to.
+words:
+kun olin pieni = when I was little | when I was small
+leikin = I played | I used to play
+minulla oli tapana = I used to
+kävin koulua = I went to school
+ennen = in the past | before | formerly
+kylä = village | a village
+muisto = memory | a memory
+lapsuus = childhood | the childhood
+lelu = toy | a toy
+joka kesä = every summer
+siihen aikaan = back then | at that time
+leikkipuisto = the playground | playground
+sentences:
+Kun olin pieni, asuin kylässä. = When I was little, I lived in a village.
+Joka kesä menimme meren rannalle. = Every summer we went to the sea.
+Isoäidilläni oli iso puutarha. = My grandmother had a big garden.
+Ennen pelasin usein jalkapalloa. = I often used to play football. | In the past I often played soccer.
+Minulla on monta muistoa lapsuudesta. = I have many memories from my childhood. | I have many memories of childhood.
+Siihen aikaan kaikki oli toisin. = Back then everything was different.
+gaps:
+Kun [olin] pieni, minulla oli koira. = When I was little, I had a dog. ~ olen, olla
+Minulla oli [tapana] pyöräillä kouluun. = I used to cycle to school. ~ tapa, tavat
+Meillä [oli] kissa. = We had a cat. ~ on, olla
+
+--- lesson fi-b1-story | Telling a story | 8
+note:
+**Kun** means when; **sillä aikaa kun** means while. **Että** (that) often joins **ei**: **ettei** means that not.
+words:
+sillä aikaa kun = while
+yhtäkkiä tapahtui = suddenly it happened
+lopulta = in the end | finally
+aluksi = at first | at the beginning
+tarina = story | a story
+kertoa = to tell | tell
+tapahtua = to happen | happen
+huomata = to notice | notice
+ääni = sound | noise | a sound
+yllätys = surprise | a surprise
+pelätä = to be afraid | to be scared
+vihdoin = at last | finally
+sentences:
+Satoi, kun menin ulos. = It was raining when I went out.
+Sillä aikaa kun söimme, puhelin soi. = While we were eating, the phone rang.
+Aluksi en ymmärtänyt mitään. = At first I did not understand anything. | At first I didn't understand anything.
+Yhtäkkiä kuulimme äänen. = Suddenly we heard a noise. | All of a sudden we heard a sound.
+Huomasin, ettei minulla ollut avaimia. = I noticed that I didn't have any keys. | I noticed that I had no keys.
+Mitä tapahtui? = What happened?
+gaps:
+Sillä aikaa [kun] luin, hän nukkui. = While I was reading, he slept. ~ kuin, koska
+Kun tulin, hän [laittoi] ruokaa. = When I arrived, she was cooking. ~ laittaa, laitan
+Mitä on [tapahtunut]? = What has happened? ~ tapahtui, tapahtua
+
+--- lesson fi-b1-changes | Then and now | 8
+note:
+**Ei enää** means no longer, and **yhä** means still.
+words:
+ei enää = no longer | not any more
+yhä = still
+muuttua = to change | change
+muuttaa = to move | move house
+kasvaa aikuiseksi = to grow up | grow up
+tapa = habit | a habit
+alue = area | neighbourhood | an area
+moderni = modern
+rauhallinen = calm | quiet
+meluisa = noisy
+väestö = the population | population
+nykyään = nowadays | these days
+sentences:
+Ennen tupakoin, mutta en enää. = I used to smoke, but not any more.
+Asun yhä samalla alueella. = I still live in the same area. | I still live in the same neighbourhood.
+Viime vuonna muutimme kaupunkiin. = Last year we moved to town. | Last year we moved to the city.
+Nykyään melkein kaikilla on kännykkä. = Nowadays almost everyone has a mobile. | These days nearly everyone has a cell phone.
+Kylä on muuttunut paljon. = The village has changed a lot.
+Alueeni oli ennen rauhallisempi. = My area used to be quieter. | My neighbourhood was calmer before.
+gaps:
+En ole siellä töissä [enää]. = I no longer work there. ~ jo, vielä
+Opiskelen [yhä] suomea. = I still learn Finnish. ~ jo, koskaan
+Olemme [muuttaneet] Jyväskylään. = We have moved to Jyväskylä. ~ muuttaa, muutimme
+
+=== unit future | The future | Predictions, conditions and arrangements.
+
+--- lesson fi-b1-will | What will happen | 8
+note:
+There is no future tense: **huomenna sataa** means it will rain tomorrow. **Aikoa** is for plans, and **varmaan** for guesses.
+words:
+ensi vuonna = next year
+aivan pian = very soon | soon enough
+tulen tekemään = I will do | I am going to do
+sinä tulet näkemään = you will see
+hän aikoo = he is going to | she is going to | he will
+katsotaan = we will see | we'll see
+tulevaisuus = the future | future
+ehkä = maybe | perhaps
+luultavasti = probably
+luvata = to promise | promise
+huomenna iltapäivällä = tomorrow afternoon
+varmasti = surely | certainly | safe
+sentences:
+Ensi vuonna matkustan Japaniin. = Next year I will travel to Japan. | Next year I'm going to travel to Japan.
+Lupaan, että soitan. = I promise that I will call. | I promise I'll call.
+Ehkä huomenna sataa. = Maybe it will rain tomorrow. | It might rain tomorrow.
+Pian minulla on enemmän aikaa. = Soon I will have more time.
+En pääse tulemaan juhliin. = I won't be able to come to the party.
+Tuletko mukaan? = Are you coming with us? | Will you come with us?
+gaps:
+Huomenna [tulee] kylmä. = It will be cold tomorrow. ~ tulla, tuli
+Minä [autan] sinua. = I will help you. ~ auttaa, autoin
+[Katsotaan]. = We'll see. ~ Katso, Katsoin
+
+--- lesson fi-b1-ifthen | If this, then that | 8
+note:
+**Jos** means if: **jos sataa, jään kotiin**. **Heti kun** means as soon as.
+words:
+jos = if
+siltä varalta = in case | just in case
+heti kun = as soon as
+voittaa = to win | win
+mahdollisuus = chance | a chance
+lotto = lottery | the lottery
+säästää = to save | save
+tuhlata = to waste | waste
+raha = money
+tavoite = goal | aim | a goal
+saavuttaa = to achieve | to reach | achieve
+vaiva = effort | trouble
+sentences:
+Jos minulla on aikaa, autan sinua. = If I have time, I will help you.
+Jos säästän, voin matkustaa. = If I save, I can travel.
+Jos et opiskele, et pääse kokeesta läpi. = If you don't study, you won't pass the test.
+Menemme järvelle, jos aurinko paistaa. = We'll go to the lake if the sun shines.
+Soitan heti kun olen perillä. = I will call as soon as I arrive. | I'll call as soon as I get there.
+Älä tuhlaa kaikkia rahojasi. = Don't waste all your money.
+gaps:
+Jos [sataa], jään kotiin. = If it rains, I'll stay. ~ sade, satoi
+Jos minulla on aikaa, [tulen]. = If I have time, I'll come. ~ tulla, tulit
+[Jos] haluat, voit tulla mukaan. = If you want, you can come along. ~ Mutta, Tai
+
+--- lesson fi-b1-planning | Making arrangements | 8
+note:
+**Nähdäänkö?** means shall we meet? To accept: **ehdottomasti**, **sopii hyvin**.
+words:
+tavata = to meet | meet
+kalenteri = calendar | a calendar
+no hyvä on = all right then | OK then
+ehdottomasti = absolutely | definitely
+kutsua = to invite | invite
+kutsu = invitation | an invitation
+perua = to cancel | cancel
+vapaana = available | free
+suunnitelma = plan | a plan
+vahvistaa = to confirm | confirm
+ensi viikolla = next week
+kerro = let me know | tell me
+sentences:
+Nähdäänkö perjantaina kello kuusi? = Shall we meet on Friday at six?
+Anteeksi, en pääse. = Sorry, I can't.
+Kerro, jos suunnitelmasi muuttuvat. = Let me know if your plans change.
+Haluan kutsua sinut juhliini. = I want to invite you to my party.
+Minun täytyy perua kokous. = I have to cancel the meeting.
+Sopii hyvin, nähdään ensi viikolla. = That's fine, see you next week. | OK, see you next week.
+gaps:
+[Nähdäänkö] huomenna? = Shall we meet tomorrow? ~ Nähdä, Näin
+Minun täytyy [perua] kokous. = I have to cancel the meeting. ~ perun, perui
+Nähdään [ensi] viikolla. = See you next week. ~ ensin, ennen
+
+=== unit wishes | Reasons and wishes | Because, that, and word order in clauses.
+
+--- lesson fi-b1-because | Because and that | 9
+note:
+**Koska** means because and **että** means that. Not keeps its person ending here too: **koska en halua**.
+words:
+koska = because | since
+että minä = that I
+jotta = so that | in order to
+vaikka = although | even though
+siksi = therefore | that's why
+silti = anyway | still
+toivon = I hope
+anna anteeksi = forgive me | I'm sorry
+syy = the reason | reason
+ajoissa = on time | in time
+pitää kiirettä = to hurry | hurry up
+myöhästyä = to be late | to miss
+sentences:
+Jään kotiin, koska olen väsynyt. = I am staying at home because I am tired. | I'm staying home because I'm tired.
+Toivon, että voit hyvin. = I hope that you are well. | I hope you're well.
+Vaikka se on kallis, pidän siitä. = Although it is expensive, I like it.
+Olin väsynyt, siksi lähdin. = I was tired, that's why I left.
+Hän myöhästyi bussista, koska hän oli myöhässä. = He missed the bus because he was late.
+Sataa, mutta menen silti ulos. = It's raining, but I'm going out anyway. | It is raining, but I am still going out.
+gaps:
+En tule, koska [olen] sairas. = I'm not coming because I'm ill. ~ olla, on
+Hän sanoo, että hän [ei] voi. = He says that he can't. ~ en, et
+Toivon, [että] tulet. = I hope you come. ~ jos, kuin
+
+--- lesson fi-b1-feelings | Feelings | 9
+note:
+Feelings often take **-sta/-stä**: **olen ylpeä sinusta** (proud of you). **Vihainen** + **-lle** is angry with.
+words:
+olen iloinen = I am happy | I'm glad
+ärsyynnyn = I get annoyed
+olen huolissani = I am worried | I worry
+surullinen = sad
+onnellinen = happy | lucky
+vihainen = angry
+hermostunut = nervous
+pelko = the fear | fear
+ylpeä = proud
+tylsä = boring
+innokas = eager | excited
+hymy = smile | a smile
+sentences:
+Olen iloinen, että olet täällä. = I am glad that you are here. | I'm glad you're here.
+Olen huolissani, koska et nuku. = I am worried because you don't sleep.
+Olen todella ylpeä sinusta. = I am very proud of you.
+Pelkään isoja koiria. = I am afraid of big dogs.
+Siskoni on vihainen minulle. = My sister is angry with me.
+Odotan lomaa innolla. = I am looking forward to the holiday. | I'm looking forward to the vacation.
+gaps:
+Minä [pelkään] hämähäkkejä. = I'm afraid of spiders. ~ pelkää, pelko
+Hän on vihainen [minulle]. = She is angry with me. ~ minua, minusta
+Odotan viikonloppua [innolla]. = I'm looking forward to the weekend. ~ into, innokas
+
+--- lesson fi-b1-advice | Giving advice | 9
+note:
+**Sinun pitäisi** means you should. **Jos olisin sinä** means if I were you.
+words:
+sinun pitäisi = you should
+jos olisin sinä = if I were you
+minä tekisin = I would | I would do
+neuvo = advice | a piece of advice
+vinkki = tip | a tip
+rentoutua = to relax | relax
+nukkua tarpeeksi = to sleep enough
+olla varovainen = to be careful | be careful
+välttää = to avoid | avoid
+stressi = the stress | stress
+pitää huolta itsestään = to take care of oneself | to look after yourself
+on tärkeää = it is important | it's important
+sentences:
+Sinun pitäisi levätä enemmän. = You should rest more.
+On tärkeää nukkua tarpeeksi. = It is important to sleep enough. | It's important to get enough sleep.
+Sinun pitäisi mennä lääkäriin. = You should go to the doctor.
+Jos olisin sinä, en menisi. = If I were you, I wouldn't go.
+Kiitos vinkistä. = Thanks for the tip.
+Stressiä pitäisi välttää. = One should avoid stress. | You should avoid stress.
+gaps:
+Sinun [pitäisi] juoda enemmän. = You should drink more. ~ pitää, piti
+On tärkeää [liikkua]. = It is important to exercise. ~ liikun, liikkui
+Minä en [tekisi] sitä. = I wouldn't do that. ~ tee, tehnyt
+
+=== unit opinions | Opinions | Agreeing, disagreeing and reporting.
+
+--- lesson fi-b1-think | What I think | 8
+note:
+**Minusta** and **mielestäni** give an opinion, **luulen** is I believe, and **ajattelen** is thinking in your head.
+words:
+minusta = I think | in my view
+luulen = I think | I believe
+mielestäni = in my opinion
+olen samaa mieltä = I agree
+olen eri mieltä = I disagree | I don't agree
+kuitenkin = however
+vaikka se = even if | even though
+nimittäin = you see | namely
+totuus = the truth | truth
+valhe = lie | a lie
+se riippuu = it depends
+tietenkin = of course | obviously
+sentences:
+Luulen, että olet oikeassa. = I think that you are right. | I think you're right.
+Mielestäni se on hyvä idea. = In my opinion it is a good idea.
+En ole samaa mieltä kanssasi. = I don't agree with you. | I disagree with you.
+Vaikka se on kallis, haluan sen. = Even if it is expensive, I want it.
+En usko, että se on totta. = I don't think it is true. | I don't think it's true.
+Se riippuu siitä, kuinka paljon sinulla on aikaa. = It depends on how much time you have.
+gaps:
+Olen samaa [mieltä]. = I agree. ~ mieli, mielestä
+Se [riippuu]. = It depends. ~ riippua, riippui
+[Luulen], että sataa. = I think it's raining. ~ Luulla, Luuli
+
+--- lesson fi-b1-media | News and media | 8
+note:
+**Mukaan** means according to and comes after the word: **raportin mukaan**.
+words:
+uutiset = the news | news
+sanomalehti = the newspaper | newspaper
+televisio = television | TV
+sosiaalinen media = social media
+artikkeli = the article | article
+raportin mukaan = according to the report
+hän sanoo = he says
+julkaista = to publish | publish
+tieto = information | knowledge
+lähetys = broadcast | a broadcast
+haastattelu = interview | an interview
+luottaa = to trust | trust
+sentences:
+Raportin mukaan tulee kylmä. = According to the report, it will be cold.
+Luen sanomalehteä joka aamu. = I read the newspaper every morning.
+Ystäväni sanoo, ettei hän tule. = My friend says that he is not coming.
+En luota kaikkeen, mitä luen. = I don't trust everything I read.
+Näin kiinnostavan haastattelun. = I saw an interesting interview.
+Hän julkaisee kuvia sosiaalisessa mediassa. = She posts pictures on social media.
+gaps:
+Hän sanoo, että hän [on] väsynyt. = He says he is tired. ~ olen, olla
+Minä [luotan] sinuun. = I trust you. ~ luottaa, luotti
+Lehden [mukaan] se on totta. = According to the paper it is true. ~ kanssa, mukana
+
+--- lesson fi-b1-environment | The environment | 8
+note:
+**Niin että** means so that. A verb with **-kseni** means in order to: **säästääkseni** (in order for me to save).
+words:
+ympäristö = the environment | environment
+saasteet = pollution
+kierrättää = to recycle | recycle
+suojella = to protect | protect
+muovi = plastic
+energia = energy
+planeetta = the planet | planet
+ilmastonmuutos = climate change
+juomavesi = drinking water
+ratkaisu = solution | a solution
+julkinen liikenne = public transport | public transportation
+niin että = so that
+sentences:
+Meidän täytyy suojella ympäristöä. = We must protect the environment.
+Muovi pitää kierrättää. = You should recycle plastic. | Plastic should be recycled.
+Ilmastonmuutos on suuri ongelma. = Climate change is a big problem.
+Menen bussilla suojellakseni ympäristöä. = I take the bus to protect the environment.
+Sammutan valon säästääkseni energiaa. = I turn off the light to save energy.
+Helppoa ratkaisua ei ole. = There is no easy solution.
+gaps:
+Meidän täytyy [kierrättää] enemmän. = We must recycle more. ~ kierrätän, kierrätti
+Tulen [auttamaan]. = I'm coming to help. ~ auttaa, autan
+Helppoa [ratkaisua] ei ole. = There is no easy solution. ~ ratkaisu, ratkaisun
+
+=== unit life | Life and work | Interviews, complaints and polite requests.
+
+--- lesson fi-b1-interview | A job interview | 9
+note:
+A length of time needs no word for "for": **olen ollut täällä töissä kolme vuotta**.
+words:
+kolme vuotta = for three years | three years
+kokemus = experience
+ansioluettelo = CV | a resume
+työpaikka = the position | the job | job
+taidot = skills
+luotettava = reliable
+motivoitunut = motivated
+tiimi = team | a team
+hakea työpaikkaa = to apply for the job
+palkata = to hire | to employ | hire
+työhaastattelu = job interview
+koulutus = education | training | an education
+sentences:
+Olen ollut hotellissa töissä kolme vuotta. = I have worked in a hotel for three years. | I've been working at a hotel for three years.
+Minulla on kokemusta asiakkaista. = I have experience with customers.
+Haluan hakea tätä työpaikkaa. = I want to apply for the position. | I would like to apply for the job.
+Olen luotettava ja motivoitunut. = I am reliable and motivated.
+Pidän tiimityöstä. = I like working in a team. | I like teamwork.
+Milloin voit aloittaa? = When can you start?
+gaps:
+Olen [ollut] täällä töissä kauan. = I have worked here for a long time. ~ olla, olin
+Minulla on [kokemusta] siitä. = I have experience of that. ~ kokemus, kokemuksen
+He ovat [palkanneet] minut. = They have hired me. ~ palkata, palkkasivat
+
+--- lesson fi-b1-problems | Solving problems | 9
+note:
+To complain politely: **anteeksi, tässä on ongelma…** and **voisitteko…?**
+words:
+valitus = complaint | a complaint
+hyvitys = refund | a refund
+rikki = broken
+se ei toimi = it does not work | it doesn't work
+voisitko = could you
+palauttaa = to return | to give back
+virhe = mistake | fault | an error
+korjata = to fix | to repair
+takuu = the guarantee | the warranty
+palvelu = the service | service
+anteeksi = excuse me | sorry
+heti = immediately | at once
+sentences:
+Anteeksi, suihku on rikki. = Excuse me, the shower is broken.
+Voisitko auttaa minua? = Could you help me?
+Haluan palauttaa nämä kengät. = I want to return these shoes. | I would like to return these shoes.
+Haluan rahani takaisin. = I want my money back. | I would like a refund.
+Tuoli on rikki. = The chair is broken.
+He eivät ole vielä korjanneet sitä. = They haven't fixed it yet.
+gaps:
+[Voisitko] toistaa? = Could you repeat? ~ Voida, Voinut
+Haluan [palauttaa] sen. = I want to return it. ~ palautan, palautti
+Se ei ole [vielä] valmis. = It isn't ready yet. ~ jo, nyt
+
+--- lesson fi-b1-wouldlike | Dreams | 9
+note:
+**-isi-** makes would: **matkustaisin** (I would travel). **Jos minulla olisi rahaa, matkustaisin.**
+words:
+toivoisin = I would like | I'd like | I would wish
+voisit = you could
+kiertää maailmaa = to travel the world | travel around the world
+unelma = dream | a dream
+koko maailma = the whole world
+eräänä päivänä = one day | a day
+mahdoton = impossible
+mahdollinen = possible
+vapaus = freedom | the freedom
+uskaltaa = to dare | dare
+toteuttaa = to fulfil | to make come true
+ulkomailla = abroad
+sentences:
+Haluaisin asua ulkomailla. = I would like to live abroad. | I'd love to live abroad.
+Jos minulla olisi enemmän rahaa, kiertäisin maailmaa. = If I had more money, I would travel around the world.
+Eräänä päivänä toteutan unelmani. = One day I will make my dream come true.
+Voisitko sulkea oven? = Could you close the door?
+Ostaisin talon meren rannalta. = I would buy a house by the sea.
+Mikään ei ole mahdotonta. = Nothing is impossible.
+gaps:
+Jos minulla [olisi] aikaa, tulisin. = If I had time, I would come. ~ on, oli
+Matkustaisin [mielelläni]. = I would love to travel. ~ mieli, mieluiten
+Se [olisi] kivaa. = That would be fun. ~ on, oli

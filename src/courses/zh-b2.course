@@ -1,0 +1,361 @@
+# Mandarin B2. Adds units to zh.course.
+
+=== placement
+? "房子 被 卖 了" (fángzi bèi mài le) means…
+- The house is selling.
+* The house was sold.
+- The house must sell.
+- They are at the house.
+unit: passive
+why: 被 (bèi) makes the passive.
+? Choose the right word: "要是 我 早 知道， 我 ___ 留 下来 了。" (If I had known, I would have stayed.)
+- 才 (cái)
+* 就 (jiù)
+- 还 (hái)
+- 都 (dōu)
+unit: hypothetical
+why: 要是 … 就 is if … would.
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson zh-b2-passive | It is being done | 9
+note:
+**被** (bèi) makes the passive: **房子 被 卖 了** (the house was sold). The doer can follow 被: **被 我 爸爸 修 好 了** (repaired by my dad).
+words:
+据说 {jùshuō} = it is said that | reportedly
+建 于 {jiàn yú} = was built in | built in
+被 卖 了 {bèi mài le} = was sold | has been sold
+设计 {shèjì} = designed | design | to design
+发明 {fāmíng} = invented | to invent
+调查 {diàochá} = investigated | researched | investigation
+经由 {jīngyóu} = through | by means of | via
+政府 {zhèngfǔ} = the government | government
+法律 {fǎlǜ} = law | a law
+实行 {shíxíng} = to introduce | to put into effect
+措施 {cuòshī} = measure | a measure
+新 发明 {xīn fāmíng} = invention | a new invention
+sentences:
+博物馆 今年 在 装修。 {bówùguǎn jīnnián zài zhuāngxiū.} = The museum is being renovated this year.
+这 座 房子 建 于 1900 年。 {zhè zuò fángzi jiàn yú 1900 nián.} = This house was built in 1900.
+新 法律 明年 实行。 {xīn fǎlǜ míngnián shíxíng.} = The new law will be introduced next year. | The new law is being introduced next year.
+据说 他 要 辞职 了。 {jùshuō tā yào cízhí le.} = It is said that he is going to quit. | People say he is leaving.
+这 座 桥 是 一 个 中国 人 设计 的。 {zhè zuò qiáo shì yí ge Zhōngguó rén shèjì de.} = The bridge was designed by a Chinese person. | This bridge was designed by a Chinese man.
+这个 措施 还 在 讨论。 {zhège cuòshī hái zài tǎolùn.} = The measure is still being discussed.
+gaps:
+房子 [被|bèi] 卖 了。 = The house has been sold. | The house was sold. ~ 比, 把
+自行车 被 我 爸爸 修 [好|hǎo] 了。 = The bike was repaired by my father. ~ 号, 很
+桥 是 去年 [建|jiàn] 的。 = The bridge was built last year. ~ 件, 见
+
+--- lesson zh-b2-relative | The one who | 9
+note:
+There is no "who" or "which": the description goes before the noun, joined with **的** (de): **站 在 那儿 的 女人** (the woman who is standing there).
+words:
+的 人 {de rén} = the one who | the person who
+一切 {yíqiè} = everything | all
+哪个 {nǎge} = which | which one
+谁 的 {shéi de} = whose
+有人 {yǒurén} = someone | somebody
+什么 也 没有 {shénme yě méiyǒu} = nothing | there is nothing
+邻居 {línjū} = the neighbour | the neighbor
+同事 {tóngshì} = colleague | a colleague
+话题 {huàtí} = subject | topic | a subject
+讨论 {tǎolùn} = to discuss | discuss
+好像 {hǎoxiàng} = apparently | it seems
+同时 {tóngshí} = meanwhile | at the same time
+sentences:
+站 在 那儿 的 女人 是 我 的 同事。 {zhàn zài nàr de nǚrén shì wǒ de tóngshì.} = The woman who is standing there is my colleague.
+我 在 看 的 书 很 有意思。 {wǒ zài kàn de shū hěn yǒuyìsi.} = The book I'm reading is interesting. | The book that I am reading is interesting.
+这 就是 我 知道 的 一切。 {zhè jiùshì wǒ zhīdao de yíqiè.} = That is all I know. | That's everything I know.
+跟 我 一起 工作 的 男人 很 好。 {gēn wǒ yìqǐ gōngzuò de nánrén hěn hǎo.} = The man I work with is nice.
+我们 讨论 的 话题 很 难。 {wǒmen tǎolùn de huàtí hěn nán.} = The subject we are talking about is difficult.
+我 在 找 会 说 日语 的 人。 {wǒ zài zhǎo huì shuō Rìyǔ de rén.} = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+在 玩 [的|de] 孩子 是 我 的 表弟。 = The child who is playing is my cousin. ~ 得, 地
+这 是 [谁|shéi] 的 车？ = Whose car is this? ~ 什么, 哪
+他 说 的 [都|dōu] 对。 = Everything he says is right. ~ 也, 很
+
+--- lesson zh-b2-process | How things are made | 9
+note:
+Process texts often leave out who does it: **先 运输 原料， 然后 加工**.
+words:
+生产 {shēngchǎn} = the production | production
+原料 {yuánliào} = raw material | a raw material
+工厂 {gōngchǎng} = factory | a factory
+加工 {jiāgōng} = to process | process
+运输 {yùnshū} = to transport | transport
+之后 {zhīhòu} = after that | afterwards
+最终 {zuìzhōng} = finally | lastly
+质量 {zhìliàng} = the quality | quality
+检查 {jiǎnchá} = to check | to inspect | check
+消费者 {xiāofèizhě} = the consumer | consumer
+送 {sòng} = to deliver | to send | deliver
+产品 {chǎnpǐn} = product | a product
+sentences:
+先 运输 原料。 {xiān yùnshū yuánliào.} = First the raw materials are transported.
+之后 在 工厂 加工。 {zhīhòu zài gōngchǎng jiāgōng.} = Next they are processed in the factory.
+质量 被 仔细 检查。 {zhìliàng bèi zǐxì jiǎnchá.} = The quality is carefully checked.
+最终 把 产品 送 到。 {zuìzhōng bǎ chǎnpǐn sòng dào.} = Finally the products are delivered.
+消费者 付 钱。 {xiāofèizhě fù qián.} = The consumer pays the price. | The consumer pays.
+奶酪 是 怎么 做 的？ {nǎilào shì zěnme zuò de?} = How is cheese made?
+gaps:
+包裹 明天 [送|sòng] 到。 = The parcels will be delivered tomorrow. ~ 松, 宋
+这个 是 [怎么|zěnme] 做 的？ = How is this made? ~ 什么, 怎
+苹果 先 [洗|xǐ] 一下。 = The apples are washed first. ~ 西, 喜
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson zh-b2-regret | If only | 9
+note:
+**要是 … 就 好 了** means if only: **要是 我 听 你 的 就 好 了！** **本来** (běnlái) means could have, originally.
+words:
+要是 … 就 好 了 {yàoshi … jiù hǎo le} = if only
+后悔 {hòuhuǐ} = to regret | regret
+弄错 {nòngcuò} = to be mistaken | to make a mistake
+否则 {fǒuzé} = otherwise | or else
+决定 {juédìng} = the decision | decision | to decide
+选择 {xuǎnzé} = choice | election | a choice
+事后 {shìhòu} = in hindsight | afterwards
+防止 {fángzhǐ} = to prevent | prevent
+时机 {shíjī} = opportunity | the right moment
+怀疑 {huáiyí} = to doubt | doubt
+后果 {hòuguǒ} = the consequences
+提前 {tíqián} = in advance
+sentences:
+要是 我 早 知道， 我 就 留 下来 了。 {yàoshi wǒ zǎo zhīdao, wǒ jiù liú xiàlái le.} = If I had known that, I would have stayed. | If I had known, I would have stayed.
+要是 我 听 你 的 就 好 了！ {yàoshi wǒ tīng nǐ de jiù hǎo le!} = If only I had listened! | If only I had listened to you!
+我 后悔 我 的 决定。 {wǒ hòuhuǐ wǒ de juédìng.} = I regret my decision.
+事后 看， 这 是 个 好 选择。 {shìhòu kàn, zhè shì ge hǎo xuǎnzé.} = In hindsight it was a good choice.
+我们 本来 可以 防止 这个 问题。 {wǒmen běnlái kěyǐ fángzhǐ zhège wèntí.} = We could have prevented the problem.
+你 应该 早点 给 我 打 电话。 {nǐ yīnggāi zǎodiǎn gěi wǒ dǎ diànhuà.} = You should have called me earlier. | You should have phoned me sooner.
+gaps:
+要是 我 早 知道 [就|jiù] 好 了！ = If only I had known! ~ 才, 还
+我 [后悔|hòuhuǐ]。 = I regret it. ~ 后, 悔
+你 [应该|yīnggāi] 早点 来。 = You should have come earlier. ~ 应, 该
+
+--- lesson zh-b2-guess | Probably and perhaps | 9
+note:
+**大概** (dàgài) and **可能** give a guess: **他 大概 病 了**. **听说** (tīngshuō) means I have heard that.
+words:
+看起来 {kàn qǐlái} = it seems as if | it looks like
+原来 {yuánlái} = it turns out that | originally
+大概 {dàgài} = presumably | probably
+明显 {míngxiǎn} = obviously | evidently
+很 可能 {hěn kěnéng} = it is likely that | very likely
+排除 {páichú} = to rule out | to exclude
+假设 {jiǎshè} = to assume | to suppose
+印象 {yìnxiàng} = impression | an impression
+确定 {quèdìng} = to know for sure | to be sure
+听说 {tīngshuō} = reportedly | I hear that
+不 太 可能 {bú tài kěnéng} = unlikely
+或许 {huòxǔ} = possibly | perhaps
+sentences:
+他 大概 堵 在 路 上 了。 {tā dàgài dǔ zài lù shàng le.} = He is probably stuck in traffic. | He's probably stuck in traffic.
+看起来 要 下雨 了。 {kàn qǐlái yào xiàyǔ le.} = It looks as if it is going to rain. | It looks like it's going to rain.
+原来 她 是 对 的。 {yuánlái tā shì duì de.} = It turns out that she was right.
+我 的 印象 是 他 很 累。 {wǒ de yìnxiàng shì tā hěn lèi.} = I have the impression that he is tired.
+我们 什么 都 不 能 排除。 {wǒmen shénme dōu bù néng páichú.} = We can't rule anything out. | We cannot exclude anything.
+这 看起来 很 不 可能。 {zhè kàn qǐlái hěn bù kěnéng.} = That seems very unlikely.
+gaps:
+[原来|yuánlái] 是 真 的。 = It turns out to be true. ~ 原, 来
+[很|hěn] 可能 他 会 来。 = He is likely to come. ~ 都, 也
+她 [大概|dàgài] 在 家。 = She is probably at home. ~ 大, 概
+
+--- lesson zh-b2-reported | He said that | 9
+note:
+Reported speech keeps the same words: **他 说 他 很 累**. To ask whether, use verb + 不 + verb: **她 问 我 想 不 想 去**.
+words:
+他 说过 {tā shuōguo} = he said that | he has said
+她 问 {tā wèn} = she asked | she asked whether
+声称 {shēngchēng} = to claim | to assert | claim
+承认 {chéngrèn} = to admit | to confess | admit
+否认 {fǒurèn} = to deny | deny
+解释 {jiěshì} = to explain | explain
+警告 {jǐnggào} = to warn | warn
+声明 {shēngmíng} = statement | a statement
+据 他 说 {jù tā shuō} = according to him
+来源 {láiyuán} = source | spring | a source
+谣言 {yáoyán} = rumour | rumor | reputation
+消息 {xiāoxi} = message | news
+sentences:
+他 说 他 很 累。 {tā shuō tā hěn lèi.} = He said that he was tired. | He said he was tired.
+她 问 我 想 不 想 一起 去。 {tā wèn wǒ xiǎng bu xiǎng yìqǐ qù.} = She asked if I wanted to come along. | She asked whether I wanted to come.
+部长 否认 了 这个 谣言。 {bùzhǎng fǒurèn le zhège yáoyán.} = The minister denies the rumour. | The minister denies the rumor.
+他 承认 自己 错 了。 {tā chéngrèn zìjǐ cuò le.} = He admitted that he had been wrong.
+你 能 解释 一下 发生 了 什么 吗？ {nǐ néng jiěshì yíxià fāshēng le shénme ma?} = Can you explain what has happened? | Can you explain what happened?
+警察 警告 路 很 滑。 {jǐngchá jǐnggào lù hěn huá.} = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+她 问 我 有 没 有 [时间|shíjiān]。 = She asked if I had time. ~ 时, 间
+他 说 他 [会|huì] 来。 = He said he would come. ~ 回, 汇
+我 已经 [解释|jiěshì] 了。 = I have explained it. ~ 解, 释
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson zh-b2-argue | Making an argument | 9
+note:
+Linking words: **一 方面 … 另 一 方面**, **而且** (moreover), **相反** (on the contrary).
+words:
+一 方面 {yì fāngmiàn} = on the one hand
+另 一 方面 {lìng yì fāngmiàn} = on the other hand
+而且 {érqiě} = moreover | besides | in addition
+相反 {xiāngfǎn} = on the contrary | by contrast
+尽管 如此 {jǐnguǎn rúcǐ} = despite that | nevertheless
+论点 {lùndiǎn} = argument | an argument
+立场 {lìchǎng} = position | point of view
+优点 {yōudiǎn} = advantage | an advantage
+缺点 {quēdiǎn} = disadvantage | drawback | a disadvantage
+说服 {shuōfú} = to convince | to persuade | convince
+得出 结论 {déchū jiélùn} = to conclude | to draw the conclusion
+辩论 {biànlùn} = debate | a debate
+sentences:
+一 方面 很 实用， 另 一 方面 很 贵。 {yì fāngmiàn hěn shíyòng, lìng yì fāngmiàn hěn guì.} = On the one hand it is practical, on the other hand expensive.
+而且 要 花 很 长 时间。 {érqiě yào huā hěn cháng shíjiān.} = Moreover, it takes a long time. | Besides, it takes a long time.
+这个 论点 说服 不 了 我。 {zhège lùndiǎn shuōfú bù liǎo wǒ.} = That argument does not convince me. | That argument doesn't convince me.
+我 理解 你 的 立场。 {wǒ lǐjiě nǐ de lìchǎng.} = I understand your position. | I understand your point of view.
+每 个 优点 也 有 一 个 缺点。 {měi ge yōudiǎn yě yǒu yí ge quēdiǎn.} = Every advantage also has a disadvantage.
+我们 可以 得出 结论： 这 行得通。 {wǒmen kěyǐ déchū jiélùn: zhè xíngdetōng.} = We can conclude that it works.
+gaps:
+一 [方面|fāngmiàn] 很 好。 = On the one hand it's good. ~ 方, 面
+[而且|érqiě] 已经 很 晚 了。 = Besides, it's already late. ~ 而, 且
+他 [说服|shuōfú] 了 我。 = He has convinced me. ~ 说, 服
+
+--- lesson zh-b2-worklife | Work life | 9
+note:
+Chinese work emails often end with **祝 好** (best wishes), or the formal **此致 敬礼**.
+words:
+尊敬 的 客户 {zūnjìng de kèhù} = dear customer
+祝 好 {zhù hǎo} = kind regards | best wishes
+截止 日期 {jiézhǐ rìqī} = deadline | a deadline
+工作量 {gōngzuòliàng} = the workload | workload
+咨询 {zīxún} = consultation | a consultation
+责任 {zérèn} = the responsibility | responsibility
+升职 {shēngzhí} = promotion | a promotion
+辞职 {cízhí} = resignation | to resign
+工会 {gōnghuì} = the union | the trade union
+在 家 办公 {zài jiā bàngōng} = to work from home
+谈判 {tánpàn} = to negotiate | negotiation
+附件 {fùjiàn} = attachment | appendix | an attachment
+sentences:
+报告 在 附件 里。 {bàogào zài fùjiàn lǐ.} = The report is in the attachment. | The report is attached.
+最近 工作量 很 大。 {zuìjìn gōngzuòliàng hěn dà.} = The workload has been high lately.
+我 每 周 在 家 办公 两 天。 {wǒ měi zhōu zài jiā bàngōng liǎng tiān.} = I work from home two days a week.
+我们 得 谈判 工资。 {wǒmen děi tánpàn gōngzī.} = We have to negotiate the salary. | We must negotiate about pay.
+她 责任 很 大。 {tā zérèn hěn dà.} = She has a lot of responsibility. | She has a big responsibility.
+截止 日期 可以 推迟 吗？ {jiézhǐ rìqī kěyǐ tuīchí ma?} = Can we move the deadline? | Can the deadline be postponed?
+gaps:
+[祝|zhù] 好 = Kind regards ~ 住, 注
+我 在 家 [办公|bàngōng]。 = I work from home. ~ 办, 公
+我们 得 [谈判|tánpàn]。 = We have to negotiate. ~ 谈, 判
+
+--- lesson zh-b2-world | The wider world | 9
+note:
+For trends: **上升** (rise), **下降** (fall), **增加** (increase), **减少** (decrease).
+words:
+社会 {shèhuì} = society | the society
+选举 {xuǎnjǔ} = the election | the choice
+经济 {jīngjì} = the economy | economy
+失业 {shīyè} = unemployment
+房 市 {fáng shì} = the housing market
+移民 {yímín} = immigration
+平等 {píngděng} = gender equality | equality
+增加 {zēngjiā} = increase | rise | to increase
+减少 {jiǎnshǎo} = decrease | reduction | a decrease
+上升 {shàngshēng} = to rise | to increase | rise
+下降 {xiàjiàng} = to fall | to decrease | reduce
+政策 {zhèngcè} = policy | politics
+sentences:
+物价 几 个 月 来 一直 在 上升。 {wùjià jǐ ge yuè lái yìzhí zài shàngshēng.} = Prices have been rising for several months. | Prices have risen for several months.
+失业 下降 了。 {shīyè xiàjiàng le.} = Unemployment has fallen. | Unemployment has gone down.
+两 个 星期 后 有 选举。 {liǎng ge xīngqī hòu yǒu xuǎnjǔ.} = There is an election in two weeks. | In two weeks there is an election.
+政府 的 政策 变 了。 {zhèngfǔ de zhèngcè biàn le.} = The government's policy has changed.
+学生 的 人数 增加 了 很 多。 {xuésheng de rénshù zēngjiā le hěn duō.} = The number of students has grown a lot. | There has been a large increase in the number of students.
+房 市 是 个 大 问题。 {fáng shì shì ge dà wèntí.} = The housing market is a big problem.
+gaps:
+物价 [上升|shàngshēng] 了。 = Prices have risen. ~ 上, 升
+交通 [增加|zēngjiā] 了。 = Traffic has increased. ~ 增, 加
+人数 在 [减少|jiǎnshǎo]。 = The number is falling. ~ 减, 少
+
+=== unit idioms | Natural Mandarin | Everyday expressions and little words.
+
+--- lesson zh-b2-sayings | Everyday sayings | 9
+note:
+**马马虎虎** (mǎmǎhūhū), literally "horse horse tiger tiger", means so-so.
+words:
+刚 好 {gāng hǎo} = just right | just enough
+舒服 {shūfu} = cosy | comfortable
+没 关系 {méi guānxi} = no problem | don't worry | never mind
+挺 好 的 {tǐng hǎo de} = that suits me | that's fine
+不 知道 {bù zhīdao} = no idea | I don't know
+慢慢 来 {mànmàn lái} = take it easy | take your time
+帮 个 忙 {bāng ge máng} = to lend a hand | to do a favour
+过得去 {guòdeqù} = to manage | to get by
+没 钱 {méi qián} = to be broke | to have no money
+关注 {guānzhù} = to keep track of | to keep an eye on
+顺便 来 {shùnbiàn lái} = to drop by
+祝 你 好运 {zhù nǐ hǎoyùn} = good luck
+sentences:
+今天 温度 刚 好。 {jīntiān wēndù gāng hǎo.} = It is just warm enough today. | The temperature is just right today.
+你 来 了， 真 好！ {nǐ lái le, zhēn hǎo!} = How nice that you are here! | It's so nice that you came!
+没 关系， 挺 好 的。 {méi guānxi, tǐng hǎo de.} = No problem, it's fine. | Don't worry, it's fine.
+我 不 知道。 {wǒ bù zhīdao.} = I have no idea. | I don't know.
+这个 月 我 一点 钱 也 没有。 {zhège yuè wǒ yìdiǎn qián yě méiyǒu.} = I am completely broke this month. | I'm totally broke this month.
+今天 晚上 我 顺便 来 看看。 {jīntiān wǎnshang wǒ shùnbiàn lái kànkan.} = I'll drop by tonight. | I'll pop round this evening.
+gaps:
+[慢慢|mànmàn] 来。 = Take it easy. ~ 慢, 漫
+没 [关系|guānxi]。 = No problem. | Never mind. ~ 关, 系
+祝 你 [好运|hǎoyùn]！ = Good luck! ~ 好, 运
+
+--- lesson zh-b2-particles | Little words | 9
+note:
+Small words at the end of a sentence, like **吧**, **呢** and **嘛**, carry a lot of meaning and rarely translate directly.
+words:
+吧 {ba} = I suppose | let's
+呢 {ne} = and you? | what about
+嘛 {ma} = after all | obviously
+就是 {jiùshì} = exactly | precisely | that's it
+哦 {ò} = oh | I see
+对了 {duìle} = by the way
+其实 {qíshí} = actually | really
+反正 {fǎnzhèng} = anyway | in any case
+挺 {tǐng} = quite | rather | fairly
+算 了 {suàn le} = never mind | forget it
+绝对 不 {juéduì bù} = absolutely not | no way
+那个 {nàge} = um | well | that
+sentences:
+你 知道 的 嘛。 {nǐ zhīdao de ma.} = You know how it is. | You know, after all.
+算 了， 不 重要。 {suàn le, bú zhòngyào.} = Never mind, it is not important. | Whatever, it's not important.
+对了， 你 看见 奥斯卡 了 吗？ {duìle, nǐ kànjiàn Àosīkǎ le ma?} = By the way, have you seen Oskar?
+其实 我 不 想 去。 {qíshí wǒ bù xiǎng qù.} = Actually, I don't feel like it. | Actually, I don't want to go.
+那 挺 难 的。 {nà tǐng nán de.} = It was quite difficult. | That is quite hard.
+反正 我们 明天 见。 {fǎnzhèng wǒmen míngtiān jiàn.} = Anyway, we'll see each other tomorrow. | Anyway, see you tomorrow.
+gaps:
+[对了|duìle]， 你 在 做 什么？ = By the way, what are you doing? ~ 对, 了对
+我 [反正|fǎnzhèng] 要 走。 = I'm going anyway. ~ 反, 正
+那 [挺|tǐng] 好 的。 = That is quite good. ~ 停, 庭
+
+--- lesson zh-b2-culture | Chinese life | 9
+note:
+**春节** (Chūnjié), Chinese New Year, is the biggest holiday: families gather, eat dumplings and give red envelopes with money.
+words:
+喝 茶 {hē chá} = drinking tea | tea time
+饺子 {jiǎozi} = dumplings
+春节 {Chūnjié} = Chinese New Year | Spring Festival
+红包 {hóngbāo} = red envelope | a red envelope
+月饼 {yuèbing} = mooncake | mooncakes
+中秋节 {Zhōngqiūjié} = Mid-Autumn Festival
+筷子 {kuàizi} = chopsticks
+茶馆 {cháguǎn} = teahouse | a teahouse
+太极 {tàijí} = tai chi
+长城 {Chángchéng} = the Great Wall
+慢慢 吃 {mànmàn chī} = enjoy your meal
+排队 {páiduì} = to queue | to stand in line
+sentences:
+我们 去 喝 茶 吧？ {wǒmen qù hē chá ba?} = Shall we go for tea? | Shall we have some tea?
+我 爱 吃 饺子。 {wǒ ài chī jiǎozi.} = I love eating dumplings. | I love dumplings.
+春节 的 时候 孩子们 收 红包。 {Chūnjié de shíhou háizimen shōu hóngbāo.} = At Chinese New Year children get red envelopes. | At Spring Festival children receive red envelopes.
+中秋节 我们 吃 月饼。 {Zhōngqiūjié wǒmen chī yuèbing.} = At the Mid-Autumn Festival we eat mooncakes.
+你 会 用 筷子 吗？ {nǐ huì yòng kuàizi ma?} = Can you use chopsticks?
+长城 非常 壮观。 {Chángchéng fēicháng zhuàngguān.} = The Great Wall is spectacular. | The Great Wall is magnificent.
+gaps:
+我们 去 [喝|hē] 茶 吧？ = Shall we go for tea? ~ 吃, 渴
+我们 在 [排队|páiduì]。 = We are queueing. ~ 排, 队
+慢慢 [吃|chī]！ = Enjoy your meal! ~ 喝, 迟

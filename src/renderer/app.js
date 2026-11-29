@@ -1,6 +1,7 @@
 import { h, iconEl, api, toast, setSound, sound, tooltips } from './ui.js';
 import { t, tn, setLang } from './i18n.js';
 import { loadVoices, configureVoice } from './voice.js';
+import { setLangs } from './lang.js';
 import onboarding from './views/onboarding.js';
 import home from './views/home.js';
 import courses from './views/courses.js';
@@ -153,11 +154,13 @@ tooltips();
 async function boot() {
   const [data] = await Promise.all([api(window.fluent.boot()), loadVoices()]);
   Object.assign(S, data);
+  setLangs(data.courses);
   await setLang('en');
   ctx.applySettings(data.settings);
   matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', () => ctx.applySettings(S.settings));
   ctx.enter();
   window.fluent.onUpdate(showUpdate);
+  window.__go = ctx.go; // used by the screenshot script in dev/
 }
 
 boot().catch((e) => {

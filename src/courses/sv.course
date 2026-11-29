@@ -1,0 +1,446 @@
+# Swedish for English speakers.
+course sv | Swedish | Svenska | sv-SE
+about: Spoken by about 10 million people in Sweden and parts of Finland. Verbs do not change with the person, which makes the start easy.
+hello: Hej!
+
+=== placement
+? How do you say "thank you"?
+- hej
+* tack
+- förlåt
+- varsågod
+unit: first
+why: Tack is thank you.
+? "Jag heter Elsa" means…
+- I like Elsa.
+* My name is Elsa.
+- I call Elsa.
+- I am hot, Elsa.
+unit: first
+why: Jag heter is I am called.
+? Choose the right word: "Jag vill ha ___ kaffe."
+* en
+- ett
+- det
+- den ett
+unit: cafe
+why: A cup of coffee is en kaffe.
+? "Vad kostar det?" means…
+- Where is it?
+- What time is it?
+* How much is it?
+- How are you?
+unit: cafe
+why: Kostar is costs.
+? "Min syster är lång." Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: Syster is sister.
+? Choose the right word: "Vi ___ svenska."
+- tala
+* talar
+- talat
+- talade igår
+unit: daily
+why: The present ends in -r for every person.
+? Choose the right order: "Today I am working."
+- Idag jag arbetar.
+* Idag arbetar jag.
+- Jag idag arbetar.
+- Arbetar idag jag.
+unit: daily
+why: The verb comes second.
+? "Var ligger stationen?" asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: Var is where.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson sv-hello | Hello and goodbye | 5
+note:
+Swedish has three extra letters: **å**, **ä** and **ö**. There is no everyday word for please: politeness comes through **tack**.
+
+**Hej** works at any time of day, with almost anyone.
+words:
+hej = hello | hi
+hej då = goodbye | bye
+god morgon = good morning
+god natt = good night
+tack = thank you | thanks
+varsågod = here you are | you're welcome
+ja = yes
+nej = no
+sentences:
+Hej, god morgon! = Hello, good morning! | Hi, good morning!
+Hej då och tack! = Goodbye and thank you! | Bye and thanks!
+Ja, tack. = Yes, please. | Yes, thank you.
+Nej, tack. = No, thank you. | No, thanks.
+God natt, Elsa. = Good night, Elsa.
+Hej, Oskar! Hur mår du? = Hello, Oskar! How are you? | Hi, Oskar! How are you?
+gaps:
+Hur [mår] du? = How are you? ~ må, mått
+Nej, [tack]. = No, thank you. ~ hej, ja
+[God] natt. = Good night. ~ Gott, Goda
+
+--- lesson sv-name | Who are you? | 6
+note:
+**Är** means am, are and is. Verbs have one form for everyone: **jag är, du är, hon är**.
+words:
+jag = I
+du = you
+jag är = I am | I'm
+du är = you are | you're
+jag heter = my name is | I am called
+vad heter du? = what is your name? | what's your name?
+trevligt att träffas = nice to meet you | pleased to meet you
+och = and
+sentences:
+Jag heter Elsa. = My name is Elsa. | I am called Elsa. | I'm Elsa. | I am Elsa.
+Vad heter du? = What is your name? | What's your name?
+Jag är Oskar. = I am Oskar. | I'm Oskar.
+Är du Elsa? = Are you Elsa?
+Trevligt att träffas, Elsa. = Nice to meet you, Elsa. | Pleased to meet you, Elsa.
+Jag är Elsa och du är Oskar. = I am Elsa and you are Oskar. | I'm Elsa and you're Oskar.
+gaps:
+Jag [är] Elsa. = I am Elsa. ~ vara, varit
+Vad [heter] du? = What is your name? ~ heta, hetat
+Jag heter Elsa [och] du heter Oskar. = My name is Elsa and your name is Oskar. ~ men, eller
+
+--- lesson sv-from | Where are you from? | 6
+note:
+**Jag kommer från** means I come from. **Varifrån kommer du?** asks where you are from.
+
+Languages and nationalities are written in lower case: **svenska**, **engelska**.
+words:
+från = from
+jag kommer från = I come from | I am from | I'm from
+Sverige = Sweden
+England = England
+engelska = English
+svenska = Swedish
+också = also | too
+men = but
+sentences:
+Jag kommer från Sverige. = I come from Sweden. | I am from Sweden. | I'm from Sweden.
+Varifrån kommer du? = Where do you come from? | Where are you from?
+Jag kommer från England. = I come from England. | I am from England. | I'm from England.
+Oskar är svensk. = Oskar is Swedish.
+Jag är engelsman, men jag talar svenska. = I am English, but I speak Swedish. | I'm English, but I speak Swedish.
+Jag kommer också från Sverige. = I also come from Sweden. | I'm from Sweden too. | I come from Sweden too.
+gaps:
+Jag kommer [från] England. = I come from England. ~ av, till
+Varifrån [kommer] du? = Where do you come from? ~ komma, kommit
+Jag talar svenska, [men] inte danska. = I speak Swedish, but not Danish. ~ om, att
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson sv-order | Ordering | 6
+note:
+Nouns are **en**-words (most) or **ett**-words. "The" goes on the **end**: **en kaffe → kaffen**, **ett hus → huset**.
+
+**Jag skulle vilja ha** is a polite I would like.
+words:
+kaffe = coffee
+te = tea
+vatten = water
+mjölk = milk
+jag skulle vilja ha = I would like | I'd like
+med = with
+utan = without
+notan = the bill | the check | bill
+sentences:
+Jag skulle vilja ha en kaffe, tack. = I would like a coffee, please. | I'd like a coffee, please.
+Ett te med mjölk, tack. = A tea with milk, please. | Tea with milk, please.
+En kaffe utan socker, tack. = A coffee without sugar, please. | Coffee without sugar, please.
+Kan jag få lite vatten? = Can I have some water? | May I have some water?
+Notan, tack. = The bill, please. | The check, please.
+Något annat? = Anything else? | Something else?
+gaps:
+Ett te [med] mjölk. = A tea with milk. ~ utan, av
+Jag vill ha [en] kaffe. = I want a coffee. ~ ett, det
+Det är [ett] stort hus. = It is a big house. ~ en, den
+
+--- lesson sv-numbers | Numbers and prices | 7
+note:
+One to ten: **en, två, tre, fyra, fem, sex, sju, åtta, nio, tio**. Swedes pay in **kronor**.
+words:
+ett = one
+två = two
+tre = three
+fyra = four
+fem = five
+sex = six
+sju = seven
+åtta = eight
+nio = nine
+tio = ten
+vad kostar det? = how much is it? | how much does it cost? | how much is that?
+en krona = krona | a krona | crown
+sentences:
+Vad kostar kaffet? = How much is the coffee? | How much does the coffee cost?
+Det kostar tjugo kronor. = It costs twenty kronor. | That is twenty kronor.
+Två kaffe, tack. = Two coffees, please.
+Tre te och ett vatten. = Three teas and a water. | Three teas and one water.
+Det blir tio kronor. = That will be ten kronor. | That is ten kronor.
+Jag vill ha fem. = I want five. | I would like five.
+gaps:
+Det [kostar] tio kronor. = It costs ten kronor. ~ kosta, kostat
+Tre te [och] ett vatten. = Three teas and a water. ~ eller, om
+Sex, sju, [åtta]. = Six, seven, eight. ~ nio, fem
+
+--- lesson sv-likes | What you like | 6
+note:
+**Jag gillar** and **jag tycker om** both mean I like. **Inte** (not) comes after the verb.
+words:
+jag gillar = I like
+jag tycker inte om = I do not like | I don't like
+bröd = bread
+ost = cheese
+vin = wine
+öl = beer
+mycket = very much | a lot | much
+gillar du? = do you like?
+sentences:
+Jag gillar kaffe. = I like coffee.
+Jag tycker inte om te. = I do not like tea. | I don't like tea.
+Jag gillar ost mycket. = I like cheese a lot. | I really like cheese. | I like cheese very much.
+Gillar du vin? = Do you like wine?
+Jag gillar katter. = I like cats.
+Ja, väldigt mycket. = Yes, very much. | Yes, a lot.
+gaps:
+Jag gillar [inte] öl. = I don't like beer. ~ nej, ingen
+[Gillar] du bröd? = Do you like bread? ~ Gilla, Gillat
+Jag tycker [om] ost. = I like cheese. ~ på, till
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson sv-family | Family | 6
+note:
+Swedish names grandparents precisely: **mormor** is mum's mum, **farmor** dad's mum.
+
+My agrees with the noun: **min** (en-words), **mitt** (ett-words), **mina** (plural).
+words:
+mamma = mum | mom | mother
+pappa = dad | father
+bror = brother
+syster = sister
+son = son
+dotter = daughter
+min = my
+din = your
+sentences:
+Min mamma heter Anna. = My mum is called Anna. | My mother's name is Anna. | My mom is called Anna.
+Vad heter din pappa? = What is your dad called? | What is your father's name? | What's your dad's name?
+Jag har en bror och en syster. = I have a brother and a sister. | I've got a brother and a sister.
+Mina föräldrar kommer från Uppsala. = My parents come from Uppsala. | My parents are from Uppsala.
+Min dotter är väldigt snäll. = My daughter is very kind. | My daughter is very nice.
+Elsa är Oskars syster. = Elsa is Oskar's sister.
+gaps:
+[Min] bror heter Oskar. = My brother is called Oskar. ~ Mitt, Mina
+[Mina] föräldrar är här. = My parents are here. ~ Min, Mitt
+Jag [har] en syster. = I have a sister. ~ ha, haft
+
+--- lesson sv-describe | Describing people | 6
+note:
+Adjectives add **-t** with ett-words and **-a** in the plural: **stor, stort, stora**.
+words:
+lång = tall | long
+kort = short
+snäll = kind | nice
+ung = young
+gammal = old
+väldigt = very
+en man = man | a man
+en kvinna = woman | a woman
+sentences:
+Min bror är lång. = My brother is tall.
+Min syster är kort. = My sister is short.
+Kvinnan är väldigt snäll. = The woman is very nice. | The woman is very kind.
+Barnen är unga. = The children are young. | The kids are young.
+Min pappa är gammal. = My father is old. | My dad is old.
+Han är en snäll man. = He is a nice man. | He's a kind man. | He is a kind man.
+gaps:
+Barnen är [unga]. = The children are young. ~ ung, ungt
+Huset är [stort]. = The house is big. ~ stor, stora
+Han är en [lång] man. = He is a tall man. ~ långt, långa
+
+--- lesson sv-have | Having and ages | 6
+note:
+**Har** means have and has. For age use **är**: **jag är tjugo år**.
+words:
+jag har = I have | I've got
+du har = you have | you've got
+han har = he has | he's got
+en hund = dog | a dog
+en katt = cat | a cat
+ett hus = house | a house
+tjugo år = twenty years | twenty years old
+hur gammal är du? = how old are you?
+sentences:
+Jag har en hund. = I have a dog. | I've got a dog.
+Har du en katt? = Do you have a cat? | Have you got a cat?
+Elsa har ett stort hus. = Elsa has a big house.
+Jag är tjugo år. = I am twenty years old. | I am twenty. | I'm twenty.
+Hur gammal är du? = How old are you?
+Min son är tio år. = My son is ten years old. | My son is ten.
+gaps:
+Oskar [har] en katt. = Oskar has a cat. ~ ha, haft
+Jag [är] tjugo år. = I am twenty. ~ har, vara
+Det är [en] hund. = It is a dog. ~ ett, det
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson sv-speak | Talking about yourself | 7
+note:
+The present adds **-r** or **-er** and is the same for every person: **jag talar, du talar, vi talar**.
+words:
+att tala = to speak | speak
+att arbeta = to work | work
+att lära sig = to learn | learn
+jag talar = I speak
+jag arbetar = I work
+jag lär mig = I learn | I am learning
+vi = we
+i = in
+sentences:
+Jag talar engelska och svenska. = I speak English and Swedish.
+Talar du svenska? = Do you speak Swedish?
+Min pappa arbetar i Stockholm. = My father works in Stockholm. | My dad works in Stockholm.
+Vi talar engelska. = We speak English.
+Jag lär mig svenska. = I am learning Swedish. | I'm learning Swedish. | I learn Swedish.
+Elsa och Oskar arbetar på ett kafé. = Elsa and Oskar work in a café. | Elsa and Oskar work at a cafe.
+gaps:
+Han [arbetar] på ett kafé. = He works in a café. ~ arbeta, arbetat
+Vi [talar] svenska. = We speak Swedish. ~ tala, talat
+Min syster bor [i] Malmö. = My sister lives in Malmö. ~ till, av
+
+--- lesson sv-days | Days and time | 6
+note:
+Days: måndag, tisdag, onsdag, torsdag, fredag, lördag, söndag. **På måndag** means on Monday.
+
+The verb stays second: **idag arbetar jag**.
+words:
+idag = today
+imorgon = tomorrow
+på måndag = on Monday
+på fredag = on Friday
+på lördag = on Saturday
+på söndag = on Sunday
+alltid = always
+ibland = sometimes
+sentences:
+Idag är det måndag. = Today is Monday. | It is Monday today. | It's Monday today.
+Imorgon är det lördag. = Tomorrow is Saturday.
+Jag arbetar på fredag. | På fredag arbetar jag. = I work on Friday. | I am working on Friday.
+På söndag studerar jag. = On Sunday I study. | I study on Sunday.
+Jag talar alltid svenska med Elsa. = I always speak Swedish with Elsa.
+Ibland arbetar jag på lördagar. = Sometimes I work on Saturdays. | I sometimes work on Saturdays.
+gaps:
+Idag [arbetar] jag. = Today I work. ~ jag arbetar, arbeta
+Jag arbetar [på] fredag. = I work on Friday. ~ i, till
+Jag talar [alltid] svenska. = I always speak Swedish. ~ aldrig, idag
+
+--- lesson sv-eat | Eating and living | 7
+note:
+**Bor** is to live somewhere. **Fika** is the Swedish coffee break, with something sweet.
+words:
+att äta = to eat | eat
+att dricka = to drink | drink
+att bo = to live | live
+jag äter = I eat
+jag dricker = I drink
+jag bor = I live
+en stad = city | a city | town
+fisk = fish
+sentences:
+Jag äter bröd med ost. = I eat bread with cheese. | I am eating bread with cheese. | I'm eating bread with cheese.
+Jag dricker inte öl. = I do not drink beer. | I don't drink beer.
+Jag bor i en stor stad. = I live in a big city. | I live in a big town.
+Var bor du? = Where do you live?
+På fredag äter vi fisk. = On Friday we eat fish. | We eat fish on Friday. | We eat fish on Fridays.
+Mina föräldrar bor i Göteborg. = My parents live in Gothenburg.
+gaps:
+Jag [bor] i Lund. = I live in Lund. ~ bo, bott
+Vi [äter] fisk. = We eat fish. ~ äta, ätit
+Jag dricker [inte] mjölk. = I don't drink milk. ~ ingen, nej
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson sv-where | Where is it? | 6
+note:
+**Var ligger…?** asks where a place is. **Var finns det…?** asks where there is one.
+words:
+var ligger? = where is? | where is it?
+stationen = the station | station
+hotellet = the hotel | hotel
+toaletten = the toilet | toilet | the bathroom
+till vänster = on the left | left | to the left
+till höger = on the right | right | to the right
+nära = near | nearby | close
+långt bort = far away | far
+sentences:
+Var ligger stationen? = Where is the station? | Where's the station?
+Var är toaletten, tack? = Where is the toilet, please? | Where's the toilet, please? | Where is the bathroom, please?
+Hotellet ligger till höger. = The hotel is on the right. | The hotel is to the right.
+Stationen ligger nära. = The station is near. | The station is nearby. | The station is close.
+Är det långt? = Is it far?
+Toaletten är till vänster. = The toilet is on the left. | The bathroom is on the left.
+gaps:
+Var [ligger] hotellet? = Where is the hotel? ~ ligga, legat
+Hotellet är till [höger]. = The hotel is on the right. ~ hög, högre
+Är det [långt]? = Is it far? ~ lång, långa
+
+--- lesson sv-need | Wanting and needing | 6
+note:
+After **vill** (want), **kan** (can) and **måste** (must), the next verb has no **att**.
+words:
+jag vill = I want
+jag kan = I can
+jag behöver = I need
+att åka = to go | to travel | go
+en biljett = ticket | a ticket
+ett tåg = train | a train
+en buss = bus | a bus
+en taxi = a taxi | taxi
+sentences:
+Jag behöver en biljett. = I need a ticket.
+Jag vill åka till Stockholm. = I want to go to Stockholm. | I want to travel to Stockholm.
+Kan jag betala med kort? = Can I pay by card? | May I pay by card?
+Jag behöver en taxi. = I need a taxi.
+Tåget går klockan tio. = The train leaves at ten. | The train leaves at ten o'clock.
+Var är bussen? = Where is the bus? | Where's the bus?
+gaps:
+Jag vill [åka] hem. = I want to go home. ~ åker, åkte
+[Kan] jag betala här? = Can I pay here? ~ Kunna, Kunnat
+Jag [behöver] hjälp. = I need help. ~ behöva, behövt
+
+--- lesson sv-plans | Making plans | 7
+note:
+**Ska** + verb talks about plans: **jag ska simma**.
+words:
+jag ska = I will | I am going to | I'm going to
+vi ska = we will | we are going to | we're going to
+stranden = the beach | beach
+museet = the museum | museum
+ikväll = tonight | this evening
+tillsammans = together
+vad kul! = how fun! | great! | how nice!
+kom igen! = come on!
+sentences:
+Jag ska gå till stranden. = I am going to go to the beach. | I'm going to the beach. | I will go to the beach.
+Vi ska äta tillsammans. = We are going to eat together. | We're going to eat together. | We will eat together.
+Ska du gå till museet? = Are you going to the museum? | Will you go to the museum?
+Ikväll ska jag studera. = Tonight I am going to study. | I'm going to study tonight.
+Imorgon ska vi gå till stranden. = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We will go to the beach tomorrow.
+Vad kul! Kom igen! = How fun! Come on! | Great! Come on!
+gaps:
+Jag ska [simma]. = I am going to swim. ~ simmar, simmade
+Imorgon [ska] vi resa. = Tomorrow we will travel. ~ vi ska, skola
+Vi går [till] museet. = We are going to the museum. ~ på, i

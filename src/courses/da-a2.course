@@ -1,0 +1,793 @@
+# Danish A2. Adds units to da.course.
+
+=== placement
+? "Jeg står op klokken syv" means…
+- I go to bed at seven.
+* I get up at seven.
+- I go upstairs at seven.
+- I leave at seven.
+unit: routine
+why: Stå op is to get up.
+? Choose the right word: "I går ___ jeg i biografen."
+- går
+- skal gå
+* gik
+- gå
+unit: past
+why: Gik is the past of går.
+
+=== unit routine | Daily routine | The day, the time and how often.
+
+--- lesson da-a2-morning | My morning | 7
+note:
+**Reflexive** verbs use **mig, dig, sig**: **jeg klæder mig på**.
+words:
+jeg står op = I get up
+jeg går i bad = I take a shower | I shower
+jeg klæder mig på = I get dressed
+jeg vågner = I wake up
+jeg går i seng = I go to bed
+morgenmad = breakfast
+frokost = lunch
+aftensmad = dinner
+tidligt = early
+sent = late
+først = first
+så = then | after that | so
+sentences:
+Jeg står tidligt op. = I get up early.
+Først går jeg i bad, så klæder jeg mig på. = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+Hvornår vågner du? = When do you wake up? | What time do you wake up?
+Om lørdagen går jeg sent i seng. = On Saturdays I go to bed late. | I go to bed late on Saturdays.
+Morgenmaden er klar. = Breakfast is ready.
+Min bror står op klokken syv. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+Jeg klæder [mig] på. = I get dressed. ~ dig, jeg
+Hun står [op] tidligt. = She gets up early. ~ på, af
+Han lægger [sig]. = He lies down. ~ mig, dig
+
+--- lesson da-a2-time | Telling the time | 7
+note:
+**Hvad er klokken?** What time is it? **Halv fire** is half past **three**.
+words:
+en time = hour | an hour
+et minut = minute | a minute
+et ur = clock | watch | a clock
+halv fire = half past three | three thirty
+kvart over = quarter past
+kvart i = quarter to
+midt på dagen = midday | in the middle of the day
+midnat = midnight
+en uge = week | a week
+en måned = month | a month
+nu = now
+snart = soon
+sentences:
+Hvad er klokken? = What time is it? | What's the time?
+Klokken er halv fire. = It is half past three. | It's half past three. | It's three thirty.
+Klokken er kvart over et. = It is a quarter past one. | It's quarter past one.
+Klokken er kvart i fem. = It is a quarter to five. | It's quarter to five.
+Timen begynder klokken ni. = The lesson starts at nine. | The class starts at nine o'clock.
+Jeg har ikke tid nu. = I don't have time now. | I do not have time right now.
+gaps:
+Klokken [er] tre. = It is three o'clock. ~ har, blive
+Filmen begynder [klokken] otte. = The film starts at eight. ~ time, tiden
+Hun kommer om en [uge]. = She is coming in a week. ~ ugen, uger
+
+--- lesson da-a2-often | How often | 6
+note:
+**Aldrig** never, **ofte** often, **plejer at** shows a habit: **jeg plejer at læse**.
+words:
+aldrig = never
+næsten altid = almost always | nearly always
+ofte = often
+hver dag = every day | each day
+en gang = once | one time
+en gang til = once more | again
+weekenden = the weekend | weekend
+sport = sport | sports
+at løbe = to run | run
+at læse = to read | read
+at hvile = to rest | rest
+jeg plejer at = I usually
+sentences:
+Jeg spiser aldrig kød. = I never eat meat.
+Jeg træner hver dag. = I exercise every day. | I work out every day. | I train every day.
+I weekenden hviler jeg. = At the weekend I rest. | I rest on the weekend.
+Jeg plejer at læse, før jeg sover. = I usually read before I sleep. | I usually read before sleeping.
+Jeg løber ofte om morgenen. = I often run in the morning.
+Sig det en gang til, tak. = Say it again, please. | Say that once more, please.
+gaps:
+Jeg drikker [aldrig] kaffe. = I never drink coffee. ~ altid, ofte
+Jeg træner [hver] dag. = I train every day. ~ alle, hvert
+Jeg [plejer] at læse. = I usually read. ~ pleje, plejet
+
+=== unit home | At home | Rooms, furniture and chores.
+
+--- lesson da-a2-rooms | Rooms | 7
+note:
+**Der er** means there is and there are. **Lille** never changes: **et lille hus**, **huset er lille**; the plural is **små**.
+words:
+køkkenet = the kitchen | kitchen
+stuen = the living room | living room
+soveværelset = the bedroom | bedroom
+spisestuen = the dining room | dining room
+badeværelset = the bathroom | bathroom
+haven = the garden | garden
+døren = the door | door
+vinduet = the window | window
+trappen = the stairs | the staircase
+en lejlighed = flat | apartment | a flat
+ovenpå = upstairs | up there
+nedenunder = downstairs | down there
+sentences:
+Der er to soveværelser ovenpå. = There are two bedrooms upstairs.
+Køkkenet er nedenunder. = The kitchen is downstairs.
+Min lejlighed er lille. = My flat is small. | My apartment is small.
+Luk vinduet op, tak. = Open the window, please.
+Er der et toilet her? = Is there a toilet here? | Is there a bathroom here?
+Stuen er meget stor. = The living room is very big.
+gaps:
+Der [er] tre døre. = There are three doors. ~ være, været
+Haven er [lille]. = The garden is small. ~ små, lilla
+Husene er [små]. = The houses are small. ~ lille, smal
+
+--- lesson da-a2-furniture | Furniture | 7
+note:
+Things **står** (stand), **ligger** (lie) or **hænger** (hang).
+
+**På** on, **under** under, **ved siden af** next to, **foran** in front of, **bagved** behind.
+words:
+et bord = table | a table
+en stol = chair | a chair
+en seng = bed | a bed
+en sofa = sofa | couch | a sofa
+et skab = cupboard | a cupboard
+en lampe = lamp | a lamp
+et køleskab = fridge | a fridge | refrigerator
+på = on
+under = under | underneath
+ved siden af = next to | beside
+foran = in front of
+bagved = behind
+sentences:
+Katten ligger under bordet. = The cat is under the table. | The cat is lying under the table.
+Lampen står på skabet. = The lamp is on the cupboard.
+Stolen står ved siden af sengen. = The chair is next to the bed. | The chair is beside the bed.
+Der er mælk i køleskabet. = There is milk in the fridge.
+Hunden sover bagved sofaen. = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+Der står ingenting foran døren. = There is nothing in front of the door.
+gaps:
+Bogen [ligger] på bordet. = The book is on the table. ~ står, sidder
+Katten er [under] stolen. = The cat is under the chair. ~ over, bagud
+Der er mælk [i] køleskabet. = There is milk in the fridge. ~ på, til
+
+--- lesson da-a2-chores | Chores | 7
+note:
+**Skal** often means must, and **er nødt til at** means have to. Careful: **må** means may.
+words:
+at gøre rent = to clean | to tidy | clean
+at vaske tøj = to do laundry | to wash clothes
+at lave mad = to cook | cook
+at stryge = to iron | iron
+skraldet = the rubbish | the trash | the garbage
+tøjet = the clothes | clothes
+opvasken = the dishes | the washing-up
+jeg er nødt til = I must | I have to
+man skal = one must | you have to
+at hjælpe = to help | help
+gulvet = the floor | floor
+beskidt = dirty
+sentences:
+Jeg er nødt til at gøre rent i køkkenet. = I have to clean the kitchen. | I must clean the kitchen.
+Kan du hjælpe mig med opvasken? = Can you help me with the dishes?
+Man skal tage skraldet ud. = The rubbish has to be taken out. | You have to take out the trash.
+Min far laver rigtig god mad. = My father cooks very well. | My dad cooks very well.
+Gulvet er beskidt. = The floor is dirty.
+Om søndagen vasker jeg tøjet. = On Sundays I wash the clothes. | I do the laundry on Sundays.
+gaps:
+Jeg skal [gøre] rent. = I have to clean. ~ gør, gjorde
+Kan du hjælpe [mig]? = Can you help me? ~ jeg, min
+Gulvene er [beskidte]. = The floors are dirty. ~ beskidt, beskid
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson da-a2-clothes | Clothes | 7
+note:
+**Have på** means to wear: **hun har en kjole på**.
+words:
+en skjorte = shirt | a shirt
+en t-shirt = t-shirt | a t-shirt
+bukser = trousers | pants
+en nederdel = skirt | a skirt
+en kjole = dress | a dress
+sko = shoes
+en jakke = jacket | a jacket
+en hue = hat | cap | a hat
+en trøje = sweater | jumper | a sweater
+at have på = to wear | wear
+at prøve = to try on | to try | try on
+størrelse = size
+sentences:
+Hun har en flot kjole på. = She is wearing a nice dress. | She's wearing a pretty dress.
+Må jeg prøve den her trøje? = May I try on this sweater? | Can I try this jumper on?
+Jeg har brug for en ny jakke. = I need a new jacket.
+Hvilken størrelse har du? = What size are you? | What size do you have?
+De her sko er meget behagelige. = These shoes are very comfortable.
+Bukserne er for lange. = The trousers are too long. | The pants are too long.
+gaps:
+Skoene [er] dyre. = The shoes are expensive. ~ være, været
+Jeg har brug for [en] ny hue. = I need a new hat. ~ et, det
+[Disse] sko er fine. = These shoes are nice. ~ Denne, Dette
+
+--- lesson da-a2-colours | Colours | 6
+note:
+Colours agree: **rød, rødt, røde**.
+words:
+rød = red
+blå = blue
+grøn = green
+gul = yellow
+sort = black
+hvid = white
+grå = grey | gray
+brun = brown
+orange = orange
+lyserød = pink
+flot = nice | pretty | fine
+grim = ugly
+sentences:
+Kjolen er rød. = The dress is red.
+Jeg vil have de sorte sko. = I want the black shoes. | I would like the black shoes.
+Min yndlingsfarve er grøn. = My favourite colour is green. | My favorite color is green.
+Himlen er blå. = The sky is blue.
+Jeg kan ikke lide den grå jakke. = I don't like the grey jacket. | I do not like the gray jacket.
+Sikke en flot nederdel! = What a nice skirt! | What a pretty skirt!
+gaps:
+Huset er [rødt]. = The house is red. ~ rød, røde
+Skoene er [sorte]. = The shoes are black. ~ sort, sortt
+Kjolen er [hvid]. = The dress is white. ~ hvidt, hvide
+
+--- lesson da-a2-paying | At the shop | 7
+note:
+**Denne** (this) goes with en-words, **dette** with et-words, **disse** with plurals. In speech, **den her** and **det her** are more common.
+words:
+en butik = shop | store | a shop
+prisen = the price | price
+dyr = expensive
+billig = cheap | inexpensive
+et betalingskort = bank card | a debit card
+kontanter = cash
+byttepengene = the change | change
+en pose = bag | a bag
+kvitteringen = the receipt | receipt
+at lede efter = to look for | to search for
+at betale = to pay | pay
+for dyr = too expensive
+sentences:
+Det er for dyrt. = That is too expensive. | It's too expensive.
+Tager I kort? = Do you take cards? | Do you accept cards?
+Jeg betaler kontant. = I am paying in cash. | I'm paying cash. | I pay in cash.
+Jeg leder efter en billig skjorte. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+Kan jeg få kvitteringen? = Can I have the receipt? | May I have the receipt?
+Her er dine byttepenge. = Here is your change.
+gaps:
+Jeg leder [efter] en jakke. = I am looking for a jacket. ~ for, til
+[Denne] taske er dyr. = This bag is expensive. ~ Dette, Disse
+[Dette] hus er gammelt. = This house is old. ~ Denne, Disse
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson da-a2-market | At the market | 7
+note:
+After amounts, name the food directly: **et kilo æbler**.
+words:
+et æble = apple | an apple
+en citron = lemon | a lemon
+en banan = banana | a banana
+en tomat = tomato | a tomato
+kartofler = potatoes | potato
+et løg = onion | an onion
+et æg = egg | an egg
+kød = meat
+ris = rice
+et kilo = kilo | a kilo
+en liter = litre | a litre | liter
+frisk = fresh
+sentences:
+Et kilo æbler, tak. = A kilo of apples, please.
+Æggene er friske. = The eggs are fresh.
+Jeg har brug for løg og tomater. = I need onions and tomatoes.
+Hvad bliver det i alt? = How much is it altogether? | What does it come to?
+Jeg spiser ikke kød. = I don't eat meat. | I do not eat meat.
+Jeg køber en liter mælk. = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+Æggene er [friske]. = The eggs are fresh. ~ frisk, friskt
+Jeg køber [et] æble. = I buy an apple. ~ en, den
+Jeg [køber] en citron. = I am buying a lemon. ~ købe, købt
+
+--- lesson da-a2-restaurant | At a restaurant | 7
+note:
+**Forret** is the starter, **hovedret** the main course, **dessert** dessert.
+words:
+en restaurant = restaurant | a restaurant
+tjeneren = the waiter | waiter
+menukortet = the menu | menu
+suppe = soup
+salat = salad | lettuce
+dessert = dessert
+en bordbestilling = reservation | booking | a booking
+drikkepenge = tip
+til mig = for me | to me
+god = tasty | good | delicious
+salt = salty | salt
+sur = sour
+sentences:
+Jeg har bestilt bord til to. = I have a reservation for two. | I have a booking for two.
+Kan jeg få menukortet? = Can I have the menu? | May I have the menu?
+Suppen til mig, tak. = The soup for me, please.
+Til dessert vil jeg have is. = For dessert I want ice cream. | I would like ice cream for dessert.
+Det her er virkelig lækkert. = This is really tasty. | This is really delicious.
+Suppen er for salt. = The soup is too salty.
+gaps:
+Jeg har [en] bordbestilling. = I have a booking. ~ et, det
+Kan jeg [få] menukortet? = Can I have the menu? ~ får, fået
+Suppen er [god]. = The soup is tasty. ~ godt, gode
+
+--- lesson da-a2-tastes | Likes and tastes | 7
+note:
+**Jeg elsker** means I love. **Hellere** means rather, and **helst** most of all.
+words:
+jeg elsker = I love
+hellere = rather | preferably
+at hade = to hate | hate
+chokolade = chocolate
+is = ice cream
+sukker = sugar
+saltet = the salt
+stærk = spicy | strong | hot
+bitter = bitter
+at smage = to taste | taste
+maden = the food | food
+smagen = the taste | the flavour
+sentences:
+Jeg elsker chokolade. = I love chocolate.
+Jeg spiser hellere fisk end kød. = I would rather eat fish than meat. | I prefer eating fish to meat.
+Vil du smage på sovsen? = Do you want to taste the sauce? | Would you like to try the sauce?
+Indisk mad er stærk. = Indian food is spicy.
+Jeg har ikke sukker i kaffen. = I don't have sugar in my coffee. | I don't take sugar in my coffee.
+Den her is smager mærkeligt. = This ice cream tastes strange. | This ice cream tastes funny.
+gaps:
+Jeg [elsker] is. = I love ice cream. ~ elske, elsket
+Jeg drikker [hellere] te. = I prefer to drink tea. ~ heller, hel
+Sovsen er [stærk]. = The sauce is spicy. ~ stærkt, stærke
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson da-a2-body | The body | 7
+note:
+To say something hurts: **jeg har ondt i hovedet**.
+words:
+hovedet = the head | head
+hånden = the hand | hand
+foden = the foot | foot
+armen = the arm | arm
+benet = the leg | leg | bone
+øjet = the eye | eye
+munden = the mouth | mouth
+tanden = the tooth | tooth
+ryggen = the back | back
+maven = the stomach | stomach | tummy
+jeg har ondt i = my ... hurts | I have a pain in
+kroppen = the body | body
+sentences:
+Jeg har ondt i hovedet. = My head hurts. | I have a headache.
+Mine fødder gør ondt. = My feet hurt.
+Jeg har grønne øjne. = I have green eyes.
+Jeg har meget ondt i ryggen. = My back hurts a lot.
+Vask hænderne, før du spiser. = Wash your hands before you eat. | Wash your hands before eating.
+Barnet har ondt i maven. = The child has a stomach ache. | The child's tummy hurts.
+gaps:
+Jeg har ondt [i] ryggen. = My back hurts. ~ på, til
+Min arm [gør] ondt. = My arm hurts. ~ gøre, gjort
+Jeg [har] ondt i maven. = My stomach hurts. ~ er, have
+
+--- lesson da-a2-ill | Feeling ill | 7
+note:
+**Jeg er forkølet** means I have a cold. **Jeg fryser** means I am cold.
+words:
+syg = ill | sick
+feber = fever
+hoste = cough | a cough
+forkølet = having a cold
+træt = tired
+bedre = better
+værre = worse
+jeg fryser = I am cold | I'm freezing
+jeg har det varmt = I am warm | I'm hot
+sulten = hungry
+tørstig = thirsty
+rask = healthy | well
+sentences:
+Jeg er syg. = I am ill. | I'm sick.
+Jeg har feber og hoste. = I have a fever and a cough. | I've got a fever and a cough.
+I dag har jeg det bedre. = I feel better today. | Today I feel better.
+Hun er meget træt. = She is very tired.
+Er du tørstig? = Are you thirsty?
+Jeg bliver hjemme, fordi jeg er forkølet. = I am staying at home because I have a cold. | I'm staying home because I have a cold.
+gaps:
+Jeg [er] syg. = I am ill. ~ har, være
+Han [har] feber. = He has a fever. ~ er, have
+Vi er [sultne]. = We are hungry. ~ sulten, sultent
+
+--- lesson da-a2-doctor | At the doctor | 7
+note:
+In Denmark you start with your own GP, your **egen læge**.
+words:
+lægen = the doctor | doctor
+apoteket = the pharmacy | pharmacy | the chemist
+recepten = the prescription | prescription
+en pille = pill | tablet | a pill
+hospitalet = the hospital | hospital
+en tid = appointment | time | an appointment
+helbredet = health | the health
+du skal = you must | you have to
+at hvile ordentligt = rest properly | get proper rest
+siden i går = since yesterday
+to gange om dagen = twice a day
+et nødstilfælde = emergency | an emergency
+sentences:
+Jeg vil gerne bestille tid hos lægen. = I want to book an appointment with the doctor.
+Hvor ligger det nærmeste apotek? = Where is the nearest pharmacy? | Where's the closest chemist?
+Tag den her pille to gange om dagen. = Take this pill twice a day. | Take this tablet twice a day.
+Jeg har haft det dårligt siden i går. = I have felt ill since yesterday. | I've felt bad since yesterday.
+Du skal hvile dig og drikke meget vand. = You must rest and drink lots of water. | You have to rest and drink plenty of water.
+Det er et nødstilfælde. = It is an emergency. | It's an emergency.
+gaps:
+Jeg vil bestille [en] tid. = I want to book an appointment. ~ et, det
+Jeg har været syg [siden] i går. = I have been ill since yesterday. ~ for, i
+Du skal [drikke] vand. = You have to drink water. ~ drikker, drak
+
+=== unit past | Talking about the past | What you did.
+
+--- lesson da-a2-did | What I did | 8
+note:
+Many verbs add **-ede** in the past: **jeg arbejdede**. Others add **-te**: **jeg købte**.
+words:
+i går = yesterday
+i går aftes = last night | yesterday evening
+i sidste uge = last week
+sidste år = last year
+jeg arbejdede = I worked
+jeg købte = I bought
+jeg lavede mad = I cooked
+jeg spillede = I played
+jeg studerede = I studied
+jeg kiggede = I watched | I looked
+jeg ringede = I called | I phoned
+jeg boede = I lived
+sentences:
+I går arbejdede jeg meget. = Yesterday I worked a lot. | I worked a lot yesterday.
+I går aftes ringede jeg til min mor. = Last night I called my mum. | I phoned my mother last night.
+Sidste år boede jeg i Esbjerg. = Last year I lived in Esbjerg.
+Jeg købte en gave til dig. = I bought a present for you. | I bought you a gift.
+Studerede du i går aftes? = Did you study last night?
+I sidste uge spillede vi fodbold. = Last week we played football. | We played soccer last week.
+gaps:
+I går [købte] jeg brød. = Yesterday I bought bread. ~ køber, købe
+De [arbejdede] i lørdags. = They worked on Saturday. ~ arbejder, arbejde
+Du [lavede] god mad. = You cooked good food. ~ laver, lave
+
+--- lesson da-a2-irregular | Strong past forms | 8
+note:
+Learn these: **spiste** (ate), **drak**, **så**, **tog**, **skrev**, **sov**, **fik**.
+words:
+jeg spiste = I ate
+jeg drak = I drank
+jeg så = I saw
+jeg tog = I took
+jeg skrev = I wrote
+jeg sov = I slept
+jeg fik = I got | I was given
+jeg forstod = I understood
+jeg fandt = I found
+jeg sagde = I said
+pludselig = suddenly
+da = then | when
+sentences:
+Jeg så en god film. = I saw a good film. | I watched a good movie.
+Vi spiste pizza. = We ate pizza.
+Jeg forstod ikke spørgsmålet. = I didn't understand the question. | I did not understand the question.
+Sov du godt? = Did you sleep well?
+Jeg skrev et brev til min mormor. = I wrote a letter to my grandmother. | I wrote a letter to my grandma.
+Pludselig fandt jeg nøglen. = Suddenly I found the key.
+gaps:
+Jeg [spiste] brød. = I ate bread. ~ spiser, spist
+Han [drak] te. = He drank tea. ~ drikker, drukket
+[Så] du filmen? = Did you see the film? ~ Se, Set
+
+--- lesson da-a2-wentwas | Going and being | 8
+note:
+**Var** is was and were, **havde** is had, **gik** is went on foot and **rejste** travelled.
+words:
+jeg gik = I went | I walked
+jeg rejste = I travelled | I went
+jeg kom = I came
+jeg blev = I stayed | I became
+jeg var = I was
+jeg havde = I had
+jeg er født = I was born
+jeg ankom = I arrived
+ferien = the holiday | the vacation
+sjov = fun | funny
+hele dagen = all day | the whole day
+det var = it was
+sentences:
+I lørdags gik jeg på museum. = On Saturday I went to the museum. | I went to a museum on Saturday.
+Festen var meget sjov. = The party was a lot of fun. | The party was very fun.
+Vi ankom sent. = We arrived late.
+Jeg blev hjemme hele dagen. = I stayed at home all day.
+Jeg havde meget at lave. = I had a lot to do.
+Hvor rejste du hen i ferien? = Where did you go on holiday? | Where did you travel on vacation?
+gaps:
+Vi [rejste] til Sverige. = We went to Sweden. ~ rejser, rejse
+Hun [var] syg i går. = She was ill yesterday. ~ er, være
+Jeg [havde] en hund før. = I had a dog before. ~ har, have
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson da-a2-station | At the station | 7
+note:
+A return ticket is **en returbillet**.
+words:
+lufthavnen = the airport | airport
+flyet = the plane | the airplane
+perronen = the platform | platform
+bagagen = the luggage | the baggage
+en kuffert = suitcase | a suitcase
+passet = the passport | passport
+køreplanen = the timetable | the schedule
+en forsinkelse = delay | a delay
+en returbillet = return | round trip | a return ticket
+at afgå = to depart | to leave | depart
+at ankomme = to arrive | arrive
+at skifte tog = to change trains | change trains
+sentences:
+Hvornår ankommer toget? = What time does the train arrive? | When does the train arrive?
+En returbillet, tak. = A return ticket, please. | A round-trip ticket, please.
+Min kuffert er meget tung. = My suitcase is very heavy.
+Toget er forsinket. = The train is delayed. | The train is late.
+Jeg har mistet mit pas. = I have lost my passport. | I've lost my passport.
+Skal jeg skifte tog? = Do I have to change trains? | Do I need to change?
+gaps:
+Toget [kører] klokken otte. = The train leaves at eight. ~ køre, kørt
+Jeg har mistet [mit] pas. = I have lost my passport. ~ min, mine
+Skal jeg [skifte]? = Do I have to change? ~ skifter, skiftede
+
+--- lesson da-a2-hotel | At the hotel | 7
+note:
+**Inkluderet** means included.
+words:
+et værelse = room | a room
+nøglen = the key | key
+receptionen = the reception | reception
+bruseren = the shower | shower
+et håndklæde = towel | a towel
+inkluderet = is included | included
+en nat = night | a night
+et dobbeltværelse = double room | a double room
+et enkeltværelse = single room | a single room
+at bestille = to book | to reserve | book
+jeg vil gerne = I would like to
+ledig = free | available | vacant
+sentences:
+Jeg vil gerne bestille et dobbeltværelse. = I would like to book a double room. | I'd like to book a double room.
+Er morgenmaden inkluderet? = Is breakfast included?
+Her er din nøgle. = Here is your key. | Here's your key.
+Der er ingen håndklæder på badeværelset. = There are no towels in the bathroom.
+Vi bliver i tre nætter. = We are staying three nights. | We're staying for three nights.
+Har I et ledigt værelse? = Do you have a free room? | Do you have a room available?
+gaps:
+Jeg vil bestille [et] værelse. = I want to book a room. ~ en, den
+Her er [din] nøgle. = Here is your key. ~ dit, du
+Der er [ingen] håndklæder. = There are no towels. ~ intet, ikke
+
+--- lesson da-a2-directions | Directions | 7
+note:
+The command is often just the stem: **gå, drej, tag**.
+words:
+ligeud = straight ahead | straight on
+hjørnet = the corner | corner
+gaden = the street | street
+torvet = the square | square
+lyskrydset = the traffic light | the traffic lights
+broen = the bridge | bridge
+gå = go | walk
+drej = turn
+gå over = cross | go over
+et kort = map | a map
+jeg er faret vild = I am lost | I have got lost
+ti minutter væk = ten minutes away
+sentences:
+Gå ligeud. = Go straight ahead. | Walk straight on.
+Drej til venstre ved hjørnet. = Turn left at the corner.
+Gå over broen. = Go over the bridge. | Cross the bridge.
+Jeg er faret vild. Har du et kort? = I am lost. Do you have a map? | I've got lost. Have you got a map?
+Torvet ligger ti minutter væk. = The square is ten minutes away.
+Drej til højre ved lyskrydset. = Turn right at the traffic light. | Turn right at the traffic lights.
+gaps:
+[Drej] til højre. = Turn right. ~ Drejer, Drejede
+Gå [ligeud]. = Go straight ahead. ~ lige, ude
+Tag [den] første gade. = Take the first street. ~ det, de
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson da-a2-jobs | Jobs | 7
+note:
+With jobs, there is no article: **jeg er lærer**.
+words:
+en lærer = teacher | a teacher
+en sygeplejerske = nurse | a nurse
+en ingeniør = engineer | an engineer
+en kok = cook | chef | a chef
+en advokat = lawyer | a lawyer
+en politibetjent = police officer | police | a policeman
+en studerende = student | a student
+chefen = the boss | boss
+et firma = company | firm | a company
+et kontor = office | an office
+lønnen = the salary | the pay
+et erhverv = profession | job | occupation
+sentences:
+Jeg er ingeniør. = I am an engineer. | I'm an engineer.
+Min chef er meget flink. = My boss is very nice. | My boss is very pleasant.
+Hvad arbejder du med? = What do you do for a living? | What do you work with?
+Jeg arbejder på et kontor. = I work in an office.
+Firmaet søger en kok. = The company is looking for a cook.
+Lønnen er ikke så høj. = The salary is not very high. | The pay isn't that high.
+gaps:
+Jeg er [lærer]. = I am a teacher. ~ læreren, lærerens
+Jeg arbejder på [et] kontor. = I work in an office. ~ en, den
+Firmaet [søger] en kok. = The company is looking for a cook. ~ søge, søgt
+
+--- lesson da-a2-office | At the office | 7
+note:
+**Jeg er ved at** + verb shows what is happening now. **Jeg har lige** means I have just.
+words:
+en e-mail = email | an email
+en computer = computer | a computer
+et møde = meeting | a meeting
+rapporten = the report | report
+en samtale = call | conversation | a call
+optaget = busy | occupied
+jeg er ved at = I am in the middle of | I'm busy
+jeg har lige = I have just
+at sende = to send | send
+at afslutte = to finish | to end | finish
+at begynde = to start | to begin | start
+i morgen tidlig = early tomorrow | tomorrow morning
+sentences:
+Jeg har et møde klokken ti. = I have a meeting at ten. | I have a meeting at ten o'clock.
+Jeg er ved at skrive en rapport. = I am writing a report. | I'm writing a report.
+Jeg har lige sendt e-mailen. = I have just sent the email. | I just sent the email.
+Min computer virker ikke. = My computer does not work. | My computer isn't working.
+Jeg er optaget lige nu. = I am busy right now. | I'm busy at the moment.
+I morgen afslutter vi projektet. = Tomorrow we are finishing the project. | We'll finish the project tomorrow.
+gaps:
+Jeg er [lige] kommet. = I have just arrived. ~ om, at
+Vi [begynder] klokken ni. = We start at nine. ~ begynde, begyndt
+Jeg har [et] møde. = I have a meeting. ~ en, den
+
+--- lesson da-a2-study | School and study | 7
+note:
+**Vide** is to know a fact; **kende** is to know a person.
+words:
+skolen = the school | school
+universitetet = the university | university
+en prøve = test | exam | a test
+lektierne = the homework | homework
+en bog = book | a book
+et hæfte = notebook | a notebook
+en kuglepen = pen | a pen
+et spørgsmål = question | a question
+et svar = answer | an answer
+at vide = to know | know
+at kende = to know | to feel | to be acquainted with
+at bestå = to pass | pass
+sentences:
+Jeg har en prøve i morgen. = I have a test tomorrow. | I've got an exam tomorrow.
+Har du lavet lektierne? = Have you done your homework? | Did you do your homework?
+Jeg ved ikke svaret. = I don't know the answer.
+Jeg kender din lærer. = I know your teacher.
+Jeg studerer på universitetet. = I study at university. | I'm studying at the university.
+Jeg vil bestå prøven. = I want to pass the test. | I want to pass the exam.
+gaps:
+Jeg [ved] det ikke. = I don't know. ~ kender, vide
+Jeg [kender] Elsa. = I know Elsa. ~ ved, kende
+Jeg vil [lære] at svømme. = I want to learn to swim. ~ lærer, lært
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson da-a2-weather | The weather | 7
+note:
+**Det regner**, **det sner**, **det blæser**. Danes talk about the weather a lot.
+words:
+vejret = the weather | weather
+solen skinner = the sun is shining | it is sunny
+det er koldt = it is cold | it's cold
+det er varmt = it is warm | it is hot | it's hot
+det blæser = it is windy | it's windy
+det regner = it is raining | it rains
+det sner = it is snowing | it snows
+en sky = cloud | a cloud
+regnen = the rain | rain
+sneen = the snow | snow
+en paraply = umbrella | an umbrella
+en grad = degree | a degree
+sentences:
+I dag er det meget varmt. = It is very hot today. | It's really warm today.
+I morgen kommer det til at regne. = It is going to rain tomorrow. | It will rain tomorrow.
+Tag en paraply med, det regner. = Take an umbrella, it's raining.
+Om vinteren sner det ofte. = In winter it often snows.
+Det er tyve grader. = It is twenty degrees. | It's twenty degrees.
+Jeg kan ikke lide, når det blæser. = I don't like it when it is windy.
+gaps:
+Det [er] koldt. = It is cold. ~ har, blive
+I dag [regner] det meget. = It is raining a lot today. ~ regn, regne
+Det [sner] udenfor. = It is snowing outside. ~ sne, sneet
+
+--- lesson da-a2-seasons | Months and seasons | 7
+note:
+Use **om** for seasons in general (**om sommeren**) and **i** for months (**i juli**).
+words:
+foråret = spring | the spring
+sommeren = summer | the summer
+efteråret = autumn | fall
+vinteren = winter | the winter
+januar = January
+marts = March
+maj = May
+juli = July
+september = September
+december = December
+en fødselsdag = birthday | a birthday
+en dato = date | a date
+sentences:
+Min fødselsdag er i juli. = My birthday is in July.
+Om sommeren tager vi til havet. = In summer we go to the sea.
+I dag er det den tredje maj. = Today is the third of May. | Today is May the third.
+Om efteråret falder bladene. = The leaves fall in autumn. | In the autumn the leaves fall.
+Hvornår har du fødselsdag? = When is your birthday?
+Foråret er min yndlingsårstid. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+Det er varmt [om] sommeren. = It is hot in summer. ~ til, af
+Jeg har fødselsdag [i] marts. = My birthday is in March. ~ på, til
+Hvornår [har] du fødselsdag? = When is your birthday? ~ have, haft
+
+--- lesson da-a2-nature | Nature and animals | 7
+note:
+To compare, add **-ere** and use **end**: **koldere end**. Some change: **stor → større**.
+words:
+et bjerg = mountain | a mountain
+en flod = river | a river
+havet = the sea | sea
+en skov = forest | wood | a forest
+et træ = tree | a tree
+en blomst = flower | a flower
+en hest = horse | a horse
+en fugl = bird | a bird
+en ko = cow | a cow
+en sø = lake | a lake
+større end = bigger than | larger than
+mindre end = smaller than
+sentences:
+Floden er længere end søen. = The river is longer than the lake.
+Jeg kan godt lide at gå tur i skoven. = I like walking in the forest. | I like to walk in the woods.
+Der er mange fugle i træet. = There are many birds in the tree.
+Hesten er større end hunden. = The horse is bigger than the dog.
+Den her blomst er meget smuk. = This flower is very beautiful. | This flower is very pretty.
+Havet er ikke så koldt som søen. = The sea is not as cold as the lake.
+gaps:
+Havet er større [end] søen. = The sea is bigger than the lake. ~ som, af
+Det er [en] blomst. = That is a flower. ~ et, det
+Bjerget er [højere] end huset. = The mountain is higher than the house. ~ høj, højest

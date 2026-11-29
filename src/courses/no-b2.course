@@ -1,0 +1,361 @@
+# Norwegian B2. Adds units to no.course.
+
+=== placement
+? "Huset selges" means…
+- The house sold.
+* The house is being sold.
+- The house must sell.
+- They are at the house.
+unit: passive
+why: The -s ending makes the passive.
+? Choose the right word: "Hvis jeg hadde visst det, ___ jeg blitt."
+- skal
+* hadde
+- har
+- blir
+unit: hypothetical
+why: Hadde blitt is "would have stayed".
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson no-b2-passive | It is being done | 9
+note:
+Add **-s** for the passive, or use **bli** + past participle: **huset bygges**, **huset ble bygd**. **Av** means by.
+words:
+det sies at = it is said that
+ble bygd = was built
+selges = is sold
+designet = designed
+oppfunnet = invented
+undersøkt = investigated | researched
+gjennom = through | by means of
+regjeringen = the government | government
+en lov = law | a law
+å innføre = to introduce | introduce
+et tiltak = measure | a measure
+en oppfinnelse = invention | an invention
+sentences:
+Museet pusses opp i år. = The museum is being renovated this year.
+Dette huset ble bygd i 1900. = This house was built in 1900.
+Den nye loven innføres neste år. = The new law will be introduced next year. | The new law is being introduced next year.
+Det sies at han skal slutte. = It is said that he is going to quit. | People say he is leaving.
+Brua ble tegnet av en nordmann. = The bridge was designed by a Norwegian.
+Tiltaket diskuteres fortsatt. = The measure is still being discussed.
+gaps:
+Huset [selges] nå. = The house is being sold now. ~ selge, solgte
+Sykkelen ble reparert [av] pappaen min. = The bike was repaired by my father. ~ fra, med
+Brua [ble] bygd i fjor. = The bridge was built last year. ~ blir, bli
+
+--- lesson no-b2-relative | The one who | 9
+note:
+**Som** means who, which and that. **Hvis** can mean whose, but people usually say **som har**. A preposition goes to the end.
+words:
+den som = the one who | whoever
+alt som = everything that
+noe som = which | something that
+som har = who has | whose | that has
+noen som = someone who
+ingenting som = nothing that
+naboen = the neighbour | the neighbor
+en kollega = colleague | a colleague
+et emne = subject | topic | a subject
+å diskutere = to discuss | discuss
+tydeligvis = apparently
+i mellomtiden = meanwhile | in the meantime
+sentences:
+Kvinnen som står der, er kollegaen min. = The woman who is standing there is my colleague.
+Boka som jeg leser, er spennende. = The book I'm reading is exciting. | The book that I am reading is exciting.
+Det er alt jeg vet. = That is all I know. | That's everything I know.
+Mannen som jeg jobber med, er hyggelig. = The man I work with is nice.
+Emnet som vi snakker om, er vanskelig. = The subject we are talking about is difficult.
+Jeg leter etter noen som snakker japansk. = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+Barnet [som] leker, er kusinen min. = The child who is playing is my cousin. ~ hvem, hvis
+Mannen [som] har en rød bil, bor her. = The man whose car is red lives here. ~ hvem, hva
+Alt [som] han sier, stemmer. = Everything he says is right. ~ at, hvem
+
+--- lesson no-b2-process | How things are made | 9
+note:
+Process texts often use the **-s** passive: **melken varmes**.
+words:
+produksjonen = the production | production
+en råvare = raw material | a raw material
+en fabrikk = factory | a factory
+å bearbeide = to process | process
+å transportere = to transport | transport
+deretter = after that | subsequently
+til sist = finally | lastly
+kvaliteten = the quality | quality
+å kontrollere = to check | to inspect | check
+forbrukeren = the consumer | consumer
+å levere = to deliver | deliver
+et produkt = product | a product
+sentences:
+Først transporteres råvarene. = First the raw materials are transported.
+Deretter bearbeides de på fabrikken. = Next they are processed in the factory.
+Kvaliteten kontrolleres nøye. = The quality is carefully checked.
+Til sist leveres produktene. = Finally the products are delivered.
+Forbrukeren betaler prisen. = The consumer pays the price.
+Hvordan lages ost? = How is cheese made?
+gaps:
+Pakkene [leveres] i morgen. = The parcels will be delivered tomorrow. ~ leverer, levere
+Hvordan [lages] dette? = How is this made? ~ lage, lagde
+Eplene [vaskes] først. = The apples are washed first. ~ vaske, vasket
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson no-b2-regret | If only | 9
+note:
+Unreal past: **hvis jeg hadde visst det, hadde jeg blitt**. **Hvis bare jeg hadde** means if only I had.
+words:
+hvis bare jeg hadde = if only I had
+å angre = to regret | regret
+å ta feil = to be mistaken | to make a mistake
+ellers = otherwise | or else
+avgjørelsen = the decision | decision
+et valg = choice | election | a choice
+i etterkant = in hindsight | afterwards
+å forhindre = to prevent | prevent
+en anledning = opportunity | occasion | an opportunity
+å tvile = to doubt | doubt
+konsekvensene = the consequences
+på forhånd = in advance
+sentences:
+Hvis jeg hadde visst det, hadde jeg blitt. = If I had known that, I would have stayed.
+Hvis bare jeg hadde hørt etter! = If only I had listened!
+Jeg angrer på avgjørelsen min. = I regret my decision.
+I etterkant var det et godt valg. = In hindsight it was a good choice.
+Vi kunne ha forhindret problemet. = We could have prevented the problem.
+Du burde ha ringt meg tidligere. = You should have called me earlier. | You should have phoned me sooner.
+gaps:
+Hvis bare jeg [hadde] visst det! = If only I had known! ~ har, ha
+Jeg [angrer] på det. = I regret it. ~ angre, angret på
+Du burde [ha] ringt. = You should have called. ~ har, hadde
+
+--- lesson no-b2-guess | Probably and perhaps | 9
+note:
+**Nok** and **vel** give a guess: **han er nok syk**. **Visstnok** means is said to.
+words:
+det virker som = it seems as if | it looks like
+det viser seg at = it turns out that
+antakelig = presumably | probably
+åpenbart = obviously | evidently
+det er sannsynlig at = it is likely that
+å utelukke = to rule out | to exclude
+å anta = to assume | to suppose
+et inntrykk = impression | an impression
+å vite sikkert = to know for sure
+visstnok = reportedly | it is said
+usannsynlig = unlikely
+eventuelt = possibly
+sentences:
+Han sitter nok fast i trafikken. = He is probably stuck in traffic. | He's probably stuck in traffic.
+Det ser ut som det skal begynne å regne. = It looks as if it is going to rain. | It looks like it's going to rain.
+Det viser seg at hun hadde rett. = It turns out that she was right.
+Jeg har inntrykk av at han er trøtt. = I have the impression that he is tired.
+Vi kan ikke utelukke noe. = We can't rule anything out. | We cannot exclude anything.
+Det virker veldig usannsynlig. = That seems very unlikely.
+gaps:
+Det [viser] seg at det er sant. = It turns out to be true. ~ vise, vist
+Det er sannsynlig [at] han kommer. = He is likely to come. ~ om, for
+Hun er [nok] hjemme. = She is probably at home. ~ nøye, nå
+
+--- lesson no-b2-reported | He said that | 9
+note:
+In reported speech the tense steps back: **han sa at han var trøtt**. **Om** means whether.
+words:
+han sa at = he said that
+hun spurte om = she asked whether | she asked if
+å påstå = to claim | to assert | claim
+å innrømme = to admit | to confess | admit
+å nekte for = to deny | deny
+å forklare = to explain | explain
+å advare = to warn | warn
+en uttalelse = statement | a statement
+ifølge ham = according to him
+en kilde = source | spring | a source
+et rykte = rumour | rumor | reputation
+en melding = message | announcement | a message
+sentences:
+Han sa at han var trøtt. = He said that he was tired. | He said he was tired.
+Hun spurte om jeg ville bli med. = She asked if I wanted to come along. | She asked whether I wanted to come.
+Ministeren avviser ryktet. = The minister denies the rumour. | The minister denies the rumor.
+Han innrømmet at han hadde tatt feil. = He admitted that he had been wrong.
+Kan du forklare hva som har skjedd? = Can you explain what has happened? | Can you explain what happened?
+Politiet advarer mot glatte veier. = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+Hun spurte [om] jeg hadde tid. = She asked if I had time. ~ at, hvilken
+Han sa [at] han skulle komme. = He said he would come. ~ hva, som
+Jeg har [forklart] det. = I have explained it. ~ forklare, forklarte
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson no-b2-argue | Making an argument | 9
+note:
+Linking words: **på den ene siden … på den andre siden**, **dessuten**, **derimot**.
+words:
+på den ene siden = on the one hand
+på den andre siden = on the other hand
+dessuten = moreover | besides | in addition
+derimot = on the other hand | by contrast
+til tross for det = despite that | nevertheless
+et argument = argument | an argument
+et standpunkt = position | point of view
+en fordel = advantage | an advantage
+en ulempe = disadvantage | drawback | a disadvantage
+å overbevise = to convince | to persuade | convince
+å konkludere = to conclude | conclude
+en debatt = debate | a debate
+sentences:
+På den ene siden er det praktisk, på den andre siden dyrt. = On the one hand it is practical, on the other hand expensive.
+Dessuten tar det lang tid. = Moreover, it takes a long time. | Besides, it takes a long time.
+Det argumentet overbeviser meg ikke. = That argument does not convince me. | That argument doesn't convince me.
+Jeg forstår standpunktet ditt. = I understand your position. | I understand your point of view.
+Hver fordel har også en ulempe. = Every advantage also has a disadvantage.
+Vi kan konkludere med at det virker. = We can conclude that it works.
+gaps:
+På den ene [siden] er det bra. = On the one hand it's good. ~ side, sidene
+[Dessuten] er det sent. = Besides, it's late. ~ Dessverre, Uten
+Han har [overbevist] meg. = He has convinced me. ~ overbevise, overbeviste
+
+--- lesson no-b2-worklife | Work life | 9
+note:
+Norwegian work emails are informal: **Hei Anna!** and **Med vennlig hilsen**.
+words:
+kjære kunde = dear customer
+med vennlig hilsen = kind regards | best regards
+en frist = deadline | a deadline
+arbeidsmengden = the workload | workload
+en høring = consultation | a consultation
+ansvaret = the responsibility | responsibility
+en forfremmelse = promotion | a promotion
+en oppsigelse = dismissal | resignation | notice
+fagforeningen = the union | the trade union
+å jobbe hjemmefra = to work from home
+å forhandle = to negotiate | negotiate
+et vedlegg = attachment | appendix | an attachment
+sentences:
+Rapporten ligger i vedlegget. = The report is in the attachment. | The report is attached.
+Arbeidsmengden har vært stor i det siste. = The workload has been high lately.
+Jeg jobber hjemmefra to dager i uka. = I work from home two days a week.
+Vi må forhandle om lønna. = We have to negotiate the salary. | We must negotiate about pay.
+Hun har et stort ansvar. = She has a lot of responsibility. | She has a big responsibility.
+Kan vi flytte fristen? = Can we move the deadline?
+gaps:
+Med vennlig [hilsen] = Kind regards ~ hilse, hilsner
+Jeg jobber [hjemmefra]. = I work from home. ~ hjemover, hjemme
+Vi må [forhandle]. = We have to negotiate. ~ forhandler, forhandlet
+
+--- lesson no-b2-world | The wider world | 9
+note:
+For trends: **øke**, **synke**, **en økning**, **en nedgang**.
+words:
+samfunnet = society | the society
+valget = the election | the choice
+økonomien = the economy | economy
+arbeidsledigheten = unemployment
+boligmarkedet = the housing market
+innvandringen = immigration
+likestillingen = gender equality | equality
+en økning = increase | rise | an increase
+en nedgang = decrease | reduction | a decrease
+å øke = to rise | to increase | rise
+å synke = to fall | to decrease | sink
+politikken = politics | policy
+sentences:
+Prisene har økt i flere måneder. = Prices have been rising for several months. | Prices have risen for several months.
+Arbeidsledigheten har sunket. = Unemployment has fallen. | Unemployment has gone down.
+Om to uker er det valg. = There is an election in two weeks. | In two weeks there is an election.
+Regjeringens politikk har endret seg. = The government's policy has changed.
+Det har vært en stor økning i antall studenter. = There has been a large increase in the number of students.
+Boligmarkedet er et stort problem. = The housing market is a big problem.
+gaps:
+Prisene har [økt]. = Prices have risen. ~ øke, øker
+Det er en økning [i] trafikken. = There is an increase in traffic. ~ om, til
+Antallet [synker]. = The number is falling. ~ synke, sunket
+
+=== unit idioms | Natural Norwegian | Everyday expressions and little words.
+
+--- lesson no-b2-sayings | Everyday sayings | 9
+note:
+**Kos** and **koselig** cover everything warm and pleasant: a candle, a chat, a Friday night.
+words:
+passe = just right | just enough | the right amount
+koselig = cosy | cozy | nice
+ingen fare = no problem | don't worry
+det passer bra = that suits me | that works well
+aner ikke = no idea | I have no idea
+ta det med ro = take it easy
+å gi en hånd med = to lend a hand
+å klare seg = to manage | to get by
+å være blakk = to be broke
+å holde styr på = to keep track | to keep an eye on
+å stikke innom = to drop by | to pop round
+lykke til = good luck
+sentences:
+Det er passe varmt i dag. = It is just warm enough today. | The temperature is just right today.
+Så koselig at du er her! = How nice that you are here! | It's so cosy that you're here!
+Ingen fare, det går bra. = No problem, it's fine. | Don't worry, it's fine.
+Jeg aner ikke. = I have no idea.
+Jeg er helt blakk denne måneden. = I am completely broke this month. | I'm totally broke this month.
+Jeg stikker innom i kveld. = I'll drop by tonight. | I'll pop round this evening.
+gaps:
+Ta det med [ro]. = Take it easy. ~ rom, rolig
+Jeg [aner] ikke. = I have no idea. ~ ane, ant
+Lykke [til]! = Good luck! ~ for, med
+
+--- lesson no-b2-particles | Little words | 9
+note:
+Small words like **jo**, **vel** and **nok** carry a lot of meaning and rarely translate directly.
+words:
+jo = as you know | after all
+vel = surely | I suppose
+nok = probably | enough
+liksom = like | sort of
+jaså = oh | I see
+akkurat = exactly | precisely
+forresten = by the way
+egentlig = actually | really
+uansett = anyway | in any case
+ganske = quite | rather | fairly
+samma det = never mind | whatever
+absolutt ikke = absolutely not | no way
+sentences:
+Du vet jo hvordan det er. = You know how it is, after all. | You know how it is.
+Samma det, det er ikke viktig. = Never mind, it is not important. | Whatever, it's not important.
+Forresten, har du sett Oskar? = By the way, have you seen Oskar?
+Egentlig har jeg ikke lyst. = Actually, I don't feel like it.
+Det var ganske vanskelig. = It was quite difficult. | It was fairly hard.
+Uansett ses vi i morgen. = Anyway, we'll see each other tomorrow. | Anyway, see you tomorrow.
+gaps:
+[Forresten], hva gjør du? = By the way, what are you doing? ~ Forrige, Først
+Jeg går [uansett]. = I'm going anyway. ~ usikkert, uendelig
+Det var [ganske] bra. = It was quite good. ~ gamle, gangen
+
+--- lesson no-b2-culture | Norwegian life | 9
+note:
+**Allemannsretten** gives everyone the right to roam in nature, with care. **Friluftsliv**, life outdoors, is close to a national religion.
+words:
+friluftsliv = outdoor life | life outdoors
+en vaffel = waffle | a waffle
+17. mai = Constitution Day | the seventeenth of May
+allemannsretten = the right to roam
+brunost = brown cheese
+multer = cloudberries
+ei hytte = cabin | cottage | a cabin
+en badstue = sauna | a sauna
+fredagskos = cosy Friday night
+skjærgården = the archipelago | archipelago
+velbekomme = enjoy your meal | you're welcome
+en kø = queue | line | a queue
+sentences:
+Skal vi gå på tur? = Shall we go for a walk? | Shall we go for a hike?
+Jeg elsker nystekte vafler. = I love fresh waffles. | I love freshly made waffles.
+På 17. mai går barna i tog. = On the seventeenth of May the children march in a parade.
+Om sommeren bor vi på hytta. = In summer we live in a cabin. | In the summer we stay at the cabin.
+Brunost på brødskiva er godt. = Brown cheese on a slice of bread is tasty.
+Fjordene på Vestlandet er vakre. = The fjords in western Norway are beautiful.
+gaps:
+Skal vi gå på [tur]? = Shall we go for a walk? ~ turen, tid
+Vi står i [kø]. = We are queueing. ~ køer, køen
+Takk for [maten]! = Thanks for the meal! ~ måte, møte

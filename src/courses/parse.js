@@ -10,10 +10,12 @@ function expand(text) {
   return [...expand(before + m[1] + after), ...expand(before + after)];
 }
 const shown = (text) => text.replace(/[()]/g, '').replace(/\s+/g, ' ').trim();
-// "a | b" -> { show: "a", accept: [...every spelling of a and b] }
+// "a | b" -> { show: "a", accept: [...every spelling of a and b] }. A reading in braces ("我 是 {wǒ shì}", pinyin
+// for Mandarin) is shown under the text and accepted as an answer too.
 function side(text) {
-  const alts = text.split('|').map((s) => s.trim()).filter(Boolean);
-  return { show: shown(alts[0] ?? ''), accept: [...new Set(alts.flatMap(expand))] };
+  const readings = [];
+  const alts = text.split('|').map((s) => s.replace(/\s*\{([^}]*)\}\s*/, (_, r) => (readings.push(r.trim()), ' ')).trim()).filter(Boolean);
+  return { show: shown(alts[0] ?? ''), accept: [...new Set([...alts, ...readings].flatMap(expand))], reading: readings[0] ? shown(readings[0]) : null };
 }
 
 // extension: true for a level file (es-a2.course), which only adds units and placement questions to a course.
@@ -87,7 +89,7 @@ function parse(source, file = 'course', { extension = false } = {}) {
       if (parts.length !== 2) fail(n, `expected "target = English": ${line}`);
       const [target, en] = parts.map(side);
       if (!target.show || !en.show) fail(n, `empty side: ${line}`);
-      lesson[section].push({ target: target.show, targets: target.accept, en: en.show, ens: en.accept });
+      lesson[section].push({ target: target.show, targets: target.accept, en: en.show, ens: en.accept, ...(target.reading && { reading: target.reading }) });
       return;
     }
     if (section === 'gaps') {

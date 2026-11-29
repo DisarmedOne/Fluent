@@ -2,7 +2,7 @@
 import { h, iconEl, api, toast, prose } from '../ui.js';
 import { t, tn } from '../i18n.js';
 import { say, canSpeak } from '../voice.js';
-import { genderOf } from '../exercise.js';
+import { genderOf } from '../lang.js';
 
 const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ß/g, 'ss').toLowerCase();
 
@@ -57,7 +57,7 @@ export default function words(root, S, ctx) {
                     `li${w.learned ? '' : '.unlearned'}`,
                     {},
                     canSpeak(courseId) ? h('button.speak.tiny', { type: 'button', title: t('Play'), onclick: () => say(w.target, courseId) }, iconEl('speaker')) : h('span'),
-                    h('b', { lang: courseId }, w.target),
+                    h('b', { lang: courseId }, w.reading ? h('span.ruby', {}, w.target, h('span.reading', {}, w.reading)) : w.target),
                     h('span.en', {}, w.ens.join(', '), g ? h('span.gender-tag', {}, t(g)) : null),
                     w.learned ? h('div.track', { title: t('Strength {n}%', { n: Math.round(w.strength * 100) }) }, h('i', { style: `width:${Math.round(w.strength * 100)}%` })) : h('span.small', {}, t('not yet')),
                     w.learned ? h(`span.level-chip.${w.level}`, {}, t(w.level)) : h('span'),

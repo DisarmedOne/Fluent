@@ -1,0 +1,793 @@
+# Russian A2. Adds units to ru.course.
+
+=== placement
+? "Я встаю в семь часов" means…
+- I go to bed at seven.
+* I get up at seven.
+- I go upstairs at seven.
+- I leave at seven.
+unit: routine
+why: Вставать is to get up.
+? Choose the right word: "Вчера я ___ в кино."
+- хожу
+- буду ходить
+* ходил
+- ходить
+unit: past
+why: Ходил is the past of хожу; a woman says ходила.
+
+=== unit routine | Daily routine | The day, the time and how often.
+
+--- lesson ru-a2-morning | My morning | 7
+note:
+**Reflexive** verbs end in **-ся**: **я одеваюсь** (I get dressed), **я просыпаюсь** (I wake up).
+words:
+я встаю = I get up
+я принимаю душ = I take a shower | I shower
+я одеваюсь = I get dressed
+я просыпаюсь = I wake up
+я ложусь спать = I go to bed
+завтрак = breakfast
+обед = lunch
+ужин = dinner
+рано = early
+поздно = late
+сначала = first | at first
+потом = then | after that
+sentences:
+Я встаю рано. = I get up early.
+Сначала я принимаю душ, потом одеваюсь. = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+Когда ты просыпаешься? = When do you wake up? | What time do you wake up?
+По субботам я ложусь спать поздно. = On Saturdays I go to bed late. | I go to bed late on Saturdays.
+Завтрак готов. = Breakfast is ready.
+Мой брат встаёт в семь часов. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+Я [одеваюсь]. = I get dressed. ~ одеваю, одеться
+Она [встаёт] рано. = She gets up early. ~ встаю, вставать
+Он ложится [спать]. = He goes to bed. ~ сплю, спит
+
+--- lesson ru-a2-time | Telling the time | 7
+note:
+**Который час?** What time is it? **Половина четвёртого** is half past **three**: literally half of the fourth hour.
+words:
+час = hour | an hour
+минута = minute | a minute
+часы = clock | watch | a clock
+половина четвёртого = half past three | three thirty
+четверть = quarter | a quarter
+без четверти = quarter to
+полдень = midday | noon
+полночь = midnight
+неделя = week | a week
+месяц = month | a month
+сейчас = now
+скоро = soon
+sentences:
+Который час? = What time is it? | What's the time?
+Сейчас половина четвёртого. = It is half past three. | It's half past three. | It's three thirty.
+Сейчас четверть второго. = It is a quarter past one. | It's quarter past one.
+Сейчас без четверти пять. = It is a quarter to five. | It's quarter to five.
+Урок начинается в девять. = The lesson starts at nine. | The class starts at nine o'clock.
+У меня сейчас нет времени. = I don't have time now. | I do not have time right now.
+gaps:
+Сейчас три [часа]. = It is three o'clock. ~ час, часов
+Фильм начинается [в] восемь. = The film starts at eight. ~ на, из
+Она приедет через [неделю]. = She is coming in a week. ~ неделя, недели
+
+--- lesson ru-a2-often | How often | 6
+note:
+**Никогда** never, **часто** often, **обычно** usually. Russian likes a double negative: **я никогда не ем мясо**.
+words:
+никогда = never
+почти всегда = almost always | nearly always
+часто = often
+каждый день = every day | each day
+один раз = once | one time
+ещё раз = once more | again
+выходные = the weekend | weekend
+спорт = sport | sports
+бегать = to run | run
+читать = to read | read
+отдыхать = to rest | rest
+обычно = usually | I usually
+sentences:
+Я никогда не ем мясо. = I never eat meat.
+Я тренируюсь каждый день. = I exercise every day. | I work out every day. | I train every day.
+В выходные я отдыхаю. = At the weekend I rest. | I rest on the weekend.
+Обычно я читаю перед сном. = I usually read before I sleep. | I usually read before sleeping.
+Я часто бегаю утром. = I often run in the morning.
+Скажите ещё раз, пожалуйста. = Say it again, please. | Say that once more, please.
+gaps:
+Я [никогда] не пью кофе. = I never drink coffee. ~ всегда, часто
+Я тренируюсь [каждый] день. = I train every day. ~ каждая, все
+Я [обычно] читаю. = I usually read. ~ обычный, обычная
+
+=== unit home | At home | Rooms, furniture and chores.
+
+--- lesson ru-a2-rooms | Rooms | 7
+note:
+**Есть** means there is and there are: **в квартире есть две спальни**.
+words:
+кухня = the kitchen | kitchen
+гостиная = the living room | living room
+спальня = the bedroom | bedroom
+столовая = the dining room | dining room
+ванная = the bathroom | bathroom
+сад = the garden | garden
+дверь = the door | door
+окно = the window | window
+лестница = the stairs | the staircase
+квартира = flat | apartment | a flat
+наверху = upstairs | up there
+внизу = downstairs | down there
+sentences:
+Наверху две спальни. = There are two bedrooms upstairs.
+Кухня внизу. = The kitchen is downstairs.
+Моя квартира маленькая. = My flat is small. | My apartment is small.
+Откройте окно, пожалуйста. = Open the window, please.
+Здесь есть туалет? = Is there a toilet here? | Is there a bathroom here?
+Гостиная очень большая. = The living room is very big.
+gaps:
+В доме [есть] три двери. = There are three doors in the house. ~ быть, будет
+Сад [маленький]. = The garden is small. ~ маленькая, маленькое
+Квартира [маленькая]. = The flat is small. ~ маленький, маленькое
+
+--- lesson ru-a2-furniture | Furniture | 7
+note:
+Things **стоят** (stand), **лежат** (lie) or **висят** (hang).
+
+**На** on, **под** under, **рядом с** next to, **перед** in front of, **за** behind.
+words:
+стол = table | a table
+стул = chair | a chair
+кровать = bed | a bed
+диван = sofa | couch | a sofa
+шкаф = cupboard | wardrobe | a cupboard
+лампа = lamp | a lamp
+холодильник = fridge | a fridge | refrigerator
+на = on
+под = under | underneath
+рядом с = next to | beside
+перед = in front of
+за = behind
+sentences:
+Кошка лежит под столом. = The cat is under the table. | The cat is lying under the table.
+Лампа стоит на шкафу. = The lamp is on the cupboard.
+Стул стоит рядом с кроватью. = The chair is next to the bed. | The chair is beside the bed.
+В холодильнике есть молоко. = There is milk in the fridge.
+Собака спит за диваном. = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+Перед дверью ничего нет. = There is nothing in front of the door.
+gaps:
+Книга [лежит] на столе. = The book is on the table. ~ стоит, сидит
+Кошка [под] стулом. = The cat is under the chair. ~ над, за
+[В] холодильнике есть молоко. = There is milk in the fridge. ~ На, Из
+
+--- lesson ru-a2-chores | Chores | 7
+note:
+**Надо** and **нужно** mean must: **мне надо убрать кухню**.
+words:
+убирать = to clean | to tidy | clean
+стирать = to wash | to do laundry | wash
+готовить = to cook | cook
+гладить = to iron | iron
+мусор = the rubbish | the trash | the garbage
+одежда = the clothes | clothes
+посуда = the dishes | the washing-up
+мне надо = I must | I have to
+надо = one must | you have to
+помогать = to help | help
+пол = the floor | floor
+грязный = dirty
+sentences:
+Мне надо убрать кухню. = I have to clean the kitchen. | I must clean the kitchen.
+Ты можешь помочь мне с посудой? = Can you help me with the dishes?
+Надо вынести мусор. = The rubbish has to be taken out. | You have to take out the trash.
+Мой папа очень хорошо готовит. = My father cooks very well. | My dad cooks very well.
+Пол грязный. = The floor is dirty.
+По воскресеньям я стираю одежду. = On Sundays I wash the clothes. | I do the laundry on Sundays.
+gaps:
+Мне надо [убрать]. = I have to clean. ~ убираю, убрал
+Ты можешь помочь [мне]? = Can you help me? ~ меня, я
+Пол [грязный]. = The floor is dirty. ~ грязная, грязное
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson ru-a2-clothes | Clothes | 7
+note:
+**На ней платье** means she is wearing a dress: literally "on her is a dress". **Носить** is to wear usually.
+words:
+рубашка = shirt | a shirt
+футболка = t-shirt | a t-shirt
+брюки = trousers | pants
+юбка = skirt | a skirt
+платье = dress | a dress
+туфли = shoes
+куртка = jacket | a jacket
+шапка = hat | cap | a hat
+свитер = sweater | jumper | a sweater
+носить = to wear | wear
+примерить = to try on | to try | try on
+размер = size
+sentences:
+На ней красивое платье. = She is wearing a nice dress. | She's wearing a pretty dress.
+Можно примерить этот свитер? = May I try on this sweater? | Can I try this jumper on?
+Мне нужна новая куртка. = I need a new jacket.
+Какой у вас размер? = What size are you? | What size do you have?
+Эти туфли очень удобные. = These shoes are very comfortable.
+Брюки слишком длинные. = The trousers are too long. | The pants are too long.
+gaps:
+Эти туфли [дорогие]. = These shoes are expensive. ~ дорогой, дорогая
+Мне нужна новая [шапка]. = I need a new hat. ~ шапку, шапки
+[Эти] туфли красивые. = These shoes are nice. ~ Этот, Эта
+
+--- lesson ru-a2-colours | Colours | 6
+note:
+Colours agree like other adjectives: **красный дом**, **красная юбка**, **красное платье**.
+words:
+красный = red
+синий = blue
+зелёный = green
+жёлтый = yellow
+чёрный = black
+белый = white
+серый = grey | gray
+коричневый = brown
+оранжевый = orange
+розовый = pink
+красивый = nice | pretty | beautiful
+некрасивый = ugly
+sentences:
+Платье красное. = The dress is red.
+Я хочу чёрные туфли. = I want the black shoes. | I would like the black shoes.
+Мой любимый цвет — зелёный. = My favourite colour is green. | My favorite color is green.
+Небо синее. = The sky is blue.
+Мне не нравится серая куртка. = I don't like the grey jacket. | I do not like the gray jacket.
+Какая красивая юбка! = What a nice skirt! | What a pretty skirt!
+gaps:
+Дом [красный]. = The house is red. ~ красная, красное
+Туфли [чёрные]. = The shoes are black. ~ чёрный, чёрная
+Юбка [белая]. = The skirt is white. ~ белый, белое
+
+--- lesson ru-a2-paying | At the shop | 7
+note:
+This: **этот** (masculine), **эта** (feminine), **это** (neuter), **эти** (plural).
+words:
+магазин = shop | store | a shop
+цена = the price | price
+дорогой = expensive
+дешёвый = cheap | inexpensive
+банковская карта = bank card | a debit card
+наличные = cash
+сдача = the change | change
+пакет = bag | a bag
+чек = the receipt | receipt
+искать = to look for | to search for
+платить = to pay | pay
+слишком дорого = too expensive
+sentences:
+Это слишком дорого. = That is too expensive. | It's too expensive.
+Можно картой? = Do you take cards? | Do you accept cards?
+Я плачу наличными. = I am paying in cash. | I'm paying cash. | I pay in cash.
+Я ищу дешёвую рубашку. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+Можно чек? = Can I have the receipt? | May I have the receipt?
+Вот ваша сдача. = Here is your change.
+gaps:
+Я [ищу] куртку. = I am looking for a jacket. ~ искать, ищет
+[Эта] сумка дорогая. = This bag is expensive. ~ Этот, Это
+[Этот] дом старый. = This house is old. ~ Эта, Эти
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson ru-a2-market | At the market | 7
+note:
+After amounts, the food changes its ending: **килограмм яблок**, **литр молока**.
+words:
+яблоко = apple | an apple
+лимон = lemon | a lemon
+банан = banana | a banana
+помидор = tomato | a tomato
+картошка = potato | potatoes
+лук = onion | onions
+яйцо = egg | an egg
+мясо = meat
+рис = rice
+килограмм = kilo | a kilo
+литр = litre | a litre | liter
+свежий = fresh
+sentences:
+Килограмм яблок, пожалуйста. = A kilo of apples, please.
+Яйца свежие. = The eggs are fresh.
+Мне нужны лук и помидоры. = I need onions and tomatoes.
+Сколько всего? = How much is it altogether? | What does it come to?
+Я не ем мясо. = I don't eat meat. | I do not eat meat.
+Я покупаю литр молока. = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+Яйца [свежие]. = The eggs are fresh. ~ свежий, свежее
+Я покупаю [яблоко]. = I buy an apple. ~ яблока, яблоки
+Я [покупаю] лимон. = I am buying a lemon. ~ покупать, купил
+
+--- lesson ru-a2-restaurant | At a restaurant | 7
+note:
+**Закуска** is the starter, **второе** the main course, **десерт** dessert.
+words:
+ресторан = restaurant | a restaurant
+официант = the waiter | waiter
+меню = the menu | menu
+суп = soup
+салат = salad
+десерт = dessert
+бронь = reservation | booking | a booking
+чаевые = tip
+для меня = for me
+вкусный = tasty | good | delicious
+солёный = salty
+сладкий = sweet
+sentences:
+У меня бронь на двоих. = I have a reservation for two. | I have a booking for two.
+Можно меню? = Can I have the menu? | May I have the menu?
+Мне суп, пожалуйста. = The soup for me, please.
+На десерт я хочу мороженое. = For dessert I want ice cream. | I would like ice cream for dessert.
+Это очень вкусно. = This is really tasty. | This is really delicious.
+Суп слишком солёный. = The soup is too salty.
+gaps:
+У меня [есть] бронь. = I have a booking. ~ быть, был
+[Можно] меню? = Can I have the menu? ~ Можешь, Мочь
+Суп [вкусный]. = The soup is tasty. ~ вкусная, вкусное
+
+--- lesson ru-a2-tastes | Likes and tastes | 7
+note:
+**Я обожаю** means I love (food and things). **Я предпочитаю** means I prefer, and **лучше** means rather.
+words:
+я обожаю = I love
+лучше = rather | better
+ненавидеть = to hate | hate
+шоколад = chocolate
+мороженое = ice cream
+сахар = sugar
+соль = the salt | salt
+острый = spicy | hot | sharp
+горький = bitter
+пробовать = to taste | to try | taste
+еда = the food | food
+вкус = the taste | the flavour
+sentences:
+Я обожаю шоколад. = I love chocolate.
+Я предпочитаю рыбу мясу. = I prefer fish to meat. | I would rather eat fish than meat.
+Хочешь попробовать соус? = Do you want to taste the sauce? | Would you like to try the sauce?
+Индийская еда острая. = Indian food is spicy.
+Я не кладу сахар в кофе. = I don't have sugar in my coffee. | I don't take sugar in my coffee.
+Это мороженое странное на вкус. = This ice cream tastes strange. | This ice cream tastes funny.
+gaps:
+Я [обожаю] мороженое. = I love ice cream. ~ обожать, обожает
+Я [лучше] выпью чай. = I'd rather drink tea. ~ хорошо, лучший
+Соус [острый]. = The sauce is spicy. ~ острая, острое
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson ru-a2-body | The body | 7
+note:
+To say something hurts: **у меня болит голова**. **Рука** is both hand and arm, **нога** both foot and leg.
+words:
+голова = the head | head
+рука = the hand | hand | arm
+нога = the foot | foot | leg
+плечо = shoulder | the shoulder
+колено = knee | the knee
+глаз = the eye | eye
+рот = the mouth | mouth
+зуб = the tooth | tooth
+спина = the back | back
+живот = the stomach | stomach | tummy
+у меня болит = my ... hurts | I have a pain in
+тело = the body | body
+sentences:
+У меня болит голова. = My head hurts. | I have a headache.
+У меня болят ноги. = My feet hurt.
+У меня зелёные глаза. = I have green eyes.
+У меня сильно болит спина. = My back hurts a lot.
+Мой руки перед едой. = Wash your hands before you eat. | Wash your hands before eating.
+У ребёнка болит живот. = The child has a stomach ache. | The child's tummy hurts.
+gaps:
+У меня болит [спина]. = My back hurts. ~ спину, спины
+У меня [болит] рука. = My arm hurts. ~ болят, болеть
+У меня болит [живот]. = My stomach hurts. ~ живота, животом
+
+--- lesson ru-a2-ill | Feeling ill | 7
+note:
+**У меня простуда** means I have a cold. **Мне холодно** means I am cold: literally "to me it is cold".
+words:
+больной = ill | sick
+температура = fever | temperature
+кашель = cough | a cough
+простуда = a cold | cold
+усталый = tired
+получше = better | a bit better
+хуже = worse
+мне холодно = I am cold | I'm freezing
+мне жарко = I am warm | I'm hot
+голодный = hungry
+я хочу пить = I am thirsty | I'm thirsty
+здоровый = healthy | well
+sentences:
+Я болен. | Я больна. = I am ill. | I'm sick.
+У меня температура и кашель. = I have a fever and a cough. | I've got a fever and a cough.
+Сегодня мне получше. = I feel better today. | Today I feel better.
+Она очень устала. = She is very tired.
+Ты хочешь пить? = Are you thirsty?
+Я сижу дома, потому что у меня простуда. = I am staying at home because I have a cold. | I'm staying home because I have a cold.
+gaps:
+Мне [холодно]. = I am cold. ~ холодный, холод
+У него [температура]. = He has a fever. ~ температуру, температуры
+Мы [голодные]. = We are hungry. ~ голодный, голодная
+
+--- lesson ru-a2-doctor | At the doctor | 7
+note:
+In Russia you often start at a **поликлиника** (health centre).
+words:
+врач = the doctor | doctor
+аптека = the pharmacy | pharmacy | the chemist
+рецепт = the prescription | the recipe
+таблетка = tablet | pill | a pill
+больница = the hospital | hospital
+приём = appointment | an appointment
+здоровье = health | the health
+тебе надо = you must | you have to
+хорошо отдохнуть = rest properly | get proper rest
+со вчерашнего дня = since yesterday
+два раза в день = twice a day
+срочный случай = emergency | an emergency
+sentences:
+Я хочу записаться на приём к врачу. = I want to book an appointment with the doctor.
+Где ближайшая аптека? = Where is the nearest pharmacy? | Where's the closest chemist?
+Принимайте эту таблетку два раза в день. = Take this pill twice a day. | Take this tablet twice a day.
+Мне плохо со вчерашнего дня. = I have felt ill since yesterday. | I've felt bad since yesterday.
+Тебе надо отдохнуть и пить много воды. = You must rest and drink lots of water. | You have to rest and drink plenty of water.
+Это срочный случай. = It is an emergency. | It's an emergency.
+gaps:
+Я хочу записаться [на] приём. = I want to book an appointment. ~ в, к
+Я болею со [вчерашнего] дня. = I have been ill since yesterday. ~ вчера, завтрашнего
+Тебе надо [пить] воду. = You have to drink water. ~ пью, пил
+
+=== unit past | Talking about the past | What you did.
+
+--- lesson ru-a2-did | What I did | 8
+note:
+The past ends in **-л** for a man, **-ла** for a woman and **-ли** in the plural: **я работал**, **я работала**, **мы работали**.
+words:
+вчера = yesterday
+вчера вечером = last night | yesterday evening
+на прошлой неделе = last week
+в прошлом году = last year
+я работал = I worked
+я купил = I bought
+я готовил = I cooked
+я играл = I played
+я учился = I studied
+я смотрел = I watched | I looked
+я звонил = I called | I phoned
+я жил = I lived
+sentences:
+Вчера я много работал. | Вчера я много работала. = Yesterday I worked a lot. | I worked a lot yesterday.
+Вчера вечером я позвонил маме. | Вчера вечером я позвонила маме. = Last night I called my mum. | I phoned my mother last night.
+В прошлом году я жил в Мурманске. | В прошлом году я жила в Мурманске. = Last year I lived in Murmansk.
+Я купил тебе подарок. | Я купила тебе подарок. = I bought a present for you. | I bought you a gift.
+Ты учился вчера вечером? = Did you study last night?
+На прошлой неделе мы играли в футбол. = Last week we played football. | We played soccer last week.
+gaps:
+Вчера я [купил|купила] хлеб. = Yesterday I bought bread. ~ куплю, покупать
+Они [работали] в субботу. = They worked on Saturday. ~ работают, работать
+Ты [готовил|готовила] вкусную еду. = You cooked good food. ~ готовишь, готовить
+
+--- lesson ru-a2-irregular | Strong past forms | 8
+note:
+Most verbs come in pairs. The second form says the action was finished: **есть → съесть** (eat up), **писать → написать**.
+words:
+я съел = I ate
+я выпил = I drank
+я видел = I saw
+я взял = I took
+я написал = I wrote
+я спал = I slept
+я получил = I got | I was given | I received
+я понял = I understood
+я нашёл = I found
+я сказал = I said
+вдруг = suddenly
+тогда = then | at that time
+sentences:
+Я видел хороший фильм. | Я видела хороший фильм. = I saw a good film. | I watched a good movie.
+Мы ели пиццу. = We ate pizza.
+Я не понял вопрос. | Я не поняла вопрос. = I didn't understand the question. | I did not understand the question.
+Ты хорошо спал? = Did you sleep well?
+Я написал письмо бабушке. | Я написала письмо бабушке. = I wrote a letter to my grandmother. | I wrote a letter to my grandma.
+Вдруг я нашёл ключ. | Вдруг я нашла ключ. = Suddenly I found the key.
+gaps:
+Я [съел|съела] хлеб. = I ate the bread. ~ съем, есть
+Он [выпил] чай. = He drank the tea. ~ выпьет, пить
+Ты [видел|видела] фильм? = Did you see the film? ~ видишь, видеть
+
+--- lesson ru-a2-wentwas | Going and being | 8
+note:
+**Был** is was, **у меня был** is I had. **Ходил** is went on foot and **ездил** went by vehicle.
+words:
+я ходил = I went | I walked
+я ездил = I travelled | I went
+я пришёл = I came
+я остался = I stayed
+я был = I was
+у меня был = I had
+я родился = I was born
+я приехал = I arrived
+отпуск = the holiday | the vacation
+весёлый = fun | cheerful
+весь день = all day | the whole day
+было = it was
+sentences:
+В субботу я ходил в музей. | В субботу я ходила в музей. = On Saturday I went to the museum. | I went to a museum on Saturday.
+Вечеринка была очень весёлой. = The party was a lot of fun. | The party was very fun.
+Мы приехали поздно. = We arrived late.
+Я весь день был дома. | Я весь день была дома. = I stayed at home all day.
+У меня было много дел. = I had a lot to do.
+Куда ты ездил в отпуск? = Where did you go on holiday? | Where did you travel on vacation?
+gaps:
+Мы [ездили] в Норвегию. = We went to Norway. ~ ездим, ездить
+Она [была] больна вчера. = She was ill yesterday. ~ есть, быть
+У меня [была] собака. = I had a dog. ~ есть, будет
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson ru-a2-station | At the station | 7
+note:
+A return ticket is **билет туда и обратно**.
+words:
+аэропорт = the airport | airport
+самолёт = the plane | the airplane
+платформа = the platform | platform
+багаж = the luggage | the baggage
+чемодан = suitcase | a suitcase
+паспорт = the passport | passport
+расписание = the timetable | the schedule
+задержка = delay | a delay
+туда и обратно = return | round trip
+отправляться = to depart | to leave | depart
+прибывать = to arrive | arrive
+делать пересадку = to change trains | change trains
+sentences:
+Когда прибывает поезд? = What time does the train arrive? | When does the train arrive?
+Билет туда и обратно, пожалуйста. = A return ticket, please. | A round-trip ticket, please.
+Мой чемодан очень тяжёлый. = My suitcase is very heavy.
+Поезд опаздывает. = The train is delayed. | The train is late.
+Я потерял паспорт. | Я потеряла паспорт. = I have lost my passport. | I've lost my passport.
+Мне надо делать пересадку? = Do I have to change trains? | Do I need to change?
+gaps:
+Поезд [отправляется] в восемь. = The train leaves at eight. ~ отправляться, отправился
+Я потерял [свой] паспорт. = I have lost my passport. ~ своя, своё
+Мне надо делать [пересадку]? = Do I have to change? ~ пересадка, пересадки
+
+--- lesson ru-a2-hotel | At the hotel | 7
+note:
+**Входит в стоимость** means is included in the price.
+words:
+номер = room | a room
+ключ = the key | key
+ресепшен = the reception | reception
+душ = the shower | shower
+полотенце = towel | a towel
+входит = is included | included
+ночь = night | a night
+двухместный номер = double room | a double room
+одноместный номер = single room | a single room
+забронировать = to book | to reserve | book
+я хотел бы = I would like to | I'd like to
+свободный = free | available | vacant
+sentences:
+Я хотел бы забронировать двухместный номер. | Я хотела бы забронировать двухместный номер. = I would like to book a double room. | I'd like to book a double room.
+Завтрак входит в стоимость? = Is breakfast included?
+Вот ваш ключ. = Here is your key. | Here's your key.
+В ванной нет полотенец. = There are no towels in the bathroom.
+Мы останемся на три ночи. = We are staying three nights. | We're staying for three nights.
+У вас есть свободный номер? = Do you have a free room? | Do you have a room available?
+gaps:
+Я хочу забронировать [номер]. = I want to book a room. ~ номера, номером
+Вот [ваш] ключ. = Here is your key. ~ ваша, ваше
+[Нет] полотенец. = There are no towels. ~ Не, Ни
+
+--- lesson ru-a2-directions | Directions | 7
+note:
+Polite commands: **идите** (go), **поверните** (turn), **перейдите** (cross).
+words:
+прямо = straight ahead | straight on
+угол = the corner | corner
+улица = the street | street
+площадь = the square | square
+светофор = the traffic light | the traffic lights
+мост = the bridge | bridge
+идите = go | walk
+поверните = turn
+перейдите = cross | go over
+карта = map | a map
+я заблудился = I am lost | I have got lost
+в десяти минутах = ten minutes away
+sentences:
+Идите прямо. = Go straight ahead. | Walk straight on.
+Поверните налево на углу. = Turn left at the corner.
+Перейдите мост. = Go over the bridge. | Cross the bridge.
+Я заблудился. У вас есть карта? | Я заблудилась. У вас есть карта? = I am lost. Do you have a map? | I've got lost. Have you got a map?
+Площадь в десяти минутах отсюда. = The square is ten minutes away.
+Поверните направо на светофоре. = Turn right at the traffic light. | Turn right at the traffic lights.
+gaps:
+[Поверните] направо. = Turn right. ~ Повернуть, Повернул
+Идите [прямо]. = Go straight ahead. ~ прямой, прямая
+Это [первая] улица. = It is the first street. ~ первый, первое
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson ru-a2-jobs | Jobs | 7
+note:
+Jobs need no article and, in the present, no "am": **я учитель**.
+words:
+учитель = teacher | a teacher
+медсестра = nurse | a nurse
+инженер = engineer | an engineer
+повар = cook | chef | a chef
+юрист = lawyer | a lawyer
+полицейский = police officer | police | a policeman
+студент = student | a student
+начальник = the boss | boss
+компания = company | firm | a company
+офис = office | an office
+зарплата = the salary | the pay
+профессия = profession | job | occupation
+sentences:
+Я инженер. = I am an engineer. | I'm an engineer.
+Мой начальник очень приятный. = My boss is very nice. | My boss is very pleasant.
+Кем ты работаешь? = What do you do for a living? | What do you work with?
+Я работаю в офисе. = I work in an office.
+Компания ищет повара. = The company is looking for a cook.
+Зарплата не очень высокая. = The salary is not very high. | The pay isn't that high.
+gaps:
+Я [учитель]. = I am a teacher. ~ учителя, учителем
+Я работаю в [офисе]. = I work in an office. ~ офис, офиса
+Компания [ищет] повара. = The company is looking for a cook. ~ искать, ищу
+
+--- lesson ru-a2-office | At the office | 7
+note:
+Russian has no separate "-ing" form: **я пишу** means I write and I am writing. **Только что** means just.
+words:
+имейл = email | an email
+компьютер = computer | a computer
+встреча = meeting | a meeting
+отчёт = the report | report
+звонок = call | a call
+занятый = busy | occupied
+прямо сейчас = right now
+только что = just | I have just
+отправлять = to send | send
+заканчивать = to finish | to end | finish
+начинать = to start | to begin | start
+завтра утром = early tomorrow | tomorrow morning
+sentences:
+У меня встреча в десять. = I have a meeting at ten. | I have a meeting at ten o'clock.
+Я пишу отчёт. = I am writing a report. | I'm writing a report.
+Я только что отправил имейл. | Я только что отправила имейл. = I have just sent the email. | I just sent the email.
+Мой компьютер не работает. = My computer does not work. | My computer isn't working.
+Я сейчас занят. | Я сейчас занята. = I am busy right now. | I'm busy at the moment.
+Завтра мы заканчиваем проект. = Tomorrow we are finishing the project. | We'll finish the project tomorrow.
+gaps:
+Я [только] что пришёл. = I have just arrived. ~ ещё, уже
+Мы [начинаем] в девять. = We start at nine. ~ начинать, начал
+У меня [встреча]. = I have a meeting. ~ встречу, встречи
+
+--- lesson ru-a2-study | School and study | 7
+note:
+**Знать** is to know a fact or a person; **уметь** is to know how to do something.
+words:
+школа = the school | school
+университет = the university | university
+экзамен = test | exam | an exam
+домашнее задание = the homework | homework
+книга = book | a book
+тетрадь = notebook | a notebook
+ручка = pen | a pen
+вопрос = question | a question
+ответ = answer | an answer
+знать = to know | know
+уметь = to know how | to be able to
+сдать = to pass | pass
+sentences:
+У меня завтра экзамен. = I have a test tomorrow. | I've got an exam tomorrow.
+Ты сделал домашнее задание? = Have you done your homework? | Did you do your homework?
+Я не знаю ответа. = I don't know the answer.
+Я знаю твоего учителя. = I know your teacher.
+Я учусь в университете. = I study at university. | I'm studying at the university.
+Я хочу сдать экзамен. = I want to pass the test. | I want to pass the exam.
+gaps:
+Я не [знаю]. = I don't know. ~ знать, знает
+Я [умею] плавать. = I can swim. | I know how to swim. ~ уметь, умеет
+Я хочу [научиться] плавать. = I want to learn to swim. ~ учусь, научился
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson ru-a2-weather | The weather | 7
+note:
+**Идёт дождь** it is raining, **идёт снег** it is snowing. There is no "it": **холодно** means it is cold.
+words:
+погода = the weather | weather
+светит солнце = the sun is shining | it is sunny
+холодно = it is cold | it's cold | cold
+тепло = it is warm | it's warm | warm
+ветрено = it is windy | it's windy
+идёт дождь = it is raining | it rains
+идёт снег = it is snowing | it snows
+облако = cloud | a cloud
+дождь = the rain | rain
+снег = the snow | snow
+зонт = umbrella | an umbrella
+градус = degree | a degree
+sentences:
+Сегодня очень тепло. = It is very hot today. | It's really warm today.
+Завтра будет дождь. = It is going to rain tomorrow. | It will rain tomorrow.
+Возьми зонт, идёт дождь. = Take an umbrella, it's raining.
+Зимой часто идёт снег. = In winter it often snows.
+Сейчас двадцать градусов. = It is twenty degrees. | It's twenty degrees.
+Я не люблю, когда ветрено. = I don't like it when it is windy.
+gaps:
+На улице [холодно]. = It is cold outside. ~ холодный, холод
+Сегодня [идёт] сильный дождь. = It is raining hard today. ~ иду, идти
+На улице идёт [снег]. = It is snowing outside. ~ снега, снегом
+
+--- lesson ru-a2-seasons | Months and seasons | 7
+note:
+In spring, in summer: **весной, летом, осенью, зимой**. Months take **в**: **в июле**.
+words:
+весна = spring | the spring
+лето = summer | the summer
+осень = autumn | fall
+зима = winter | the winter
+январь = January
+март = March
+май = May
+июль = July
+сентябрь = September
+декабрь = December
+день рождения = birthday | a birthday
+дата = date | a date
+sentences:
+Мой день рождения в июле. = My birthday is in July.
+Летом мы ездим на море. = In summer we go to the sea.
+Сегодня третье мая. = Today is the third of May. | Today is May the third.
+Осенью падают листья. = The leaves fall in autumn. | In the autumn the leaves fall.
+Когда у тебя день рождения? = When is your birthday?
+Весна — моё любимое время года. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+[Летом] жарко. = It is hot in summer. ~ Лето, Летний
+Мой день рождения [в] марте. = My birthday is in March. ~ на, из
+Когда у тебя день [рождения]? = When is your birthday? ~ рождение, родился
+
+--- lesson ru-a2-nature | Nature and animals | 7
+note:
+To compare, add **-ее** and use **чем**: **холоднее, чем**. Some change: **большой → больше**.
+words:
+гора = mountain | a mountain
+река = river | a river
+море = the sea | sea
+лес = forest | wood | a forest
+дерево = tree | a tree
+цветок = flower | a flower
+лошадь = horse | a horse
+птица = bird | a bird
+корова = cow | a cow
+озеро = lake | a lake
+больше, чем = bigger than | more than
+меньше, чем = smaller than | less than
+sentences:
+Река длиннее, чем озеро. = The river is longer than the lake.
+Я люблю гулять в лесу. = I like walking in the forest. | I like to walk in the woods.
+На дереве много птиц. = There are many birds in the tree.
+Лошадь больше, чем собака. = The horse is bigger than the dog.
+Этот цветок очень красивый. = This flower is very beautiful. | This flower is very pretty.
+Море не такое холодное, как озеро. = The sea is not as cold as the lake.
+gaps:
+Море больше, [чем] озеро. = The sea is bigger than the lake. ~ как, что
+Это [цветок]. = That is a flower. ~ цветка, цветы
+Гора [выше], чем дом. = The mountain is higher than the house. ~ высокий, высоко

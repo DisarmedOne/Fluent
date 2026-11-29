@@ -1,0 +1,793 @@
+# Swedish A2. Adds units to sv.course.
+
+=== placement
+? "Jag går upp klockan sju" means…
+- I go to bed at seven.
+* I get up at seven.
+- I go upstairs at seven.
+- I leave at seven.
+unit: routine
+why: Gå upp is to get up.
+? Choose the right word: "Igår ___ jag på bio."
+- går
+- ska gå
+* gick
+- gå
+unit: past
+why: Gick is the past of går.
+
+=== unit routine | Daily routine | The day, the time and how often.
+
+--- lesson sv-a2-morning | My morning | 7
+note:
+**Reflexive** verbs use **mig, dig, sig**: **jag klär på mig**.
+words:
+jag går upp = I get up
+jag duschar = I take a shower | I shower
+jag klär på mig = I get dressed
+jag vaknar = I wake up
+jag går och lägger mig = I go to bed
+frukost = breakfast
+lunch = lunch
+middag = dinner | noon
+tidigt = early
+sent = late
+först = first
+sedan = then | after that | since
+sentences:
+Jag går upp tidigt. = I get up early.
+Först duschar jag, sedan klär jag på mig. = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+När vaknar du? = When do you wake up? | What time do you wake up?
+På lördagar går jag och lägger mig sent. = On Saturdays I go to bed late. | I go to bed late on Saturdays.
+Frukosten är klar. = Breakfast is ready.
+Min bror går upp klockan sju. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+Jag klär på [mig]. = I get dressed. ~ dig, jag
+Hon går [upp] tidigt. = She gets up early. ~ på, av
+Han går och lägger [sig]. = He goes to bed. ~ mig, dig
+
+--- lesson sv-a2-time | Telling the time | 7
+note:
+**Vad är klockan?** What time is it? **Halv fyra** is half past **three**.
+words:
+en timme = hour | an hour
+en minut = minute | a minute
+en klocka = clock | watch | a clock
+halv fyra = half past three | three thirty
+kvart över = quarter past
+kvart i = quarter to
+mitt på dagen = midday | in the middle of the day
+midnatt = midnight
+en vecka = week | a week
+en månad = month | a month
+nu = now
+snart = soon
+sentences:
+Vad är klockan? = What time is it? | What's the time?
+Klockan är halv fyra. = It is half past three. | It's half past three. | It's three thirty.
+Klockan är kvart över ett. = It is a quarter past one. | It's quarter past one.
+Klockan är kvart i fem. = It is a quarter to five. | It's quarter to five.
+Lektionen börjar klockan nio. = The lesson starts at nine. | The class starts at nine o'clock.
+Jag har inte tid nu. = I don't have time now. | I do not have time right now.
+gaps:
+Klockan [är] tre. = It is three o'clock. ~ har, bli
+Filmen börjar [klockan] åtta. = The film starts at eight. ~ timme, tiden
+Hon kommer om en [vecka]. = She is coming in a week. ~ veckan, veckor
+
+--- lesson sv-a2-often | How often | 6
+note:
+**Aldrig** never, **ofta** often, **brukar** shows a habit: **jag brukar läsa**.
+words:
+aldrig = never
+nästan alltid = almost always | nearly always
+ofta = often
+varje dag = every day | each day
+en gång = once | one time
+en gång till = once more | again
+helgen = the weekend | weekend
+sport = sport | sports
+att springa = to run | run
+att läsa = to read | read
+att vila = to rest | rest
+jag brukar = I usually
+sentences:
+Jag äter aldrig kött. = I never eat meat.
+Jag tränar varje dag. = I exercise every day. | I work out every day. | I train every day.
+På helgen vilar jag. = At the weekend I rest. | I rest on the weekend.
+Jag brukar läsa innan jag sover. = I usually read before I sleep. | I usually read before sleeping.
+Jag springer ofta på morgonen. = I often run in the morning.
+Säg det en gång till, tack. = Say it again, please. | Say that once more, please.
+gaps:
+Jag dricker [aldrig] kaffe. = I never drink coffee. ~ alltid, ofta
+Jag tränar [varje] dag. = I train every day. ~ alla, var och
+Jag [brukar] läsa. = I usually read. ~ bruka, brukat
+
+=== unit home | At home | Rooms, furniture and chores.
+
+--- lesson sv-a2-rooms | Rooms | 7
+note:
+**Det finns** means there is and there are.
+words:
+köket = the kitchen | kitchen
+vardagsrummet = the living room | living room
+sovrummet = the bedroom | bedroom
+matsalen = the dining room | dining room
+badrummet = the bathroom | bathroom
+trädgården = the garden | garden
+dörren = the door | door
+fönstret = the window | window
+trappan = the stairs | the staircase
+en lägenhet = flat | apartment | a flat
+där uppe = upstairs | up there
+där nere = downstairs | down there
+sentences:
+Det finns två sovrum där uppe. = There are two bedrooms upstairs.
+Köket är där nere. = The kitchen is downstairs.
+Min lägenhet är liten. = My flat is small. | My apartment is small.
+Öppna fönstret, tack. = Open the window, please.
+Finns det en toalett här? = Is there a toilet here? | Is there a bathroom here?
+Vardagsrummet är väldigt stort. = The living room is very big.
+gaps:
+Det [finns] tre dörrar. = There are three doors. ~ finnas, funnits
+Trädgården är [liten]. = The garden is small. ~ litet, små
+Huset är [litet]. = The house is small. ~ liten, små
+
+--- lesson sv-a2-furniture | Furniture | 7
+note:
+Things **står** (stand), **ligger** (lie) or **hänger** (hang).
+
+**På** on, **under** under, **bredvid** next to, **framför** in front of, **bakom** behind.
+words:
+ett bord = table | a table
+en stol = chair | a chair
+en säng = bed | a bed
+en soffa = sofa | couch | a sofa
+ett skåp = cupboard | a cupboard
+en lampa = lamp | a lamp
+ett kylskåp = fridge | a fridge | refrigerator
+på = on
+under = under | underneath
+bredvid = next to | beside
+framför = in front of
+bakom = behind
+sentences:
+Katten ligger under bordet. = The cat is under the table. | The cat is lying under the table.
+Lampan står på skåpet. = The lamp is on the cupboard.
+Stolen står bredvid sängen. = The chair is next to the bed. | The chair is beside the bed.
+Det finns mjölk i kylskåpet. = There is milk in the fridge.
+Hunden sover bakom soffan. = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+Det står ingenting framför dörren. = There is nothing in front of the door.
+gaps:
+Boken [ligger] på bordet. = The book is on the table. ~ står, sitter
+Katten är [under] stolen. = The cat is under the chair. ~ över, bakåt
+Det finns mjölk [i] kylskåpet. = There is milk in the fridge. ~ på, till
+
+--- lesson sv-a2-chores | Chores | 7
+note:
+**Måste** means must and never changes.
+words:
+att städa = to clean | to tidy | clean
+att tvätta = to wash | to do laundry | wash
+att laga mat = to cook | cook
+att stryka = to iron | iron
+soporna = the rubbish | the trash | the garbage
+kläderna = the clothes | clothes
+disken = the dishes | the washing-up
+jag måste = I must | I have to
+man måste = one must | you have to
+att hjälpa = to help | help
+golvet = the floor | floor
+smutsig = dirty
+sentences:
+Jag måste städa köket. = I have to clean the kitchen. | I must clean the kitchen.
+Kan du hjälpa mig med disken? = Can you help me with the dishes?
+Man måste gå ut med soporna. = The rubbish has to be taken out. | You have to take out the trash.
+Min pappa lagar mat väldigt bra. = My father cooks very well. | My dad cooks very well.
+Golvet är smutsigt. = The floor is dirty.
+På söndagar tvättar jag kläderna. = On Sundays I wash the clothes. | I do the laundry on Sundays.
+gaps:
+Jag måste [städa]. = I have to clean. ~ städar, städade
+Kan du hjälpa [mig]? = Can you help me? ~ jag, min
+Golvet är [smutsigt]. = The floor is dirty. ~ smutsig, smutsiga
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson sv-a2-clothes | Clothes | 7
+note:
+**Ha på sig** means to wear: **hon har på sig en klänning**.
+words:
+en skjorta = shirt | a shirt
+en t-shirt = t-shirt | a t-shirt
+byxor = trousers | pants
+en kjol = skirt | a skirt
+en klänning = dress | a dress
+skor = shoes
+en jacka = jacket | a jacket
+en mössa = hat | cap | a hat
+en tröja = sweater | jumper | a sweater
+att ha på sig = to wear | wear
+att prova = to try on | to try | try on
+storlek = size
+sentences:
+Hon har på sig en fin klänning. = She is wearing a nice dress. | She's wearing a pretty dress.
+Får jag prova den här tröjan? = May I try on this sweater? | Can I try this jumper on?
+Jag behöver en ny jacka. = I need a new jacket.
+Vilken storlek har du? = What size are you? | What size do you have?
+De här skorna är väldigt sköna. = These shoes are very comfortable.
+Byxorna är för långa. = The trousers are too long. | The pants are too long.
+gaps:
+Skorna [är] dyra. = The shoes are expensive. ~ vara, varit
+Jag behöver [en] ny mössa. = I need a new hat. ~ ett, det
+De [här] skorna är fina. = These shoes are nice. ~ hit, hem
+
+--- lesson sv-a2-colours | Colours | 6
+note:
+Colours agree: **röd, rött, röda**.
+words:
+röd = red
+blå = blue
+grön = green
+gul = yellow
+svart = black
+vit = white
+grå = grey | gray
+brun = brown
+orange = orange
+rosa = pink
+fin = nice | pretty | fine
+ful = ugly
+sentences:
+Klänningen är röd. = The dress is red.
+Jag vill ha de svarta skorna. = I want the black shoes. | I would like the black shoes.
+Min favoritfärg är grön. = My favourite colour is green. | My favorite color is green.
+Himlen är blå. = The sky is blue.
+Jag gillar inte den grå jackan. = I don't like the grey jacket. | I do not like the gray jacket.
+Vilken fin kjol! = What a nice skirt! | What a pretty skirt!
+gaps:
+Huset är [rött]. = The house is red. ~ röd, röda
+Skorna är [svarta]. = The shoes are black. ~ svart, svartt
+Kjolen är [vit]. = The skirt is white. ~ vitt, vita
+
+--- lesson sv-a2-paying | At the shop | 7
+note:
+**Den här** (this) goes with en-words, **det här** with ett-words, **de här** with plurals.
+words:
+en affär = shop | store | a shop
+priset = the price | price
+dyr = expensive
+billig = cheap | inexpensive
+ett bankkort = bank card | a debit card
+kontanter = cash
+växeln = the change | change
+en påse = bag | a bag
+kvittot = the receipt | receipt
+att leta efter = to look for | to search for
+att betala = to pay | pay
+för dyr = too expensive
+sentences:
+Det är för dyrt. = That is too expensive. | It's too expensive.
+Tar ni kort? = Do you take cards? | Do you accept cards?
+Jag betalar kontant. = I am paying in cash. | I'm paying cash. | I pay in cash.
+Jag letar efter en billig skjorta. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+Kan jag få kvittot? = Can I have the receipt? | May I have the receipt?
+Här är din växel. = Here is your change.
+gaps:
+Jag letar [efter] en jacka. = I am looking for a jacket. ~ för, till
+[Den] här väskan är dyr. = This bag is expensive. ~ Det, De
+[Det] här huset är gammalt. = This house is old. ~ Den, De
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson sv-a2-market | At the market | 7
+note:
+After amounts, name the food directly: **ett kilo äpplen**.
+words:
+ett äpple = apple | an apple
+en citron = lemon | a lemon
+en banan = banana | a banana
+en tomat = tomato | a tomato
+potatis = potato | potatoes
+en lök = onion | an onion
+ett ägg = egg | an egg
+kött = meat
+ris = rice
+ett kilo = kilo | a kilo
+en liter = litre | a litre | liter
+färsk = fresh
+sentences:
+Ett kilo äpplen, tack. = A kilo of apples, please.
+Äggen är färska. = The eggs are fresh.
+Jag behöver lök och tomater. = I need onions and tomatoes.
+Vad blir det sammanlagt? = How much is it altogether? | What does it come to?
+Jag äter inte kött. = I don't eat meat. | I do not eat meat.
+Jag köper en liter mjölk. = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+Äggen är [färska]. = The eggs are fresh. ~ färsk, färskt
+Jag köper [ett] äpple. = I buy an apple. ~ en, den
+Jag [köper] en citron. = I am buying a lemon. ~ köpa, köpt
+
+--- lesson sv-a2-restaurant | At a restaurant | 7
+note:
+**Förrätt** is the starter, **varmrätt** the main course, **efterrätt** dessert.
+words:
+en restaurang = restaurant | a restaurant
+servitören = the waiter | waiter
+menyn = the menu | menu
+soppa = soup
+sallad = salad | lettuce
+efterrätt = dessert
+en bokning = reservation | booking | a booking
+dricks = tip
+till mig = for me | to me
+god = tasty | good | delicious
+salt = salty | salt
+söt = sweet | cute
+sentences:
+Jag har en bokning för två. = I have a reservation for two. | I have a booking for two.
+Kan jag få menyn? = Can I have the menu? | May I have the menu?
+Soppan till mig, tack. = The soup for me, please.
+Till efterrätt vill jag ha glass. = For dessert I want ice cream. | I would like ice cream for dessert.
+Det här är verkligen gott. = This is really tasty. | This is really delicious.
+Soppan är för salt. = The soup is too salty.
+gaps:
+Jag har [en] bokning. = I have a booking. ~ ett, det
+Kan jag [få] menyn? = Can I have the menu? ~ får, fått
+Soppan är [god]. = The soup is tasty. ~ gott, goda
+
+--- lesson sv-a2-tastes | Likes and tastes | 7
+note:
+**Jag älskar** means I love. **Hellre** means rather, and **helst** most of all.
+words:
+jag älskar = I love
+hellre = rather | preferably
+att hata = to hate | hate
+choklad = chocolate
+glass = ice cream
+socker = sugar
+saltet = the salt
+stark = spicy | strong | hot
+besk = bitter
+att smaka = to taste | taste
+maten = the food | food
+smaken = the taste | the flavour
+sentences:
+Jag älskar choklad. = I love chocolate.
+Jag äter hellre fisk än kött. = I would rather eat fish than meat. | I prefer eating fish to meat.
+Vill du smaka på såsen? = Do you want to taste the sauce? | Would you like to try the sauce?
+Indisk mat är stark. = Indian food is spicy.
+Jag har inte socker i kaffet. = I don't have sugar in my coffee. | I don't take sugar in my coffee.
+Den här glassen smakar konstigt. = This ice cream tastes strange. | This ice cream tastes funny.
+gaps:
+Jag [älskar] glass. = I love ice cream. ~ älska, älskat
+Jag dricker [hellre] te. = I prefer to drink tea. ~ heller, hel
+Såsen är [stark]. = The sauce is spicy. ~ starkt, starka
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson sv-a2-body | The body | 7
+note:
+To say something hurts: **jag har ont i huvudet**.
+words:
+huvudet = the head | head
+handen = the hand | hand
+foten = the foot | foot
+armen = the arm | arm
+benet = the leg | leg | bone
+ögat = the eye | eye
+munnen = the mouth | mouth
+tanden = the tooth | tooth
+ryggen = the back | back
+magen = the stomach | stomach | tummy
+jag har ont i = my ... hurts | I have a pain in
+kroppen = the body | body
+sentences:
+Jag har ont i huvudet. = My head hurts. | I have a headache.
+Mina fötter gör ont. = My feet hurt.
+Jag har gröna ögon. = I have green eyes.
+Jag har mycket ont i ryggen. = My back hurts a lot.
+Tvätta händerna innan du äter. = Wash your hands before you eat. | Wash your hands before eating.
+Barnet har ont i magen. = The child has a stomach ache. | The child's tummy hurts.
+gaps:
+Jag har ont [i] ryggen. = My back hurts. ~ på, till
+Min arm [gör] ont. = My arm hurts. ~ göra, gjort
+Jag [har] ont i magen. = My stomach hurts. ~ är, ha
+
+--- lesson sv-a2-ill | Feeling ill | 7
+note:
+**Jag är förkyld** means I have a cold. **Jag fryser** means I am cold.
+words:
+sjuk = ill | sick
+feber = fever
+hosta = cough | a cough
+förkyld = having a cold
+trött = tired
+bättre = better
+sämre = worse
+jag fryser = I am cold | I'm freezing
+jag är varm = I am warm | I'm hot
+hungrig = hungry
+törstig = thirsty
+frisk = healthy | well
+sentences:
+Jag är sjuk. = I am ill. | I'm sick.
+Jag har feber och hosta. = I have a fever and a cough. | I've got a fever and a cough.
+Idag mår jag bättre. = I feel better today. | Today I feel better.
+Hon är väldigt trött. = She is very tired.
+Är du törstig? = Are you thirsty?
+Jag stannar hemma eftersom jag är förkyld. = I am staying at home because I have a cold. | I'm staying home because I have a cold.
+gaps:
+Jag [är] sjuk. = I am ill. ~ har, vara
+Han [har] feber. = He has a fever. ~ är, ha
+Vi är [hungriga]. = We are hungry. ~ hungrig, hungrigt
+
+--- lesson sv-a2-doctor | At the doctor | 7
+note:
+In Sweden you often start at a **vårdcentral** (health centre).
+words:
+läkaren = the doctor | doctor
+apoteket = the pharmacy | pharmacy | the chemist
+receptet = the prescription | the recipe
+en tablett = tablet | pill | a pill
+sjukhuset = the hospital | hospital
+en tid = appointment | time | an appointment
+hälsan = health | the health
+du måste = you must | you have to
+vila ordentligt = rest properly | get proper rest
+sedan igår = since yesterday
+två gånger om dagen = twice a day
+ett akutfall = emergency | an emergency
+sentences:
+Jag vill boka en tid hos läkaren. = I want to book an appointment with the doctor.
+Var ligger närmaste apotek? = Where is the nearest pharmacy? | Where's the closest chemist?
+Ta den här tabletten två gånger om dagen. = Take this pill twice a day. | Take this tablet twice a day.
+Jag har mått dåligt sedan igår. = I have felt ill since yesterday. | I've felt bad since yesterday.
+Du måste vila och dricka mycket vatten. = You must rest and drink lots of water. | You have to rest and drink plenty of water.
+Det är ett akutfall. = It is an emergency. | It's an emergency.
+gaps:
+Jag vill boka [en] tid. = I want to book an appointment. ~ ett, det
+Jag är sjuk [sedan] igår. = I have been ill since yesterday. ~ för, i
+Du måste [dricka] vatten. = You have to drink water. ~ dricker, drack
+
+=== unit past | Talking about the past | What you did.
+
+--- lesson sv-a2-did | What I did | 8
+note:
+Many verbs add **-ade** in the past: **jag arbetade**. Others add **-de** or **-te**: **jag köpte**.
+words:
+igår = yesterday
+igår kväll = last night | yesterday evening
+förra veckan = last week
+förra året = last year
+jag arbetade = I worked
+jag köpte = I bought
+jag lagade mat = I cooked
+jag spelade = I played
+jag studerade = I studied
+jag tittade = I watched | I looked
+jag ringde = I called | I phoned
+jag bodde = I lived
+sentences:
+Igår arbetade jag mycket. = Yesterday I worked a lot. | I worked a lot yesterday.
+Igår kväll ringde jag min mamma. = Last night I called my mum. | I phoned my mother last night.
+Förra året bodde jag i Kiruna. = Last year I lived in Kiruna.
+Jag köpte en present till dig. = I bought a present for you. | I bought you a gift.
+Studerade du igår kväll? = Did you study last night?
+Förra veckan spelade vi fotboll. = Last week we played football. | We played soccer last week.
+gaps:
+Igår [köpte] jag bröd. = Yesterday I bought bread. ~ köper, köpa
+De [arbetade] i lördags. = They worked on Saturday. ~ arbetar, arbeta
+Du [lagade] god mat. = You cooked good food. ~ lagar, laga
+
+--- lesson sv-a2-irregular | Strong past forms | 8
+note:
+Learn these: **åt** (ate), **drack**, **såg**, **tog**, **skrev**, **sov**, **fick**.
+words:
+jag åt = I ate
+jag drack = I drank
+jag såg = I saw
+jag tog = I took
+jag skrev = I wrote
+jag sov = I slept
+jag fick = I got | I was given
+jag förstod = I understood
+jag hittade = I found
+jag sa = I said
+plötsligt = suddenly
+då = then | when
+sentences:
+Jag såg en bra film. = I saw a good film. | I watched a good movie.
+Vi åt pizza. = We ate pizza.
+Jag förstod inte frågan. = I didn't understand the question. | I did not understand the question.
+Sov du gott? = Did you sleep well?
+Jag skrev ett brev till min mormor. = I wrote a letter to my grandmother. | I wrote a letter to my grandma.
+Plötsligt hittade jag nyckeln. = Suddenly I found the key.
+gaps:
+Jag [åt] bröd. = I ate bread. ~ äter, ätit
+Han [drack] te. = He drank tea. ~ dricker, druckit
+[Såg] du filmen? = Did you see the film? ~ Se, Sett
+
+--- lesson sv-a2-wentwas | Going and being | 8
+note:
+**Var** is was and were, **hade** is had, **gick** is went on foot and **åkte** went by vehicle.
+words:
+jag gick = I went | I walked
+jag åkte = I travelled | I went
+jag kom = I came
+jag stannade = I stayed | I stopped
+jag var = I was
+jag hade = I had
+jag är född = I was born
+jag kom fram = I arrived
+semestern = the holiday | the vacation
+rolig = fun | funny
+hela dagen = all day | the whole day
+det var = it was
+sentences:
+I lördags gick jag på museum. = On Saturday I went to the museum. | I went to a museum on Saturday.
+Festen var väldigt rolig. = The party was a lot of fun. | The party was very fun.
+Vi kom fram sent. = We arrived late.
+Jag stannade hemma hela dagen. = I stayed at home all day.
+Jag hade mycket att göra. = I had a lot to do.
+Vart åkte du på semestern? = Where did you go on holiday? | Where did you travel on vacation?
+gaps:
+Vi [åkte] till Norge. = We went to Norway. ~ åker, åka
+Hon [var] sjuk igår. = She was ill yesterday. ~ är, vara
+Jag [hade] en hund förut. = I had a dog before. ~ har, ha
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson sv-a2-station | At the station | 7
+note:
+A return ticket is **tur och retur**.
+words:
+flygplatsen = the airport | airport
+flygplanet = the plane | the airplane
+perrongen = the platform | platform
+bagaget = the luggage | the baggage
+en resväska = suitcase | a suitcase
+passet = the passport | passport
+tidtabellen = the timetable | the schedule
+en försening = delay | a delay
+tur och retur = return | round trip
+att avgå = to depart | to leave | depart
+att komma fram = to arrive | arrive
+att byta tåg = to change trains | change trains
+sentences:
+När kommer tåget fram? = What time does the train arrive? | When does the train arrive?
+En biljett tur och retur, tack. = A return ticket, please. | A round-trip ticket, please.
+Min resväska är väldigt tung. = My suitcase is very heavy.
+Tåget är försenat. = The train is delayed. | The train is late.
+Jag har tappat mitt pass. = I have lost my passport. | I've lost my passport.
+Måste jag byta tåg? = Do I have to change trains? | Do I need to change?
+gaps:
+Tåget [avgår] klockan åtta. = The train leaves at eight. ~ avgå, avgått
+Jag har tappat [mitt] pass. = I have lost my passport. ~ min, mina
+Måste jag [byta]? = Do I have to change? ~ byter, bytte
+
+--- lesson sv-a2-hotel | At the hotel | 7
+note:
+**Ingår** means is included.
+words:
+ett rum = room | a room
+nyckeln = the key | key
+receptionen = the reception | reception
+duschen = the shower | shower
+en handduk = towel | a towel
+ingår = is included | included
+en natt = night | a night
+ett dubbelrum = double room | a double room
+ett enkelrum = single room | a single room
+att boka = to book | to reserve | book
+jag skulle gärna = I would like to
+ledig = free | available | vacant
+sentences:
+Jag skulle vilja boka ett dubbelrum. = I would like to book a double room. | I'd like to book a double room.
+Ingår frukosten? = Is breakfast included?
+Här är din nyckel. = Here is your key. | Here's your key.
+Det finns inga handdukar i badrummet. = There are no towels in the bathroom.
+Vi stannar tre nätter. = We are staying three nights. | We're staying for three nights.
+Har ni ett ledigt rum? = Do you have a free room? | Do you have a room available?
+gaps:
+Jag vill boka [ett] rum. = I want to book a room. ~ en, den
+Här är [din] nyckel. = Here is your key. ~ ditt, du
+Det finns [inga] handdukar. = There are no towels. ~ ingen, inget
+
+--- lesson sv-a2-directions | Directions | 7
+note:
+The command is often just the stem: **gå, sväng, ta**.
+words:
+rakt fram = straight ahead | straight on
+hörnet = the corner | corner
+gatan = the street | street
+torget = the square | square
+trafikljuset = the traffic light | the traffic lights
+bron = the bridge | bridge
+gå = go | walk
+sväng = turn
+gå över = cross | go over
+en karta = map | a map
+jag har gått vilse = I am lost | I have got lost
+tio minuter bort = ten minutes away
+sentences:
+Gå rakt fram. = Go straight ahead. | Walk straight on.
+Sväng vänster vid hörnet. = Turn left at the corner.
+Gå över bron. = Go over the bridge. | Cross the bridge.
+Jag har gått vilse. Har du en karta? = I am lost. Do you have a map? | I've got lost. Have you got a map?
+Torget ligger tio minuter bort. = The square is ten minutes away.
+Sväng höger vid trafikljuset. = Turn right at the traffic light. | Turn right at the traffic lights.
+gaps:
+[Sväng] höger. = Turn right. ~ Svänger, Svängde
+Gå rakt [fram]. = Go straight ahead. ~ från, hem
+Ta [den] första gatan. = Take the first street. ~ det, de
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson sv-a2-jobs | Jobs | 7
+note:
+With jobs, there is no article: **jag är lärare**.
+words:
+en lärare = teacher | a teacher
+en sjuksköterska = nurse | a nurse
+en ingenjör = engineer | an engineer
+en kock = cook | chef | a chef
+en advokat = lawyer | a lawyer
+en polis = police officer | police | a policeman
+en student = student | a student
+chefen = the boss | boss
+ett företag = company | firm | a company
+ett kontor = office | an office
+lönen = the salary | the pay
+ett yrke = profession | job | occupation
+sentences:
+Jag är ingenjör. = I am an engineer. | I'm an engineer.
+Min chef är väldigt trevlig. = My boss is very nice. | My boss is very pleasant.
+Vad jobbar du med? = What do you do for a living? | What do you work with?
+Jag arbetar på ett kontor. = I work in an office.
+Företaget söker en kock. = The company is looking for a cook.
+Lönen är inte så hög. = The salary is not very high. | The pay isn't that high.
+gaps:
+Jag är [lärare]. = I am a teacher. ~ läraren, lärarens
+Jag arbetar på [ett] kontor. = I work in an office. ~ en, den
+Företaget [söker] en kock. = The company is looking for a cook. ~ söka, sökt
+
+--- lesson sv-a2-office | At the office | 7
+note:
+**Jag håller på att** + verb shows what is happening now. **Jag har just** means I have just.
+words:
+ett mejl = email | an email
+en dator = computer | a computer
+ett möte = meeting | a meeting
+rapporten = the report | report
+ett samtal = call | conversation | a call
+upptagen = busy | occupied
+jag håller på att = I am in the middle of | I'm busy
+jag har just = I have just
+att skicka = to send | send
+att avsluta = to finish | to end | finish
+att börja = to start | to begin | start
+imorgon bitti = early tomorrow | tomorrow morning
+sentences:
+Jag har ett möte klockan tio. = I have a meeting at ten. | I have a meeting at ten o'clock.
+Jag håller på att skriva en rapport. = I am writing a report. | I'm writing a report.
+Jag har just skickat mejlet. = I have just sent the email. | I just sent the email.
+Min dator fungerar inte. = My computer does not work. | My computer isn't working.
+Jag är upptagen just nu. = I am busy right now. | I'm busy at the moment.
+Imorgon avslutar vi projektet. = Tomorrow we are finishing the project. | We'll finish the project tomorrow.
+gaps:
+Jag har [just] kommit. = I have just arrived. ~ om, att
+Vi [börjar] klockan nio. = We start at nine. ~ börja, börjat
+Jag har [ett] möte. = I have a meeting. ~ en, den
+
+--- lesson sv-a2-study | School and study | 7
+note:
+**Veta** is to know a fact; **känna** is to know a person.
+words:
+skolan = the school | school
+universitetet = the university | university
+ett prov = test | exam | a test
+läxan = the homework | homework
+en bok = book | a book
+ett häfte = notebook | a notebook
+en penna = pen | pencil | a pen
+en fråga = question | a question
+ett svar = answer | an answer
+att veta = to know | know
+att känna = to know | to feel | to be acquainted with
+att klara = to pass | to manage | pass
+sentences:
+Jag har ett prov imorgon. = I have a test tomorrow. | I've got an exam tomorrow.
+Har du gjort läxan? = Have you done your homework? | Did you do your homework?
+Jag vet inte svaret. = I don't know the answer.
+Jag känner din lärare. = I know your teacher.
+Jag studerar på universitetet. = I study at university. | I'm studying at the university.
+Jag vill klara provet. = I want to pass the test. | I want to pass the exam.
+gaps:
+Jag [vet] inte. = I don't know. ~ känner, veta
+Jag [känner] Elsa. = I know Elsa. ~ vet, känna
+Jag vill [lära] mig simma. = I want to learn to swim. ~ lär, lärt
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson sv-a2-weather | The weather | 7
+note:
+**Det regnar**, **det snöar**, **det blåser**. Swedes talk about the weather a lot.
+words:
+vädret = the weather | weather
+solen skiner = the sun is shining | it is sunny
+det är kallt = it is cold | it's cold
+det är varmt = it is warm | it is hot | it's hot
+det blåser = it is windy | it's windy
+det regnar = it is raining | it rains
+det snöar = it is snowing | it snows
+ett moln = cloud | a cloud
+regnet = the rain | rain
+snön = the snow | snow
+ett paraply = umbrella | an umbrella
+en grad = degree | a degree
+sentences:
+Idag är det väldigt varmt. = It is very hot today. | It's really warm today.
+Imorgon kommer det att regna. = It is going to rain tomorrow. | It will rain tomorrow.
+Ta med ett paraply, det regnar. = Take an umbrella, it's raining.
+På vintern snöar det ofta. = In winter it often snows.
+Det är tjugo grader. = It is twenty degrees. | It's twenty degrees.
+Jag gillar inte när det blåser. = I don't like it when it is windy.
+gaps:
+Det [är] kallt. = It is cold. ~ har, bli
+Idag [regnar] det mycket. = It is raining a lot today. ~ regn, regna
+Det [snöar] ute. = It is snowing outside. ~ snö, snöa
+
+--- lesson sv-a2-seasons | Months and seasons | 7
+note:
+Use **på** for coming seasons (**på sommaren**) and **i** for months (**i juli**).
+words:
+våren = spring | the spring
+sommaren = summer | the summer
+hösten = autumn | fall
+vintern = winter | the winter
+januari = January
+mars = March
+maj = May
+juli = July
+september = September
+december = December
+en födelsedag = birthday | a birthday
+ett datum = date | a date
+sentences:
+Min födelsedag är i juli. = My birthday is in July.
+På sommaren åker vi till havet. = In summer we go to the sea.
+Idag är det den tredje maj. = Today is the third of May. | Today is May the third.
+På hösten faller löven. = The leaves fall in autumn. | In the autumn the leaves fall.
+När fyller du år? = When is your birthday?
+Våren är min favoritårstid. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+Det är varmt [på] sommaren. = It is hot in summer. ~ till, av
+Jag fyller år [i] mars. = My birthday is in March. ~ på, till
+När [fyller] du år? = When is your birthday? ~ fylla, fyllt
+
+--- lesson sv-a2-nature | Nature and animals | 7
+note:
+To compare, add **-are** and use **än**: **kallare än**. Some change: **stor → större**.
+words:
+ett berg = mountain | a mountain
+en flod = river | a river
+havet = the sea | sea
+en skog = forest | wood | a forest
+ett träd = tree | a tree
+en blomma = flower | a flower
+en häst = horse | a horse
+en fågel = bird | a bird
+en ko = cow | a cow
+en sjö = lake | a lake
+större än = bigger than | larger than
+mindre än = smaller than
+sentences:
+Floden är längre än sjön. = The river is longer than the lake.
+Jag tycker om att promenera i skogen. = I like walking in the forest. | I like to walk in the woods.
+Det finns många fåglar i trädet. = There are many birds in the tree.
+Hästen är större än hunden. = The horse is bigger than the dog.
+Den här blomman är väldigt vacker. = This flower is very beautiful. | This flower is very pretty.
+Havet är inte lika kallt som sjön. = The sea is not as cold as the lake.
+gaps:
+Havet är större [än] sjön. = The sea is bigger than the lake. ~ som, av
+Det är [en] blomma. = That is a flower. ~ ett, det
+Berget är [högre] än huset. = The mountain is higher than the house. ~ hög, högst

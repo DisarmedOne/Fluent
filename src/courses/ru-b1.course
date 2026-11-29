@@ -1,0 +1,447 @@
+# Russian B1. Adds units to ru.course.
+
+=== placement
+? "Раньше я жил в Казани" means…
+- I will live in Kazan.
+* I used to live in Kazan.
+- I want to live in Kazan.
+- Live in Kazan!
+unit: memories
+why: Раньше means before, and жил is the past tense.
+? Choose the right word: "Я дома, ___ я устал."
+- поэтому
+* потому что
+- если
+- чтобы
+unit: wishes
+why: Потому что means because.
+
+=== unit memories | Memories | Telling stories about the past.
+
+--- lesson ru-b1-childhood | When I was little | 8
+note:
+**Когда я был маленьким** means when I was little; a woman says **когда я была маленькой**. The imperfective past tells what used to happen: **я часто играл**.
+words:
+когда я был маленьким = when I was little | when I was small
+я играл во дворе = I played outside | I played in the yard
+бывало = it used to happen | I used to
+я ходил в школу = I went to school
+раньше = in the past | before | formerly
+деревня = village | a village
+воспоминание = memory | a memory
+детство = childhood | the childhood
+игрушка = toy | a toy
+каждое лето = every summer
+в то время = back then | at that time
+детская площадка = the playground | playground
+sentences:
+Когда я был маленьким, я жил в деревне. | Когда я была маленькой, я жила в деревне. = When I was little, I lived in a village.
+Каждое лето мы ездили на море. = Every summer we went to the sea.
+У моей бабушки был большой сад. = My grandmother had a big garden.
+Раньше я часто играл в футбол. | Раньше я часто играла в футбол. = I often used to play football. | In the past I often played soccer.
+У меня много воспоминаний о детстве. = I have many memories from my childhood. | I have many memories of childhood.
+В то время всё было по-другому. = Back then everything was different.
+gaps:
+Когда мы [были] маленькими, у нас была собака. = When we were little, we had a dog. ~ есть, будем
+Раньше я [ездил|ездила] в школу на велосипеде. = I used to cycle to school. ~ езжу, ездить
+У нас [была] кошка. = We had a cat. ~ есть, быть
+
+--- lesson ru-b1-story | Telling a story | 8
+note:
+**Когда** is when; **пока** is while. The imperfective past sets the scene and the perfective says what happened: **шёл дождь, когда я вышел**.
+words:
+пока = while
+вдруг случилось = suddenly it happened
+в конце концов = in the end | finally
+вначале = at first | at the beginning
+история = story | a story
+рассказывать = to tell | tell
+случаться = to happen | happen
+замечать = to notice | notice
+звук = sound | noise | a sound
+сюрприз = surprise | a surprise
+бояться = to be afraid | to be scared
+наконец = at last | finally
+sentences:
+Шёл дождь, когда я вышел. | Шёл дождь, когда я вышла. = It was raining when I went out.
+Пока мы ели, зазвонил телефон. = While we were eating, the phone rang.
+Вначале я ничего не понимал. | Вначале я ничего не понимала. = At first I did not understand anything. | At first I didn't understand anything.
+Вдруг мы услышали звук. = Suddenly we heard a noise. | All of a sudden we heard a sound.
+Я заметил, что у меня нет ключей. | Я заметила, что у меня нет ключей. = I noticed that I didn't have any keys. | I noticed that I had no keys.
+Что случилось? = What happened?
+gaps:
+[Пока] я читал, он спал. = While I was reading, he slept. ~ Потом, Поэтому
+Когда я пришёл, она [готовила] ужин. = When I arrived, she was cooking. ~ готовит, готовить
+Что [случилось]? = What happened? ~ случается, случиться
+
+--- lesson ru-b1-changes | Then and now | 8
+note:
+**Больше не** means no longer, and **всё ещё** means still.
+words:
+больше не = no longer | not any more
+всё ещё = still
+меняться = to change | change
+переезжать = to move | move house
+вырасти = to grow up | grow up
+привычка = habit | a habit
+район = area | neighbourhood | an area
+современный = modern
+тихий = calm | quiet
+шумный = noisy
+население = the population | population
+в наши дни = nowadays | these days
+sentences:
+Раньше я курил, но больше не курю. | Раньше я курила, но больше не курю. = I used to smoke, but not any more.
+Я всё ещё живу в том же районе. = I still live in the same area. | I still live in the same neighbourhood.
+В прошлом году мы переехали в город. = Last year we moved to town. | Last year we moved to the city.
+В наши дни почти у всех есть мобильный. = Nowadays almost everyone has a mobile. | These days nearly everyone has a cell phone.
+Деревня очень изменилась. = The village has changed a lot.
+Мой район раньше был тише. = My area used to be quieter. | My neighbourhood was calmer before.
+gaps:
+Я там [больше] не работаю. = I no longer work there. ~ большой, более
+Я [всё] ещё учу русский. = I still learn Russian. ~ весь, всего
+Мы [переехали] в Томск. = We have moved to Tomsk. ~ переезжаем, переехать
+
+=== unit future | The future | Predictions, conditions and arrangements.
+
+--- lesson ru-b1-will | What will happen | 8
+note:
+**Буду** + imperfective is for something ongoing; the perfective in the present form gives a single result: **я позвоню** means I will call.
+words:
+в следующем году = next year
+очень скоро = very soon | soon enough
+я буду работать = I will work | I am going to work
+ты увидишь = you will see
+он собирается = he is going to | he will
+посмотрим = we will see | we'll see
+будущее = the future | future
+может быть = maybe | perhaps
+наверное = probably
+обещать = to promise | promise
+завтра днём = tomorrow afternoon
+наверняка = surely | certainly
+sentences:
+В следующем году я поеду в Японию. = Next year I will travel to Japan. | Next year I'm going to travel to Japan.
+Я обещаю, что позвоню. = I promise that I will call. | I promise I'll call.
+Может быть, завтра будет дождь. = Maybe it will rain tomorrow. | It might rain tomorrow.
+Скоро у меня будет больше времени. = Soon I will have more time.
+Я не смогу прийти на вечеринку. = I won't be able to come to the party.
+Ты пойдёшь с нами? = Are you coming with us? | Will you come with us?
+gaps:
+Завтра [будет] холодно. = It will be cold tomorrow. ~ было, быть
+Я тебе [помогу]. = I will help you. ~ помогал, помочь
+[Посмотрим]. = We'll see. ~ Смотрю, Смотреть
+
+--- lesson ru-b1-ifthen | If this, then that | 8
+note:
+**Если** means if. Russian uses the future after **если** where English uses the present: **если будет дождь, я останусь дома**.
+words:
+если = if
+на случай, если = in case | if
+как только = as soon as
+выиграть = to win | win
+шанс = chance | a chance
+лотерея = lottery | a lottery
+копить = to save | save
+тратить = to waste | to spend | waste
+деньги = money
+цель = goal | aim | a goal
+достичь = to achieve | to reach | achieve
+усилие = effort | an effort
+sentences:
+Если у меня будет время, я тебе помогу. = If I have time, I will help you.
+Если я буду копить, я смогу поехать. = If I save, I can travel.
+Если ты не будешь заниматься, ты не сдашь экзамен. = If you don't study, you won't pass the test.
+Мы поедем на озеро, если будет солнце. = We'll go to the lake if the sun shines.
+Я позвоню, как только приеду. = I will call as soon as I arrive. | I'll call as soon as I get there.
+Не трать все деньги. = Don't waste all your money.
+gaps:
+Если [будет] дождь, я останусь дома. = If it rains, I'll stay home. ~ был, есть
+Если у меня будет время, я [приду]. = If I have time, I'll come. ~ пришёл, прийти
+[Если] хочешь, можешь пойти с нами. = If you want, you can come along. ~ Но, Или
+
+--- lesson ru-b1-planning | Making arrangements | 8
+note:
+**Давай встретимся?** means shall we meet? To accept: **конечно**, **хорошо**, **договорились**.
+words:
+встретиться = to meet | to see each other
+календарь = calendar | a calendar
+ну ладно = all right then | OK then
+обязательно = absolutely | definitely
+пригласить = to invite | invite
+приглашение = invitation | an invitation
+отменить = to cancel | cancel
+свободен = available | free
+план = plan | a plan
+подтвердить = to confirm | confirm
+на следующей неделе = next week
+дай знать = let me know | tell me
+sentences:
+Давай встретимся в пятницу в шесть? = Shall we meet on Friday at six?
+Извини, я не могу. = Sorry, I can't.
+Дай знать, если твои планы изменятся. = Let me know if your plans change.
+Я хочу пригласить тебя на мою вечеринку. = I want to invite you to my party.
+Мне надо отменить встречу. = I have to cancel the meeting.
+Договорились, увидимся на следующей неделе. = That's fine, see you next week. | OK, see you next week.
+gaps:
+Давай [встретимся]? = Shall we meet? ~ встречаемся, встречаться
+Мне надо [отменить] встречу. = I have to cancel the meeting. ~ отменяю, отменил
+Увидимся на [следующей] неделе. = See you next week. ~ следующий, следующая
+
+=== unit wishes | Reasons and wishes | Because, that, and word order in clauses.
+
+--- lesson ru-b1-because | Because and that | 9
+note:
+**Потому что** means because, **что** means that, and **чтобы** means in order to. A comma always comes before them.
+words:
+потому что = because
+что я = that I
+чтобы = in order to | so that
+хотя = although | even though
+поэтому = therefore | that's why
+всё равно = anyway | still
+я надеюсь = I hope
+прости меня = forgive me | I'm sorry
+причина = the reason | reason
+вовремя = on time | in time
+торопиться = to hurry | hurry up
+опоздать на = to miss | to be late for
+sentences:
+Я остаюсь дома, потому что я устал. | Я остаюсь дома, потому что я устала. = I am staying at home because I am tired. | I'm staying home because I'm tired.
+Я надеюсь, что у тебя всё хорошо. = I hope that you are well. | I hope you're well.
+Хотя это дорого, мне нравится. = Although it is expensive, I like it.
+Я устал, поэтому ушёл. | Я устала, поэтому ушла. = I was tired, that's why I left.
+Он опоздал на автобус, потому что поздно вышел. = He missed the bus because he left late. | He missed the bus because he was late.
+Идёт дождь, но я всё равно пойду гулять. = It's raining, but I'm going out anyway. | It is raining, but I am still going out.
+gaps:
+Я не приду, потому что я [болен|больна]. = I'm not coming because I'm ill. ~ болеть, болезнь
+Он говорит, что он [не] может. = He says that he can't. ~ нет, ни
+Я надеюсь, [что] ты придёшь. = I hope you come. ~ если, чем
+
+--- lesson ru-b1-feelings | Feelings | 9
+note:
+**Рад** glad, **горжусь** I am proud of, **злюсь на** I am angry with. Many feelings use **мне**: **мне грустно** means I feel sad.
+words:
+я рад = I am happy | I'm glad
+я раздражаюсь = I get annoyed
+я волнуюсь = I am worried | I worry
+грустный = sad
+счастливый = happy | lucky
+злой = angry
+нервный = nervous
+страх = the fear | fear
+гордый = proud
+скучный = boring
+увлечённый = eager | keen
+улыбка = smile | a smile
+sentences:
+Я рад, что ты здесь. | Я рада, что ты здесь. = I am glad that you are here. | I'm glad you're here.
+Я волнуюсь, потому что ты не спишь. = I am worried because you don't sleep.
+Я очень горжусь тобой. = I am very proud of you.
+Я боюсь больших собак. = I am afraid of big dogs.
+Моя сестра злится на меня. = My sister is angry with me.
+Я жду не дождусь отпуска. = I am looking forward to the holiday. | I'm looking forward to the vacation.
+gaps:
+Я [боюсь] пауков. = I'm afraid of spiders. ~ боится, бояться
+Она злится [на] меня. = She is angry with me. ~ с, о
+Я [горжусь] тобой. = I am proud of you. ~ гордый, гордится
+
+--- lesson ru-b1-advice | Giving advice | 9
+note:
+**Тебе стоит** means you should. **На твоём месте** means if I were you, and **бы** makes would: **я бы не пошёл**.
+words:
+тебе стоит = you should
+на твоём месте = if I were you
+я бы = I would
+совет = advice | a piece of advice
+подсказка = tip | a tip | hint
+расслабиться = to relax | relax
+высыпаться = to sleep enough | get enough sleep
+быть осторожным = to be careful | be careful
+избегать = to avoid | avoid
+стресс = the stress | stress
+заботиться о себе = to take care of oneself | to look after yourself
+это важно = it is important | it's important
+sentences:
+Тебе стоит больше отдыхать. = You should rest more.
+Важно высыпаться. = It is important to sleep enough. | It's important to get enough sleep.
+Тебе стоит сходить к врачу. = You should go to the doctor.
+На твоём месте я бы не пошёл. | На твоём месте я бы не пошла. = If I were you, I wouldn't go.
+Спасибо за совет. = Thanks for the tip.
+Стоит избегать стресса. = One should avoid stress. | You should avoid stress.
+gaps:
+Тебе [стоит] больше пить. = You should drink more. ~ стоить, стоял
+Важно [заниматься] спортом. = It is important to exercise. ~ занимаюсь, занимался
+Я [бы] так не сделал. = I wouldn't do that. ~ был, буду
+
+=== unit opinions | Opinions | Agreeing, disagreeing and reporting.
+
+--- lesson ru-b1-think | What I think | 8
+note:
+**Я думаю** means I think, **я считаю** gives a firm opinion, and **по-моему** means in my opinion.
+words:
+я думаю = I think
+я считаю = I believe | I consider
+по-моему = in my opinion
+я согласен = I agree
+я не согласен = I disagree | I don't agree
+однако = however
+даже если = even if | even though
+ведь = after all | you see
+правда = the truth | truth
+ложь = lie | a lie
+это зависит = it depends
+разумеется = of course | obviously
+sentences:
+Я думаю, что ты прав. = I think that you are right. | I think you're right.
+По-моему, это хорошая идея. = In my opinion it is a good idea.
+Я с тобой не согласен. | Я с тобой не согласна. = I don't agree with you. | I disagree with you.
+Даже если это дорого, я хочу это. = Even if it is expensive, I want it.
+Я не думаю, что это правда. = I don't think it is true. | I don't think it's true.
+Это зависит от того, сколько у тебя времени. = It depends on how much time you have.
+gaps:
+Я [согласен|согласна]. = I agree. ~ согласие, согласиться
+Это [зависит]. = It depends. ~ зависеть, зависел
+Я [думаю], что идёт дождь. = I think it's raining. ~ думать, думает
+
+--- lesson ru-b1-media | News and media | 8
+note:
+**Согласно** and **по словам** mean according to.
+words:
+новости = the news | news
+газета = the newspaper | newspaper
+телевизор = television | TV
+социальные сети = social media
+статья = the article | article
+согласно отчёту = according to the report
+он говорит = he says
+публиковать = to publish | publish
+информация = information
+передача = broadcast | programme | a broadcast
+интервью = interview | an interview
+доверять = to trust | trust
+sentences:
+Согласно отчёту, будет холодно. = According to the report, it will be cold.
+Я читаю газету каждое утро. = I read the newspaper every morning.
+Мой друг говорит, что он не придёт. = My friend says that he is not coming.
+Я не доверяю всему, что читаю. = I don't trust everything I read.
+Я видел интересное интервью. | Я видела интересное интервью. = I saw an interesting interview.
+Она выкладывает фото в социальные сети. = She posts pictures on social media.
+gaps:
+Он говорит, что он [устал]. = He says he is tired. ~ устать, устаёт
+Я [доверяю] тебе. = I trust you. ~ доверять, доверяет
+[По] словам газеты, это правда. = According to the paper it is true. ~ На, Из
+
+--- lesson ru-b1-environment | The environment | 8
+note:
+**Чтобы** + verb means in order to: **я езжу на автобусе, чтобы защищать природу**.
+words:
+окружающая среда = the environment | environment
+загрязнение = pollution
+перерабатывать = to recycle | recycle
+защищать = to protect | protect
+пластик = plastic
+энергия = energy
+планета = the planet | planet
+изменение климата = climate change
+питьевая вода = drinking water
+решение = solution | a solution
+общественный транспорт = public transport | public transportation
+так чтобы = so that
+sentences:
+Мы должны защищать окружающую среду. = We must protect the environment.
+Пластик надо перерабатывать. = You should recycle plastic. | Plastic should be recycled.
+Изменение климата — большая проблема. = Climate change is a big problem.
+Я езжу на автобусе, чтобы защищать окружающую среду. = I take the bus to protect the environment.
+Я выключаю свет, чтобы экономить энергию. = I turn off the light to save energy.
+Простого решения нет. = There is no easy solution.
+gaps:
+Мы должны больше [перерабатывать]. = We must recycle more. ~ перерабатываем, переработали
+Я пришёл, [чтобы] помочь. = I came to help. ~ что, чем
+Простого [решения] нет. = There is no easy solution. ~ решение, решений
+
+=== unit life | Life and work | Interviews, complaints and polite requests.
+
+--- lesson ru-b1-interview | A job interview | 9
+note:
+For how long, use the present with **уже**: **я работаю здесь уже три года** means I have been working here for three years.
+words:
+три года = for three years | three years
+опыт = experience
+резюме = CV | a resume
+должность = the position | the job
+навыки = skills
+надёжный = reliable
+мотивированный = motivated
+команда = team | a team
+подать заявку = to apply | to apply for the job
+нанять = to hire | to employ | hire
+собеседование = job interview | an interview
+образование = education | an education
+sentences:
+Я работаю в гостинице уже три года. = I have worked in a hotel for three years. | I've been working at a hotel for three years.
+У меня есть опыт работы с клиентами. = I have experience with customers.
+Я хочу подать заявку на эту должность. = I want to apply for the position. | I would like to apply for the job.
+Я надёжный и мотивированный. = I am reliable and motivated.
+Мне нравится работать в команде. = I like working in a team. | I like teamwork.
+Когда вы можете начать? = When can you start?
+gaps:
+Я [уже] давно здесь работаю. = I have worked here for a long time. ~ ещё, только
+У меня есть [опыт]. = I have experience. ~ опыта, опытом
+Меня [наняли]. = They have hired me. ~ нанять, нанимают
+
+--- lesson ru-b1-problems | Solving problems | 9
+note:
+To complain politely: **извините, у меня проблема с…** and **не могли бы вы…?**
+words:
+жалоба = complaint | a complaint
+возврат денег = refund | a refund
+сломанный = broken
+не работает = it does not work | it doesn't work
+не могли бы вы = could you
+вернуть = to return | to give back
+ошибка = mistake | fault | an error
+починить = to fix | to repair
+гарантия = the guarantee | the warranty
+обслуживание = the service | service
+извините = excuse me | sorry
+сразу = immediately | at once
+sentences:
+Извините, душ сломан. = Excuse me, the shower is broken.
+Не могли бы вы мне помочь? = Could you help me?
+Я хочу вернуть эти туфли. = I want to return these shoes. | I would like to return these shoes.
+Я хочу вернуть деньги. = I want my money back. | I would like a refund.
+Стул сломан. = The chair is broken.
+Они ещё не починили его. = They haven't fixed it yet.
+gaps:
+[Не] могли бы вы повторить? = Could you repeat? ~ Нет, Ни
+Я хочу [вернуть] это. = I want to return it. ~ верну, вернул
+Это ещё не [готово]. = It isn't ready yet. ~ готов, готова
+
+--- lesson ru-b1-wouldlike | Dreams | 9
+note:
+**Бы** + past form means would: **я бы поехал**. **Если бы у меня были деньги, я бы путешествовал.**
+words:
+мне бы хотелось = I would like | I'd like
+ты мог бы = you could
+путешествовать = to travel | travel
+мечта = dream | a dream
+весь мир = the whole world
+однажды = one day
+невозможный = impossible
+возможный = possible
+свобода = freedom | the freedom
+осмелиться = to dare | dare
+осуществить = to fulfil | to make come true
+за границей = abroad
+sentences:
+Мне бы хотелось жить за границей. = I would like to live abroad. | I'd love to live abroad.
+Если бы у меня было больше денег, я бы путешествовал по миру. | Если бы у меня было больше денег, я бы путешествовала по миру. = If I had more money, I would travel around the world.
+Однажды я осуществлю свою мечту. = One day I will make my dream come true.
+Ты не мог бы закрыть дверь? = Could you close the door?
+Я бы купил дом у моря. | Я бы купила дом у моря. = I would buy a house by the sea.
+Нет ничего невозможного. = Nothing is impossible.
+gaps:
+Если бы у меня [было] время, я бы пришёл. = If I had time, I would come. ~ есть, будет
+Я бы с удовольствием [поехал|поехала]. = I would love to travel. | I would love to go. ~ поеду, ехать
+Это [было] бы здорово. = That would be great. | That would be fun. ~ есть, будет

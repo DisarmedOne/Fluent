@@ -79,6 +79,9 @@ function createEngine(state, catalog) {
       name: c.name,
       native: c.native,
       voice: c.voice,
+      colour: c.colour,
+      keys: c.keys.split(' '),
+      gender: c.gender ?? {},
       hello: c.hello,
       about: c.about,
       lessons: order.length,
@@ -335,7 +338,7 @@ function createEngine(state, catalog) {
         words: l.words.map((w) => {
           const st = wordState(w.key);
           const m = L.current(st);
-          return { key: w.key, target: w.target, en: w.en, ens: w.ens, learned: st?.due != null, strength: m, level: L.level(m), due: st?.due ?? null };
+          return { key: w.key, target: w.target, reading: w.reading, en: w.en, ens: w.ens, learned: st?.due != null, strength: m, level: L.level(m), due: st?.due ?? null };
         }),
       })),
     }));

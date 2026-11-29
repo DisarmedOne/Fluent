@@ -1,0 +1,361 @@
+# Portuguese B2. Adds units to pt.course.
+
+=== placement
+? "A casa está sendo vendida" means…
+- The house was sold.
+* The house is being sold.
+- The house must sell.
+- They are in the house.
+unit: passive
+why: Estar sendo + participle is a passive happening now.
+? Choose the right word: "Se eu soubesse, ___ ficado."
+- tenho
+* teria
+- tive
+- terei
+unit: hypothetical
+why: Teria ficado is "would have stayed".
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson pt-b2-passive | It is being done | 9
+note:
+The passive uses **ser** + participle, which agrees: **a lei foi aprovada**. **Por** means by.
+words:
+dizem que = people say that | they say that
+construído = built
+vendido = sold
+projetado = designed
+inventado = invented
+pesquisado = researched
+por meio de = by means of | through
+o governo = government | the government
+a lei = law | the law
+implementar = to implement | implement
+a medida = measure | the measure
+a invenção = invention | the invention
+sentences:
+O museu está sendo reformado este ano. = The museum is being renovated this year.
+Esta casa foi construída em 1900. = This house was built in 1900.
+A nova lei será implementada no ano que vem. = The new law will be implemented next year. | The new law will be introduced next year.
+Dizem que ele vai embora. = People say he is leaving. | They say that he's leaving.
+A ponte foi projetada por um brasileiro. = The bridge was designed by a Brazilian.
+A medida ainda está sendo discutida. = The measure is still being discussed.
+gaps:
+A casa foi [vendida]. = The house was sold. ~ vendido, vender
+O bolo foi feito [por] meu pai. = The cake was made by my father. ~ de, para
+As janelas foram [lavadas]. = The windows were washed. ~ lavados, lavar
+
+--- lesson pt-b2-relative | The one who | 9
+note:
+**Que** covers who, which and that. **Quem** follows a preposition for people. **Cujo** means whose.
+words:
+quem quer que = whoever
+tudo o que = everything that | all that
+sobre o qual = about which
+com quem = with whom
+alguém que = someone who
+nada que = nothing that
+o vizinho = neighbour | neighbor | the neighbour
+o colega = colleague | classmate | the colleague
+o assunto = subject | topic | matter
+discutir = to discuss | to argue | discuss
+pelo visto = apparently | it seems
+enquanto isso = meanwhile | in the meantime
+sentences:
+A mulher que está ali é minha colega. = The woman who is standing there is my colleague.
+O livro que estou lendo é emocionante. = The book I'm reading is exciting.
+É tudo o que eu sei. = That is all I know. | That's everything I know.
+O homem com quem trabalho é gentil. = The man I work with is kind. | The man I work with is nice.
+O assunto sobre o qual falamos é difícil. = The subject we are talking about is difficult. | The topic we talked about is difficult.
+Procuro alguém que fale japonês. = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+O menino [que] brinca é meu sobrinho. = The boy who is playing is my nephew. ~ quem, cujo
+A pessoa com [quem] falei foi gentil. = The person I spoke with was kind. ~ que, cujo
+Tudo o [que] ele diz é verdade. = Everything he says is true. ~ quem, qual
+
+--- lesson pt-b2-process | How things are made | 9
+note:
+Process descriptions often use **se**: **colhe-se o café** coffee is harvested.
+words:
+a produção = production | the production
+a matéria-prima = raw material
+a fábrica = factory | the factory
+processar = to process | to sue | process
+transportar = to transport | transport
+em seguida = next | then | afterwards
+por fim = finally | lastly
+a qualidade = quality | the quality
+verificar = to check | to verify | check
+o consumidor = consumer | the consumer
+entregar = to deliver | to hand in | deliver
+o produto = product | the product
+sentences:
+Primeiro, a matéria-prima é transportada. = First, the raw material is transported.
+Em seguida, ela é processada na fábrica. = Next, it is processed in the factory.
+A qualidade é verificada com cuidado. = The quality is carefully checked.
+Por fim, os produtos são entregues. = Finally, the products are delivered.
+O consumidor paga o preço. = The consumer pays the price.
+Como se faz o queijo? = How is cheese made? | How do you make cheese?
+gaps:
+Os pacotes serão [entregues] amanhã. = The parcels will be delivered tomorrow. ~ entregar, entregue
+Como [se] faz isso? = How is this made? ~ me, lhe
+O café [é] colhido à mão. = Coffee is picked by hand. ~ são, tem
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson pt-b2-regret | If only | 9
+note:
+Unreal past: **se eu tivesse sabido, teria ficado**. **Quem me dera** means if only.
+words:
+quem me dera = if only | I wish
+se arrepender de = to regret | regret
+se enganar = to be mistaken | to make a mistake
+senão = otherwise | or else
+a decisão = decision | the decision
+a escolha = choice | the choice
+em retrospecto = in hindsight
+prevenir = to prevent | to warn | prevent
+a oportunidade = opportunity | the opportunity
+duvidar = to doubt | doubt
+as consequências = consequences | the consequences
+com antecedência = in advance
+sentences:
+Se eu soubesse, teria ficado. = If I had known, I would have stayed.
+Quem me dera ter escutado! = If only I had listened!
+Me arrependo da minha decisão. = I regret my decision.
+Em retrospecto, foi uma boa escolha. = In hindsight, it was a good choice.
+Poderíamos ter evitado o problema. = We could have avoided the problem. | We could have prevented the problem.
+Você deveria ter me ligado antes. = You should have called me earlier. | You should have called me sooner.
+gaps:
+Se eu [tivesse] tempo, iria. = If I had time, I would go. ~ tenho, terei
+Eu [teria] ficado. = I would have stayed. ~ tenho, terei
+Me arrependo [da] escolha. = I regret the choice. ~ na, pela
+
+--- lesson pt-b2-guess | Probably and perhaps | 9
+note:
+**Deve estar** gives a guess: **ele deve estar doente** he is probably ill.
+words:
+parece que = it seems that | it looks like
+acontece que = it turns out that | the thing is
+presumivelmente = presumably
+pelo jeito = by the look of it | apparently
+é provável que = it is likely that
+descartar = to rule out | to discard
+supor = to suppose | to assume
+a impressão = impression | the impression
+saber com certeza = to know for sure
+ao que tudo indica = by all indications
+improvável = unlikely
+eventualmente = occasionally | possibly
+sentences:
+Ele deve estar preso no trânsito. = He is probably stuck in traffic. | He must be stuck in traffic.
+Parece que vai chover. = It looks like it is going to rain. | It looks like it's going to rain.
+Acontece que ela tinha razão. = It turns out that she was right.
+Tenho a impressão de que ele está cansado. = I have the impression that he is tired.
+Não podemos descartar nada. = We can't rule anything out. | We cannot rule anything out.
+Isso me parece muito improvável. = That seems very unlikely to me.
+gaps:
+Parece [que] é tarde. = It seems it's late. ~ de, a
+É provável que ele [venha]. = He is likely to come. ~ vem, vir
+Ela [deve] estar em casa. = She is probably at home. ~ devo, dever
+
+--- lesson pt-b2-reported | He said that | 9
+note:
+In reported speech tenses step back: **ele disse que estava cansado**. **Se** means whether.
+words:
+ele disse que = he said that
+ela perguntou se = she asked whether | she asked if
+alegar = to claim | to allege | claim
+admitir = to admit | admit
+negar = to deny | deny
+explicar = to explain | explain
+alertar = to warn | to alert | warn
+a declaração = statement | declaration | the statement
+segundo ele = according to him
+a fonte = source | fountain | the source
+o boato = rumour | rumor | the rumour
+o comunicado = announcement | press release | statement
+sentences:
+Ele disse que estava cansado. = He said that he was tired. | He said he was tired.
+Ela perguntou se eu queria ir. = She asked if I wanted to go. | She asked whether I wanted to go.
+O ministro nega o boato. = The minister denies the rumour. | The minister denies the rumor.
+Ele admitiu que tinha errado. = He admitted that he had made a mistake.
+Você pode explicar o que aconteceu? = Can you explain what happened?
+A polícia alerta sobre a estrada molhada. = The police warn about the wet road. | The police are warning about the wet road.
+gaps:
+Ela perguntou [se] eu tinha tempo. = She asked if I had time. ~ que, qual
+Ele disse [que] viria. = He said he would come. ~ se, quem
+Eu já [expliquei] como funciona. = I have already explained how it works. ~ explicar, explico
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson pt-b2-argue | Making an argument | 9
+note:
+Linking words: **por um lado … por outro**, **além disso**, **por outro lado**.
+words:
+por um lado = on the one hand
+por outro lado = on the other hand
+além disso = moreover | besides | in addition
+em contrapartida = in return | on the other hand
+apesar disso = despite that | nevertheless
+o argumento = argument | the argument
+o ponto de vista = point of view
+a vantagem = advantage | benefit | the advantage
+a desvantagem = disadvantage | drawback | the disadvantage
+convencer = to convince | to persuade | convince
+concluir = to conclude | to finish | conclude
+o debate = debate | discussion | the debate
+sentences:
+Por um lado é prático, por outro é caro. = On the one hand it is practical, on the other it is expensive.
+Além disso, leva muito tempo. = Moreover, it takes a lot of time. | Besides, it takes a long time.
+Esse argumento não me convence. = That argument does not convince me. | That argument doesn't convince me.
+Entendo o seu ponto de vista. = I understand your point of view.
+Toda vantagem tem uma desvantagem. = Every advantage has a disadvantage.
+Podemos concluir que funciona. = We can conclude that it works.
+gaps:
+Por um [lado], é bom. = On the one hand, it's good. ~ lago, ladrão
+[Além] disso, é tarde. = Besides, it's late. ~ Alguém, Ali
+Ele me [convenceu]. = He convinced me. ~ convencer, convenço
+
+--- lesson pt-b2-worklife | Work life | 9
+note:
+Formal emails often begin **Prezada** and end **Atenciosamente**.
+words:
+prezada senhora = dear madam
+atenciosamente = sincerely | kind regards | best regards
+o prazo = deadline | time limit | the deadline
+a carga de trabalho = workload
+o alinhamento = alignment | catch-up meeting
+a responsabilidade = responsibility | the responsibility
+a promoção = promotion | sale | the promotion
+a demissão = dismissal | resignation | the dismissal
+o sindicato = trade union | union
+trabalhar de casa = to work from home
+negociar = to negotiate | negotiate
+o anexo = attachment | annex | the attachment
+sentences:
+O relatório está em anexo. = The report is attached.
+A carga de trabalho está alta ultimamente. = The workload has been high lately.
+Trabalho de casa dois dias por semana. = I work from home two days a week.
+Precisamos negociar o salário. = We need to negotiate the salary. | We have to negotiate the salary.
+Ela tem muita responsabilidade. = She has a lot of responsibility.
+Podemos mudar o prazo? = Can we move the deadline? | Can we change the deadline?
+gaps:
+[Prezada] senhora Souza, = Dear Mrs Souza, ~ Preço, Prezo
+O arquivo está em [anexo]. = The file is attached. ~ anel, anexar
+Trabalho [de] casa. = I work from home. ~ em, a
+
+--- lesson pt-b2-world | The wider world | 9
+note:
+For trends: **aumentar**, **diminuir**, **o aumento**, **a queda**.
+words:
+a sociedade = society | the society
+as eleições = elections | the elections
+a economia = economy | savings | the economy
+o desemprego = unemployment
+o mercado imobiliário = housing market | property market
+a imigração = immigration
+a igualdade = equality
+o aumento = increase | rise | pay rise
+a queda = fall | drop | decrease
+aumentar = to rise | to increase | rise
+diminuir = to fall | to decrease | fall
+a política = politics | policy
+sentences:
+Os preços estão aumentando há meses. = Prices have been rising for months.
+O desemprego diminuiu. = Unemployment has fallen. | Unemployment has gone down.
+Daqui a duas semanas tem eleições. = There are elections in two weeks.
+A política do governo mudou. = The government's policy has changed.
+Há um grande aumento de estudantes. = There is a large increase in students. | There's a big rise in the number of students.
+O mercado imobiliário é um grande problema. = The housing market is a big problem.
+gaps:
+Os preços [aumentaram]. = Prices have risen. ~ aumentar, aumentou
+Houve um aumento [do] trânsito. = There was an increase in traffic. ~ ao, no
+O número está [diminuindo]. = The number is falling. ~ diminuir, diminui
+
+=== unit idioms | Natural Portuguese | Everyday expressions and little words.
+
+--- lesson pt-b2-sayings | Everyday sayings | 9
+note:
+Idioms rarely translate word for word. **Quebrar um galho** (to break a branch) means to do someone a favour.
+words:
+saudade = longing | missing someone
+quebrar um galho = to do a favour | to help out
+mal posso esperar = I can't wait
+ainda bem = thank goodness | good thing
+imagina = don't mention it | not at all
+tomara = I hope so | hopefully
+sei lá = no idea | I don't know
+dar uma mão = to lend a hand | to help out
+dar um jeito = to find a way | to sort it out
+estar duro = to be broke
+ficar por dentro = to stay informed | to keep up to date
+dar um pulo = to drop by | to pop round
+sentences:
+Estou com saudade de você. = I miss you.
+Mal posso esperar para te ver. = I can't wait to see you.
+Ainda bem que você está aqui! = Thank goodness you're here! | Good thing you're here!
+Pode me dar uma mão? = Can you give me a hand? | Can you help me out?
+Pode deixar, vou dar um jeito. = Leave it to me, I'll sort it out. | Don't worry, I'll find a way.
+Vou dar um pulo na sua casa hoje. = I'll drop by your place today. | I'll pop round to your house today.
+gaps:
+Estou com [saudade]. = I miss you. ~ saúde, sábado
+Ainda [bem]! = Thank goodness! ~ bom, boa
+Vou dar um [jeito]. = I'll sort it out. ~ jeans, jogo
+
+--- lesson pt-b2-particles | Little words | 9
+note:
+Words like **né, então, pois é** and **aliás** colour what Brazilians say.
+words:
+né = right? | isn't it?
+pois é = that's right | I know, right
+tipo assim = like | sort of
+vamos nessa = let's go | let's do it
+que nada = not at all | no way
+enfim = anyway | in short
+aliás = by the way | in fact
+na verdade = actually | in fact
+com certeza = certainly | definitely | for sure
+bastante = quite | enough | a lot
+deixa pra lá = never mind | forget it
+de jeito nenhum = no way | not at all
+sentences:
+Está quente, né? = It's hot, isn't it? | It is hot, isn't it?
+Deixa pra lá, não é importante. = Never mind, it is not important. | Forget it, it's not important.
+Aliás, você viu o Pedro? = By the way, have you seen Pedro?
+Na verdade, não estou com vontade. = Actually, I don't feel like it.
+Foi bastante difícil. = It was quite difficult. | It was pretty hard.
+Com certeza eu vou! = I will definitely go! | I'm definitely going!
+gaps:
+Deixa pra [lá]. = Never mind. ~ lar, ali
+Na [verdade], não. = Actually, no. ~ verde, vontade
+De [jeito] nenhum! = No way! ~ jeans, jogo
+
+--- lesson pt-b2-culture | Brazilian life | 9
+note:
+At a **churrasco** friends spend the whole afternoon eating grilled meat.
+words:
+o churrasco = barbecue | the barbecue
+a feijoada = black bean stew | feijoada
+o pão de queijo = cheese bread
+o cafezinho = small coffee | little coffee
+o boteco = small bar | local bar
+o carnaval = carnival | the carnival
+a novela = soap opera | TV series
+a feira = street market | fair | the market
+o jeitinho = clever workaround | knack
+o litoral = coast | the coast
+bom apetite = enjoy your meal
+o feriado = holiday | public holiday | the holiday
+sentences:
+No domingo vamos fazer um churrasco. = On Sunday we're going to have a barbecue. | On Sunday we will have a barbecue.
+Aceita um cafezinho? = Would you like a little coffee? | Would you like a coffee?
+O pão de queijo é de Minas Gerais. = Cheese bread is from Minas Gerais.
+Compro frutas na feira. = I buy fruit at the market.
+No carnaval o país inteiro para. = During carnival the whole country stops.
+No feriado vamos para o litoral. = On the holiday we are going to the coast. | We're going to the coast for the holiday.
+gaps:
+Vamos [fazer] um churrasco. = Let's have a barbecue. ~ fazemos, feito
+Compro frutas [na] feira. = I buy fruit at the market. ~ no, em
+[Bom] apetite! = Enjoy your meal! ~ Boa, Bem

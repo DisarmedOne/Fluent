@@ -1,0 +1,466 @@
+# Italian for English speakers.
+course it | Italian | Italiano | it-IT
+about: Spoken in Italy, parts of Switzerland and by families around the world. Every vowel is pronounced, so you can read it aloud from the first day.
+hello: Ciao!
+
+=== placement
+? How do you say "thank you"?
+- prego
+* grazie
+- ciao
+- scusa
+unit: first
+why: Grazie is thank you. Prego is you're welcome.
+? "Mi chiamo Giulia" means…
+- I like Giulia.
+* My name is Giulia.
+- I call Giulia.
+- Giulia is here.
+unit: first
+why: Mi chiamo is I call myself.
+? Choose the right word: "Vorrei ___ caffè."
+* un
+- una
+- la
+- uno
+unit: cafe
+why: Caffè is masculine.
+? "Quanto costa?" means…
+- Where is it?
+- What time is it?
+* How much is it?
+- How are you?
+unit: cafe
+why: Quanto is how much.
+? "Mia sorella è alta." Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: Sorella is sister.
+? Choose the right word: "Noi ___ italiano."
+- parlo
+- parli
+* parliamo
+- parlano
+unit: daily
+why: With noi, verbs end in -iamo.
+? Choose the right word: "Io ___ a Roma."
+- abiti
+* abito
+- abita
+- abitiamo
+unit: daily
+why: With io, verbs end in -o.
+? "Dov'è la stazione?" asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: Dove is where.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson it-hello | Hello and goodbye | 5
+note:
+Italian is read as it is written. **C** before e or i sounds like ch, and **ch** sounds like k. Double consonants are held longer.
+
+**Ciao** means both hi and bye, with friends.
+words:
+ciao = hi | bye
+buongiorno = good morning | good day | hello
+buonanotte = good night
+arrivederci = goodbye
+grazie = thank you | thanks
+per favore = please
+sì = yes
+no = no
+sentences:
+Ciao, buongiorno! = Hi, good morning! | Hello, good morning!
+Arrivederci e grazie! = Goodbye and thank you! | Goodbye and thanks!
+Sì, per favore. = Yes, please.
+No, grazie. = No, thank you. | No, thanks.
+Buonanotte, Giulia. = Good night, Giulia.
+Ciao, Marco! Come stai? = Hi, Marco! How are you? | Hello, Marco! How are you?
+gaps:
+Come [stai]? = How are you? ~ sto, stare
+No, [grazie]. = No, thank you. ~ ciao, sì
+[Per] favore. = Please. ~ Di, Con
+
+--- lesson it-name | Who are you? | 6
+note:
+**Sono** means I am and **sei** means you are. Italian often drops the word for I.
+
+**Mi chiamo** is how you give your name.
+words:
+io = I
+tu = you
+sono = I am | I'm
+tu sei = you are | you're
+mi chiamo = my name is | I am called
+come ti chiami? = what is your name? | what's your name?
+piacere = nice to meet you | pleased to meet you
+e = and
+sentences:
+Mi chiamo Giulia. = My name is Giulia. | I am called Giulia. | I'm Giulia. | I am Giulia.
+Come ti chiami? = What is your name? | What's your name?
+Sono Marco. | Io sono Marco. = I am Marco. | I'm Marco.
+Sei Giulia? | Tu sei Giulia? = Are you Giulia?
+Piacere, Giulia. = Nice to meet you, Giulia. | Pleased to meet you, Giulia.
+Io sono Giulia e tu sei Marco. = I am Giulia and you are Marco. | I'm Giulia and you're Marco.
+gaps:
+Io [sono] Giulia. = I am Giulia. ~ sei, siamo
+Tu [sei] Marco. = You are Marco. ~ sono, siete
+Mi [chiamo] Marco. = My name is Marco. ~ chiami, chiama
+
+--- lesson it-from | Where are you from? | 6
+note:
+**Sono di** is used for a town, and **vengo da** for where you come from.
+
+Nationalities change with the person: **inglese** works for both, but **italiano / italiana**.
+words:
+di = of | from
+di dove sei? = where are you from?
+l'Italia = Italy
+l'Inghilterra = England
+inglese = English
+italiano = Italian
+anche = also | too
+ma = but
+sentences:
+Sono di Roma. = I am from Rome. | I'm from Rome.
+Di dove sei? = Where are you from?
+Vengo dall'Inghilterra. = I come from England. | I am from England. | I'm from England.
+Marco è italiano. = Marco is Italian.
+Sono inglese, ma parlo italiano. = I am English, but I speak Italian. | I'm English, but I speak Italian.
+Anche io sono di Roma. = I am also from Rome. | I'm from Rome too. | Me too, I'm from Rome.
+gaps:
+Sono [di] Milano. = I am from Milan. ~ a, in
+Giulia è [italiana]. = Giulia is Italian. ~ italiano, italiani
+Marco [è] italiano. = Marco is Italian. ~ sono, sei
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson it-order | Ordering | 6
+note:
+Italian nouns are masculine or feminine. **Il, lo** and **un, uno** are masculine; **la** and **una** feminine. Before a vowel, il and la become **l'**.
+
+**Vorrei** is a polite I would like.
+words:
+il caffè = coffee | the coffee
+il tè = tea | the tea
+l'acqua = water | the water
+il latte = milk | the milk
+vorrei = I would like | I'd like
+con = with
+senza = without
+il conto = the bill | bill | the check
+sentences:
+Vorrei un caffè, per favore. = I would like a coffee, please. | I'd like a coffee, please.
+Un tè con latte. = A tea with milk. | Tea with milk.
+Un caffè senza zucchero, per favore. = A coffee without sugar, please. | Coffee without sugar, please.
+Vorrei dell'acqua. = I would like some water. | I'd like some water. | I would like water.
+Il conto, per favore. = The bill, please. | The check, please.
+Altro? = Anything else? | Something else?
+gaps:
+Vorrei [un] caffè. = I would like a coffee. ~ una, la
+[La] pizza è buona. = The pizza is good. ~ Il, Lo
+Un tè [con] latte. = A tea with milk. ~ senza, di
+
+--- lesson it-numbers | Numbers and prices | 7
+note:
+One to ten: **uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci**.
+
+**Quanto costa?** asks the price.
+words:
+uno = one
+due = two
+tre = three
+quattro = four
+cinque = five
+sei = six
+sette = seven
+otto = eight
+nove = nine
+dieci = ten
+quanto costa? = how much is it? | how much does it cost?
+l'euro = euro | the euro
+sentences:
+Quanto costa il caffè? = How much is the coffee? | How much does the coffee cost?
+Costa due euro. = It costs two euros. | It is two euros. | It's two euros.
+Due caffè, per favore. = Two coffees, please.
+Tre tè e un'acqua. = Three teas and a water. | Three teas and one water.
+Sono dieci euro. = That is ten euros. | That's ten euros. | It's ten euros.
+Ne vorrei cinque. = I would like five. | I'd like five of them. | I would like five of them.
+gaps:
+[Costa] due euro. = It costs two euros. ~ Costo, Costi
+[Sono] dieci euro. = That is ten euros. ~ Siamo, Sei un
+Sei, sette, [otto]. = Six, seven, eight. ~ nove, cinque
+
+--- lesson it-likes | What you like | 6
+note:
+**Mi piace** means it pleases me: use it for one thing. **Mi piacciono** is for several.
+
+**Non** goes before the verb.
+words:
+mi piace = I like
+non mi piace = I do not like | I don't like
+il pane = bread | the bread
+il formaggio = cheese | the cheese
+il vino = wine | the wine
+la birra = beer | the beer
+molto = very much | a lot | very
+ti piace? = do you like?
+sentences:
+Mi piace il caffè. = I like coffee. | I like the coffee.
+Non mi piace il tè. = I do not like tea. | I don't like tea. | I don't like the tea.
+Mi piace molto il formaggio. = I like cheese a lot. | I really like cheese. | I like cheese very much.
+Ti piace il vino? = Do you like wine? | Do you like the wine?
+Mi piacciono i gatti. = I like cats.
+Sì, mi piace molto. = Yes, I like it a lot. | Yes, I really like it.
+gaps:
+Mi [piace] il pane. = I like bread. ~ piacciono, piaccio
+Mi [piacciono] i gatti. = I like cats. ~ piace, piaci
+[Non] mi piace la birra. = I don't like beer. ~ No, Senza
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson it-family | Family | 6
+note:
+My is **il mio / la mia**, but with one family member the article drops: **mia madre**, **mio padre**.
+
+For more than one it comes back: **i miei genitori**.
+words:
+la madre = mother | the mother | mum | mom
+il padre = father | the father | dad
+il fratello = brother | the brother
+la sorella = sister | the sister
+il figlio = son | the son
+la figlia = daughter | the daughter
+mio = my
+tuo = your
+sentences:
+Mia madre si chiama Anna. = My mother is called Anna. | My mother's name is Anna. | My mum is called Anna.
+Come si chiama tuo padre? = What is your father called? | What is your father's name? | What's your father's name?
+Ho un fratello e una sorella. = I have a brother and a sister. | I've got a brother and a sister.
+I miei genitori sono di Napoli. = My parents are from Naples.
+Mia figlia è molto gentile. = My daughter is very kind. | My daughter is very nice.
+Giulia è la sorella di Marco. = Giulia is Marco's sister. | Giulia is the sister of Marco.
+gaps:
+[Mia] madre è italiana. = My mother is Italian. ~ Mio, La mia
+[Mio] padre è di Roma. = My father is from Rome. ~ Mia, Il mio
+Giulia è la sorella [di] Marco. = Giulia is Marco's sister. ~ a, da
+
+--- lesson it-describe | Describing people | 6
+note:
+Adjectives agree: **alto, alta, alti, alte**. Those ending in **-e** have one singular form: **giovane**.
+
+They usually come after the noun.
+words:
+alto = tall | high
+basso = short | low
+simpatico = nice | likeable | friendly
+giovane = young
+anziano = old | elderly
+molto gentile = very kind
+l'uomo = man | the man
+la donna = woman | the woman
+sentences:
+Mio fratello è alto. = My brother is tall.
+Mia sorella è alta. = My sister is tall.
+La donna è molto simpatica. = The woman is very nice. | The woman is very friendly.
+I bambini sono piccoli. = The children are small. | The children are little.
+Mio padre è anziano. = My father is old. | My dad is old.
+È un uomo molto gentile. = He is a very kind man. | He's a very kind man.
+gaps:
+Mia sorella è [alta]. = My sister is tall. ~ alto, alti
+I ragazzi [sono] giovani. = The boys are young. ~ è, siamo
+La donna è molto [simpatica]. = The woman is very nice. ~ simpatico, simpatici
+
+--- lesson it-have | Having and ages | 6
+note:
+**Avere** means to have: **ho, hai, ha, abbiamo, hanno**. The h is silent.
+
+Italian uses it for age: **ho vent'anni**.
+words:
+ho = I have | I've got
+hai = you have | you've got
+ha = he has | she has | has
+il cane = dog | the dog
+il gatto = cat | the cat
+la casa = house | the house | home
+vent'anni = twenty years | twenty years old
+quanti anni hai? = how old are you?
+sentences:
+Ho un cane. = I have a dog. | I've got a dog.
+Hai un gatto? = Do you have a cat? | Have you got a cat?
+Giulia ha una casa grande. = Giulia has a big house.
+Ho vent'anni. = I am twenty years old. | I am twenty. | I'm twenty.
+Quanti anni hai? = How old are you?
+Mio figlio ha dieci anni. = My son is ten years old. | My son is ten.
+gaps:
+Io [ho] un cane. = I have a dog. ~ hai, ha
+Marco [ha] un gatto. = Marco has a cat. ~ ho, hai
+Quanti [anni] hai? = How old are you? ~ anno, giorni
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson it-speak | Talking about yourself | 7
+note:
+Many verbs end in **-are**. With **parlare**: parl**o**, parl**i**, parl**a**, parl**iamo**, parl**ate**, parl**ano**.
+
+The ending shows who is speaking.
+words:
+parlare = to speak | speak | to talk
+lavorare = to work | work
+studiare = to study | study
+parlo = I speak | I talk
+lavoro = I work | work | job
+studio = I study
+noi = we
+in = in
+sentences:
+Parlo inglese e italiano. = I speak English and Italian.
+Parli italiano? = Do you speak Italian?
+Mio padre lavora a Roma. = My father works in Rome. | My dad works in Rome.
+Noi parliamo inglese. | Parliamo inglese. = We speak English.
+Studio l'italiano. = I study Italian. | I am studying Italian. | I'm studying Italian. | I'm learning Italian.
+Giulia e Marco lavorano in un bar. = Giulia and Marco work in a bar. | Giulia and Marco work in a café.
+gaps:
+Io [parlo] italiano. = I speak Italian. ~ parli, parla
+Noi [parliamo] inglese. = We speak English. ~ parlate, parlano
+Loro [lavorano] a Roma. = They work in Rome. ~ lavora, lavoriamo
+
+--- lesson it-days | Days and time | 6
+note:
+Days are written in lower case: lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica.
+
+**Il lunedì** means on Mondays, every week.
+words:
+oggi = today
+domani = tomorrow
+lunedì = Monday | on Monday
+venerdì = Friday | on Friday
+sabato = Saturday | on Saturday
+domenica = Sunday | on Sunday
+sempre = always
+a volte = sometimes
+sentences:
+Oggi è lunedì. = Today is Monday. | It is Monday today. | It's Monday today.
+Domani è sabato. = Tomorrow is Saturday.
+Lavoro venerdì. = I work on Friday. | I am working on Friday. | I'm working on Friday.
+La domenica studio. = On Sundays I study. | I study on Sundays.
+Parlo sempre italiano con Giulia. = I always speak Italian with Giulia.
+A volte lavoro il sabato. = Sometimes I work on Saturdays. | I sometimes work on Saturdays.
+gaps:
+Oggi [è] lunedì. = Today is Monday. ~ sono, sei
+Parlo [sempre] italiano. = I always speak Italian. ~ mai, oggi
+A [volte] lavoro. = Sometimes I work. ~ volta, tempo
+
+--- lesson it-eat | Eating and living | 7
+note:
+**-ere** and **-ire** verbs: **vivo, vivi, vive, viviamo, vivete, vivono**.
+
+**Abitare** is to live somewhere.
+words:
+mangiare = to eat | eat
+bere = to drink | drink
+abitare = to live | live
+mangio = I eat
+bevo = I drink
+abito = I live
+la città = city | the city | town
+il pesce = fish | the fish
+sentences:
+Mangio pane e formaggio. = I eat bread and cheese. | I'm eating bread and cheese. | I am eating bread and cheese.
+Non bevo birra. = I do not drink beer. | I don't drink beer.
+Abito in una grande città. = I live in a big city. | I live in a big town.
+Dove abiti? = Where do you live?
+Il venerdì mangiamo il pesce. = On Fridays we eat fish. | We eat fish on Fridays.
+I miei genitori abitano a Torino. = My parents live in Turin.
+gaps:
+Io [abito] a Roma. = I live in Rome. ~ abiti, abita
+Noi [mangiamo] il pesce. = We eat fish. ~ mangiano, mangio
+Non [bevo] vino. = I don't drink wine. ~ beve, bere
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson it-where | Where is it? | 6
+note:
+**Dov'è…?** asks where one thing is, **dove sono…?** several.
+
+**A sinistra** left, **a destra** right.
+words:
+dov'è…? = where is…? | where is
+la stazione = station | the station
+l'albergo = hotel | the hotel
+il bagno = toilet | bathroom | the bathroom
+a sinistra = on the left | left | to the left
+a destra = on the right | right | to the right
+vicino = near | nearby | close
+lontano = far | far away
+sentences:
+Dov'è la stazione? = Where is the station? | Where's the station?
+Dov'è il bagno, per favore? = Where is the toilet, please? | Where is the bathroom, please? | Where's the bathroom, please?
+L'albergo è a destra. = The hotel is on the right. | The hotel is to the right.
+La stazione è vicino. = The station is nearby. | The station is near. | The station is close.
+È lontano? = Is it far? | Is it far away?
+Il bagno è a sinistra. = The toilet is on the left. | The bathroom is on the left.
+gaps:
+Dove [sono] i bagni? = Where are the toilets? ~ è, siamo
+L'albergo è a [destra]. = The hotel is on the right. ~ dritto, destro
+È [lontano]? = Is it far? ~ lontana di, longo
+
+--- lesson it-need | Wanting and needing | 6
+note:
+**Volere** (want) and **potere** (can) are irregular: **voglio, vuoi, vuole**; **posso, puoi, può**.
+
+The next verb stays in its basic form.
+words:
+voglio = I want
+posso = I can | may I
+ho bisogno di = I need
+andare = to go | go
+il biglietto = ticket | the ticket
+il treno = train | the train
+l'autobus = bus | the bus
+un taxi = a taxi | taxi
+sentences:
+Ho bisogno di un biglietto. = I need a ticket.
+Voglio andare a Roma. = I want to go to Rome.
+Posso pagare con la carta? = Can I pay by card? | Can I pay with a card? | May I pay by card?
+Ho bisogno di un taxi. = I need a taxi.
+Il treno parte alle dieci. = The train leaves at ten. | The train leaves at ten o'clock.
+Dov'è l'autobus? = Where is the bus? | Where's the bus?
+gaps:
+[Voglio] andare a Roma. = I want to go to Rome. ~ Volere, Vogliono
+[Posso] pagare qui? = Can I pay here? ~ Può io, Potere
+Ho bisogno [di] aiuto. = I need help. ~ a, da
+
+--- lesson it-plans | Making plans | 7
+note:
+Italians often use the present for plans: **domani vado a Roma**.
+
+**Andiamo!** means let's go.
+words:
+vado = I go | I am going | I'm going
+andiamo = we go | let's go | we are going
+la spiaggia = beach | the beach
+il museo = museum | the museum
+stasera = tonight | this evening
+insieme = together
+che bello! = how nice! | great! | how lovely!
+dai! = come on!
+sentences:
+Vado in spiaggia. = I am going to the beach. | I'm going to the beach. | I go to the beach.
+Stasera mangiamo insieme. = Tonight we are eating together. | We're eating together tonight. | Tonight we eat together.
+Vai al museo? = Are you going to the museum? | Do you go to the museum?
+Stasera studio. = Tonight I am studying. | I'm studying tonight. | Tonight I study.
+Domani andiamo in spiaggia. = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We are going to the beach tomorrow.
+Che bello! Andiamo! = How nice! Let's go! | Great! Let's go!
+gaps:
+Io [vado] al museo. = I am going to the museum. ~ vai, va
+Domani [andiamo] al mare. = Tomorrow we are going to the sea. ~ andate, vanno
+Vado [in] spiaggia. = I am going to the beach. ~ a la, di

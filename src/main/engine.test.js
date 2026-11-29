@@ -93,6 +93,7 @@ test('recommendation follows goals', () => {
   assert.equal(L.recommend(['work']).at(0).id, 'de');
   assert.equal(L.recommend(['culture']).at(0).id, 'fr');
   assert.equal(L.recommend([]).at(0).id, 'es');
+  assert.deepEqual(L.recommend(['work'], ['es', 'fr']).map((r) => r.id), ['es', 'fr']);
 });
 
 test('skipping far ahead spreads the skipped words over many days', () => {

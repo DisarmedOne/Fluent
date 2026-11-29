@@ -1,0 +1,361 @@
+# Italian B2. Adds units to it.course.
+
+=== placement
+? "La casa viene venduta" means…
+- The house sold something.
+* The house is being sold.
+- The house must sell.
+- The house is for the seller.
+unit: passive
+why: Venire + past participle is a passive.
+? Choose the right word: "Se l'avessi saputo, ___ rimasto."
+- sono
+* sarei
+- sarò
+- fossi
+unit: hypothetical
+why: After "se avessi", use the past conditional: sarei rimasto.
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson it-b2-passive | It is being done | 9
+note:
+The passive uses **essere** or **venire** + participle: **la legge viene approvata**. **Da** means by.
+words:
+si dice che = it is said that | people say that
+costruito = built
+venduto = sold
+progettato = designed
+inventato = invented
+studiato a fondo = studied thoroughly
+da parte di = on the part of | by
+il governo = government | the government
+la legge = law | the law
+introdurre = to introduce | introduce
+il provvedimento = measure | the measure
+l'invenzione = invention | the invention
+sentences:
+Il museo viene ristrutturato quest'anno. = The museum is being renovated this year.
+Questa casa è stata costruita nel 1900. = This house was built in 1900.
+La nuova legge sarà introdotta l'anno prossimo. = The new law will be introduced next year.
+Si dice che lui parta. = It is said that he is leaving. | People say he is leaving.
+Il ponte è stato progettato da un italiano. = The bridge was designed by an Italian.
+Il provvedimento è ancora in discussione. = The measure is still being discussed. | The measure is still under discussion.
+gaps:
+La casa [viene] venduta. = The house is being sold. ~ va, viene a
+La pizza è fatta [da] mio padre. = The pizza is made by my father. ~ di, per
+Le finestre sono state [lavate]. = The windows have been washed. ~ lavati, lavare
+
+--- lesson it-b2-relative | The one who | 9
+note:
+**Che** covers who, which and that. After a preposition use **cui**: **la persona con cui lavoro**.
+words:
+colui che = the one who | he who
+tutto quello che = everything that | all that
+di cui = of which | about which | whose
+con cui = with whom | with which
+qualcuno che = someone who
+niente che = nothing that
+il vicino = neighbour | neighbor | the neighbour
+il collega = colleague | the colleague
+l'argomento = subject | topic | argument
+discutere = to discuss | to argue | discuss
+a quanto pare = apparently | it seems
+nel frattempo = meanwhile | in the meantime
+sentences:
+La donna che sta lì è la mia collega. = The woman who is standing there is my colleague.
+Il libro che leggo è avvincente. = The book I'm reading is exciting. | The book that I read is gripping.
+È tutto quello che so. = That is all I know. | That's everything I know.
+L'uomo con cui lavoro è gentile. = The man I work with is kind. | The man I work with is nice.
+L'argomento di cui parliamo è difficile. = The subject we are talking about is difficult. | The topic we're talking about is hard.
+Cerco qualcuno che parli tedesco. = I am looking for someone who speaks German. | I'm looking for someone who speaks German.
+gaps:
+Il bambino [che] gioca è mio nipote. = The child who is playing is my nephew. ~ cui, chi
+La città in [cui] abito è piccola. = The city where I live is small. ~ che, chi
+Tutto quello [che] dice è vero. = Everything he says is true. ~ cui, chi
+
+--- lesson it-b2-process | How things are made | 9
+note:
+Descriptions of processes often use **si** + verb: **si lavano le olive**.
+words:
+la produzione = production | the production
+la materia prima = raw material
+la fabbrica = factory | the factory
+lavorare le materie = to process materials
+trasportare = to transport | transport
+successivamente = subsequently | next
+infine = finally | lastly
+la qualità = quality | the quality
+controllare = to check | to control | check
+il consumatore = consumer | the consumer
+consegnare = to deliver | to hand in | deliver
+il prodotto = product | the product
+sentences:
+Prima si trasportano le materie prime. = First the raw materials are transported.
+Successivamente vengono lavorate in fabbrica. = Next they are processed in the factory.
+La qualità viene controllata con cura. = The quality is carefully checked.
+Infine i prodotti vengono consegnati. = Finally the products are delivered.
+Il consumatore paga il prezzo. = The consumer pays the price.
+Come si fa il formaggio? = How is cheese made? | How do you make cheese?
+gaps:
+I pacchi saranno [consegnati] domani. = The parcels will be delivered tomorrow. ~ consegnare, consegnate
+Come [si] fa questo? = How is this made? ~ ci, lo
+Le mele [vengono] lavate. = The apples are washed. ~ viene, vieni
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson it-b2-regret | If only | 9
+note:
+Unreal past: **se avessi saputo, sarei venuto**. **Magari** + subjunctive means if only.
+words:
+magari avessi = if only I had
+pentirsi di = to regret | regret
+sbagliarsi = to be mistaken | to make a mistake
+altrimenti = otherwise
+la decisione = decision | the decision
+la scelta = choice | the choice
+col senno di poi = in hindsight
+prevenire = to prevent | prevent
+la possibilità = possibility | chance | the possibility
+dubitare = to doubt | doubt
+le conseguenze = consequences | the consequences
+in anticipo = early | in advance
+sentences:
+Se l'avessi saputo, sarei rimasto. = If I had known, I would have stayed.
+Magari avessi ascoltato! = If only I had listened!
+Mi pento della mia decisione. = I regret my decision.
+Col senno di poi, è stata una buona scelta. = In hindsight, it was a good choice.
+Avremmo potuto prevenire il problema. = We could have prevented the problem.
+Avresti dovuto chiamarmi prima. = You should have called me earlier. | You should have called me sooner.
+gaps:
+Se avessi studiato, [avrei] passato. = If I had studied, I would have passed. ~ ho, avrò
+Magari [avessi] tempo! = If only I had time! ~ ho, avrò
+Mi pento [di] quella scelta. = I regret that choice. ~ a, per
+
+--- lesson it-b2-guess | Probably and perhaps | 9
+note:
+The future can express a guess: **sarà malato** he is probably ill.
+words:
+sembra che = it seems that
+risulta che = it turns out that
+presumibilmente = presumably
+evidentemente = evidently | obviously
+è probabile che = it is likely that
+escludere = to rule out | to exclude
+supporre = to suppose | to assume
+l'impressione = impression | the impression
+sapere per certo = to know for sure
+pare che = apparently | it appears that
+improbabile = unlikely
+eventualmente = if necessary | possibly
+sentences:
+Sarà bloccato nel traffico. = He is probably stuck in traffic. | He's probably stuck in traffic.
+Sembra che stia per piovere. = It looks as if it is going to rain. | It looks like it's going to rain.
+Risulta che lei aveva ragione. = It turns out that she was right.
+Ho l'impressione che sia stanco. = I have the impression that he is tired.
+Non possiamo escludere niente. = We can't rule anything out. | We cannot exclude anything.
+Mi sembra molto improbabile. = That seems very unlikely to me.
+gaps:
+Sembra che [sia] tardi. = It seems that it's late. ~ è, essere
+È probabile che lui [venga]. = He is likely to come. ~ viene, venire
+Ho l'impressione [che] non voglia. = I have the impression he doesn't want to. ~ di, cui
+
+--- lesson it-b2-reported | He said that | 9
+note:
+In reported speech tenses step back: **ha detto che era stanco**. **Se** means whether.
+words:
+ha detto che = he said that | she said that
+ha chiesto se = he asked whether | she asked if
+sostenere = to claim | to maintain | to support
+ammettere = to admit | admit
+negare = to deny | deny
+spiegare = to explain | explain
+avvertire = to warn | to inform | warn
+la dichiarazione = statement | the statement
+secondo lui = according to him
+la fonte = source | spring | the source
+la voce che gira = the rumour going around | the rumor going around
+il comunicato = announcement | press release | statement
+sentences:
+Ha detto che era stanco. = He said that he was tired. | He said he was tired.
+Mi ha chiesto se volevo venire. = She asked me if I wanted to come. | He asked me whether I wanted to come.
+Il ministro nega la notizia. = The minister denies the news.
+Ha ammesso di aver sbagliato. = He admitted that he had made a mistake. | He admitted making a mistake.
+Puoi spiegare che cosa è successo? = Can you explain what happened?
+La polizia avverte del ghiaccio sulle strade. = The police warn of ice on the roads. | The police are warning about icy roads.
+gaps:
+Ha chiesto [se] avevo tempo. = He asked if I had time. ~ che, cosa
+Ha detto [che] sarebbe venuto. = He said he would come. ~ se, cui
+Ti ho [spiegato] come funziona. = I have explained to you how it works. ~ spiegare, spiego
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson it-b2-argue | Making an argument | 9
+note:
+Linking words: **da un lato … dall'altro**, **inoltre**, **invece**.
+words:
+da un lato = on the one hand
+dall'altro lato = on the other hand
+inoltre = moreover | besides | in addition
+invece = instead | on the other hand | whereas
+ciononostante = nevertheless | despite that
+la tesi = argument | thesis | position
+il punto di vista = point of view
+il vantaggio = advantage | benefit | the advantage
+lo svantaggio = disadvantage | drawback | the disadvantage
+convincere = to convince | to persuade | convince
+concludere = to conclude | conclude
+il dibattito = debate | discussion | the debate
+sentences:
+Da un lato è comodo, dall'altro è caro. = On the one hand it is convenient, on the other it is expensive.
+Inoltre ci vuole molto tempo. = Moreover, it takes a lot of time. | Besides, it takes a lot of time.
+Questo argomento non mi convince. = That argument does not convince me. | That argument doesn't convince me.
+Capisco il suo punto di vista. = I understand your point of view. | I understand his point of view.
+Ogni vantaggio ha anche uno svantaggio. = Every advantage also has a disadvantage.
+Possiamo concludere che funziona. = We can conclude that it works.
+gaps:
+Da un [lato] è bello. = On the one hand it's nice. ~ latte, largo
+[Inoltre] è tardi. = Besides, it's late. ~ Oltre di, Invece di
+Mi ha [convinto]. = He has convinced me. ~ convincere, convince
+
+--- lesson it-b2-worklife | Work life | 9
+note:
+Formal emails begin with **Gentile** and end with **Cordiali saluti**.
+words:
+gentile signora = dear madam
+cordiali saluti = kind regards | best regards
+la scadenza = deadline | expiry date | the deadline
+il carico di lavoro = workload
+la consultazione = consultation | the consultation
+la responsabilità = responsibility | the responsibility
+la promozione = promotion | the promotion
+il licenziamento = dismissal | layoff | the dismissal
+il sindacato = trade union | union
+lavorare da casa = to work from home
+negoziare = to negotiate | negotiate
+l'allegato = attachment | the attachment
+sentences:
+In allegato trova la relazione. = You will find the report attached. | The report is attached.
+Il carico di lavoro è alto ultimamente. = The workload has been high lately.
+Lavoro da casa due giorni alla settimana. = I work from home two days a week.
+Dobbiamo negoziare lo stipendio. = We have to negotiate the salary. | We must negotiate the salary.
+Lei ha molta responsabilità. = She has a lot of responsibility.
+Possiamo spostare la scadenza? = Can we move the deadline?
+gaps:
+[Gentile] signora Rossi, = Dear Mrs Rossi, ~ Carina di, Gentilmente
+Cordiali [saluti] = Kind regards ~ salute, salutare
+Lavoro [da] casa. = I work from home. ~ di, per
+
+--- lesson it-b2-world | The wider world | 9
+note:
+For trends: **aumentare**, **diminuire**, **l'aumento**, **il calo**.
+words:
+la società = society | company | the society
+le elezioni = elections | the elections
+l'economia = economy | the economy
+la disoccupazione = unemployment
+il mercato immobiliare = housing market | property market
+l'immigrazione = immigration
+l'uguaglianza = equality
+l'aumento = increase | rise | the increase
+il calo = decrease | fall | drop
+aumentare = to rise | to increase | rise
+diminuire = to fall | to decrease | fall
+la politica = politics | policy
+sentences:
+I prezzi aumentano da mesi. = Prices have been rising for months.
+La disoccupazione è diminuita. = Unemployment has fallen. | Unemployment has gone down.
+Fra due settimane ci sono le elezioni. = There are elections in two weeks.
+La politica del governo è cambiata. = The government's policy has changed.
+C'è un forte aumento degli studenti. = There is a large increase in students. | There's a sharp rise in the number of students.
+Il mercato immobiliare è un grande problema. = The housing market is a big problem.
+gaps:
+I prezzi sono [aumentati]. = Prices have risen. ~ aumentare, aumentato
+C'è un aumento [del] traffico. = There is an increase in traffic. ~ al, nel
+Il numero [diminuisce]. = The number is falling. ~ diminuire, diminuiscono
+
+=== unit idioms | Natural Italian | Everyday expressions and little words.
+
+--- lesson it-b2-sayings | Everyday sayings | 9
+words:
+in gamba = capable | on the ball | smart
+non vedo l'ora = I can't wait | I'm looking forward to it
+che figuraccia = how embarrassing
+meno male = thank goodness | just as well
+figurati = don't mention it | not at all
+magari = maybe | I wish
+boh = no idea | I don't know
+dare una mano = to lend a hand | to help out
+cavarsela = to manage | to get by
+essere al verde = to be broke
+tenere al corrente = to keep informed | to keep up to date
+fare un salto = to drop by | to pop round
+note:
+Idioms rarely translate word for word. **Essere al verde** (to be at the green) means to be broke.
+sentences:
+Non vedo l'ora di vederti. = I can't wait to see you. | I'm looking forward to seeing you.
+Meno male che sei qui! = Thank goodness you're here!
+Mi dai una mano? = Can you give me a hand? | Will you help me out?
+Questo mese sono al verde. = I am broke this month. | I'm broke this month.
+Me la cavo abbastanza bene. = I manage quite well. | I get by pretty well.
+Faccio un salto da te stasera. = I'll drop by your place tonight. | I'll pop round to yours tonight.
+gaps:
+Non vedo [l'ora]. = I can't wait. ~ il tempo, il giorno
+Sono al [verde]. = I'm broke. ~ rosso, nero
+Mi dai una [mano]? = Can you lend me a hand? ~ braccio, mancia
+
+--- lesson it-b2-particles | Little words | 9
+note:
+Words like **dai, allora, insomma** and **mica** colour what you say.
+words:
+vabbè = oh well | all right then
+insomma = in short | well | so-so
+mica male = not bad at all
+dai su = come on now
+figuriamoci = as if | of course not
+comunque = anyway | however
+a proposito = by the way
+in realtà = actually | in reality
+senz'altro = certainly | definitely
+piuttosto = rather | quite | instead
+lascia stare = never mind | leave it
+ci mancherebbe = of course | don't mention it
+sentences:
+Allora, che facciamo? = So, what shall we do? | Well, what are we going to do?
+Lascia stare, non è importante. = Never mind, it is not important. | Leave it, it's not important.
+A proposito, hai visto Marco? = By the way, have you seen Marco?
+In realtà non ne ho voglia. = Actually, I don't feel like it.
+Era piuttosto difficile. = It was quite difficult. | It was rather hard.
+Comunque, ci vediamo domani. = Anyway, see you tomorrow.
+gaps:
+[Lascia] stare. = Never mind. ~ Lasciare, Lasciato
+A [proposito], come stai? = By the way, how are you? ~ posto, proposta
+In [realtà], no. = Actually, no. ~ reale, regalo
+
+--- lesson it-b2-culture | Italian life | 9
+note:
+In a bar, Italians often drink coffee standing **al banco**.
+words:
+l'aperitivo = aperitif | pre-dinner drinks
+il banco = counter | desk | bench
+lo scontrino fiscale = official receipt
+il coperto = cover charge
+la passeggiata = walk | stroll | the stroll
+il centro storico = old town | historic centre
+la sagra = village festival | food festival
+Ferragosto = mid-August holiday
+la nonna = grandmother | grandma
+il mercato rionale = local market | neighbourhood market
+buon appetito = enjoy your meal
+la domenica a pranzo = Sunday lunch
+sentences:
+Prendiamo un aperitivo in centro? = Shall we have an aperitif in town? | Shall we have drinks in the centre?
+Al banco il caffè costa meno. = Coffee costs less at the counter. | At the counter coffee is cheaper.
+Il coperto è due euro. = The cover charge is two euros.
+Dopo cena facciamo una passeggiata. = After dinner we go for a walk. | After dinner we take a stroll.
+A Ferragosto molti negozi sono chiusi. = At Ferragosto many shops are closed.
+La domenica a pranzo c'è tutta la famiglia. = At Sunday lunch the whole family is there.
+gaps:
+Facciamo una [passeggiata]. = Let's go for a walk. ~ passeggero, passaggio
+Prendo il caffè [al] banco. = I have my coffee at the counter. ~ in il, nel
+[Buon] appetito! = Enjoy your meal! ~ Buona, Bene

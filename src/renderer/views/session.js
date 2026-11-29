@@ -3,7 +3,7 @@
 import { h, iconEl, api, toast, sound, shuffle } from '../ui.js';
 import { t, tn } from '../i18n.js';
 import { runner } from '../exercise.js';
-import { canSpeak, say } from '../voice.js';
+import { anySpeech, say } from '../voice.js';
 
 const TITLES = { review: 'Word review', listen: 'Listening', translate: 'Write sentences', build: 'Build sentences', challenge: 'Daily challenge', lightning: 'Lightning round' };
 
@@ -58,7 +58,7 @@ export default function session(root, S, ctx) {
   const rating = (r, retry) => (!r.right ? 0 : retry || r.verdict !== 'exact' ? 1 : 2);
 
   if (kind === 'review') {
-    api(window.fluent.practice({ voice: S.settings.listening && ['es', 'fr', 'de'].some(canSpeak), course: S.route.course ?? null }))
+    api(window.fluent.practice({ voice: S.settings.listening && anySpeech(), course: S.route.course ?? null }))
       .then((p) => {
         if (!p.steps.length) return empty(t('Nothing to review yet.'), t('Finish a lesson and its words come here for review.'));
         const rated = new Set();

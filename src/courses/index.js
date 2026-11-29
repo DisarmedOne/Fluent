@@ -3,11 +3,14 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { parse } = require('./parse');
+const { LANGS } = require('./langs');
 const { norm, tokens, words: lexiconOf, ARTICLES } = require('../main/check');
 
-const IDS = ['es', 'fr', 'de'];
+// A language is live once its course file exists.
+const ids = (dir = __dirname) => Object.keys(LANGS).filter((id) => fs.existsSync(path.join(dir, `${id}.course`)));
+const IDS = ids();
 const FREE_UNITS = 1;
-const LEVELS = ['a1', 'a2', 'b1'];
+const LEVELS = ['a1', 'a2', 'b1', 'b2'];
 
 // A course is its main file (level A1) plus one file per further level, if there is one.
 function readCourse(dir, id) {
@@ -57,16 +60,34 @@ const pickDistinct = (pool, avoid, count, rand) => {
   return out;
 };
 // Tiles for building a sentence: its words without the punctuation at their edges.
-const tilesOf = (text) => text.split(/\s+/).map((w) => w.replace(/^[¿¡"“«(]+|[.,!?;:"”»)]+$/g, '')).filter(Boolean);
+const tilesOf = (text) => text.split(/\s+/).map((w) => w.replace(/^[¿¡"“«(—–（]+|[.,!?;:"”»)—–，。？！、：；）،؟؛]+$/g, '')).filter(Boolean);
+// Readings (pinyin for Mandarin) by text: whole words and sentences, and word by word where the course spaces them.
+function readingsOf(c) {
+  const map = new Map();
+  for (const u of c.units) for (const l of u.lessons) for (const x of [...l.words, ...l.sentences]) {
+    if (!x.reading) continue;
+    map.set(x.target, x.reading);
+    const a = tilesOf(x.target);
+    const b = tilesOf(x.reading);
+    if (a.length === b.length) a.forEach((w, i) => map.has(w) || map.set(w, b[i]));
+  }
+  return map;
+}
+const readingOf = (map, text) => {
+  if (map.has(text.trim())) return map.get(text.trim());
+  const parts = tilesOf(text).map((w) => map.get(w));
+  return parts.length && parts.every(Boolean) ? parts.join(' ') : null;
+};
 const article = (lang, target) => (ARTICLES[lang] ?? []).includes(tokens(norm(target, lang))[0]) && tokens(norm(target, lang)).length > 1;
 
 function load(dir = __dirname) {
-  const courses = IDS.map((id) => readCourse(dir, id));
+  const courses = ids(dir).map((id) => Object.assign(readCourse(dir, id), LANGS[id]));
   const byId = Object.fromEntries(courses.map((c) => [c.id, c]));
   const lessons = new Map();
   const wordsByCourse = {};
   const lexicon = {};
   const english = new Set();
+  const readings = {};
 
   for (const c of courses) {
     const all = [];
@@ -88,6 +109,17 @@ function load(dir = __dirname) {
     lexicon[c.id] = lexiconOf(texts, c.id);
     // The core of each word (without its article), to find which words a sentence practises.
     c.cores = all.map((w) => ({ key: w.key, core: tokens(norm(w.target, c.id)).slice(w.noun ? 1 : 0).join(' ') }));
+    readings[c.id] = readingsOf(c);
+  }
+
+  // Gives an exercise the readings of the target-language texts it shows, as { text: reading }.
+  function withRuby(courseId, ex) {
+    const map = readings[courseId];
+    if (!map?.size) return ex;
+    const texts = [ex.prompt, ex.speak, ex.before, ex.after, ...(ex.options ?? []), ...(ex.tiles ?? []), ...(ex.words ?? []).map((w) => w.target), ...(ex.pairs ?? []).map((p) => p.target)];
+    const ruby = {};
+    for (const t of texts) if (t?.trim() && !ruby[t]) { const r = readingOf(map, t); if (r) ruby[t] = r; }
+    return { ...ex, ruby, ...(ex.fallback && { fallback: withRuby(courseId, ex.fallback) }) };
   }
 
   const order = (courseId) => byId[courseId].units.flatMap((u) => u.lessons.map((l) => l.id));
@@ -110,7 +142,8 @@ function load(dir = __dirname) {
   }
 
   // ---------- exercises for one word or sentence (also used by practice) ----------
-  function wordExercise(courseId, w, kind, rand, pool = wordsByCourse[courseId]) {
+  const wordExercise = (courseId, ...rest) => withRuby(courseId, wordExerciseRaw(courseId, ...rest));
+  function wordExerciseRaw(courseId, w, kind, rand, pool = wordsByCourse[courseId]) {
     const base = { keys: [w.key], word: w.target };
     if (kind === 'to-en') {
       const wrong = pickDistinct(pool.map((x) => x.en), w.ens, 3, rand);
@@ -126,7 +159,8 @@ function load(dir = __dirname) {
     return { ...base, kind: 'type', dir: 'to-target', prompt: w.en, answers: w.targets, lang: courseId, noun: w.noun, speakAnswer: w.target };
   }
 
-  function sentenceExercise(courseId, s, kind, rand, pool) {
+  const sentenceExercise = (courseId, ...rest) => withRuby(courseId, sentenceExerciseRaw(courseId, ...rest));
+  function sentenceExerciseRaw(courseId, s, kind, rand, pool) {
     const keys = keysIn(courseId, s.target);
     if (kind === 'build-target') {
       const own = tilesOf(s.target);
@@ -145,7 +179,8 @@ function load(dir = __dirname) {
     return { kind: 'listen', speak: s.target, answers: s.targets, lang: courseId, en: s.en, keys, fallback };
   }
 
-  function gapExercise(courseId, g, typed, rand) {
+  const gapExercise = (courseId, ...rest) => withRuby(courseId, gapExerciseRaw(courseId, ...rest));
+  function gapExerciseRaw(courseId, g, typed, rand) {
     const keys = keysIn(courseId, g.before + g.answers[0] + g.after);
     const options = shuffle([g.answers[0], ...g.wrong.slice(0, 3)], rand);
     return { kind: 'gap', before: g.before, after: g.after, en: g.en, answers: g.answers, lang: courseId, keys, mode: typed ? 'type' : 'choose', options, answer: options.indexOf(g.answers[0]), speakAnswer: g.before + g.answers[0] + g.after };
@@ -168,8 +203,8 @@ function load(dir = __dirname) {
     if (groups.length > 1 && groups.at(-1).length === 1) groups.at(-2).push(groups.pop()[0]);
     let n = 0;
     for (const g of groups) {
-      out.push({ kind: 'learn', words: g.map((w) => ({ target: w.target, en: w.en, key: w.key, noun: w.noun })), keys: g.map((w) => w.key) });
-      if (g.length >= 2) out.push({ kind: 'match', pairs: g.map((w) => ({ target: w.target, en: w.en })), keys: g.map((w) => w.key) });
+      out.push(withRuby(courseId, { kind: 'learn', words: g.map((w) => ({ target: w.target, en: w.en, key: w.key, noun: w.noun })), keys: g.map((w) => w.key) }));
+      if (g.length >= 2) out.push(withRuby(courseId, { kind: 'match', pairs: g.map((w) => ({ target: w.target, en: w.en })), keys: g.map((w) => w.key) }));
       for (const w of shuffle(g, rand)) out.push(wordExercise(courseId, w, ['to-en', 'to-target', 'type'][n++ % 3], rand, pool));
     }
 

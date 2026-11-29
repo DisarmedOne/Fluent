@@ -139,7 +139,7 @@ function registerIpc() {
   handle('account:signout', accountSignOut);
   handle('account:delete', accountDelete);
 
-  handle('onboarding:recommend', (goals) => L.recommend(Array.isArray(goals) ? goals : []));
+  handle('onboarding:recommend', (goals) => L.recommend(Array.isArray(goals) ? goals : [], catalog.courses.map((c) => c.id)));
   handle('onboarding:save', saving((patch = {}) => {
     const o = S().onboarding;
     if (Array.isArray(patch.goals)) o.goals = patch.goals.filter((g) => typeof g === 'string').slice(0, 7);

@@ -1,0 +1,361 @@
+# Russian B2. Adds units to ru.course.
+
+=== placement
+? "Дом продаётся" means…
+- The house sold.
+* The house is being sold.
+- The house must sell.
+- They are at the house.
+unit: passive
+why: The -ся ending can make the passive.
+? Choose the right word: "Если бы я знал, я ___ остался."
+- буду
+* бы
+- был
+- есть
+unit: hypothetical
+why: Бы + past form is "would have".
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson ru-b2-passive | It is being done | 9
+note:
+Russian makes the passive with **-ся** (**дом строится**, is being built) or a short participle (**дом построен**, has been built). The doer goes in the instrumental: **построен архитектором**.
+words:
+говорят, что = it is said that | people say that
+был построен = was built
+продаётся = is sold | is for sale
+спроектирован = designed
+изобретён = invented
+исследован = investigated | researched
+через = through | by means of
+правительство = the government | government
+закон = law | a law
+вводить = to introduce | introduce
+мера = measure | a measure
+изобретение = invention | an invention
+sentences:
+Музей ремонтируют в этом году. = The museum is being renovated this year.
+Этот дом был построен в 1900 году. = This house was built in 1900.
+Новый закон вводится в следующем году. = The new law will be introduced next year. | The new law is being introduced next year.
+Говорят, что он уходит. = It is said that he is going to quit. | People say he is leaving.
+Мост был спроектирован русским инженером. = The bridge was designed by a Russian engineer.
+Эта мера всё ещё обсуждается. = The measure is still being discussed.
+gaps:
+Дом [продаётся] сейчас. = The house is being sold now. ~ продаёт, продать
+Велосипед был починен [моим] папой. = The bike was repaired by my father. ~ мой, моего
+Мост [был] построен в прошлом году. = The bridge was built last year. ~ есть, будет
+
+--- lesson ru-b2-relative | The one who | 9
+note:
+**Который** means who, which and that, and it agrees with the noun: **женщина, которая**, **мужчина, который**. **Чей** means whose.
+words:
+тот, кто = the one who | whoever
+всё, что = everything that
+который = which | who | that
+чей = whose
+кто-то, кто = someone who
+ничего, что = nothing that
+сосед = the neighbour | the neighbor
+коллега = colleague | a colleague
+тема = subject | topic | a subject
+обсуждать = to discuss | discuss
+видимо = apparently
+тем временем = meanwhile | in the meantime
+sentences:
+Женщина, которая стоит там, — моя коллега. = The woman who is standing there is my colleague.
+Книга, которую я читаю, интересная. = The book I'm reading is interesting. | The book that I am reading is interesting.
+Это всё, что я знаю. = That is all I know. | That's everything I know.
+Мужчина, с которым я работаю, приятный. = The man I work with is nice.
+Тема, о которой мы говорим, сложная. = The subject we are talking about is difficult.
+Я ищу кого-то, кто говорит по-японски. = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+Ребёнок, [который] играет, — мой двоюродный брат. = The child who is playing is my cousin. ~ которая, чей
+Мужчина, [чья] машина красная, живёт здесь. = The man whose car is red lives here. ~ чей, который
+Всё, [что] он говорит, правда. = Everything he says is true. ~ кто, чем
+
+--- lesson ru-b2-process | How things are made | 9
+note:
+Process texts use **-ся** verbs: **молоко нагревается**.
+words:
+производство = the production | production
+сырьё = raw material | raw materials
+завод = factory | a factory
+обрабатывать = to process | process
+перевозить = to transport | transport
+затем = after that | subsequently | then
+в конце = finally | lastly | in the end
+качество = the quality | quality
+проверять = to check | to inspect | check
+потребитель = the consumer | consumer
+доставлять = to deliver | deliver
+продукт = product | a product
+sentences:
+Сначала сырьё перевозится. = First the raw materials are transported.
+Затем оно обрабатывается на заводе. = Next they are processed in the factory.
+Качество тщательно проверяется. = The quality is carefully checked.
+В конце продукты доставляются. = Finally the products are delivered.
+Потребитель платит цену. = The consumer pays the price.
+Как делается сыр? = How is cheese made?
+gaps:
+Посылки [доставляются] завтра. = The parcels will be delivered tomorrow. ~ доставляют, доставить
+Как это [делается]? = How is this made? ~ делает, делать
+Яблоки сначала [моются]. = The apples are washed first. ~ моют, мыть
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson ru-b2-regret | If only | 9
+note:
+Unreal past: **если бы я знал, я бы остался**. **Если бы только** means if only.
+words:
+если бы только = if only
+жалеть = to regret | regret
+ошибаться = to be mistaken | to make a mistake
+иначе = otherwise | or else
+это решение = the decision | this decision
+выбор = choice | a choice
+задним числом = in hindsight | afterwards
+предотвратить = to prevent | prevent
+возможность = opportunity | chance | an opportunity
+сомневаться = to doubt | doubt
+последствия = the consequences
+заранее = in advance
+sentences:
+Если бы я знал это, я бы остался. | Если бы я знала это, я бы осталась. = If I had known that, I would have stayed.
+Если бы только я послушал! | Если бы только я послушала! = If only I had listened!
+Я жалею о своём решении. = I regret my decision.
+Задним числом это был хороший выбор. = In hindsight it was a good choice.
+Мы могли бы предотвратить проблему. = We could have prevented the problem.
+Тебе надо было позвонить мне раньше. = You should have called me earlier. | You should have phoned me sooner.
+gaps:
+Если бы [только] я знал! = If only I had known! ~ тоже, также
+Я [жалею] об этом. = I regret it. ~ жалеть, жалел
+Тебе [надо] было позвонить. = You should have called. ~ нужен, нужна
+
+--- lesson ru-b2-guess | Probably and perhaps | 9
+note:
+**Наверное** and **кажется** give a guess: **он, наверное, болен**. **По слухам** means reportedly.
+words:
+кажется, что = it seems that | it looks like
+оказывается, что = it turns out that
+предположительно = presumably | supposedly
+очевидно = obviously | evidently
+вероятно, что = it is likely that
+исключать = to rule out | to exclude
+предполагать = to assume | to suppose
+впечатление = impression | an impression
+знать наверняка = to know for sure
+по слухам = reportedly | it is rumoured
+маловероятно = unlikely
+возможно = possibly
+sentences:
+Он, наверное, стоит в пробке. = He is probably stuck in traffic. | He's probably stuck in traffic.
+Кажется, что начинается дождь. = It looks as if it is going to rain. | It looks like it's going to rain.
+Оказывается, что она была права. = It turns out that she was right.
+У меня впечатление, что он устал. = I have the impression that he is tired.
+Мы ничего не можем исключать. = We can't rule anything out. | We cannot exclude anything.
+Это кажется очень маловероятным. = That seems very unlikely.
+gaps:
+[Оказывается], это правда. = It turns out to be true. ~ Оказать, Оказался
+Вероятно, [что] он придёт. = He is likely to come. ~ если, чем
+Она, [наверное], дома. = She is probably at home. ~ наверх, верно
+
+--- lesson ru-b2-reported | He said that | 9
+note:
+In reported speech the tense does not change: **он сказал, что устал**. **Ли** means whether: **она спросила, хочу ли я**.
+words:
+он сказал, что = he said that
+она спросила = she asked
+утверждать = to claim | to assert | claim
+признать = to admit | to confess | admit
+отрицать = to deny | deny
+объяснять = to explain | explain
+предупреждать = to warn | warn
+заявление = statement | a statement
+по его словам = according to him
+источник = source | a source
+слух = rumour | rumor | a rumour
+сообщение = message | announcement | a message
+sentences:
+Он сказал, что устал. = He said that he was tired. | He said he was tired.
+Она спросила, хочу ли я пойти с ней. = She asked if I wanted to come along. | She asked whether I wanted to come.
+Министр отрицает слух. = The minister denies the rumour. | The minister denies the rumor.
+Он признал, что был неправ. = He admitted that he had been wrong.
+Ты можешь объяснить, что случилось? = Can you explain what has happened? | Can you explain what happened?
+Полиция предупреждает о гололёде. = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+Она спросила, есть [ли] у меня время. = She asked if I had time. ~ бы, же
+Он сказал, [что] придёт. = He said he would come. ~ чтобы, чем
+Я [объяснил|объяснила] это. = I have explained it. ~ объясню, объяснять
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson ru-b2-argue | Making an argument | 9
+note:
+Linking words: **с одной стороны … с другой стороны**, **кроме того**, **зато**.
+words:
+с одной стороны = on the one hand
+с другой стороны = on the other hand
+кроме того = moreover | besides | in addition
+зато = but then | by contrast | on the other hand
+тем не менее = despite that | nevertheless
+аргумент = argument | an argument
+позиция = position | point of view
+преимущество = advantage | an advantage
+недостаток = disadvantage | drawback | a disadvantage
+убедить = to convince | to persuade | convince
+сделать вывод = to conclude | to draw the conclusion
+дебаты = debate | a debate
+sentences:
+С одной стороны, это практично, с другой стороны, дорого. = On the one hand it is practical, on the other hand expensive.
+Кроме того, это занимает много времени. = Moreover, it takes a long time. | Besides, it takes a long time.
+Этот аргумент меня не убеждает. = That argument does not convince me. | That argument doesn't convince me.
+Я понимаю твою позицию. = I understand your position. | I understand your point of view.
+У каждого преимущества есть и недостаток. = Every advantage also has a disadvantage.
+Мы можем сделать вывод, что это работает. = We can conclude that it works.
+gaps:
+С одной [стороны], это хорошо. = On the one hand it's good. ~ сторона, сторону
+[Кроме] того, уже поздно. = Besides, it's late. ~ Между, Через
+Он меня [убедил]. = He has convinced me. ~ убедить, убеждает
+
+--- lesson ru-b2-worklife | Work life | 9
+note:
+Russian work emails are more formal than English ones: **Уважаемая Анна** and **С уважением**.
+words:
+уважаемый клиент = dear customer
+с уважением = kind regards | best regards
+срок = deadline | a deadline
+нагрузка = the workload | workload
+консультация = consultation | a consultation
+ответственность = the responsibility | responsibility
+повышение = promotion | a promotion
+увольнение = dismissal | resignation | notice
+профсоюз = the union | the trade union
+работать из дома = to work from home
+вести переговоры = to negotiate | negotiate
+вложение = attachment | an attachment
+sentences:
+Отчёт во вложении. = The report is in the attachment. | The report is attached.
+В последнее время нагрузка была большой. = The workload has been high lately.
+Я работаю из дома два дня в неделю. = I work from home two days a week.
+Нам надо обсудить зарплату. = We have to discuss the salary. | We must negotiate the salary.
+У неё большая ответственность. = She has a lot of responsibility. | She has a big responsibility.
+Можно перенести срок? = Can we move the deadline?
+gaps:
+С [уважением] = Kind regards ~ уважение, уважать
+Я работаю [из] дома. = I work from home. ~ в, на
+Нам надо вести [переговоры]. = We have to negotiate. ~ переговор, переговорах
+
+--- lesson ru-b2-world | The wider world | 9
+note:
+For trends: **расти**, **падать**, **рост**, **снижение**.
+words:
+общество = society | the society
+выборы = the election | elections
+экономика = the economy | economy
+безработица = unemployment
+рынок жилья = the housing market
+иммиграция = immigration
+равенство = equality | gender equality
+рост = increase | rise | growth
+снижение = decrease | reduction | a decrease
+расти = to rise | to increase | rise
+падать = to fall | to decrease | fall
+политика = politics | policy
+sentences:
+Цены растут уже несколько месяцев. = Prices have been rising for several months. | Prices have risen for several months.
+Безработица снизилась. = Unemployment has fallen. | Unemployment has gone down.
+Через две недели выборы. = There is an election in two weeks. | In two weeks there is an election.
+Политика правительства изменилась. = The government's policy has changed.
+Число студентов сильно выросло. = The number of students has grown a lot. | There has been a large increase in the number of students.
+Рынок жилья — большая проблема. = The housing market is a big problem.
+gaps:
+Цены [выросли]. = Prices have risen. ~ растут, расти
+Это рост [на] десять процентов. = It is a rise of ten percent. ~ в, из
+Число [падает]. = The number is falling. ~ падать, упало
+
+=== unit idioms | Natural Russian | Everyday expressions and little words.
+
+--- lesson ru-b2-sayings | Everyday sayings | 9
+note:
+**Авось** means hoping that things will somehow work out. Russians use it with a smile.
+words:
+в самый раз = just right | just enough | the right amount
+уютно = cosy | cozy
+ничего страшного = no problem | don't worry
+меня устраивает = that suits me | that works for me
+понятия не имею = no idea | I have no idea
+не торопись = take it easy | take your time
+помочь = to lend a hand | to help
+справиться = to manage | to cope | to get by
+быть на мели = to be broke
+следить за = to keep track of | to keep an eye on
+заглянуть = to drop by | to pop round
+удачи = good luck
+sentences:
+Сегодня тепло в самый раз. = It is just warm enough today. | The temperature is just right today.
+Как уютно, что ты здесь! = How nice that you are here! | It's so cosy that you're here!
+Ничего страшного, всё в порядке. = No problem, it's fine. | Don't worry, it's fine.
+Понятия не имею. = I have no idea.
+В этом месяце я совсем на мели. = I am completely broke this month. | I'm totally broke this month.
+Я загляну сегодня вечером. = I'll drop by tonight. | I'll pop round this evening.
+gaps:
+Не [торопись]. = Take it easy. ~ торопиться, торопится
+[Понятия] не имею. = I have no idea. ~ Понятие, Понять
+[Удачи]! = Good luck! ~ Удача, Удачный
+
+--- lesson ru-b2-particles | Little words | 9
+note:
+Small words like **же**, **вот** and **ну** carry a lot of meaning and rarely translate directly.
+words:
+же = after all | surely
+вот = here | there you go
+ну = well | so
+типа = like | sort of
+понятно = I see | got it
+именно = exactly | precisely
+кстати = by the way
+на самом деле = actually | really
+в любом случае = anyway | in any case
+весьма = quite | rather | fairly
+да ладно = never mind | come on
+ни в коем случае = absolutely not | no way
+sentences:
+Ты же знаешь, как это бывает. = You know how it is, after all. | You know how it is.
+Да ладно, это не важно. = Never mind, it is not important. | Whatever, it's not important.
+Кстати, ты видел Оскара? = By the way, have you seen Oskar?
+На самом деле мне не хочется. = Actually, I don't feel like it.
+Это было весьма сложно. = It was quite difficult. | It was fairly hard.
+В любом случае, увидимся завтра. = Anyway, we'll see each other tomorrow. | Anyway, see you tomorrow.
+gaps:
+[Кстати], что ты делаешь? = By the way, what are you doing? ~ Конечно, Сразу
+В любом [случае] я пойду. = I'm going anyway. ~ случай, случаю
+Это было [весьма] хорошо. = It was quite good. ~ весь, всем
+
+--- lesson ru-b2-culture | Russian life | 9
+note:
+The **дача**, a country cottage, is where many Russians spend summer weekends growing vegetables.
+words:
+чаепитие = tea time | a tea party
+блины = pancakes | blini
+Масленица = Pancake Week | Maslenitsa
+баня = sauna | bathhouse | a sauna
+борщ = borscht | beetroot soup
+пельмени = dumplings | pelmeni
+дача = country cottage | dacha | cottage
+самовар = samovar | a samovar
+матрёшка = nesting doll | a matryoshka
+Новый год = New Year
+приятного аппетита = enjoy your meal
+очередь = queue | line | a queue
+sentences:
+Давай попьём чаю? = Shall we have some tea? | Shall we have tea?
+Я обожаю блины со сметаной. = I love pancakes with sour cream.
+На Масленицу все едят блины. = At Maslenitsa everyone eats pancakes.
+Летом мы живём на даче. = In summer we live at the dacha. | In the summer we stay at the cottage.
+Борщ со сметаной очень вкусный. = Borscht with sour cream is very tasty.
+Новый год — главный праздник в России. = New Year is the biggest holiday in Russia.
+gaps:
+Летом мы живём на [даче]. = In summer we live at the dacha. ~ дача, дачу
+Мы стоим в [очереди]. = We are queueing. ~ очередь, очередью
+Приятного [аппетита]! = Enjoy your meal! ~ аппетит, аппетиту

@@ -1,0 +1,793 @@
+# Mandarin A2. Adds units to zh.course.
+
+=== placement
+? "我 七 点 起床" (wǒ qī diǎn qǐchuáng) means…
+- I go to bed at seven.
+* I get up at seven.
+- I go upstairs at seven.
+- I leave at seven.
+unit: routine
+why: 起床 (qǐchuáng) is to get up.
+? Choose the right word: "我 昨天 看 ___ 一 个 电影。" (I watched a film yesterday.)
+- 吗 (ma)
+- 着 (zhe)
+* 了 (le)
+- 很 (hěn)
+unit: past
+why: 了 after a verb says the action is done.
+
+=== unit routine | Daily routine | The day, the time and how often.
+
+--- lesson zh-a2-morning | My morning | 7
+note:
+Mandarin has no reflexive verbs: **我 穿 衣服** (wǒ chuān yīfu) is literally "I put on clothes".
+words:
+我 起床 {wǒ qǐchuáng} = I get up
+我 洗澡 {wǒ xǐzǎo} = I take a shower | I shower
+我 穿 衣服 {wǒ chuān yīfu} = I get dressed
+我 醒 {wǒ xǐng} = I wake up
+我 睡觉 {wǒ shuìjiào} = I go to bed | I sleep
+早饭 {zǎofàn} = breakfast
+午饭 {wǔfàn} = lunch
+晚饭 {wǎnfàn} = dinner | supper
+早 {zǎo} = early
+晚 {wǎn} = late
+先 {xiān} = first
+然后 {ránhòu} = then | after that
+sentences:
+我 起床 很 早。 {wǒ qǐchuáng hěn zǎo.} = I get up early.
+我 先 洗澡， 然后 穿 衣服。 {wǒ xiān xǐzǎo, ránhòu chuān yīfu.} = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+你 几 点 醒？ {nǐ jǐ diǎn xǐng?} = When do you wake up? | What time do you wake up?
+星期六 我 睡觉 很 晚。 {xīngqīliù wǒ shuìjiào hěn wǎn.} = On Saturdays I go to bed late. | I go to bed late on Saturdays.
+早饭 好 了。 {zǎofàn hǎo le.} = Breakfast is ready.
+我 哥哥 七 点 起床。 {wǒ gēge qī diǎn qǐchuáng.} = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+我 [穿|chuān] 衣服。 = I get dressed. ~ 戴, 吃
+她 起床 很 [早|zǎo]。 = She gets up early. ~ 晚, 早上
+他 [睡觉|shuìjiào]。 = He goes to bed. | He sleeps. ~ 睡, 觉
+
+--- lesson zh-a2-time | Telling the time | 7
+note:
+**几 点 了？** (jǐ diǎn le) What time is it? **三 点 半** (sān diǎn bàn) is half past three, and **一 刻** (yí kè) is a quarter.
+words:
+小时 {xiǎoshí} = hour | an hour
+分钟 {fēnzhōng} = minute | a minute
+钟 {zhōng} = clock | watch | a clock
+三 点 半 {sān diǎn bàn} = half past three | three thirty
+一 刻 {yí kè} = quarter | a quarter
+差 一 刻 {chà yí kè} = quarter to
+中午 {zhōngwǔ} = midday | noon
+半夜 {bànyè} = midnight
+星期 {xīngqī} = week | a week
+月 {yuè} = month | a month
+现在 {xiànzài} = now
+马上 {mǎshàng} = soon | right away
+sentences:
+几 点 了？ {jǐ diǎn le?} = What time is it? | What's the time?
+现在 三 点 半。 {xiànzài sān diǎn bàn.} = It is half past three. | It's half past three. | It's three thirty.
+现在 一 点 一 刻。 {xiànzài yì diǎn yí kè.} = It is a quarter past one. | It's quarter past one.
+现在 差 一 刻 五 点。 {xiànzài chà yí kè wǔ diǎn.} = It is a quarter to five. | It's quarter to five.
+课 九 点 开始。 {kè jiǔ diǎn kāishǐ.} = The lesson starts at nine. | The class starts at nine o'clock.
+我 现在 没有 时间。 {wǒ xiànzài méiyǒu shíjiān.} = I don't have time now. | I do not have time right now.
+gaps:
+现在 三 [点|diǎn]。 = It is three o'clock. ~ 时, 个
+电影 八 点 [开始|kāishǐ]。 = The film starts at eight. ~ 开, 始
+她 一 个 [星期|xīngqī] 以后 来。 = She is coming in a week. ~ 星, 期
+
+--- lesson zh-a2-often | How often | 6
+note:
+**从来 不** (cónglái bù) never, **常常** (chángcháng) often, **一般** (yìbān) usually. They go before the verb: **我 一般 看书**.
+words:
+从来 不 {cónglái bù} = never
+几乎 总是 {jīhū zǒngshì} = almost always | nearly always
+常常 {chángcháng} = often
+每天 {měitiān} = every day | each day
+一 次 {yí cì} = once | one time
+再 一 次 {zài yí cì} = once more | again
+周末 {zhōumò} = the weekend | weekend
+运动 {yùndòng} = sport | sports | exercise
+跑步 {pǎobù} = to run | run | running
+看书 {kànshū} = to read | read
+休息 {xiūxi} = to rest | rest
+一般 {yìbān} = usually | I usually
+sentences:
+我 从来 不 吃 肉。 {wǒ cónglái bù chī ròu.} = I never eat meat.
+我 每天 锻炼。 {wǒ měitiān duànliàn.} = I exercise every day. | I work out every day. | I train every day.
+周末 我 休息。 {zhōumò wǒ xiūxi.} = At the weekend I rest. | I rest on the weekend.
+我 睡觉 以前 一般 看书。 {wǒ shuìjiào yǐqián yìbān kànshū.} = I usually read before I sleep. | I usually read before sleeping. | I usually read before bed.
+我 常常 早上 跑步。 {wǒ chángcháng zǎoshang pǎobù.} = I often run in the morning.
+请 再 说 一 次。 {qǐng zài shuō yí cì.} = Say it again, please. | Please say that once more. | Please say it again.
+gaps:
+我 [从来|cónglái] 不 喝 咖啡。 = I never drink coffee. ~ 从, 来从
+我 [每天|měitiān] 锻炼。 = I train every day. | I exercise every day. ~ 每, 天每
+我 [一般|yìbān] 看书。 = I usually read. ~ 一, 般
+
+=== unit home | At home | Rooms, furniture and chores.
+
+--- lesson zh-a2-rooms | Rooms | 7
+note:
+**有** (yǒu) also means there is and there are: **楼上 有 两 个 卧室**.
+words:
+厨房 {chúfáng} = the kitchen | kitchen
+客厅 {kètīng} = the living room | living room
+卧室 {wòshì} = the bedroom | bedroom
+餐厅 {cāntīng} = the dining room | dining room
+浴室 {yùshì} = the bathroom | bathroom
+花园 {huāyuán} = the garden | garden
+门 {mén} = the door | door
+窗户 {chuānghu} = the window | window
+楼梯 {lóutī} = the stairs | the staircase
+公寓 {gōngyù} = flat | apartment | a flat
+楼上 {lóushàng} = upstairs | up there
+楼下 {lóuxià} = downstairs | down there
+sentences:
+楼上 有 两 个 卧室。 {lóushàng yǒu liǎng ge wòshì.} = There are two bedrooms upstairs.
+厨房 在 楼下。 {chúfáng zài lóuxià.} = The kitchen is downstairs.
+我 的 公寓 很 小。 {wǒ de gōngyù hěn xiǎo.} = My flat is small. | My apartment is small.
+请 开 窗户。 {qǐng kāi chuānghu.} = Open the window, please.
+这儿 有 厕所 吗？ {zhèr yǒu cèsuǒ ma?} = Is there a toilet here? | Is there a bathroom here?
+客厅 很 大。 {kètīng hěn dà.} = The living room is very big. | The living room is big.
+gaps:
+家 里 [有|yǒu] 三 个 卧室。 = There are three bedrooms in the house. | The house has three bedrooms. ~ 是, 在
+花园 很 [小|xiǎo]。 = The garden is small. ~ 少, 笑
+房子 [很|hěn] 小。 = The house is small. ~ 是, 有
+
+--- lesson zh-a2-furniture | Furniture | 7
+note:
+Places are said as noun + place word: **桌子 上** (zhuōzi shàng) on the table, **桌子 下** under the table.
+
+**旁边** next to, **前面** in front of, **后面** behind. Put **在** first: **猫 在 桌子 下**.
+words:
+桌子 {zhuōzi} = table | a table
+椅子 {yǐzi} = chair | a chair
+床 {chuáng} = bed | a bed
+沙发 {shāfā} = sofa | couch | a sofa
+柜子 {guìzi} = cupboard | a cupboard
+灯 {dēng} = lamp | a lamp
+冰箱 {bīngxiāng} = fridge | a fridge | refrigerator
+上 {shàng} = on | on top of
+下 {xià} = under | underneath | below
+旁边 {pángbiān} = next to | beside
+前面 {qiánmiàn} = in front of | in front
+后面 {hòumiàn} = behind | at the back
+sentences:
+猫 在 桌子 下。 {māo zài zhuōzi xià.} = The cat is under the table.
+灯 在 柜子 上。 {dēng zài guìzi shàng.} = The lamp is on the cupboard.
+椅子 在 床 旁边。 {yǐzi zài chuáng pángbiān.} = The chair is next to the bed. | The chair is beside the bed.
+冰箱 里 有 牛奶。 {bīngxiāng lǐ yǒu niúnǎi.} = There is milk in the fridge.
+狗 在 沙发 后面 睡觉。 {gǒu zài shāfā hòumiàn shuìjiào.} = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+门 前面 什么 都 没有。 {mén qiánmiàn shénme dōu méiyǒu.} = There is nothing in front of the door.
+gaps:
+书 在 桌子 [上|shàng]。 = The book is on the table. ~ 下, 里
+猫 在 椅子 [下|xià]。 = The cat is under the chair. ~ 上, 里
+冰箱 [里|lǐ] 有 牛奶。 = There is milk in the fridge. ~ 上, 下
+
+--- lesson zh-a2-chores | Chores | 7
+note:
+**得** (děi) and **必须** (bìxū) mean must: **我 得 打扫 厨房**.
+words:
+打扫 {dǎsǎo} = to clean | to tidy | clean
+洗 衣服 {xǐ yīfu} = to do laundry | to wash clothes
+做饭 {zuòfàn} = to cook | cook
+熨 衣服 {yùn yīfu} = to iron | iron
+垃圾 {lājī} = the rubbish | the trash | the garbage
+衣服 {yīfu} = the clothes | clothes
+碗 {wǎn} = the dishes | bowls
+我 得 {wǒ děi} = I must | I have to
+必须 {bìxū} = must | have to
+帮 {bāng} = to help | help
+地板 {dìbǎn} = the floor | floor
+脏 {zāng} = dirty
+sentences:
+我 得 打扫 厨房。 {wǒ děi dǎsǎo chúfáng.} = I have to clean the kitchen. | I must clean the kitchen.
+你 能 帮 我 洗 碗 吗？ {nǐ néng bāng wǒ xǐ wǎn ma?} = Can you help me with the dishes? | Can you help me wash the dishes?
+必须 把 垃圾 拿 出去。 {bìxū bǎ lājī ná chūqù.} = The rubbish has to be taken out. | You have to take out the trash.
+我 爸爸 做饭 做 得 很 好。 {wǒ bàba zuòfàn zuò de hěn hǎo.} = My father cooks very well. | My dad cooks very well.
+地板 很 脏。 {dìbǎn hěn zāng.} = The floor is dirty.
+星期天 我 洗 衣服。 {xīngqītiān wǒ xǐ yīfu.} = On Sundays I do the laundry. | I do the laundry on Sundays. | On Sundays I wash the clothes.
+gaps:
+我 得 [打扫|dǎsǎo]。 = I have to clean. ~ 打, 扫
+你 能 帮 [我|wǒ] 吗？ = Can you help me? ~ 我的, 你们
+地板 很 [脏|zāng]。 = The floor is dirty. ~ 赃, 藏
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson zh-a2-clothes | Clothes | 7
+note:
+**穿** (chuān) means to wear clothes: **她 穿 着 一 条 裙子**. Hats and glasses use **戴** (dài).
+words:
+衬衫 {chènshān} = shirt | a shirt
+T恤 {Txù} = t-shirt | a t-shirt
+裤子 {kùzi} = trousers | pants
+裙子 {qúnzi} = skirt | a skirt
+连衣裙 {liányīqún} = dress | a dress
+鞋 {xié} = shoes
+外套 {wàitào} = jacket | coat | a jacket
+帽子 {màozi} = hat | cap | a hat
+毛衣 {máoyī} = sweater | jumper | a sweater
+穿 {chuān} = to wear | wear
+试 {shì} = to try on | to try | try on
+尺码 {chǐmǎ} = size
+sentences:
+她 穿 着 一 条 漂亮 的 连衣裙。 {tā chuān zhe yì tiáo piàoliang de liányīqún.} = She is wearing a nice dress. | She's wearing a pretty dress.
+我 可以 试试 这 件 毛衣 吗？ {wǒ kěyǐ shìshi zhè jiàn máoyī ma?} = May I try on this sweater? | Can I try this jumper on?
+我 需要 一 件 新 外套。 {wǒ xūyào yí jiàn xīn wàitào.} = I need a new jacket.
+你 穿 多大 尺码？ {nǐ chuān duōdà chǐmǎ?} = What size are you? | What size do you have?
+这 双 鞋 很 舒服。 {zhè shuāng xié hěn shūfu.} = These shoes are very comfortable. | These shoes are comfortable.
+裤子 太 长 了。 {kùzi tài cháng le.} = The trousers are too long. | The pants are too long.
+gaps:
+这 双 鞋 很 [贵|guì]。 = These shoes are expensive. ~ 跪, 鬼
+我 需要 一 [顶|dǐng] 新 帽子。 = I need a new hat. ~ 件, 条
+[这|zhè] 双 鞋 很 好看。 = These shoes are nice. ~ 哪, 什么
+
+--- lesson zh-a2-colours | Colours | 6
+note:
+Colours end in **色** (sè). Before a noun add **的**: **红色 的 裙子**.
+words:
+红色 {hóngsè} = red
+蓝色 {lánsè} = blue
+绿色 {lǜsè} = green
+黄色 {huángsè} = yellow
+黑色 {hēisè} = black
+白色 {báisè} = white
+灰色 {huīsè} = grey | gray
+棕色 {zōngsè} = brown
+橙色 {chéngsè} = orange
+粉色 {fěnsè} = pink
+好看 {hǎokàn} = nice | pretty | good-looking
+难看 {nánkàn} = ugly
+sentences:
+连衣裙 是 红色 的。 {liányīqún shì hóngsè de.} = The dress is red.
+我 要 那 双 黑色 的 鞋。 {wǒ yào nà shuāng hēisè de xié.} = I want the black shoes. | I would like the black shoes.
+我 最 喜欢 的 颜色 是 绿色。 {wǒ zuì xǐhuan de yánsè shì lǜsè.} = My favourite colour is green. | My favorite color is green.
+天空 是 蓝色 的。 {tiānkōng shì lánsè de.} = The sky is blue.
+我 不 喜欢 那 件 灰色 的 外套。 {wǒ bù xǐhuan nà jiàn huīsè de wàitào.} = I don't like that grey jacket. | I do not like the gray jacket. | I don't like the grey jacket.
+这 条 裙子 真 好看！ {zhè tiáo qúnzi zhēn hǎokàn!} = What a nice skirt! | What a pretty skirt!
+gaps:
+房子 是 [红色|hóngsè] 的。 = The house is red. ~ 红, 色红
+鞋 是 [黑色|hēisè] 的。 = The shoes are black. ~ 黑, 色黑
+裙子 是 白色 [的|de]。 = The skirt is white. ~ 得, 地
+
+--- lesson zh-a2-paying | At the shop | 7
+note:
+**这** (zhè) is this and **那** (nà) that. Before a noun they need a measure word: **这 件 衬衫** (this shirt).
+words:
+商店 {shāngdiàn} = shop | store | a shop
+价格 {jiàgé} = the price | price
+贵 {guì} = expensive
+便宜 {piányi} = cheap | inexpensive
+银行卡 {yínhángkǎ} = bank card | a debit card
+现金 {xiànjīn} = cash
+零钱 {língqián} = the change | change
+袋子 {dàizi} = bag | a bag
+小票 {xiǎopiào} = the receipt | receipt
+找 {zhǎo} = to look for | to search for
+付 钱 {fù qián} = to pay | pay
+太 贵 了 {tài guì le} = too expensive
+sentences:
+太 贵 了。 {tài guì le.} = That is too expensive. | It's too expensive.
+可以 刷卡 吗？ {kěyǐ shuākǎ ma?} = Do you take cards? | Do you accept cards?
+我 付 现金。 {wǒ fù xiànjīn.} = I am paying in cash. | I'm paying cash. | I pay in cash.
+我 在 找 一 件 便宜 的 衬衫。 {wǒ zài zhǎo yí jiàn piányi de chènshān.} = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+可以 给 我 小票 吗？ {kěyǐ gěi wǒ xiǎopiào ma?} = Can I have the receipt? | May I have the receipt?
+这 是 你 的 零钱。 {zhè shì nǐ de língqián.} = Here is your change. | This is your change.
+gaps:
+我 在 [找|zhǎo] 外套。 = I am looking for a jacket. ~ 我, 找到
+这 个 包 很 [贵|guì]。 = This bag is expensive. ~ 便, 鬼
+[这|zhè] 个 房子 很 旧。 = This house is old. ~ 哪, 什么
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson zh-a2-market | At the market | 7
+note:
+At markets prices are often per **斤** (jīn), half a kilo. A kilo is a **公斤** (gōngjīn).
+words:
+苹果 {píngguǒ} = apple | an apple
+柠檬 {níngméng} = lemon | a lemon
+香蕉 {xiāngjiāo} = banana | a banana
+西红柿 {xīhóngshì} = tomato | a tomato
+土豆 {tǔdòu} = potato | potatoes
+洋葱 {yángcōng} = onion | an onion
+鸡蛋 {jīdàn} = egg | an egg
+肉 {ròu} = meat
+米饭 {mǐfàn} = rice | cooked rice
+公斤 {gōngjīn} = kilo | a kilo
+升 {shēng} = litre | a litre | liter
+新鲜 {xīnxiān} = fresh
+sentences:
+一 公斤 苹果， 谢谢。 {yì gōngjīn píngguǒ, xièxie.} = A kilo of apples, please.
+鸡蛋 很 新鲜。 {jīdàn hěn xīnxiān.} = The eggs are fresh.
+我 需要 洋葱 和 西红柿。 {wǒ xūyào yángcōng hé xīhóngshì.} = I need onions and tomatoes.
+一共 多少 钱？ {yígòng duōshao qián?} = How much is it altogether? | What does it come to?
+我 不 吃 肉。 {wǒ bù chī ròu.} = I don't eat meat. | I do not eat meat.
+我 买 一 升 牛奶。 {wǒ mǎi yì shēng niúnǎi.} = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+鸡蛋 很 [新鲜|xīnxiān]。 = The eggs are fresh. ~ 新, 鲜新
+我 买 一 [个|ge] 苹果。 = I buy an apple. ~ 本, 张
+我 [买|mǎi] 一 个 柠檬。 = I am buying a lemon. ~ 卖, 实
+
+--- lesson zh-a2-restaurant | At a restaurant | 7
+note:
+**菜单** (càidān) is the menu. Dishes are shared, so you order for the whole table.
+words:
+饭馆 {fànguǎn} = restaurant | a restaurant
+服务员 {fúwùyuán} = the waiter | waiter
+菜单 {càidān} = the menu | menu
+汤 {tāng} = soup
+沙拉 {shālā} = salad | lettuce
+甜点 {tiándiǎn} = dessert
+预订 {yùdìng} = reservation | booking | to book
+小费 {xiǎofèi} = tip
+给 我 {gěi wǒ} = for me | to me | give me
+好吃 {hǎochī} = tasty | good | delicious
+咸 {xián} = salty | salt
+甜 {tián} = sweet | cute
+sentences:
+我 预订 了 两 个 人 的 位子。 {wǒ yùdìng le liǎng ge rén de wèizi.} = I have a reservation for two. | I have a booking for two. | I booked a table for two.
+可以 给 我 菜单 吗？ {kěyǐ gěi wǒ càidān ma?} = Can I have the menu? | May I have the menu?
+汤 给 我， 谢谢。 {tāng gěi wǒ, xièxie.} = The soup for me, please.
+甜点 我 要 冰淇淋。 {tiándiǎn wǒ yào bīngqílín.} = For dessert I want ice cream. | I would like ice cream for dessert.
+这个 真 好吃。 {zhège zhēn hǎochī.} = This is really tasty. | This is really delicious.
+汤 太 咸 了。 {tāng tài xián le.} = The soup is too salty.
+gaps:
+我 [预订|yùdìng] 了。 = I have a booking. | I made a reservation. ~ 预, 订预
+可以 给 我 [菜单|càidān] 吗？ = Can I have the menu? ~ 菜, 单
+汤 很 [好喝|hǎohē]。 = The soup is tasty. ~ 好看, 好听
+
+--- lesson zh-a2-tastes | Likes and tastes | 7
+note:
+**爱** (ài) means love. **更 喜欢** (gèng xǐhuan) means to prefer.
+words:
+我 爱 {wǒ ài} = I love
+更 喜欢 {gèng xǐhuan} = prefer | rather
+讨厌 {tǎoyàn} = to hate | hate
+巧克力 {qiǎokèlì} = chocolate
+冰淇淋 {bīngqílín} = ice cream
+糖 {táng} = sugar
+盐 {yán} = the salt
+辣 {là} = spicy | strong | hot
+苦 {kǔ} = bitter
+尝 {cháng} = to taste | taste
+菜 {cài} = the food | food | dish
+味道 {wèidào} = the taste | the flavour
+sentences:
+我 爱 巧克力。 {wǒ ài qiǎokèlì.} = I love chocolate.
+比起 肉， 我 更 喜欢 鱼。 {bǐqǐ ròu, wǒ gèng xǐhuan yú.} = I would rather eat fish than meat. | I prefer eating fish to meat.
+你 想 尝尝 这个 酱 吗？ {nǐ xiǎng chángchang zhège jiàng ma?} = Do you want to taste the sauce? | Would you like to try the sauce?
+四川 菜 很 辣。 {Sìchuān cài hěn là.} = Sichuan food is spicy.
+我 的 咖啡 不 加 糖。 {wǒ de kāfēi bù jiā táng.} = I don't have sugar in my coffee. | I don't take sugar in my coffee.
+这个 冰淇淋 味道 很 怪。 {zhège bīngqílín wèidào hěn guài.} = This ice cream tastes strange. | This ice cream tastes funny.
+gaps:
+我 [爱|ài] 冰淇淋。 = I love ice cream. ~ 受, 爰
+我 [更|gèng] 喜欢 茶。 = I prefer tea. ~ 很, 也
+这个 酱 很 [辣|là]。 = The sauce is spicy. ~ 拉, 腊
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson zh-a2-body | The body | 7
+note:
+To say something hurts, put **疼** (téng) after the body part: **我 头 疼** (my head hurts).
+words:
+头 {tóu} = the head | head
+手 {shǒu} = the hand | hand
+脚 {jiǎo} = the foot | foot
+胳膊 {gēbo} = the arm | arm
+腿 {tuǐ} = the leg | leg
+眼睛 {yǎnjing} = the eye | eye
+嘴 {zuǐ} = the mouth | mouth
+牙 {yá} = the tooth | tooth
+背 {bèi} = the back | back
+肚子 {dùzi} = the stomach | stomach | tummy
+疼 {téng} = hurts | sore | painful
+身体 {shēntǐ} = the body | body
+sentences:
+我 头 疼。 {wǒ tóu téng.} = My head hurts. | I have a headache.
+我 的 脚 很 疼。 {wǒ de jiǎo hěn téng.} = My feet hurt.
+我 的 眼睛 是 绿色 的。 {wǒ de yǎnjing shì lǜsè de.} = I have green eyes.
+我 的 背 很 疼。 {wǒ de bèi hěn téng.} = My back hurts a lot. | My back really hurts. | My back hurts.
+吃饭 以前 洗手。 {chīfàn yǐqián xǐshǒu.} = Wash your hands before you eat. | Wash your hands before eating.
+孩子 肚子 疼。 {háizi dùzi téng.} = The child has a stomach ache. | The child's tummy hurts.
+gaps:
+我 的 背 很 [疼|téng]。 = My back hurts. ~ 腾, 藤
+我 的 [胳膊|gēbo] 疼。 = My arm hurts. ~ 胳, 膊
+我 [肚子|dùzi] 疼。 = My stomach hurts. ~ 肚, 子肚
+
+--- lesson zh-a2-ill | Feeling ill | 7
+note:
+**感冒** (gǎnmào) is a cold. **我 冷** (wǒ lěng) means I am cold.
+words:
+生病 {shēngbìng} = ill | sick | to get ill
+发烧 {fāshāo} = fever | to have a fever
+咳嗽 {késou} = cough | a cough
+感冒 {gǎnmào} = a cold | having a cold
+累 {lèi} = tired
+好 一点 {hǎo yìdiǎn} = better
+更 糟 {gèng zāo} = worse
+我 冷 {wǒ lěng} = I am cold | I'm cold
+我 热 {wǒ rè} = I am hot | I'm hot | I am warm
+饿 {è} = hungry
+渴 {kě} = thirsty
+健康 {jiànkāng} = healthy | well
+sentences:
+我 生病 了。 {wǒ shēngbìng le.} = I am ill. | I'm sick.
+我 发烧， 还 咳嗽。 {wǒ fāshāo, hái késou.} = I have a fever and a cough. | I've got a fever and a cough.
+今天 我 好 一点 了。 {jīntiān wǒ hǎo yìdiǎn le.} = I feel better today. | Today I feel better.
+她 很 累。 {tā hěn lèi.} = She is very tired. | She is tired.
+你 渴 吗？ {nǐ kě ma?} = Are you thirsty?
+我 感冒 了， 所以 待 在 家。 {wǒ gǎnmào le, suǒyǐ dāi zài jiā.} = I have a cold, so I am staying at home. | I'm staying home because I have a cold.
+gaps:
+我 [生病|shēngbìng] 了。 = I am ill. ~ 生, 病生
+他 [发烧|fāshāo] 了。 = He has a fever. ~ 发, 烧
+我们 很 [饿|è]。 = We are hungry. ~ 俄, 鹅
+
+--- lesson zh-a2-doctor | At the doctor | 7
+note:
+In China people usually go straight to a hospital, a **医院** (yīyuàn), even for small things.
+words:
+医生 {yīshēng} = the doctor | doctor
+药店 {yàodiàn} = the pharmacy | pharmacy | the chemist
+药方 {yàofāng} = the prescription | prescription
+药片 {yàopiàn} = tablet | pill | a pill
+医院 {yīyuàn} = the hospital | hospital
+预约 {yùyuē} = appointment | an appointment | to book
+保健 {bǎojiàn} = health care | health
+你 必须 {nǐ bìxū} = you must | you have to
+好好 休息 {hǎohǎo xiūxi} = rest properly | get proper rest
+从 昨天 开始 {cóng zuótiān kāishǐ} = since yesterday
+一 天 两 次 {yì tiān liǎng cì} = twice a day
+急诊 {jízhěn} = emergency | an emergency
+sentences:
+我 想 预约 看 医生。 {wǒ xiǎng yùyuē kàn yīshēng.} = I want to book an appointment with the doctor.
+最 近 的 药店 在 哪儿？ {zuì jìn de yàodiàn zài nǎr?} = Where is the nearest pharmacy? | Where's the closest chemist?
+这 个 药片 一 天 吃 两 次。 {zhè ge yàopiàn yì tiān chī liǎng cì.} = Take this pill twice a day. | Take this tablet twice a day.
+从 昨天 开始 我 就 不 舒服。 {cóng zuótiān kāishǐ wǒ jiù bù shūfu.} = I have felt ill since yesterday. | I've felt bad since yesterday.
+你 必须 休息， 多 喝 水。 {nǐ bìxū xiūxi, duō hē shuǐ.} = You must rest and drink lots of water. | You have to rest and drink plenty of water.
+这 是 急诊。 {zhè shì jízhěn.} = It is an emergency. | It's an emergency.
+gaps:
+我 想 [预约|yùyuē]。 = I want to book an appointment. ~ 预, 约
+[从|cóng] 昨天 开始 我 就 病 了。 = I have been ill since yesterday. ~ 在, 到
+你 必须 多 [喝|hē] 水。 = You have to drink more water. ~ 吃, 渴
+
+=== unit past | Talking about the past | What you did.
+
+--- lesson zh-a2-did | What I did | 8
+note:
+Verbs have no past forms. Add **了** (le) after a verb to say it is done: **我 买 了 面包** (I bought bread).
+words:
+昨天 {zuótiān} = yesterday
+昨天 晚上 {zuótiān wǎnshang} = last night | yesterday evening
+上 个 星期 {shàng ge xīngqī} = last week
+去年 {qùnián} = last year
+我 工作 了 {wǒ gōngzuò le} = I worked
+我 买 了 {wǒ mǎi le} = I bought
+我 做 了 饭 {wǒ zuò le fàn} = I cooked
+我 玩 了 {wǒ wán le} = I played
+我 学习 了 {wǒ xuéxí le} = I studied
+我 看 了 {wǒ kàn le} = I watched | I looked
+我 打 电话 了 {wǒ dǎ diànhuà le} = I called | I phoned
+我 住 过 {wǒ zhù guo} = I lived | I have lived
+sentences:
+昨天 我 工作 了 很 久。 {zuótiān wǒ gōngzuò le hěn jiǔ.} = Yesterday I worked a lot. | I worked a lot yesterday. | Yesterday I worked for a long time.
+昨天 晚上 我 给 妈妈 打 电话 了。 {zuótiān wǎnshang wǒ gěi māma dǎ diànhuà le.} = Last night I called my mum. | I phoned my mother last night.
+去年 我 住 在 哈尔滨。 {qùnián wǒ zhù zài Hā'ěrbīn.} = Last year I lived in Harbin.
+我 给 你 买 了 一 个 礼物。 {wǒ gěi nǐ mǎi le yí ge lǐwù.} = I bought a present for you. | I bought you a gift.
+你 昨天 晚上 学习 了 吗？ {nǐ zuótiān wǎnshang xuéxí le ma?} = Did you study last night?
+上 个 星期 我们 踢 了 足球。 {shàng ge xīngqī wǒmen tī le zúqiú.} = Last week we played football. | We played soccer last week.
+gaps:
+昨天 我 买 [了|le] 面包。 = Yesterday I bought bread. ~ 着, 的
+他们 星期六 工作 [了|le]。 = They worked on Saturday. ~ 着, 的
+你 [做|zuò] 了 好吃 的 菜。 = You cooked good food. ~ 作, 坐
+
+--- lesson zh-a2-irregular | Done and experienced | 8
+note:
+**过** (guo) after a verb says you have done it at some time: **我 去 过 北京**. **没** (méi) says it did not happen: **我 没 明白**.
+words:
+我 吃 了 {wǒ chī le} = I ate
+我 喝 了 {wǒ hē le} = I drank
+我 看见 了 {wǒ kànjiàn le} = I saw
+我 拿 了 {wǒ ná le} = I took
+我 写 了 {wǒ xiě le} = I wrote
+我 睡 了 {wǒ shuì le} = I slept
+我 收到 了 {wǒ shōudào le} = I got | I received
+我 明白 了 {wǒ míngbai le} = I understood | I see
+我 找到 了 {wǒ zhǎodào le} = I found
+我 说 了 {wǒ shuō le} = I said
+突然 {tūrán} = suddenly
+那时 {nàshí} = then | at that time
+sentences:
+我 看 了 一 部 好 电影。 {wǒ kàn le yí bù hǎo diànyǐng.} = I saw a good film. | I watched a good movie.
+我们 吃 了 比萨。 {wǒmen chī le bǐsà.} = We ate pizza.
+我 没 明白 这个 问题。 {wǒ méi míngbai zhège wèntí.} = I didn't understand the question. | I did not understand the question.
+你 睡 得 好 吗？ {nǐ shuì de hǎo ma?} = Did you sleep well?
+我 给 奶奶 写 了 一 封 信。 {wǒ gěi nǎinai xiě le yì fēng xìn.} = I wrote a letter to my grandmother. | I wrote a letter to my grandma.
+突然 我 找到 了 钥匙。 {tūrán wǒ zhǎodào le yàoshi.} = Suddenly I found the key.
+gaps:
+我 吃 [了|le] 面包。 = I ate bread. ~ 着, 的
+他 [喝|hē] 了 茶。 = He drank tea. ~ 渴, 吃
+你 看 [过|guo] 这 部 电影 吗？ = Have you seen this film? ~ 着, 的
+
+--- lesson zh-a2-wentwas | Going and being | 8
+note:
+**是 … 的** puts weight on when or how something happened: **我 是 坐 火车 来 的** means I came by train.
+words:
+我 去 了 {wǒ qù le} = I went | I walked
+我 旅行 了 {wǒ lǚxíng le} = I travelled | I went
+我 来 了 {wǒ lái le} = I came
+我 待 了 {wǒ dāi le} = I stayed
+我 那时 在 {wǒ nàshí zài} = I was (somewhere) | I was at
+我 有 过 {wǒ yǒu guo} = I had | I have had
+我 出生 在 {wǒ chūshēng zài} = I was born in
+我 到 了 {wǒ dào le} = I arrived
+假期 {jiàqī} = the holiday | the vacation
+有意思 {yǒuyìsi} = fun | interesting
+一 整 天 {yì zhěng tiān} = all day | the whole day
+那 是 {nà shì} = it was | that was
+sentences:
+星期六 我 去 了 博物馆。 {xīngqīliù wǒ qù le bówùguǎn.} = On Saturday I went to the museum. | I went to a museum on Saturday.
+聚会 很 有意思。 {jùhuì hěn yǒuyìsi.} = The party was a lot of fun. | The party was very fun. | The party was fun.
+我们 到 得 很 晚。 {wǒmen dào de hěn wǎn.} = We arrived late.
+我 在 家 待 了 一 整 天。 {wǒ zài jiā dāi le yì zhěng tiān.} = I stayed at home all day.
+我 有 很 多 事情 要 做。 {wǒ yǒu hěn duō shìqing yào zuò.} = I had a lot to do. | I have a lot to do.
+你 假期 去 哪儿 了？ {nǐ jiàqī qù nǎr le?} = Where did you go on holiday? | Where did you travel on vacation?
+gaps:
+我们 [去|qù] 了 挪威。 = We went to Norway. ~ 区, 趣
+她 昨天 [病|bìng] 了。 = She was ill yesterday. ~ 并, 冰
+我 以前 [有|yǒu] 过 一 只 狗。 = I had a dog before. ~ 是, 在
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson zh-a2-station | At the station | 7
+note:
+A return ticket is a **往返 票** (wǎngfǎn piào).
+words:
+机场 {jīchǎng} = the airport | airport
+飞机 {fēijī} = the plane | the airplane
+站台 {zhàntái} = the platform | platform
+行李 {xíngli} = the luggage | the baggage
+行李箱 {xínglixiāng} = suitcase | a suitcase
+护照 {hùzhào} = the passport | passport
+时刻表 {shíkèbiǎo} = the timetable | the schedule
+晚点 {wǎndiǎn} = delay | delayed | late
+往返 {wǎngfǎn} = return | round trip
+出发 {chūfā} = to depart | to leave | depart
+到达 {dàodá} = to arrive | arrive
+换车 {huànchē} = to change trains | change trains
+sentences:
+火车 几 点 到达？ {huǒchē jǐ diǎn dàodá?} = What time does the train arrive? | When does the train arrive?
+一 张 往返 票， 谢谢。 {yì zhāng wǎngfǎn piào, xièxie.} = A return ticket, please. | A round-trip ticket, please.
+我 的 行李箱 很 重。 {wǒ de xínglixiāng hěn zhòng.} = My suitcase is very heavy.
+火车 晚点 了。 {huǒchē wǎndiǎn le.} = The train is delayed. | The train is late.
+我 的 护照 丢 了。 {wǒ de hùzhào diū le.} = I have lost my passport. | I've lost my passport.
+我 要 换车 吗？ {wǒ yào huànchē ma?} = Do I have to change trains? | Do I need to change?
+gaps:
+火车 八 点 [出发|chūfā]。 = The train leaves at eight. ~ 出, 发
+我 的 [护照|hùzhào] 丢 了。 = I have lost my passport. ~ 护, 照
+我 要 [换车|huànchē] 吗？ = Do I have to change? ~ 换, 车
+
+--- lesson zh-a2-hotel | At the hotel | 7
+note:
+**包括** (bāokuò) means includes: **包括 早饭 吗？** (Is breakfast included?)
+words:
+房间 {fángjiān} = room | a room
+钥匙 {yàoshi} = the key | key
+前台 {qiántái} = the reception | reception
+淋浴 {línyù} = the shower | shower
+毛巾 {máojīn} = towel | a towel
+包括 {bāokuò} = includes | included
+一 晚 {yì wǎn} = a night | one night
+双人间 {shuāngrénjiān} = double room | a double room
+单人间 {dānrénjiān} = single room | a single room
+订 {dìng} = to book | to reserve | book
+我 想 订 {wǒ xiǎng dìng} = I would like to book | I'd like to book
+空 {kòng} = free | available | vacant
+sentences:
+我 想 订 一 个 双人间。 {wǒ xiǎng dìng yí ge shuāngrénjiān.} = I would like to book a double room. | I'd like to book a double room.
+包括 早饭 吗？ {bāokuò zǎofàn ma?} = Is breakfast included?
+这 是 你 的 钥匙。 {zhè shì nǐ de yàoshi.} = Here is your key. | Here's your key.
+浴室 里 没有 毛巾。 {yùshì lǐ méiyǒu máojīn.} = There are no towels in the bathroom.
+我们 住 三 晚。 {wǒmen zhù sān wǎn.} = We are staying three nights. | We're staying for three nights.
+你们 有 空 房间 吗？ {nǐmen yǒu kòng fángjiān ma?} = Do you have a free room? | Do you have a room available?
+gaps:
+我 想 订 一 [个|ge] 房间。 = I want to book a room. ~ 本, 张
+这 是 [你|nǐ] 的 钥匙。 = Here is your key. ~ 我, 他
+浴室 里 [没有|méiyǒu] 毛巾。 = There are no towels in the bathroom. ~ 不, 不有
+
+--- lesson zh-a2-directions | Directions | 7
+note:
+**一直 走** (yìzhí zǒu) means go straight on; **往 左 拐** (wǎng zuǒ guǎi) means turn left.
+words:
+一直 走 {yìzhí zǒu} = straight ahead | go straight on
+拐角 {guǎijiǎo} = the corner | corner
+街 {jiē} = the street | street
+广场 {guǎngchǎng} = the square | square
+红绿灯 {hónglǜdēng} = the traffic light | the traffic lights
+桥 {qiáo} = the bridge | bridge
+走 {zǒu} = go | walk
+拐 {guǎi} = turn
+过 {guò} = cross | go over
+地图 {dìtú} = map | a map
+我 迷路 了 {wǒ mílù le} = I am lost | I have got lost
+走 十 分钟 {zǒu shí fēnzhōng} = ten minutes' walk | ten minutes away
+sentences:
+一直 走。 {yìzhí zǒu.} = Go straight ahead. | Walk straight on.
+在 拐角 往 左 拐。 {zài guǎijiǎo wǎng zuǒ guǎi.} = Turn left at the corner.
+过 桥。 {guò qiáo.} = Go over the bridge. | Cross the bridge.
+我 迷路 了。 你 有 地图 吗？ {wǒ mílù le. nǐ yǒu dìtú ma?} = I am lost. Do you have a map? | I've got lost. Have you got a map?
+广场 走 十 分钟 就 到。 {guǎngchǎng zǒu shí fēnzhōng jiù dào.} = The square is ten minutes away. | The square is a ten-minute walk.
+在 红绿灯 往 右 拐。 {zài hónglǜdēng wǎng yòu guǎi.} = Turn right at the traffic light. | Turn right at the traffic lights.
+gaps:
+往 右 [拐|guǎi]。 = Turn right. ~ 怪, 拐角
+一直 [走|zǒu]。 = Go straight ahead. ~ 是, 有
+走 第 [一|yī] 条 街。 = Take the first street. ~ 个, 二
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson zh-a2-jobs | Jobs | 7
+note:
+**你 做 什么 工作？** asks what someone does. There is no article: **我 是 老师**.
+words:
+老师 {lǎoshī} = teacher | a teacher
+护士 {hùshi} = nurse | a nurse
+工程师 {gōngchéngshī} = engineer | an engineer
+厨师 {chúshī} = cook | chef | a chef
+律师 {lǜshī} = lawyer | a lawyer
+警察 {jǐngchá} = police officer | police | a policeman
+学生 {xuésheng} = student | a student
+老板 {lǎobǎn} = the boss | boss
+公司 {gōngsī} = company | firm | a company
+办公室 {bàngōngshì} = office | an office
+工资 {gōngzī} = the salary | the pay
+职业 {zhíyè} = profession | job | occupation
+sentences:
+我 是 工程师。 {wǒ shì gōngchéngshī.} = I am an engineer. | I'm an engineer.
+我 的 老板 很 好。 {wǒ de lǎobǎn hěn hǎo.} = My boss is very nice. | My boss is nice.
+你 做 什么 工作？ {nǐ zuò shénme gōngzuò?} = What do you do for a living? | What do you work with?
+我 在 办公室 工作。 {wǒ zài bàngōngshì gōngzuò.} = I work in an office.
+公司 在 找 一 个 厨师。 {gōngsī zài zhǎo yí ge chúshī.} = The company is looking for a cook.
+工资 不 太 高。 {gōngzī bú tài gāo.} = The salary is not very high. | The pay isn't that high.
+gaps:
+我 是 [老师|lǎoshī]。 = I am a teacher. ~ 老, 师
+我 在 [办公室|bàngōngshì] 工作。 = I work in an office. ~ 办, 公室
+公司 在 [找|zhǎo] 厨师。 = The company is looking for a cook. ~ 我, 找到
+
+--- lesson zh-a2-office | At the office | 7
+note:
+**正在** (zhèngzài) + verb says what is happening right now: **我 正在 写 报告**. **刚** (gāng) means just.
+words:
+邮件 {yóujiàn} = email | an email
+电脑 {diànnǎo} = computer | a computer
+会议 {huìyì} = meeting | a meeting
+报告 {bàogào} = the report | report
+电话 {diànhuà} = call | a call | phone
+忙 {máng} = busy | occupied
+我 正在 {wǒ zhèngzài} = I am in the middle of | I'm busy
+我 刚 {wǒ gāng} = I have just
+发 {fā} = to send | send
+完成 {wánchéng} = to finish | to end | finish
+开始 {kāishǐ} = to start | to begin | start
+明天 早上 {míngtiān zǎoshang} = early tomorrow | tomorrow morning
+sentences:
+我 十 点 有 一 个 会议。 {wǒ shí diǎn yǒu yí ge huìyì.} = I have a meeting at ten. | I have a meeting at ten o'clock.
+我 正在 写 报告。 {wǒ zhèngzài xiě bàogào.} = I am writing a report. | I'm writing a report.
+我 刚 发 了 邮件。 {wǒ gāng fā le yóujiàn.} = I have just sent the email. | I just sent the email.
+我 的 电脑 坏 了。 {wǒ de diànnǎo huài le.} = My computer does not work. | My computer is broken. | My computer isn't working.
+我 现在 很 忙。 {wǒ xiànzài hěn máng.} = I am busy right now. | I'm busy at the moment.
+明天 我们 完成 项目。 {míngtiān wǒmen wánchéng xiàngmù.} = Tomorrow we are finishing the project. | We'll finish the project tomorrow.
+gaps:
+我 [刚|gāng] 到。 = I have just arrived. ~ 钢, 岗
+我们 九 点 [开始|kāishǐ]。 = We start at nine. ~ 开, 始
+我 有 一 个 [会议|huìyì]。 = I have a meeting. ~ 会, 议
+
+--- lesson zh-a2-study | School and study | 7
+note:
+**知道** (zhīdao) is to know a fact; **认识** (rènshi) is to know a person.
+words:
+学校 {xuéxiào} = the school | school
+大学 {dàxué} = the university | university
+考试 {kǎoshì} = test | exam | a test
+作业 {zuòyè} = the homework | homework
+书 {shū} = book | a book
+本子 {běnzi} = notebook | a notebook
+笔 {bǐ} = pen | pencil | a pen
+问题 {wèntí} = question | a question
+答案 {dá'àn} = answer | an answer
+知道 {zhīdao} = to know | know
+认识 {rènshi} = to know | to feel | to be acquainted with
+通过 {tōngguò} = to pass | to manage | pass
+sentences:
+我 明天 有 考试。 {wǒ míngtiān yǒu kǎoshì.} = I have a test tomorrow. | I've got an exam tomorrow.
+你 做 作业 了 吗？ {nǐ zuò zuòyè le ma?} = Have you done your homework? | Did you do your homework?
+我 不 知道 答案。 {wǒ bù zhīdao dá'àn.} = I don't know the answer.
+我 认识 你 的 老师。 {wǒ rènshi nǐ de lǎoshī.} = I know your teacher.
+我 在 大学 学习。 {wǒ zài dàxué xuéxí.} = I study at university. | I'm studying at the university.
+我 想 通过 考试。 {wǒ xiǎng tōngguò kǎoshì.} = I want to pass the test. | I want to pass the exam.
+gaps:
+我 不 [知道|zhīdao]。 = I don't know. ~ 认识, 知
+我 [认识|rènshi] 爱莎。 = I know Elsa. ~ 知道, 认
+我 想 [学|xué] 游泳。 = I want to learn to swim. ~ 学校, 字
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson zh-a2-weather | The weather | 7
+note:
+**下雨** (xiàyǔ) it is raining, **下雪** (xiàxuě) it is snowing: literally, rain and snow "come down".
+words:
+天气 {tiānqì} = the weather | weather
+出 太阳 {chū tàiyáng} = the sun is shining | it is sunny
+很 冷 {hěn lěng} = it is cold | it's cold
+很 热 {hěn rè} = it is warm | it is hot | it's hot
+刮风 {guāfēng} = it is windy | it's windy
+下雨 {xiàyǔ} = it is raining | it rains
+下雪 {xiàxuě} = it is snowing | it snows
+云 {yún} = cloud | a cloud
+雨 {yǔ} = the rain | rain
+雪 {xuě} = the snow | snow
+雨伞 {yǔsǎn} = umbrella | an umbrella
+度 {dù} = degree | degrees
+sentences:
+今天 很 热。 {jīntiān hěn rè.} = It is very hot today. | It's really warm today.
+明天 会 下雨。 {míngtiān huì xiàyǔ.} = It is going to rain tomorrow. | It will rain tomorrow.
+带 雨伞， 下雨 了。 {dài yǔsǎn, xiàyǔ le.} = Take an umbrella, it's raining.
+冬天 常常 下雪。 {dōngtiān chángcháng xiàxuě.} = In winter it often snows.
+二十 度。 {èrshí dù.} = It is twenty degrees. | It's twenty degrees.
+刮风 的 时候 我 不 喜欢。 {guāfēng de shíhou wǒ bù xǐhuan.} = I don't like it when it is windy.
+gaps:
+今天 很 [冷|lěng]。 = It is cold today. ~ 令, 冰
+今天 [下雨|xiàyǔ]。 = It is raining today. ~ 下, 雨下
+外面 [下雪|xiàxuě] 了。 = It is snowing outside. ~ 雪, 下
+
+--- lesson zh-a2-seasons | Months and seasons | 7
+note:
+Months are numbered: **一月** (January) to **十二月** (December). Dates go from big to small: **五月 三 号** is the third of May.
+words:
+春天 {chūntiān} = spring | the spring
+夏天 {xiàtiān} = summer | the summer
+秋天 {qiūtiān} = autumn | fall
+冬天 {dōngtiān} = winter | the winter
+一月 {yīyuè} = January
+三月 {sānyuè} = March
+五月 {wǔyuè} = May
+七月 {qīyuè} = July
+九月 {jiǔyuè} = September
+十二月 {shí'èryuè} = December
+生日 {shēngrì} = birthday | a birthday
+日期 {rìqī} = date | a date
+sentences:
+我 的 生日 在 七月。 {wǒ de shēngrì zài qīyuè.} = My birthday is in July.
+夏天 我们 去 海边。 {xiàtiān wǒmen qù hǎibiān.} = In summer we go to the sea.
+今天 是 五月 三 号。 {jīntiān shì wǔyuè sān hào.} = Today is the third of May. | Today is May the third.
+秋天 叶子 掉 下来。 {qiūtiān yèzi diào xiàlái.} = The leaves fall in autumn. | In the autumn the leaves fall.
+你 的 生日 是 哪 天？ {nǐ de shēngrì shì nǎ tiān?} = When is your birthday?
+春天 是 我 最 喜欢 的 季节。 {chūntiān shì wǒ zuì xǐhuan de jìjié.} = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+[夏天|xiàtiān] 很 热。 = It is hot in summer. ~ 夏, 天夏
+我 的 生日 在 [三月|sānyuè]。 = My birthday is in March. ~ 三, 月三
+你 的 [生日|shēngrì] 是 哪 天？ = When is your birthday? ~ 生, 日
+
+--- lesson zh-a2-nature | Nature and animals | 7
+note:
+To compare, use **比** (bǐ): **河 比 湖 长** means the river is longer than the lake.
+words:
+山 {shān} = mountain | a mountain
+河 {hé} = river | a river
+海 {hǎi} = the sea | sea
+森林 {sēnlín} = forest | wood | a forest
+树 {shù} = tree | a tree
+花 {huā} = flower | a flower
+马 {mǎ} = horse | a horse
+鸟 {niǎo} = bird | a bird
+牛 {niú} = cow | a cow
+湖 {hú} = lake | a lake
+更 大 {gèng dà} = bigger | larger
+更 小 {gèng xiǎo} = smaller
+sentences:
+河 比 湖 长。 {hé bǐ hú cháng.} = The river is longer than the lake.
+我 喜欢 在 森林 里 散步。 {wǒ xǐhuan zài sēnlín lǐ sànbù.} = I like walking in the forest. | I like to walk in the woods.
+树 上 有 很 多 鸟。 {shù shàng yǒu hěn duō niǎo.} = There are many birds in the tree.
+马 比 狗 大。 {mǎ bǐ gǒu dà.} = The horse is bigger than the dog.
+这 朵 花 很 漂亮。 {zhè duǒ huā hěn piàoliang.} = This flower is very beautiful. | This flower is very pretty.
+海 没有 湖 那么 冷。 {hǎi méiyǒu hú nàme lěng.} = The sea is not as cold as the lake.
+gaps:
+海 [比|bǐ] 湖 大。 = The sea is bigger than the lake. ~ 笔, 很
+那 是 一 朵 [花|huā]。 = That is a flower. ~ 化, 华
+山 比 房子 [高|gāo]。 = The mountain is higher than the house. ~ 告, 搞

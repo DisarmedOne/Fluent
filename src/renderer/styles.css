@@ -324,7 +324,6 @@ dialog.ask h2, dialog.ask p { margin: 0; }
 input[type='checkbox'], input[type='radio'], input[type='range'] { accent-color: var(--accent); }
 
 /* ---------- languages ---------- */
-.lang-es { --lang: var(--es); } .lang-fr { --lang: var(--fr); } .lang-de { --lang: var(--de); }
 .hello { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--lang, var(--accent)); }
 .native { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--ink-3); }
 
@@ -466,7 +465,7 @@ dialog.note-dialog .prose strong, details.note-inline .prose strong { font-famil
 .search-wrap { position: relative; flex: 1; min-width: 240px; }
 .search-wrap svg { position: absolute; left: 12px; top: 12px; width: 18px; height: 18px; color: var(--ink-3); }
 .search { padding-left: 38px; }
-.seg button.lang-es[aria-pressed='true'], .seg button.lang-fr[aria-pressed='true'], .seg button.lang-de[aria-pressed='true'] { background: var(--lang); color: var(--bg); }
+.seg button[class*='lang-'][aria-pressed='true'] { background: var(--lang); color: var(--bg); }
 .word-list { display: grid; gap: var(--s5); }
 .word-unit { display: grid; gap: var(--s4); }
 .word-lesson { display: grid; gap: var(--s2); }
@@ -554,3 +553,15 @@ details.note-inline[open] summary { margin-bottom: var(--s2); }
 .level-head { display: flex; align-items: baseline; gap: 12px; margin: 0 0 var(--s4); padding: 14px 18px; background: var(--accent-soft); color: var(--ink); }
 .level-head b { font: 700 28px/1 var(--serif); color: var(--accent); }
 .level-head span { font: 600 11px var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+
+/* many languages */
+.course-cards { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.lang-cards { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.word-tools .seg { flex-wrap: wrap; }
+.lang-card .hello { font-size: 44px; white-space: nowrap; }
+
+/* Pinyin under Mandarin text. */
+.ruby { display: inline-flex; flex-direction: column; align-items: center; vertical-align: bottom; line-height: 1.2; }
+.ruby .reading { font-size: 0.62em; font-weight: 400; color: var(--ink-3); letter-spacing: 0; }
+/* Right-to-left text (Arabic) finds its own direction. */
+.prompt-text, .word-card .target, .match-item, .option span, .tile, .words b { unicode-bidi: plaintext; }

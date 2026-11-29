@@ -3,25 +3,17 @@
 import { h, iconEl, api, sound, prose, inline, shuffle } from './ui.js';
 import { t } from './i18n.js';
 import { say, canSpeak, hush } from './voice.js';
+import { langName, langKeys, genderOf, dirOf } from './lang.js';
 
-const NAMES = { es: 'Spanish', fr: 'French', de: 'German', en: 'English' };
-const KEYS = {
-  es: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'],
-  fr: ['à', 'â', 'ç', 'é', 'è', 'ê', 'ë', 'î', 'ï', 'ô', 'ù', 'û', 'œ'],
-  de: ['ä', 'ö', 'ü', 'ß'],
-};
-const GENDER = {
-  es: { el: 'masculine', un: 'masculine', la: 'feminine', una: 'feminine' },
-  fr: { le: 'masculine', un: 'masculine', la: 'feminine', une: 'feminine' },
-  de: { der: 'masculine', die: 'feminine', das: 'neuter', ein: 'masculine or neuter', eine: 'feminine' },
-};
-export const genderOf = (lang, target) => GENDER[lang]?.[target.split(' ')[0].toLowerCase()] ?? null;
 const PRAISE = ['Right.', 'Correct.', 'Nice.', 'Exactly.', 'Well done.'];
 
 let listenPausedUntil = 0;
 
+// A target-language text with its reading (pinyin) under it, when the course gives one.
+const rd = (text, step) => (step.ruby?.[text] ? h('span.ruby', {}, text, h('span.reading', {}, step.ruby[text])) : text);
+
 export function title(step, course) {
-  const lang = t(NAMES[course]);
+  const lang = t(langName(course));
   switch (step.kind) {
     case 'read': return t('A little grammar');
     case 'learn': return step.words.length === 1 ? t('A new word') : t('New words');
@@ -42,11 +34,12 @@ export function speakBtn(text, course, { big = false, slow = false } = {}) {
 }
 
 function keyRow(input, lang) {
-  if (!KEYS[lang]) return null;
+  const letters = langKeys(lang);
+  if (!letters.length) return null;
   return h(
     'div.keys',
     { 'aria-label': t('Special letters') },
-    KEYS[lang].map((ch) =>
+    letters.map((ch) =>
       h('button', {
         type: 'button',
         tabindex: '-1',
@@ -76,14 +69,14 @@ function learn(step, { course, autoplay }) {
     return h(
       'button.word-card',
       { type: 'button', onclick: () => say(w.target, course) },
-      h('span.target', {}, w.target),
+      h('span.target', {}, rd(w.target, step)),
       h('span.en', {}, w.en),
       g ? h('span.gender', {}, t(g)) : null,
       canSpeak(course) ? h('span.speak-hint', {}, iconEl('speaker')) : null,
     );
   });
   return {
-    el: h('div.ex-learn', {}, h('div.word-cards', {}, cards), h('p.small', {}, canSpeak(course) ? t('Click a word to hear it. Say it out loud with the voice.') : t('Read each word out loud. Spanish, French and German voices can be added in Settings.'))),
+    el: h('div.ex-learn', {}, h('div.word-cards', {}, cards), h('p.small', {}, canSpeak(course) ? t('Click a word to hear it. Say it out loud with the voice.') : t('Read each word out loud.'))),
     ready: true,
     passive: true,
     onShow: () => autoplay && say(step.words[0].target, course),
@@ -127,7 +120,7 @@ function match(step, { course, setReady, finish }) {
     }
   };
   const col = (items, side) => h('div.match-col', {}, items.map((it) => {
-    const b = h(`button.match-item${side === 'l' ? '.target' : ''}`, { type: 'button', onclick: () => pick(b, side, it) }, it.text);
+    const b = h(`button.match-item${side === 'l' ? '.target' : ''}`, { type: 'button', onclick: () => pick(b, side, it) }, side === 'l' ? rd(it.text, step) : it.text);
     return b;
   }));
   setReady(false);
@@ -144,7 +137,7 @@ function choose(step, { course, setReady, autoplay }) {
       h('button.option', {
         type: 'button',
         onclick: () => select(i),
-      }, h('b', {}, String(i + 1)), h('span', { lang: target ? 'en' : course }, o)),
+      }, h('b', {}, String(i + 1)), h('span', { lang: target ? 'en' : course }, target ? o : rd(o, step))),
     ),
   );
   const select = (i) => {
@@ -154,7 +147,7 @@ function choose(step, { course, setReady, autoplay }) {
     setReady(true);
   };
   return {
-    el: h('div.ex-choose', {}, h('div.prompt', {}, target ? speakBtn(step.speak, course, { big: true }) : null, h(`p.prompt-text${target ? '.target' : ''}`, {}, step.prompt)), options),
+    el: h('div.ex-choose', {}, h('div.prompt', {}, target ? speakBtn(step.speak, course, { big: true }) : null, h(`p.prompt-text${target ? '.target' : ''}`, {}, target ? rd(step.prompt, step) : step.prompt)), options),
     ready: false,
     keys: (n) => n >= 1 && n <= step.options.length && select(n - 1),
     onShow: () => target && autoplay && say(step.speak, course),
@@ -172,7 +165,7 @@ function choose(step, { course, setReady, autoplay }) {
 
 function typed(step, { course, setReady, autoplay }) {
   const lang = step.lang;
-  const input = h('textarea.answer', { rows: 2, spellcheck: 'false', autocomplete: 'off', lang, placeholder: lang === 'en' ? t('Type in English') : t('Type in {lang}', { lang: t(NAMES[lang]) }), 'aria-label': t('Your answer') });
+  const input = h('textarea.answer', { rows: 2, spellcheck: 'false', autocomplete: 'off', lang, dir: dirOf(lang), placeholder: lang === 'en' ? t('Type in English') : t('Type in {lang}', { lang: t(langName(lang)) }), 'aria-label': t('Your answer') });
   input.addEventListener('input', () => setReady(!!input.value.trim()));
   input.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' && !e.shiftKey) e.preventDefault();
@@ -182,7 +175,7 @@ function typed(step, { course, setReady, autoplay }) {
     el: h(
       'div.ex-type',
       {},
-      h('div.prompt', {}, fromTarget ? speakBtn(step.speak, course, { big: true }) : null, fromTarget ? speakBtn(step.speak, course, { slow: true }) : null, h(`p.prompt-text${fromTarget ? '.target' : ''}`, {}, step.prompt)),
+      h('div.prompt', {}, fromTarget ? speakBtn(step.speak, course, { big: true }) : null, fromTarget ? speakBtn(step.speak, course, { slow: true }) : null, h(`p.prompt-text${fromTarget ? '.target' : ''}`, {}, fromTarget ? rd(step.prompt, step) : step.prompt)),
       input,
       lang === 'en' ? null : keyRow(input, lang),
     ),
@@ -198,16 +191,16 @@ function typed(step, { course, setReady, autoplay }) {
 
 function build(step, { course, setReady, autoplay }) {
   const placed = [];
-  const answer = h('div.tiles.answer-line', { 'aria-label': t('Your sentence') });
-  const bank = h('div.tiles.bank');
   const fromTarget = step.dir === 'to-en';
+  const answer = h('div.tiles.answer-line', { 'aria-label': t('Your sentence'), dir: fromTarget ? null : dirOf(course) });
+  const bank = h('div.tiles.bank', { dir: fromTarget ? null : dirOf(course) });
   const tiles = step.tiles.map((text, i) => {
-    const b = h('button.tile', { type: 'button', lang: fromTarget ? 'en' : course, onclick: () => toggle(i) }, text);
+    const b = h('button.tile', { type: 'button', lang: fromTarget ? 'en' : course, onclick: () => toggle(i) }, fromTarget ? text : rd(text, step));
     bank.append(b);
     return b;
   });
   const draw = () => {
-    answer.replaceChildren(...placed.map((i) => h('button.tile', { type: 'button', onclick: () => toggle(i) }, step.tiles[i])));
+    answer.replaceChildren(...placed.map((i) => h('button.tile', { type: 'button', onclick: () => toggle(i) }, fromTarget ? step.tiles[i] : rd(step.tiles[i], step))));
     tiles.forEach((b, i) => b.classList.toggle('used', placed.includes(i)));
     setReady(placed.length > 0);
   };
@@ -222,7 +215,7 @@ function build(step, { course, setReady, autoplay }) {
     draw();
   };
   return {
-    el: h('div.ex-build', {}, h('div.prompt', {}, fromTarget ? speakBtn(step.speak, course, { big: true }) : null, h(`p.prompt-text${fromTarget ? '.target' : ''}`, {}, step.prompt)), answer, bank),
+    el: h('div.ex-build', {}, h('div.prompt', {}, fromTarget ? speakBtn(step.speak, course, { big: true }) : null, h(`p.prompt-text${fromTarget ? '.target' : ''}`, {}, fromTarget ? rd(step.prompt, step) : step.prompt)), answer, bank),
     ready: false,
     backspace: () => {
       if (placed.length) {
@@ -244,7 +237,7 @@ function listen(step, ctx) {
     if (step.fallback) return build(step.fallback, ctx);
     return typed({ ...step, kind: 'type', dir: 'to-target', prompt: step.en }, ctx);
   }
-  const input = h('textarea.answer', { rows: 2, spellcheck: 'false', autocomplete: 'off', lang: course, placeholder: t('Type what you hear'), 'aria-label': t('What you heard') });
+  const input = h('textarea.answer', { rows: 2, spellcheck: 'false', autocomplete: 'off', lang: course, dir: dirOf(course), placeholder: t('Type what you hear'), 'aria-label': t('What you heard') });
   input.addEventListener('input', () => setReady(!!input.value.trim()));
   input.addEventListener('keydown', (e) => e.key === 'Enter' && !e.shiftKey && e.preventDefault());
   return {
@@ -272,7 +265,7 @@ function gap(step, { course, setReady }) {
   let input = null;
   const slot = h('span.slot');
   if (step.mode === 'type') {
-    input = h('input.gap-input', { type: 'text', spellcheck: 'false', autocomplete: 'off', lang: course, size: Math.max(4, step.answers[0].length + 1), 'aria-label': t('The missing word') });
+    input = h('input.gap-input', { type: 'text', spellcheck: 'false', autocomplete: 'off', lang: course, dir: dirOf(course), size: Math.max(4, step.answers[0].length + 1), 'aria-label': t('The missing word') });
     input.addEventListener('input', () => {
       value = input.value;
       setReady(!!value.trim());
@@ -286,10 +279,10 @@ function gap(step, { course, setReady }) {
       slot.classList.add('filled');
       [...options.children].forEach((b) => b.classList.toggle('picked', b === e.currentTarget));
       setReady(true);
-    } }, h('b', {}, String(i + 1)), ' ', o)));
+    } }, h('b', {}, String(i + 1)), ' ', rd(o, step))));
   }
   return {
-    el: h('div.ex-gap', {}, h('p.gap-sentence', { lang: course }, step.before, slot, step.after), h('p.small.gap-en', {}, step.en), options, input ? keyRow(input, course) : null),
+    el: h('div.ex-gap', {}, h('p.gap-sentence', { lang: course, dir: dirOf(course) }, rd(step.before, step), slot, rd(step.after, step)), h('p.small.gap-en', {}, step.en), options, input ? keyRow(input, course) : null),
     ready: false,
     focus: () => input?.focus(),
     keys: options ? (n) => options.children[n - 1]?.click() : null,

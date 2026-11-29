@@ -1,0 +1,446 @@
+# Arabic (Modern Standard) for English speakers. Vowel marks are shown in A1 and A2.
+course ar | Arabic | العربية | ar-SA
+about: Modern Standard Arabic is understood in more than twenty countries. It is written right to left; Fluent shows the vowel marks in A1 and A2, and you never need to type them.
+hello: مَرْحَبًا!
+
+=== placement
+? How do you say "thank you"?
+- مَرْحَبًا
+* شُكْرًا
+- آسِف
+- عَفْوًا
+unit: first
+why: شُكْرًا (shukran) is thank you.
+? "اِسْمِي إلْسَا" means…
+- I like Elsa.
+* My name is Elsa.
+- I call Elsa.
+- I am hot, Elsa.
+unit: first
+why: اِسْمِي (ismī) means my name.
+? Choose the right word: "أُرِيدُ قَهْوَةً ___ حَلِيب." (with milk)
+* مَعَ
+- بِدُون
+- فِي
+- مِنْ
+unit: cafe
+why: مَعَ (maʿa) means with.
+? "بِكَمْ هَذَا؟" means…
+- Where is it?
+- What time is it?
+* How much is it?
+- How are you?
+unit: cafe
+why: بِكَمْ (bikam) asks the price.
+? "أُخْتِي طَوِيلَة." Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: أُخْت (ukht) is sister.
+? Choose the right word: "نَحْنُ ___ العَرَبِيَّة."
+- أَتَكَلَّمُ
+* نَتَكَلَّمُ
+- يَتَكَلَّمُ
+- تَتَكَلَّمِينَ
+unit: daily
+why: With نَحْنُ (we), the verb starts with نَـ.
+? Choose the right word: "أَنَا ___ اليَوْمَ." (I work today.)
+- يَعْمَلُ
+* أَعْمَلُ
+- نَعْمَلُ
+- تَعْمَلُ
+unit: daily
+why: With أَنَا (I), the verb starts with أَ.
+? "أَيْنَ المَحَطَّة؟" asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: أَيْنَ (ayna) is where.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson ar-hello | Hello and goodbye | 5
+note:
+Arabic is written **right to left**, and the short vowels are small marks above and below the letters. Fluent shows them in A1 and A2; you never need to type them.
+
+**مَرْحَبًا** (marḥaban) is hello at any time of day. **السَّلَامُ عَلَيْكُمْ** (as-salāmu ʿalaykum) is the classic greeting.
+words:
+مَرْحَبًا = hello | hi
+مَعَ السَّلَامَة = goodbye | bye
+صَبَاحُ الخَيْر = good morning
+تُصْبِحُ عَلَى خَيْر = good night
+شُكْرًا = thank you | thanks
+عَفْوًا = you're welcome
+نَعَم = yes
+لَا = no
+sentences:
+مَرْحَبًا، صَبَاحُ الخَيْر! = Hello, good morning! | Hi, good morning!
+مَعَ السَّلَامَة وَشُكْرًا! = Goodbye and thank you! | Bye and thanks!
+نَعَم، مِنْ فَضْلِك. = Yes, please.
+لَا، شُكْرًا. = No, thank you. | No, thanks.
+تُصْبِحِينَ عَلَى خَيْر يَا إلْسَا. = Good night, Elsa.
+مَرْحَبًا يَا أُوسْكَار! كَيْفَ حَالُك؟ = Hello, Oskar! How are you? | Hi, Oskar! How are you?
+gaps:
+كَيْفَ [حَالُك]؟ = How are you? ~ حَالِي, أَحْوَال
+لَا، [شُكْرًا]. = No, thank you. ~ مَرْحَبًا, نَعَم
+صَبَاحُ [الخَيْر]. = Good morning. ~ مَسَاء, اللَّيْل
+
+--- lesson ar-name | Who are you? | 6
+note:
+There is no "am, are, is" in the present: **أَنَا إلْسَا** means I am Elsa. **أَنْتَ** (anta) is you to a man, **أَنْتِ** (anti) to a woman.
+words:
+أَنَا = I
+أَنْتَ = you | you (to a man)
+أَنْتِ = you | you (to a woman)
+هُوَ = he
+اِسْمِي = my name is | my name
+مَا اسْمُك؟ = what is your name? | what's your name?
+تَشَرَّفْنَا = nice to meet you | pleased to meet you
+وَ = and
+sentences:
+اِسْمِي إلْسَا. = My name is Elsa. | I am called Elsa. | I'm Elsa.
+مَا اسْمُك؟ = What is your name? | What's your name?
+أَنَا أُوسْكَار. = I am Oskar. | I'm Oskar.
+هَلْ أَنْتِ إلْسَا؟ = Are you Elsa?
+تَشَرَّفْنَا يَا إلْسَا. = Nice to meet you, Elsa. | Pleased to meet you, Elsa.
+أَنَا إلْسَا وَأَنْتَ أُوسْكَار. = I am Elsa and you are Oskar. | I'm Elsa and you're Oskar.
+gaps:
+[أَنَا] إلْسَا. = I am Elsa. ~ أَنْتَ, هُوَ
+مَا [اسْمُك]؟ = What is your name? ~ اسْمِي, أَسْمَاء
+اِسْمِي إلْسَا [وَ]اسْمُك أُوسْكَار. = My name is Elsa and your name is Oskar. ~ أَوْ, لَكِنْ
+
+--- lesson ar-from | Where are you from? | 6
+note:
+**أَنَا مِنْ** (anā min) means I am from: **أَنَا مِنْ إنْجِلْتِرَا**. **مِنْ أَيْنَ أَنْتَ؟** asks where you are from.
+
+Nationalities end in **ـيّ** (-ī): **مِصْرِيّ** (Egyptian), **إنْجِلِيزِيّ** (English). A woman adds **ـة**.
+words:
+مِنْ = from
+أَنَا مِنْ = I come from | I am from | I'm from
+مِصْر = Egypt
+إنْجِلْتِرَا = England
+الإنْجِلِيزِيَّة = English | the English language
+العَرَبِيَّة = Arabic | the Arabic language
+أَيْضًا = also | too
+لَكِنْ = but
+sentences:
+أَنَا مِنْ مِصْر. = I come from Egypt. | I am from Egypt. | I'm from Egypt.
+مِنْ أَيْنَ أَنْتَ؟ = Where are you from? | Where do you come from?
+أَنَا مِنْ إنْجِلْتِرَا. = I come from England. | I am from England. | I'm from England.
+أُوسْكَار مِصْرِيّ. = Oskar is Egyptian.
+أَنَا إنْجِلِيزِيّ، لَكِنِّي أَتَكَلَّمُ العَرَبِيَّة. = I am English, but I speak Arabic. | I'm English, but I speak Arabic.
+أَنَا أَيْضًا مِنْ مِصْر. = I also come from Egypt. | I'm from Egypt too. | I come from Egypt too.
+gaps:
+أَنَا [مِنْ] إنْجِلْتِرَا. = I come from England. ~ فِي, إلَى
+[مِنْ] أَيْنَ أَنْتَ؟ = Where are you from? ~ فِي, إلَى
+أَتَكَلَّمُ العَرَبِيَّة [لَكِنْ] لَا أَتَكَلَّمُ الفَرَنْسِيَّة. = I speak Arabic, but not French. ~ وَ, أَوْ
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson ar-order | Ordering | 6
+note:
+**الـ** (al-) on the front of a word means "the": **قَهْوَة** coffee, **القَهْوَة** the coffee. There is no word for "a".
+
+**أُرِيدُ** (urīdu) means I want; add **مِنْ فَضْلِك** (please) to be polite.
+words:
+قَهْوَة = coffee
+شَاي = tea
+مَاء = water
+حَلِيب = milk
+أُرِيدُ = I want | I would like | I'd like
+مَعَ = with
+بِدُون = without
+الحِسَاب = the bill | the check | bill
+sentences:
+أُرِيدُ قَهْوَةً مِنْ فَضْلِك. = I would like a coffee, please. | I'd like a coffee, please. | I want a coffee, please.
+شَاي بِالحَلِيب مِنْ فَضْلِك. = A tea with milk, please. | Tea with milk, please.
+قَهْوَة بِدُون سُكَّر مِنْ فَضْلِك. = A coffee without sugar, please. | Coffee without sugar, please.
+هَلْ يُمْكِنُ أَنْ أَحْصُلَ عَلَى مَاء؟ = Can I have some water? | May I have some water?
+الحِسَاب مِنْ فَضْلِك. = The bill, please. | The check, please.
+شَيْء آخَر؟ = Anything else? | Something else?
+gaps:
+شَاي [مَعَ] حَلِيب. = A tea with milk. ~ بِدُون, فِي
+[أُرِيدُ] قَهْوَة. = I want a coffee. ~ يُرِيدُ, تُرِيدِينَ
+أُرِيدُ [الحِسَاب] مِنْ فَضْلِك. = I would like the bill, please. ~ الحِسَابَات, حَسِبَ
+
+--- lesson ar-numbers | Numbers and prices | 7
+note:
+One to ten: **وَاحِد، اِثْنَان، ثَلَاثَة، أَرْبَعَة، خَمْسَة، سِتَّة، سَبْعَة، ثَمَانِيَة، تِسْعَة، عَشَرَة**. Two of something has its own ending, the dual: **قَهْوَتَان** (two coffees).
+words:
+وَاحِد = one
+اِثْنَان = two
+ثَلَاثَة = three
+أَرْبَعَة = four
+خَمْسَة = five
+سِتَّة = six
+سَبْعَة = seven
+ثَمَانِيَة = eight
+تِسْعَة = nine
+عَشَرَة = ten
+بِكَمْ هَذَا؟ = how much is it? | how much is this? | how much does it cost?
+دِينَار = dinar | a dinar
+sentences:
+بِكَمْ القَهْوَة؟ = How much is the coffee? | How much does the coffee cost?
+هَذَا بِعِشْرِينَ دِينَارًا. = It costs twenty dinars. | That is twenty dinars.
+قَهْوَتَان مِنْ فَضْلِك. = Two coffees, please.
+ثَلَاثَة أَكْوَاب شَاي وَمَاء. = Three teas and a water. | Three cups of tea and a water.
+المَجْمُوع عَشَرَة دَنَانِير. = That will be ten dinars. | That is ten dinars.
+أُرِيدُ خَمْسَة. = I want five. | I would like five.
+gaps:
+بِكَمْ [هَذَا]؟ = How much is this? ~ هُنَا, هُوَ
+ثَلَاثَة أَكْوَاب شَاي [وَ]مَاء. = Three teas and a water. ~ أَوْ, لَكِنْ
+سِتَّة، سَبْعَة، [ثَمَانِيَة]. = Six, seven, eight. ~ تِسْعَة, خَمْسَة
+
+--- lesson ar-likes | What you like | 6
+note:
+**أُحِبُّ** (uḥibbu) means I like or I love. **لَا** before the verb makes it negative: **لَا أُحِبُّ**.
+words:
+أُحِبُّ = I like | I love
+لَا أُحِبُّ = I do not like | I don't like
+خُبْز = bread
+جُبْن = cheese
+نَبِيذ = wine
+بِيرَة = beer
+كَثِيرًا = very much | a lot | much
+هَلْ تُحِبُّ؟ = do you like?
+sentences:
+أُحِبُّ القَهْوَة. = I like coffee.
+لَا أُحِبُّ الشَّاي. = I do not like tea. | I don't like tea.
+أُحِبُّ الجُبْن كَثِيرًا. = I like cheese a lot. | I really like cheese. | I like cheese very much.
+هَلْ تُحِبُّ النَّبِيذ؟ = Do you like wine?
+أُحِبُّ القِطَط. = I like cats.
+نَعَم، كَثِيرًا. = Yes, very much. | Yes, a lot.
+gaps:
+[لَا] أُحِبُّ البِيرَة. = I don't like beer. ~ لَيْسَ, نَعَم
+هَلْ [تُحِبُّ] الخُبْز؟ = Do you like bread? ~ أُحِبُّ, نُحِبُّ
+أَنَا [أُحِبُّ] الجُبْن. = I like cheese. ~ تُحِبُّ, يُحِبُّ
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson ar-family | Family | 6
+note:
+Arabic names relatives precisely: **عَمّ** (ʿamm) is your father's brother, **خَال** (khāl) your mother's brother.
+
+My is the ending **ـي** (-ī): **أُمِّي** (my mother), **بَيْتِي** (my house). Your is **ـكَ** to a man and **ـكِ** to a woman.
+words:
+أُمّ = mum | mom | mother
+أَب = dad | father
+أَخ = brother
+أُخْت = sister
+اِبْن = son
+اِبْنَة = daughter
+أُمِّي = my mother | my mum | my mom
+أَبُوكَ = your father | your dad
+sentences:
+اِسْمُ أُمِّي آنَّا. = My mum is called Anna. | My mother's name is Anna. | My mom is called Anna.
+مَا اسْمُ أَبِيكَ؟ = What is your dad called? | What is your father's name? | What's your dad's name?
+عِنْدِي أَخ وَأُخْت. = I have a brother and a sister. | I've got a brother and a sister.
+وَالِدَايَ مِنْ عَمَّان. = My parents come from Amman. | My parents are from Amman.
+اِبْنَتِي لَطِيفَة جِدًّا. = My daughter is very kind. | My daughter is very nice.
+إلْسَا أُخْت أُوسْكَار. = Elsa is Oskar's sister.
+gaps:
+اِسْمُ [أَخِي] أُوسْكَار. = My brother is called Oskar. ~ أَخُوكَ, إخْوَة
+[وَالِدَايَ] هُنَا. = My parents are here. ~ وَالِدُكَ, وَالِد
+[عِنْدِي] أُخْت. = I have a sister. ~ عِنْدَكَ, عِنْدَهُ
+
+--- lesson ar-describe | Describing people | 6
+note:
+Adjectives come **after** the noun and add **ـة** for a woman: **رَجُل طَوِيل**, **اِمْرَأَة طَوِيلَة**.
+words:
+طَوِيل = tall | long
+قَصِير = short
+لَطِيف = kind | nice
+شَابّ = young | a young man
+كَبِير فِي السِّنّ = old | elderly
+جِدًّا = very
+رَجُل = man | a man
+اِمْرَأَة = woman | a woman
+sentences:
+أَخِي طَوِيل. = My brother is tall.
+أُخْتِي قَصِيرَة. = My sister is short.
+المَرْأَة لَطِيفَة جِدًّا. = The woman is very nice. | The woman is very kind.
+الأَطْفَال صِغَار. = The children are young. | The children are small. | The kids are young.
+أَبِي كَبِير فِي السِّنّ. = My father is old. | My dad is old.
+هُوَ رَجُل لَطِيف. = He is a nice man. | He's a kind man. | He is a kind man.
+gaps:
+أُخْتِي [طَوِيلَة]. = My sister is tall. ~ طَوِيل, طِوَال
+البَيْت [كَبِير]. = The house is big. ~ كَبِيرَة, كِبَار
+هُوَ رَجُل [طَوِيل]. = He is a tall man. ~ طَوِيلَة, طِوَال
+
+--- lesson ar-have | Having and ages | 6
+note:
+There is no verb for have: **عِنْدِي** (ʿindī) means I have, literally "at me". For age: **عُمْرِي عِشْرُونَ سَنَة**, my age is twenty years.
+words:
+عِنْدِي = I have | I've got
+عِنْدَكَ = you have | you've got
+عِنْدَهُ = he has | he's got
+كَلْب = dog | a dog
+قِطَّة = cat | a cat
+بَيْت = house | a house | home
+عِشْرُونَ سَنَة = twenty years | twenty years old
+كَمْ عُمْرُكَ؟ = how old are you?
+sentences:
+عِنْدِي كَلْب. = I have a dog. | I've got a dog.
+هَلْ عِنْدَكَ قِطَّة؟ = Do you have a cat? | Have you got a cat?
+عِنْدَ إلْسَا بَيْت كَبِير. = Elsa has a big house.
+عُمْرِي عِشْرُونَ سَنَة. = I am twenty years old. | I am twenty. | I'm twenty.
+كَمْ عُمْرُكَ؟ = How old are you?
+عُمْرُ ابْنِي عَشْر سَنَوَات. = My son is ten years old. | My son is ten.
+gaps:
+[عِنْدَ] أُوسْكَار قِطَّة. = Oskar has a cat. ~ مَعَ, فِي
+[عُمْرِي] عِشْرُونَ سَنَة. = I am twenty. ~ عُمْرُكَ, عُمْرُهُ
+هَذَا [كَلْب]. = It is a dog. ~ كِلَاب, كَلْبِي
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson ar-speak | Talking about yourself | 7
+note:
+The present uses prefixes: **أَتَكَلَّمُ** (I speak), **تَتَكَلَّمُ** (you speak), **يَتَكَلَّمُ** (he speaks), **نَتَكَلَّمُ** (we speak). **فِي** means in.
+words:
+الكَلَام = speaking | to speak | talk
+العَمَل = work | working | to work
+التَّعَلُّم = learning | to learn
+أَتَكَلَّمُ = I speak
+أَعْمَلُ = I work
+أَتَعَلَّمُ = I learn | I am learning
+نَحْنُ = we
+فِي = in
+sentences:
+أَتَكَلَّمُ الإنْجِلِيزِيَّة وَالعَرَبِيَّة. = I speak English and Arabic.
+هَلْ تَتَكَلَّمُ العَرَبِيَّة؟ = Do you speak Arabic?
+أَبِي يَعْمَلُ فِي القَاهِرَة. = My father works in Cairo. | My dad works in Cairo.
+نَحْنُ نَتَكَلَّمُ الإنْجِلِيزِيَّة. = We speak English.
+أَتَعَلَّمُ العَرَبِيَّة. = I am learning Arabic. | I'm learning Arabic. | I learn Arabic.
+إلْسَا وَأُوسْكَار يَعْمَلَانِ فِي مَقْهًى. = Elsa and Oskar work in a café. | Elsa and Oskar work at a cafe.
+gaps:
+هُوَ [يَعْمَلُ] فِي مَقْهًى. = He works in a café. ~ أَعْمَلُ, نَعْمَلُ
+نَحْنُ [نَتَكَلَّمُ] العَرَبِيَّة. = We speak Arabic. ~ أَتَكَلَّمُ, يَتَكَلَّمُ
+أُخْتِي تَسْكُنُ [فِي] دُبَي. = My sister lives in Dubai. ~ مِنْ, إلَى
+
+--- lesson ar-days | Days and time | 6
+note:
+Days: **الأَحَد** (Sunday), **الاِثْنَيْن**, **الثُّلَاثَاء**, **الأَرْبِعَاء**, **الخَمِيس**, **الجُمُعَة**, **السَّبْت**. **يَوْمَ الجُمُعَة** means on Friday.
+
+In many Arab countries the weekend is Friday and Saturday.
+words:
+اليَوْم = today
+غَدًا = tomorrow
+يَوْمَ الاِثْنَيْن = on Monday
+يَوْمَ الجُمُعَة = on Friday
+يَوْمَ السَّبْت = on Saturday
+يَوْمَ الأَحَد = on Sunday
+دَائِمًا = always
+أَحْيَانًا = sometimes
+sentences:
+اليَوْمَ الاِثْنَيْن. = Today is Monday. | It is Monday today. | It's Monday today.
+غَدًا السَّبْت. = Tomorrow is Saturday.
+أَعْمَلُ يَوْمَ الجُمُعَة. | يَوْمَ الجُمُعَة أَعْمَلُ. = I work on Friday. | I am working on Friday.
+يَوْمَ الأَحَد أَدْرُسُ. = On Sunday I study. | I study on Sunday.
+أَتَكَلَّمُ دَائِمًا العَرَبِيَّة مَعَ إلْسَا. = I always speak Arabic with Elsa.
+أَحْيَانًا أَعْمَلُ يَوْمَ السَّبْت. = Sometimes I work on Saturdays. | Sometimes I work on Saturday.
+gaps:
+اليَوْمَ [أَعْمَلُ]. = Today I work. ~ يَعْمَلُ, نَعْمَلُ
+أَعْمَلُ [يَوْمَ] الجُمُعَة. = I work on Friday. ~ فِي, مِنْ
+أَتَكَلَّمُ [دَائِمًا] العَرَبِيَّة. = I always speak Arabic. ~ أَبَدًا, أَمْس
+
+--- lesson ar-eat | Eating and living | 7
+note:
+**أَسْكُنُ** (askunu) is I live somewhere. Meals are often shared from one big dish in the middle.
+words:
+الأَكْل = eating | to eat
+الشُّرْب = drinking | to drink
+السَّكَن = living | to live
+آكُلُ = I eat
+أَشْرَبُ = I drink
+أَسْكُنُ = I live
+مَدِينَة = city | a city | town
+سَمَك = fish
+sentences:
+آكُلُ خُبْزًا مَعَ جُبْن. = I eat bread with cheese. | I am eating bread with cheese. | I'm eating bread with cheese.
+لَا أَشْرَبُ البِيرَة. = I do not drink beer. | I don't drink beer.
+أَسْكُنُ فِي مَدِينَة كَبِيرَة. = I live in a big city. | I live in a big town.
+أَيْنَ تَسْكُنُ؟ = Where do you live?
+يَوْمَ الجُمُعَة نَأْكُلُ السَّمَك. = On Friday we eat fish. | We eat fish on Friday. | We eat fish on Fridays.
+وَالِدَايَ يَسْكُنَانِ فِي بَيْرُوت. = My parents live in Beirut.
+gaps:
+[أَسْكُنُ] فِي عَمَّان. = I live in Amman. ~ يَسْكُنُ, تَسْكُنُ
+نَحْنُ [نَأْكُلُ] السَّمَك. = We eat fish. ~ آكُلُ, يَأْكُلُ
+[لَا] أَشْرَبُ الحَلِيب. = I don't drink milk. ~ لَيْسَ, نَعَم
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson ar-where | Where is it? | 6
+note:
+**أَيْنَ…؟** (ayna) asks where something is: **أَيْنَ المَحَطَّة؟** There is no "is".
+words:
+أَيْنَ؟ = where is? | where
+المَحَطَّة = the station | station
+الفُنْدُق = the hotel | hotel
+الحَمَّام = the toilet | toilet | the bathroom
+عَلَى اليَسَار = on the left | left | to the left
+عَلَى اليَمِين = on the right | right | to the right
+قَرِيب = near | nearby | close
+بَعِيد = far away | far
+sentences:
+أَيْنَ المَحَطَّة؟ = Where is the station? | Where's the station?
+أَيْنَ الحَمَّام مِنْ فَضْلِك؟ = Where is the toilet, please? | Where's the toilet, please? | Where is the bathroom, please?
+الفُنْدُق عَلَى اليَمِين. = The hotel is on the right. | The hotel is to the right.
+المَحَطَّة قَرِيبَة. = The station is near. | The station is nearby. | The station is close.
+هَلْ هُوَ بَعِيد؟ = Is it far?
+الحَمَّام عَلَى اليَسَار. = The toilet is on the left. | The bathroom is on the left.
+gaps:
+[أَيْنَ] الفُنْدُق؟ = Where is the hotel? ~ مَتَى, كَيْفَ
+الفُنْدُق عَلَى [اليَمِين]. = The hotel is on the right. ~ يَمِينِي, أَيْمَن
+هَلْ هُوَ [بَعِيد]؟ = Is it far? ~ بَعِيدَة, بُعْد
+
+--- lesson ar-need | Wanting and needing | 6
+note:
+After **أُرِيدُ أَنْ** (I want to) and **أَسْتَطِيعُ أَنْ** (I can), the next verb keeps its I-form: **أُرِيدُ أَنْ أُسَافِرَ**.
+words:
+أُرِيدُ أَنْ = I want to
+أَسْتَطِيعُ = I can
+أَحْتَاجُ = I need
+أُسَافِرُ = I travel | I go
+تَذْكِرَة = ticket | a ticket
+قِطَار = train | a train
+حَافِلَة = bus | a bus
+تَاكْسِي = a taxi | taxi
+sentences:
+أَحْتَاجُ تَذْكِرَة. = I need a ticket.
+أُرِيدُ أَنْ أُسَافِرَ إلَى دُبَي. = I want to go to Dubai. | I want to travel to Dubai.
+هَلْ أَسْتَطِيعُ أَنْ أَدْفَعَ بِالبِطَاقَة؟ = Can I pay by card? | May I pay by card?
+أَحْتَاجُ تَاكْسِي. = I need a taxi.
+القِطَار يُغَادِرُ السَّاعَة العَاشِرَة. = The train leaves at ten. | The train leaves at ten o'clock.
+أَيْنَ الحَافِلَة؟ = Where is the bus? | Where's the bus?
+gaps:
+أُرِيدُ أَنْ [أَذْهَبَ] إلَى البَيْت. = I want to go home. ~ يَذْهَبَ, ذَهَبْتُ
+هَلْ [أَسْتَطِيعُ] أَنْ أَدْفَعَ هُنَا؟ = Can I pay here? ~ يَسْتَطِيعُ, اسْتَطَعْتُ
+[أَحْتَاجُ] مُسَاعَدَة. = I need help. ~ يَحْتَاجُ, احْتَجْتُ
+
+--- lesson ar-plans | Making plans | 7
+note:
+**سَـ** (sa-) on the front of a verb makes the future: **سَأَسْبَحُ** (I will swim).
+words:
+سَأَذْهَبُ = I will go | I am going to go | I'm going to go
+سَنَذْهَبُ = we will go | we are going to go | we're going to go
+الشَّاطِئ = the beach | beach
+المَتْحَف = the museum | museum
+اللَّيْلَة = tonight | this evening
+مَعًا = together
+رَائِع! = great! | how fun! | how nice!
+هَيَّا! = come on! | let's go!
+sentences:
+سَأَذْهَبُ إلَى الشَّاطِئ. = I am going to go to the beach. | I'm going to the beach. | I will go to the beach.
+سَنَأْكُلُ مَعًا. = We are going to eat together. | We're going to eat together. | We will eat together.
+هَلْ سَتَذْهَبُ إلَى المَتْحَف؟ = Are you going to the museum? | Will you go to the museum?
+اللَّيْلَة سَأَدْرُسُ. = Tonight I am going to study. | I'm going to study tonight.
+غَدًا سَنَذْهَبُ إلَى الشَّاطِئ. = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We will go to the beach tomorrow.
+رَائِع! هَيَّا! = Great! Come on! | How fun! Come on!
+gaps:
+[سَأَسْبَحُ]. = I am going to swim. ~ أَسْبَحُ, سَبَحْتُ
+غَدًا [سَنُسَافِرُ]. = Tomorrow we will travel. ~ نُسَافِرُ, سَافَرْنَا
+نَذْهَبُ إلَى [المَتْحَف]. = We are going to the museum. ~ المَتَاحِف, مَتْحَفِي

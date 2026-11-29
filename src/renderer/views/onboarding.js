@@ -27,15 +27,11 @@ const MINUTES = [
   { id: 15, name: '15 minutes', note: 'About a lesson a day' },
   { id: 25, name: '25 minutes', note: 'Serious about it' },
 ];
-const GREETINGS = [
-  { lang: 'es', label: 'SPANISH', word: 'Hola', line: '¿Qué tal?', en: 'How are you?' },
-  { lang: 'fr', label: 'FRENCH', word: 'Bonjour', line: 'Ça va ?', en: 'How are you?' },
-  { lang: 'de', label: 'GERMAN', word: 'Hallo', line: 'Wie geht’s?', en: 'How are you?' },
-];
+// Words drifting behind the first screen.
 const DRIFT = [
-  'gracias café mañana la playa buenas noches el tren me gusta vamos siempre la ciudad mucho gusto',
-  'merci beaucoup la gare ce soir je voudrais ensemble l’addition aujourd’hui bonsoir la plage',
-  'danke schön der Bahnhof heute Abend ich möchte zusammen die Rechnung guten Morgen der Strand',
+  'gracias merci danke bedankt grazie obrigado tack takk tak kiitos спасибо 谢谢 شكرا',
+  'hola bonjour hallo hoi ciao olá hej hei привет 你好 こんにちは مرحبا',
+  'mañana demain morgen domani amanhã imorgon huomenna завтра 明天 明日 غدا',
 ];
 
 // Kept outside the view, so a redraw (or a trip to the browser for Google) keeps the answers.
@@ -78,6 +74,7 @@ export default function onboarding(root, S, ctx) {
 
   // ---------- intro: greetings typing themselves, words drifting behind ----------
   function intro() {
+    const GREETINGS = S.courses.map((c) => ({ lang: c.id, label: c.name.toUpperCase(), word: c.hello, line: c.native, en: 'hello' }));
     const word = h('span.greet-word');
     const label = h('span.greet-label');
     const line = h('span.greet-line');
@@ -135,7 +132,7 @@ export default function onboarding(root, S, ctx) {
           { style: '--gap: var(--s4)' },
           h('p.label', {}, t('A Steelfable app')),
           h('h1.h1', {}, t('Learn a language by '), h('em', {}, t('using')), t(' it.')),
-          h('p.lede', {}, t('Spanish, French and German from English. Short lessons where you hear, build and write real sentences, and a review that brings every word back before you forget it. No AI, no ads, and it all runs on your own computer.')),
+          h('p.lede', {}, t('{n} languages from English. Short lessons where you hear, build and write real sentences, and a review that brings every word back before you forget it. No AI, no ads, and it all runs on your own computer.', { n: S.courses.length })),
           h('div.row', {}, h('button.btn.lg.accent', { onclick: () => go(S.account || S.guest ? 'goals' : 'account'), autofocus: true }, t('Get started'), iconEl('arrow'))),
         ),
         stageEl,
@@ -463,7 +460,7 @@ export default function onboarding(root, S, ctx) {
                 {},
                 h('li', {}, t('Press Open speech settings below.')),
                 h('li', {}, t('Next to Manage voices, choose Add voices.')),
-                h('li', {}, t('Search for {lang}, tick {native}, and choose Add.', { lang: c.name, native: { es: 'Spanish (Spain)', fr: 'French (France)', de: 'German (Germany)' }[c.id] })),
+                h('li', {}, t('Search for {lang}, tick {native}, and choose Add.', { lang: c.name, native: c.name })),
                 h('li', {}, t('When it has installed, come back here and press Check again.')),
               ),
               h('div.row', {}, h('button.btn.lg.accent', { onclick: () => window.fluent.openVoices() }, t('Open speech settings')), h('button.btn.lg.secondary', { onclick: async () => { await loadVoices(); drawVoice(); if (canSpeak(c.id)) say(c.hello, c.id); else toast(t('No {lang} voice yet. It can take a minute after installing.', { lang: c.name })); } }, t('Check again'))),

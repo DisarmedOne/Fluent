@@ -1,0 +1,447 @@
+# Arabic B1. Adds units to ar.course. From here on, no vowel marks, as in everyday writing.
+
+=== placement
+? "كنت أسكن في القاهرة" means…
+- I will live in Cairo.
+* I used to live in Cairo.
+- I want to live in Cairo.
+- Live in Cairo!
+unit: memories
+why: كنت with a present verb means used to.
+? Choose the right words: "…because I am not tired."
+- لأنني لا متعب
+* لأنني لست متعبا
+- لأن لست أنا متعب
+- لأنني متعب لست
+unit: wishes
+why: لست means I am not.
+
+=== unit memories | Memories | Telling stories about the past.
+
+--- lesson ar-b1-childhood | When I was little | 8
+note:
+From B1 the vowel marks are gone, as in newspapers and books. **عندما كنت صغيرا** means when I was little; **كنت** + present means used to: **كنت ألعب**.
+words:
+عندما كنت صغيرا = when I was little | when I was small
+كنت ألعب = I used to play | I played
+اعتدت أن = I used to
+ذهبت إلى المدرسة = I went to school
+في الماضي = in the past | before | formerly
+قرية = village | a village
+ذكرى = memory | a memory
+الطفولة = childhood | the childhood
+لعبة = toy | a toy | game
+كل صيف = every summer
+في ذلك الوقت = back then | at that time
+الملعب = the playground | playground
+sentences:
+عندما كنت صغيرا كنت أسكن في قرية. = When I was little, I lived in a village.
+كل صيف كنا نذهب إلى البحر. = Every summer we went to the sea.
+كان عند جدتي حديقة كبيرة. = My grandmother had a big garden.
+في الماضي كنت ألعب كرة القدم كثيرا. = I often used to play football. | In the past I often played soccer.
+عندي ذكريات كثيرة من الطفولة. = I have many memories from my childhood. | I have many memories of childhood.
+في ذلك الوقت كان كل شيء مختلفا. = Back then everything was different.
+gaps:
+عندما [كنت] صغيرا كان عندي كلب. = When I was little, I had a dog. ~ أكون, سأكون
+[اعتدت] أن أذهب إلى المدرسة بالدراجة. = I used to cycle to school. ~ أعتاد, سأعتاد
+[كان] عندنا قطة. = We had a cat. ~ يكون, سيكون
+
+--- lesson ar-b1-story | Telling a story | 8
+note:
+**عندما** means when; **بينما** means while. **كان** + present sets the scene: **كانت تمطر** (it was raining).
+words:
+بينما = while
+فجأة حدث = suddenly it happened
+في النهاية = in the end | finally
+في البداية = at first | at the beginning
+قصة = story | a story
+يحكي = to tell | tells
+يحدث = to happen | happens
+لاحظ = to notice | noticed
+صوت = sound | noise | a sound
+مفاجأة = surprise | a surprise
+خائف = afraid | scared
+أخيرا = at last | finally
+sentences:
+كانت تمطر عندما خرجت. = It was raining when I went out.
+بينما كنا نأكل رن الهاتف. = While we were eating, the phone rang.
+في البداية لم أفهم شيئا. = At first I did not understand anything. | At first I didn't understand anything.
+فجأة سمعنا صوتا. = Suddenly we heard a noise. | All of a sudden we heard a sound.
+لاحظت أنه ليس معي مفاتيح. = I noticed that I didn't have any keys. | I noticed that I had no keys.
+ماذا حدث؟ = What happened?
+gaps:
+[بينما] كنت أقرأ كان هو نائما. = While I was reading, he was asleep. | While I was reading, he slept. ~ لأن, لكن
+عندما وصلت كانت [تطبخ]. = When I arrived, she was cooking. ~ طبخت, ستطبخ
+ماذا [حدث]؟ = What happened? ~ يحدث, سيحدث
+
+--- lesson ar-b1-changes | Then and now | 8
+note:
+**لم أعد** + present means no longer: **لم أعد أدخن**. **ما زلت** means still.
+words:
+لم أعد = no longer | not any more
+ما زلت = still | I still
+يتغير = to change | changes
+انتقل = to move | moved | move house
+يكبر = to grow up | grows up
+طبع = habit | a habit | nature
+منطقة = area | neighbourhood | an area
+حديث = modern
+هادئ = calm | quiet
+صاخب = noisy
+السكان = the population | population
+هذه الأيام = nowadays | these days
+sentences:
+كنت أدخن لكنني لم أعد أدخن. = I used to smoke, but not any more.
+ما زلت أسكن في نفس المنطقة. = I still live in the same area. | I still live in the same neighbourhood.
+في السنة الماضية انتقلنا إلى المدينة. = Last year we moved to town. | Last year we moved to the city.
+هذه الأيام عند الجميع تقريبا هاتف. = Nowadays almost everyone has a phone. | These days nearly everyone has a mobile.
+تغيرت القرية كثيرا. = The village has changed a lot.
+كانت منطقتي أهدأ في الماضي. = My area used to be quieter. | My neighbourhood was calmer before.
+gaps:
+[لم] أعد أعمل هناك. = I no longer work there. ~ لن, لا
+[ما] زلت أتعلم العربية. = I am still learning Arabic. ~ لا, لم
+[انتقلنا] إلى الرياض. = We have moved to Riyadh. ~ ننتقل, سننتقل
+
+=== unit future | The future | Predictions, conditions and arrangements.
+
+--- lesson ar-b1-will | What will happen | 8
+note:
+**سـ** or **سوف** before the present makes the future: **سأسافر**, **سوف أسافر**. **لن** + present is will not: **لن أستطيع**.
+words:
+السنة القادمة = next year
+قريبا جدا = very soon | soon enough
+سوف = will | going to
+ستعرف = you will know | you will see
+سيذهب = he will go | he is going to go
+سنرى = we will see | we'll see
+المستقبل = the future | future
+ربما = maybe | perhaps
+على الأرجح = probably
+يعد = to promise | promises
+غدا بعد الظهر = tomorrow afternoon
+بالتأكيد = surely | certainly | definitely
+sentences:
+السنة القادمة سأسافر إلى اليابان. = Next year I will travel to Japan. | Next year I'm going to travel to Japan.
+أعدك أنني سأتصل. = I promise that I will call. | I promise I'll call.
+ربما تمطر غدا. = Maybe it will rain tomorrow. | It might rain tomorrow.
+قريبا سيكون عندي وقت أكثر. = Soon I will have more time.
+لن أستطيع أن آتي إلى الحفلة. = I won't be able to come to the party.
+هل ستأتي معنا؟ = Are you coming with us? | Will you come with us?
+gaps:
+[سيكون] الجو باردا. = It will be cold. ~ كان, يكون
+[سأساعدك]. = I will help you. ~ ساعدتك, أساعدك
+[سنرى]. = We'll see. ~ نرى, رأينا
+
+--- lesson ar-b1-ifthen | If this, then that | 8
+note:
+**إذا** means if: **إذا أمطرت سأبقى في البيت**. The verb after it is often in the past form even about the future.
+words:
+إذا = if
+في حال = in case | if
+بمجرد أن = as soon as
+يفوز = to win | wins
+فرصة = chance | a chance
+يانصيب = lottery | a lottery
+يوفر = to save | saves
+يضيع = to waste | wastes
+المال = money | the money
+هدف = goal | aim | a goal
+يحقق = to achieve | achieves
+جهد = effort | an effort
+sentences:
+إذا كان عندي وقت سأساعدك. = If I have time, I will help you.
+إذا وفرت المال أستطيع أن أسافر. = If I save, I can travel. | If I save money, I can travel.
+إذا لم تدرس فلن تنجح في الامتحان. = If you don't study, you won't pass the test.
+سنذهب إلى البحيرة إذا كانت الشمس مشرقة. = We'll go to the lake if the sun shines.
+سأتصل بك بمجرد أن أصل. = I will call as soon as I arrive. | I'll call you as soon as I get there.
+لا تضيع كل مالك. = Don't waste all your money.
+gaps:
+إذا [أمطرت] سأبقى في البيت. = If it rains, I'll stay home. ~ مطر, ستمطر
+إذا كان عندي وقت [سآتي]. = If I have time, I'll come. ~ أتيت, يأتي
+[إذا] أردت يمكنك أن تأتي معنا. = If you want, you can come along. ~ لكن, أو
+
+--- lesson ar-b1-planning | Making arrangements | 8
+note:
+**هل نلتقي؟** means shall we meet? To accept: **بالطبع**, **مناسب**.
+words:
+نلتقي = we meet | to meet
+التقويم = the calendar | calendar
+حسنا إذن = all right then | OK then
+بالطبع = of course | absolutely | definitely
+يدعو = to invite | invites
+دعوة = invitation | an invitation
+يلغي = to cancel | cancels
+فارغ = free | available
+خطة = plan | a plan
+يؤكد = to confirm | confirms
+الأسبوع القادم = next week
+أخبرني = let me know | tell me
+sentences:
+هل نلتقي يوم الجمعة الساعة السادسة؟ = Shall we meet on Friday at six?
+آسف، لا أستطيع. = Sorry, I can't.
+أخبرني إذا تغيرت خططك. = Let me know if your plans change.
+أريد أن أدعوك إلى حفلتي. = I want to invite you to my party.
+يجب أن ألغي الاجتماع. = I have to cancel the meeting.
+مناسب، نلتقي الأسبوع القادم. = That's fine, see you next week. | OK, see you next week.
+gaps:
+هل [نلتقي]؟ = Shall we meet? ~ التقينا, سألتقي
+يجب أن [ألغي] الاجتماع. = I have to cancel the meeting. ~ ألغيت, يلغي
+نلتقي الأسبوع [القادم]. = See you next week. ~ الماضي, قادم
+
+=== unit wishes | Reasons and wishes | Because, that, and word order in clauses.
+
+--- lesson ar-b1-because | Because and that | 9
+note:
+**لأن** means because and **أن** means that. They take a pronoun ending: **لأنني** (because I), **أنك** (that you).
+words:
+لأن = because
+أنني = that I
+لكي = in order to | so that
+مع أن = although | even though
+لذلك = therefore | that's why
+ومع ذلك = still | anyway | nevertheless
+أتمنى = I hope
+سامحني = forgive me | I'm sorry
+السبب = the reason | reason
+في الوقت المحدد = on time | in time
+يستعجل = to hurry | hurries
+فاته = he missed | missed
+sentences:
+سأبقى في البيت لأنني متعب. | سأبقى في البيت لأنني متعبة. = I am staying at home because I am tired. | I'm staying home because I'm tired.
+أتمنى أنك بخير. = I hope that you are well. | I hope you're well.
+مع أنه غال أحبه. = Although it is expensive, I like it.
+كنت متعبا لذلك ذهبت. | كنت متعبة لذلك ذهبت. = I was tired, that's why I left. | I was tired, so I left.
+فاته الباص لأنه تأخر. = He missed the bus because he was late.
+إنها تمطر ومع ذلك سأخرج. = It's raining, but I'm going out anyway. | It is raining, but I am still going out.
+gaps:
+لن آتي لأنني [مريض|مريضة]. = I'm not coming because I'm ill. ~ مرض, مرضى
+يقول إنه [لا] يستطيع. = He says that he can't. ~ ليس, لم
+أتمنى [أن] تأتي. = I hope you come. ~ لكن, لأن
+
+--- lesson ar-b1-feelings | Feelings | 9
+note:
+**سعيد بـ** happy about, **فخور بـ** proud of, **غاضب من** angry with. **أخاف من** means I am afraid of.
+words:
+أنا سعيد = I am happy | I'm glad
+أنزعج = I get annoyed
+أنا قلق = I am worried | I worry
+حزين = sad
+فرحان = happy | joyful
+غاضب = angry
+عصبي = nervous
+الخوف = the fear | fear
+فخور = proud
+ممل = boring
+متحمس = eager | excited
+ابتسامة = smile | a smile
+sentences:
+أنا سعيد لأنك هنا. | أنا سعيدة لأنك هنا. = I am glad that you are here. | I'm glad you're here.
+أنا قلق لأنك لا تنام. = I am worried because you don't sleep.
+أنا فخور بك جدا. | أنا فخورة بك جدا. = I am very proud of you.
+أخاف من الكلاب الكبيرة. = I am afraid of big dogs.
+أختي غاضبة مني. = My sister is angry with me.
+أنتظر العطلة بفارغ الصبر. = I am looking forward to the holiday. | I'm looking forward to the vacation.
+gaps:
+أخاف [من] العناكب. = I'm afraid of spiders. ~ في, على
+هي غاضبة [مني]. = She is angry with me. ~ معي, لي
+أنا فخور [بك]. = I am proud of you. ~ لك, منك
+
+--- lesson ar-b1-advice | Giving advice | 9
+note:
+**عليك أن** means you should. **لو كنت مكانك** means if I were you, and the answer starts with **لـ**: **لما ذهبت** (I wouldn't go).
+words:
+عليك أن = you should
+لو كنت مكانك = if I were you
+لكنت = I would have | I would
+نصيحة = advice | a piece of advice
+فكرة = tip | idea | a tip
+يسترخي = to relax | relaxes
+ينام جيدا = to sleep enough | to sleep well
+يكون حذرا = to be careful | be careful
+يتجنب = to avoid | avoids
+التوتر = the stress | stress
+يعتني بنفسه = to take care of oneself | to look after yourself
+من المهم = it is important | it's important
+sentences:
+عليك أن ترتاح أكثر. = You should rest more.
+من المهم أن تنام جيدا. = It is important to sleep enough. | It's important to get enough sleep.
+عليك أن تذهب إلى الطبيب. = You should go to the doctor.
+لو كنت مكانك لما ذهبت. = If I were you, I wouldn't go.
+شكرا على النصيحة. = Thanks for the advice. | Thanks for the tip.
+يجب أن نتجنب التوتر. = One should avoid stress. | You should avoid stress.
+gaps:
+[عليك] أن تشرب أكثر. = You should drink more. ~ عليه, علينا
+من المهم [أن] تتمرن. = It is important to exercise. ~ لكن, لأن
+لو كنت مكانك [لما] فعلت ذلك. = If I were you, I wouldn't do that. ~ لم, لن
+
+=== unit opinions | Opinions | Agreeing, disagreeing and reporting.
+
+--- lesson ar-b1-think | What I think | 8
+note:
+**أعتقد** means I believe or think, **أظن** I suppose, and **في رأيي** means in my opinion.
+words:
+أظن = I think | I suppose
+أعتقد = I believe | I think
+في رأيي = in my opinion
+أنا موافق = I agree
+لست موافقا = I disagree | I don't agree
+غير أن = however
+حتى لو = even if | even though
+إذ = since | as | you see
+الحقيقة = the truth | truth
+كذبة = lie | a lie
+هذا يعتمد = it depends
+طبعا = of course | obviously
+sentences:
+أعتقد أنك على حق. = I think that you are right. | I think you're right.
+في رأيي هذه فكرة جيدة. = In my opinion it is a good idea.
+لست موافقا معك. | لست موافقة معك. = I don't agree with you. | I disagree with you.
+حتى لو كان غاليا أريده. = Even if it is expensive, I want it.
+لا أعتقد أن هذا صحيح. = I don't think it is true. | I don't think it's true.
+هذا يعتمد على كم عندك من الوقت. = It depends on how much time you have.
+gaps:
+أنا [موافق|موافقة]. = I agree. ~ وافق, توافق
+هذا [يعتمد]. = It depends. ~ اعتمد, معتمد
+[أعتقد] أنها تمطر. = I think it's raining. ~ يعتقد, اعتقاد
+
+--- lesson ar-b1-media | News and media | 8
+note:
+**حسب** and **وفقا لـ** mean according to.
+words:
+الأخبار = the news | news
+الجريدة = the newspaper | newspaper
+التلفزيون = television | TV
+وسائل التواصل الاجتماعي = social media
+المقال = the article | article
+حسب التقرير = according to the report
+يقول = he says | says
+ينشر = to publish | publishes
+معلومات = information
+بث = broadcast | a broadcast
+مقابلة = interview | an interview
+يثق بـ = to trust | trusts
+sentences:
+حسب التقرير سيكون الجو باردا. = According to the report, it will be cold.
+أقرأ الجريدة كل صباح. = I read the newspaper every morning.
+صديقي يقول إنه لن يأتي. = My friend says that he is not coming.
+لا أثق بكل ما أقرأ. = I don't trust everything I read.
+شاهدت مقابلة مثيرة للاهتمام. = I saw an interesting interview.
+هي تنشر صورا على وسائل التواصل الاجتماعي. = She posts pictures on social media.
+gaps:
+يقول إنه [متعب]. = He says he is tired. ~ تعب, متاعب
+أنا [أثق] بك. = I trust you. ~ يثق, ثقة
+[حسب] الجريدة هذا صحيح. = According to the paper it is true. ~ بدون, تحت
+
+--- lesson ar-b1-environment | The environment | 8
+note:
+**لكي** + verb means in order to: **آخذ الباص لكي أحمي البيئة**.
+words:
+البيئة = the environment | environment
+التلوث = pollution
+يعيد التدوير = to recycle | recycles
+يحمي = to protect | protects
+البلاستيك = plastic
+الطاقة = energy
+الكوكب = the planet | planet
+تغير المناخ = climate change
+مياه الشرب = drinking water
+حل = solution | a solution
+النقل العام = public transport | public transportation
+حتى = so that | until | even
+sentences:
+يجب أن نحمي البيئة. = We must protect the environment.
+يجب إعادة تدوير البلاستيك. = Plastic should be recycled. | You should recycle plastic.
+تغير المناخ مشكلة كبيرة. = Climate change is a big problem.
+آخذ الباص لكي أحمي البيئة. = I take the bus to protect the environment.
+أطفئ الضوء لكي أوفر الطاقة. = I turn off the light to save energy.
+لا يوجد حل سهل. = There is no easy solution.
+gaps:
+يجب أن [نعيد] التدوير أكثر. = We must recycle more. ~ أعدنا, سنعيد
+جئت [لكي] أساعد. = I came to help. ~ لكن, لأن
+لا يوجد [حل] سهل. = There is no easy solution. ~ حلول, حلال
+
+=== unit life | Life and work | Interviews, complaints and polite requests.
+
+--- lesson ar-b1-interview | A job interview | 9
+note:
+**منذ** + a time means for: **أعمل هنا منذ ثلاث سنوات** (I have worked here for three years).
+words:
+منذ ثلاث سنوات = for three years
+خبرة = experience
+سيرة ذاتية = CV | a resume
+الوظيفة = the position | the job
+مهارات = skills
+موثوق = reliable
+لدي دافع = motivated | I am motivated
+فريق = team | a team
+يتقدم للوظيفة = to apply for the job
+يوظف = to hire | to employ | hire
+مقابلة عمل = job interview | a job interview
+تعليم = education | an education
+sentences:
+أعمل في فندق منذ ثلاث سنوات. = I have worked in a hotel for three years. | I've been working at a hotel for three years.
+عندي خبرة مع الزبائن. = I have experience with customers.
+أريد أن أتقدم لهذه الوظيفة. = I want to apply for the position. | I would like to apply for the job.
+أنا موثوق ولدي دافع. | أنا موثوقة ولدي دافع. = I am reliable and motivated.
+أحب العمل في فريق. = I like working in a team. | I like teamwork.
+متى تستطيع أن تبدأ؟ = When can you start?
+gaps:
+أعمل هنا [منذ] وقت طويل. = I have worked here for a long time. ~ بعد, قبل
+عندي [خبرة] في ذلك. = I have experience of that. ~ خبير, أخبار
+[وظفوني]. = They have hired me. ~ يوظفونني, سيوظفونني
+
+--- lesson ar-b1-problems | Solving problems | 9
+note:
+To complain politely: **المعذرة، هناك مشكلة في…** and **هل يمكنك أن…؟**
+words:
+شكوى = complaint | a complaint
+استرداد المال = refund | a refund
+مكسور = broken
+لا يعمل = it does not work | it doesn't work
+هل يمكنك = could you | can you
+يرجع = to return | to give back
+خطأ = mistake | fault | an error
+يصلح = to fix | to repair
+الضمان = the guarantee | the warranty
+الخدمة = the service | service
+المعذرة = excuse me | sorry
+فورا = immediately | at once
+sentences:
+المعذرة، الدش مكسور. = Excuse me, the shower is broken.
+هل يمكنك أن تساعدني؟ = Could you help me?
+أريد أن أرجع هذا الحذاء. = I want to return these shoes. | I would like to return these shoes.
+أريد استرداد المال. = I want my money back. | I would like a refund.
+الكرسي مكسور. = The chair is broken.
+لم يصلحوه بعد. = They haven't fixed it yet.
+gaps:
+هل [يمكنك] أن تعيد؟ = Could you repeat? ~ يمكنني, أمكن
+أريد أن [أرجعه]. = I want to return it. ~ رجعته, يرجعه
+ليس جاهزا [بعد]. = It isn't ready yet. ~ قبل, الآن
+
+--- lesson ar-b1-wouldlike | Dreams | 9
+note:
+**لو** + past, then **لـ** + past means if … would: **لو كان عندي مال لسافرت**.
+words:
+أود لو = I would like | I'd love to
+يمكنك أن = you could | you can
+يسافر حول العالم = to travel around the world | travel the world
+حلم = dream | a dream
+العالم كله = the whole world
+يوما ما = one day
+مستحيل = impossible
+ممكن = possible
+الحرية = freedom | the freedom
+يجرؤ = to dare | dares
+يجعل حلمه حقيقة = to make a dream come true
+في الخارج = abroad
+sentences:
+أود لو أعيش في الخارج. = I would like to live abroad. | I'd love to live abroad.
+لو كان عندي مال أكثر لسافرت حول العالم. = If I had more money, I would travel around the world.
+يوما ما سأحقق حلمي. = One day I will make my dream come true.
+هل يمكنك أن تغلق الباب؟ = Could you close the door?
+لاشتريت بيتا على البحر. = I would buy a house by the sea.
+لا شيء مستحيل. = Nothing is impossible.
+gaps:
+لو [كان] عندي وقت لأتيت. = If I had time, I would come. ~ يكون, سيكون
+[أود] لو أسافر. = I would love to travel. ~ ود, يود
+سيكون ذلك [ممتعا]. = That would be fun. ~ متعة, تمتع

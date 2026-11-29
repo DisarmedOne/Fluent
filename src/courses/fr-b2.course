@@ -1,0 +1,361 @@
+# French B2. Adds units to fr.course.
+
+=== placement
+? "La maison est vendue" means…
+- The house sold.
+* The house is sold.
+- The house must sell.
+- They are at the house.
+unit: passive
+why: Être + participle makes the passive.
+? Choose the right word: "Si je l'avais su, je ___ resté."
+- suis
+* serais
+- étais
+- sois
+unit: hypothetical
+why: Je serais resté is "I would have stayed".
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson fr-b2-passive | It is being done | 9
+note:
+**Être** + participle makes the passive, and the participle agrees: **la maison a été construite**. **Par** means by. **On** often replaces the passive: **on dit que**.
+words:
+on dit que = it is said that | people say that
+a été construit = was built | has been built
+est vendu = is sold
+conçu = designed
+inventé = invented
+étudié = investigated | studied | researched
+grâce à = thanks to | by means of
+le gouvernement = the government | government
+une loi = law | a law
+introduire = to introduce | introduce
+une mesure = measure | a measure
+une invention = invention | an invention
+sentences:
+Le musée est rénové cette année. = The museum is being renovated this year.
+Cette maison a été construite en 1900. = This house was built in 1900.
+La nouvelle loi sera introduite l'année prochaine. = The new law will be introduced next year.
+On dit qu'il va démissionner. = It is said that he is going to quit. | People say he is leaving.
+Le pont a été conçu par une Française. = The bridge was designed by a Frenchwoman. | The bridge was designed by a French woman.
+La mesure est encore discutée. = The measure is still being discussed.
+gaps:
+La maison est [vendue]. = The house is sold. ~ vendu, vendre
+Le vélo a été réparé [par] mon père. = The bike was repaired by my father. ~ pour, de
+Le pont a [été] construit l'année dernière. = The bridge was built last year. ~ était, être
+
+--- lesson fr-b2-relative | The one who | 9
+note:
+**Qui** is the subject, **que** the object, **dont** means whose or of which, and **où** means where or when.
+words:
+celui qui = the one who | whoever
+tout ce que = everything that
+lequel = which | which one
+dont = whose | of which
+quelqu'un qui = someone who
+rien qui = nothing that
+le voisin = the neighbour | the neighbor
+un collègue = colleague | a colleague
+un sujet = subject | topic | a subject
+discuter = to discuss | discuss
+apparemment = apparently
+en attendant = meanwhile | in the meantime
+sentences:
+La femme qui est là-bas est ma collègue. = The woman who is standing there is my colleague. | The woman over there is my colleague.
+Le livre que je lis est passionnant. = The book I'm reading is exciting. | The book that I am reading is exciting.
+C'est tout ce que je sais. = That is all I know. | That's everything I know.
+L'homme avec qui je travaille est sympa. = The man I work with is nice.
+Le sujet dont nous parlons est difficile. = The subject we are talking about is difficult.
+Je cherche quelqu'un qui parle japonais. = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+L'enfant [qui] joue est mon cousin. = The child who is playing is my cousin. ~ que, dont
+L'homme [dont] la voiture est rouge habite ici. = The man whose car is red lives here. ~ qui, que
+Tout ce [qu'] il dit est vrai. = Everything he says is right. ~ qui, dont
+
+--- lesson fr-b2-process | How things are made | 9
+note:
+Process texts use the passive or **on**: **on chauffe le lait**, **le lait est chauffé**.
+words:
+la production = the production | production
+une matière première = raw material | a raw material
+une usine = factory | a factory
+transformer = to process | process
+transporter = to transport | transport
+par la suite = after that | subsequently | later
+enfin = finally | lastly
+la qualité = the quality | quality
+contrôler = to check | to inspect | check
+le consommateur = the consumer | consumer
+livrer = to deliver | deliver
+un produit = product | a product
+sentences:
+D'abord, on transporte les matières premières. = First the raw materials are transported.
+Ensuite, elles sont transformées à l'usine. = Next they are processed in the factory.
+La qualité est contrôlée avec soin. = The quality is carefully checked.
+Enfin, les produits sont livrés. = Finally the products are delivered.
+Le consommateur paie le prix. = The consumer pays the price.
+Comment fait-on le fromage ? = How is cheese made?
+gaps:
+Les colis seront [livrés] demain. = The parcels will be delivered tomorrow. ~ livrer, livrait
+Comment [fait]-on ça ? = How is this made? ~ faire, fais
+Les pommes sont [lavées] d'abord. = The apples are washed first. ~ laver, lavé
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson fr-b2-regret | If only | 9
+note:
+Unreal past: **si j'avais su, je serais resté**. **Si seulement** means if only.
+words:
+si seulement j'avais = if only I had
+regretter = to regret | regret
+se tromper = to be mistaken | to make a mistake
+sinon = otherwise | or else
+la décision = the decision | decision
+un choix = choice | a choice
+après coup = in hindsight | afterwards
+empêcher = to prevent | prevent
+une occasion = opportunity | occasion | an opportunity
+douter = to doubt | doubt
+les conséquences = the consequences
+à l'avance = in advance
+sentences:
+Si je l'avais su, je serais resté. = If I had known that, I would have stayed.
+Si seulement j'avais écouté ! = If only I had listened!
+Je regrette ma décision. = I regret my decision.
+Après coup, c'était un bon choix. = In hindsight it was a good choice.
+Nous aurions pu empêcher le problème. = We could have prevented the problem.
+Tu aurais dû m'appeler plus tôt. = You should have called me earlier. | You should have phoned me sooner.
+gaps:
+Si seulement je l'[avais] su ! = If only I had known! ~ aurais, ai
+Je le [regrette]. = I regret it. ~ regretter, regrettais
+Tu aurais [dû] appeler. = You should have called. ~ doit, devoir
+
+--- lesson fr-b2-guess | Probably and perhaps | 9
+note:
+**Devoir** gives a guess: **il doit être malade** (he must be ill). The conditional reports news you are not sure of: **il serait malade** (he is said to be ill).
+words:
+on dirait que = it seems as if | it looks like
+il s'avère que = it turns out that
+sans doute = presumably | probably | no doubt
+évidemment = obviously | evidently
+il est probable que = it is likely that
+exclure = to rule out | to exclude
+supposer = to assume | to suppose
+une impression = impression | an impression
+savoir avec certitude = to know for sure
+il paraît que = apparently | it is said that
+peu probable = unlikely
+éventuellement = possibly
+sentences:
+Il doit être coincé dans les bouchons. = He is probably stuck in traffic. | He must be stuck in traffic.
+On dirait qu'il va pleuvoir. = It looks as if it is going to rain. | It looks like it's going to rain.
+Il s'avère qu'elle avait raison. = It turns out that she was right.
+J'ai l'impression qu'il est fatigué. = I have the impression that he is tired.
+On ne peut rien exclure. = We can't rule anything out. | We cannot exclude anything.
+Ça paraît très peu probable. = That seems very unlikely.
+gaps:
+Il s'[avère] que c'est vrai. = It turns out to be true. ~ avérer, avérait
+Il est probable qu'il [vienne]. = He is likely to come. ~ vient, viendra
+Elle [doit] être chez elle. = She must be at home. | She is probably at home. ~ devoir, dû
+
+--- lesson fr-b2-reported | He said that | 9
+note:
+In reported speech the tense steps back: **il a dit qu'il était fatigué**. **Si** means whether.
+words:
+il a dit que = he said that
+elle a demandé si = she asked whether | she asked if
+affirmer = to claim | to assert | claim
+avouer = to admit | to confess | admit
+nier = to deny | deny
+expliquer = to explain | explain
+avertir = to warn | warn
+une déclaration = statement | a statement
+selon lui = according to him
+une source = source | spring | a source
+une rumeur = rumour | rumor | a rumour
+un message = message | announcement | a message
+sentences:
+Il a dit qu'il était fatigué. = He said that he was tired. | He said he was tired.
+Elle a demandé si je voulais venir. = She asked if I wanted to come along. | She asked whether I wanted to come.
+Le ministre dément la rumeur. = The minister denies the rumour. | The minister denies the rumor.
+Il a avoué qu'il s'était trompé. = He admitted that he had been wrong.
+Tu peux expliquer ce qui s'est passé ? = Can you explain what has happened? | Can you explain what happened?
+La police met en garde contre le verglas. = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+Elle a demandé [si] j'avais le temps. = She asked if I had time. ~ que, quoi
+Il a dit qu'il [viendrait]. = He said he would come. ~ vient, viendra
+Je l'ai [expliqué]. = I have explained it. ~ expliquer, expliquait
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson fr-b2-argue | Making an argument | 9
+note:
+Linking words: **d'un côté … de l'autre**, **de plus**, **en revanche**, **pourtant**.
+words:
+d'un côté = on the one hand
+de l'autre côté = on the other hand
+de plus = moreover | besides | in addition
+en revanche = on the other hand | by contrast
+malgré cela = despite that | nevertheless
+un argument = argument | an argument
+un point de vue = position | point of view
+un avantage = advantage | an advantage
+un inconvénient = disadvantage | drawback | a disadvantage
+convaincre = to convince | to persuade | convince
+conclure = to conclude | conclude
+un débat = debate | a debate
+sentences:
+D'un côté c'est pratique, de l'autre côté c'est cher. = On the one hand it is practical, on the other hand expensive.
+De plus, ça prend beaucoup de temps. = Moreover, it takes a long time. | Besides, it takes a long time.
+Cet argument ne me convainc pas. = That argument does not convince me. | That argument doesn't convince me.
+Je comprends ton point de vue. = I understand your position. | I understand your point of view.
+Chaque avantage a aussi un inconvénient. = Every advantage also has a disadvantage.
+On peut conclure que ça marche. = We can conclude that it works.
+gaps:
+D'un [côté], c'est bien. = On the one hand it's good. ~ bord, coin
+De [plus], il est tard. = Besides, it's late. ~ moins, puis
+Il m'a [convaincu]. = He has convinced me. ~ convaincre, convainc
+
+--- lesson fr-b2-worklife | Work life | 9
+note:
+French work emails are formal: **Madame,** or **Bonjour Anne,** and **Cordialement**.
+words:
+cher client = dear customer
+cordialement = kind regards | best regards
+une échéance = deadline | a deadline
+la charge de travail = the workload | workload
+une consultation = consultation | a consultation
+la responsabilité = the responsibility | responsibility
+une promotion = promotion | a promotion
+un licenciement = dismissal | redundancy | a dismissal
+le syndicat = the union | the trade union
+télétravailler = to work from home | work from home
+négocier = to negotiate | negotiate
+une pièce jointe = attachment | an attachment
+sentences:
+Le rapport est en pièce jointe. = The report is in the attachment. | The report is attached.
+La charge de travail a été forte ces derniers temps. = The workload has been high lately.
+Je télétravaille deux jours par semaine. = I work from home two days a week.
+Nous devons négocier le salaire. = We have to negotiate the salary. | We must negotiate about pay.
+Elle a beaucoup de responsabilités. = She has a lot of responsibility. | She has a big responsibility.
+On peut déplacer l'échéance ? = Can we move the deadline?
+gaps:
+[Cordialement], Anne = Kind regards, Anne ~ Cordial, Cordiale
+Je [télétravaille] le lundi. = I work from home on Mondays. ~ télétravailler, télétravaillais
+Nous devons [négocier]. = We have to negotiate. ~ négocions, négocié
+
+--- lesson fr-b2-world | The wider world | 9
+note:
+For trends: **augmenter**, **baisser**, **une hausse**, **une baisse**.
+words:
+la société = society | the society
+les élections = the election | the elections
+l'économie = the economy | economy
+le chômage = unemployment
+le marché du logement = the housing market
+l'immigration = immigration
+l'égalité = equality | gender equality
+une hausse = increase | rise | an increase
+une baisse = decrease | fall | a decrease
+augmenter = to rise | to increase | rise
+baisser = to fall | to decrease | to go down
+la politique = politics | policy
+sentences:
+Les prix augmentent depuis plusieurs mois. = Prices have been rising for several months. | Prices have risen for several months.
+Le chômage a baissé. = Unemployment has fallen. | Unemployment has gone down.
+Il y a des élections dans deux semaines. = There is an election in two weeks. | In two weeks there is an election.
+La politique du gouvernement a changé. = The government's policy has changed.
+Il y a eu une forte hausse du nombre d'étudiants. = There has been a large increase in the number of students.
+Le marché du logement est un gros problème. = The housing market is a big problem.
+gaps:
+Les prix ont [augmenté]. = Prices have risen. ~ augmenter, augmentent
+Il y a une hausse [du] trafic. = There is an increase in traffic. ~ au, par
+Le nombre [baisse]. = The number is falling. ~ baisser, baissait
+
+=== unit idioms | Natural French | Everyday expressions and little words.
+
+--- lesson fr-b2-sayings | Everyday sayings | 9
+note:
+**Bof** is a whole opinion in one word: not great, not terrible, not very interested.
+words:
+juste ce qu'il faut = just right | just enough | the right amount
+douillet = cosy | cozy
+pas de souci = no problem | don't worry
+ça me va = that suits me | that works for me
+aucune idée = no idea
+du calme = take it easy | calm down
+donner un coup de main = to lend a hand
+se débrouiller = to manage | to get by
+être fauché = to be broke
+garder un œil sur = to keep an eye on | to keep track of
+passer = to drop by | to pop round
+bonne chance = good luck
+sentences:
+Il fait juste ce qu'il faut de chaud aujourd'hui. = It is just warm enough today. | The temperature is just right today.
+Que c'est sympa que tu sois là ! = How nice that you are here!
+Pas de souci, ça va. = No problem, it's fine. | Don't worry, it's fine.
+Je n'en ai aucune idée. = I have no idea.
+Je suis complètement fauché ce mois-ci. = I am completely broke this month. | I'm totally broke this month.
+Je passe ce soir. = I'll drop by tonight. | I'll pop round this evening.
+gaps:
+Du [calme] ! = Take it easy! ~ calmer, calmes
+Je n'en ai [aucune] idée. = I have no idea. ~ aucun, aucuns
+Bonne [chance] ! = Good luck! ~ chanson, champ
+
+--- lesson fr-b2-particles | Little words | 9
+note:
+Small words like **ben**, **quoi** and **donc** carry a lot of meaning and rarely translate directly.
+words:
+ben = well | er
+quoi = you know (at the end) | what
+genre = like | sort of
+bah = oh | well
+justement = exactly | precisely
+d'ailleurs = by the way | besides
+en fait = actually | in fact
+de toute façon = anyway | in any case
+plutôt = quite | rather | fairly
+tant pis = never mind | too bad
+pas question = absolutely not | no way
+voilà = there you go | that's it
+sentences:
+Ben, tu sais comment c'est. = Well, you know how it is. | You know how it is.
+Tant pis, ce n'est pas grave. = Never mind, it is not important. | Never mind, it doesn't matter.
+D'ailleurs, tu as vu Oskar ? = By the way, have you seen Oskar?
+En fait, je n'ai pas envie. = Actually, I don't feel like it.
+C'était plutôt difficile. = It was quite difficult. | It was fairly hard.
+De toute façon, on se voit demain. = Anyway, we'll see each other tomorrow. | Anyway, see you tomorrow.
+gaps:
+En [fait], je ne sais pas. = Actually, I don't know. ~ faite, faits
+De toute [façon], j'y vais. = I'm going anyway. ~ façons, face
+C'était [plutôt] bien. = It was quite good. ~ plus tôt, plutot que
+
+--- lesson fr-b2-culture | French life | 9
+note:
+Lunch is still sacred for many: **la pause déjeuner** can last an hour, and **l'apéro** before dinner is a ritual.
+words:
+l'apéro = drinks before dinner | aperitif
+un croissant = croissant | a croissant
+le 14 juillet = Bastille Day | the fourteenth of July
+la bise = cheek kiss | the kiss on the cheek
+une baguette = baguette | a baguette
+le camembert = camembert
+une maison de campagne = country house | cottage | a country house
+la boulangerie = the bakery | bakery
+la pause déjeuner = lunch break | the lunch break
+le marché = the market | market
+bon appétit = enjoy your meal
+une file d'attente = queue | line | a queue
+sentences:
+On prend l'apéro ? = Shall we have drinks? | Shall we have an aperitif?
+J'adore les croissants tout chauds. = I love warm croissants. | I love freshly baked croissants.
+Le 14 juillet, il y a des feux d'artifice. = On the fourteenth of July there are fireworks. | On Bastille Day there are fireworks.
+En été, nous allons à la maison de campagne. = In summer we go to the country house. | In the summer we stay at the cottage.
+On se fait la bise pour dire bonjour. = We kiss on the cheek to say hello.
+Le marché du samedi est très animé. = The Saturday market is very lively.
+gaps:
+On prend [l'apéro] ? = Shall we have drinks? ~ la apéro, l'apéros
+On fait la [queue]. = We are queueing. ~ queues, cue
+Bon [appétit] ! = Enjoy your meal! ~ appétits, apetit

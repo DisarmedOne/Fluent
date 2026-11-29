@@ -1,0 +1,446 @@
+# Mandarin Chinese for English speakers. Characters are spaced by word to help beginners; {pinyin} follows each text.
+course zh | Mandarin | 中文 | zh-CN
+about: Spoken by more than a billion people. Fluent shows simplified characters with pinyin, and you can type answers in pinyin without tone marks. Verbs never change.
+hello: 你好！
+
+=== placement
+? How do you say "thank you"?
+- 你好 (nǐ hǎo)
+* 谢谢 (xièxie)
+- 对不起 (duìbuqǐ)
+- 不客气 (bú kèqi)
+unit: first
+why: 谢谢 (xièxie) is thank you.
+? "我 叫 爱莎" (wǒ jiào Àishā) means…
+- I like Elsa.
+* My name is Elsa.
+- I call Elsa.
+- I am hot, Elsa.
+unit: first
+why: 叫 (jiào) is to be called.
+? Choose the right word: "我 要 一 ___ 咖啡" (a cup of coffee)
+* 杯 (bēi)
+- 个 (ge)
+- 本 (běn)
+- 张 (zhāng)
+unit: cafe
+why: 杯 (bēi) is the measure word for cups.
+? "多少 钱？" (duōshao qián?) means…
+- Where is it?
+- What time is it?
+* How much is it?
+- How are you?
+unit: cafe
+why: 多少 钱 asks the price.
+? "我 姐姐 很 高" (wǒ jiějie hěn gāo). Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: 姐姐 (jiějie) is older sister.
+? Choose the right word: "你 说 中文 ___？" (Do you speak Chinese?)
+- 的 (de)
+* 吗 (ma)
+- 了 (le)
+- 很 (hěn)
+unit: daily
+why: 吗 at the end turns a sentence into a yes/no question.
+? Choose the right order: "Today I am working."
+- 我 工作 今天。
+* 我 今天 工作。
+- 工作 我 今天。
+- 今天 工作 我。
+unit: daily
+why: Time words come before the verb.
+? "火车站 在 哪儿？" (huǒchēzhàn zài nǎr?) asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: 在 哪儿 (zài nǎr) is where.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson zh-hello | Hello and goodbye | 5
+note:
+Mandarin has four **tones**: a syllable said high (mā), rising (má), dipping (mǎ) or falling (mà) is a different word. The marks over the pinyin show them. You may type pinyin without the marks.
+
+**你好** (nǐ hǎo) works at any time of day. Characters are spaced by word here to help you; Chinese is normally written without spaces.
+words:
+你 好 {nǐ hǎo} = hello | hi
+再见 {zàijiàn} = goodbye | bye
+早上 好 {zǎoshang hǎo} = good morning
+晚安 {wǎn'ān} = good night
+谢谢 {xièxie} = thank you | thanks
+不 客气 {bú kèqi} = you're welcome | not at all
+对 {duì} = yes | right | correct
+不 {bù} = no | not
+sentences:
+你 好， 早上 好！ {nǐ hǎo, zǎoshang hǎo!} = Hello, good morning! | Hi, good morning!
+再见， 谢谢！ {zàijiàn, xièxie!} = Goodbye and thank you! | Bye and thanks! | Goodbye, thank you!
+好 的， 谢谢。 {hǎo de, xièxie.} = Yes, please. | Yes, thank you. | OK, thank you.
+不 用， 谢谢。 {bú yòng, xièxie.} = No, thank you. | No, thanks.
+晚安， 爱莎。 {wǎn'ān, Àishā.} = Good night, Elsa.
+你 好， 奥斯卡！ 你 好 吗？ {nǐ hǎo, Àosīkǎ! nǐ hǎo ma?} = Hello, Oskar! How are you? | Hi, Oskar! How are you?
+gaps:
+你 好 [吗|ma]？ = How are you? ~ 呢, 的
+不 用， [谢谢|xièxie]。 = No, thank you. ~ 你好, 再见
+[晚安|wǎn'ān]， 爱莎。 = Good night, Elsa. ~ 早上, 再见
+
+--- lesson zh-name | Who are you? | 6
+note:
+Verbs never change: **我 是, 你 是, 他 是** (I am, you are, he is). **叫** (jiào) means to be called.
+words:
+我 {wǒ} = I | me
+你 {nǐ} = you
+我 是 {wǒ shì} = I am | I'm
+你 是 {nǐ shì} = you are | you're
+我 叫 {wǒ jiào} = my name is | I am called
+你 叫 什么 名字？ {nǐ jiào shénme míngzi?} = what is your name? | what's your name?
+认识 你 很 高兴 {rènshi nǐ hěn gāoxìng} = nice to meet you | pleased to meet you
+和 {hé} = and
+sentences:
+我 叫 爱莎。 {wǒ jiào Àishā.} = My name is Elsa. | I am called Elsa. | I'm Elsa.
+你 叫 什么 名字？ {nǐ jiào shénme míngzi?} = What is your name? | What's your name?
+我 是 奥斯卡。 {wǒ shì Àosīkǎ.} = I am Oskar. | I'm Oskar.
+你 是 爱莎 吗？ {nǐ shì Àishā ma?} = Are you Elsa?
+认识 你 很 高兴， 爱莎。 {rènshi nǐ hěn gāoxìng, Àishā.} = Nice to meet you, Elsa. | Pleased to meet you, Elsa.
+我 是 爱莎， 你 是 奥斯卡。 {wǒ shì Àishā, nǐ shì Àosīkǎ.} = I am Elsa and you are Oskar. | I'm Elsa and you're Oskar. | I am Elsa, you are Oskar.
+gaps:
+我 [是|shì] 爱莎。 = I am Elsa. ~ 有, 在
+你 叫 [什么|shénme] 名字？ = What is your name? ~ 哪, 谁
+我 叫 爱莎， 他 [叫|jiào] 奥斯卡。 = My name is Elsa and his name is Oskar. ~ 有, 在
+
+--- lesson zh-from | Where are you from? | 6
+note:
+**我 来自** (wǒ láizì) means I come from. **你 是 哪 国 人？** asks where you are from: literally "you are which country person?"
+
+A country + **人** (rén) is its people, and + **语** (yǔ) or **文** (wén) its language: **中国 人** (Chinese person), **英语** (English).
+words:
+从 {cóng} = from
+我 来自 {wǒ láizì} = I come from | I am from | I'm from
+中国 {Zhōngguó} = China
+英国 {Yīngguó} = England | Britain | the UK
+英语 {Yīngyǔ} = English
+中文 {Zhōngwén} = Chinese | Mandarin
+也 {yě} = also | too
+但是 {dànshì} = but
+sentences:
+我 来自 中国。 {wǒ láizì Zhōngguó.} = I come from China. | I am from China. | I'm from China.
+你 是 哪 国 人？ {nǐ shì nǎ guó rén?} = Where are you from? | Where do you come from? | What nationality are you?
+我 来自 英国。 {wǒ láizì Yīngguó.} = I come from England. | I am from England. | I'm from England. | I'm from Britain.
+奥斯卡 是 中国 人。 {Àosīkǎ shì Zhōngguó rén.} = Oskar is Chinese.
+我 是 英国 人， 但是 我 说 中文。 {wǒ shì Yīngguó rén, dànshì wǒ shuō Zhōngwén.} = I am English, but I speak Chinese. | I'm English, but I speak Chinese. | I'm British, but I speak Chinese.
+我 也 来自 中国。 {wǒ yě láizì Zhōngguó.} = I also come from China. | I'm from China too. | I come from China too.
+gaps:
+我 [来自|láizì] 英国。 = I come from England. ~ 去, 在
+你 是 [哪|nǎ] 国 人？ = Where are you from? ~ 那, 什么
+我 说 中文， [但是|dànshì] 不 说 日语。 = I speak Chinese, but not Japanese. ~ 和, 也
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson zh-order | Ordering | 6
+note:
+There is no "a" or "the". When you count things, a **measure word** goes between the number and the noun: **一 杯 咖啡** (yì bēi kāfēi, a cup of coffee).
+
+**我 想 要** (wǒ xiǎng yào) is a polite I would like. **一** (one) and **不** (not) change their tone before other syllables; the pinyin here shows how they are said.
+words:
+咖啡 {kāfēi} = coffee
+茶 {chá} = tea
+水 {shuǐ} = water
+牛奶 {niúnǎi} = milk
+我 想 要 {wǒ xiǎng yào} = I would like | I'd like
+加 {jiā} = with | to add | add
+不 加 {bù jiā} = without | with no
+买单 {mǎidān} = the bill | the check | bill
+sentences:
+我 想 要 一 杯 咖啡。 {wǒ xiǎng yào yì bēi kāfēi.} = I would like a coffee. | I'd like a coffee. | I would like a cup of coffee.
+一 杯 茶， 加 牛奶。 {yì bēi chá, jiā niúnǎi.} = A tea with milk. | A cup of tea with milk. | Tea with milk.
+一 杯 咖啡， 不 加 糖。 {yì bēi kāfēi, bù jiā táng.} = A coffee without sugar. | A coffee with no sugar. | Coffee without sugar.
+可以 给 我 一 杯 水 吗？ {kěyǐ gěi wǒ yì bēi shuǐ ma?} = Can I have some water? | Can I have a glass of water? | May I have some water?
+服务员， 买单！ {fúwùyuán, mǎidān!} = The bill, please! | The check, please! | Waiter, the bill!
+还 要 别的 吗？ {hái yào biéde ma?} = Anything else? | Something else?
+gaps:
+一 [杯|bēi] 茶。 = A cup of tea. ~ 本, 张
+我 想 [要|yào] 一 杯 咖啡。 = I would like a coffee. ~ 有, 是
+一 杯 咖啡， [不|bù] 加 糖。 = A coffee without sugar. ~ 很, 也
+
+--- lesson zh-numbers | Numbers and prices | 7
+note:
+One to ten: **一 二 三 四 五 六 七 八 九 十** (yī èr sān sì wǔ liù qī bā jiǔ shí). Twenty is **二十**: two tens. Before a measure word, two is **两** (liǎng). Prices are in **块** (kuài), the everyday word for yuan.
+words:
+一 {yī} = one
+二 {èr} = two
+三 {sān} = three
+四 {sì} = four
+五 {wǔ} = five
+六 {liù} = six
+七 {qī} = seven
+八 {bā} = eight
+九 {jiǔ} = nine
+十 {shí} = ten
+多少 钱？ {duōshao qián?} = how much is it? | how much does it cost? | how much is that?
+块 {kuài} = yuan | kuai | a yuan
+sentences:
+咖啡 多少 钱？ {kāfēi duōshao qián?} = How much is the coffee? | How much does the coffee cost?
+二十 块。 {èrshí kuài.} = Twenty yuan. | It costs twenty yuan. | It is twenty yuan.
+两 杯 咖啡。 {liǎng bēi kāfēi.} = Two coffees. | Two cups of coffee. | Two coffees, please.
+三 杯 茶 和 一 杯 水。 {sān bēi chá hé yì bēi shuǐ.} = Three teas and a water. | Three cups of tea and a glass of water.
+一共 十 块。 {yígòng shí kuài.} = That will be ten yuan. | That is ten yuan. | Ten yuan altogether.
+我 要 五 个。 {wǒ yào wǔ ge.} = I want five. | I would like five. | I'll take five.
+gaps:
+[两|liǎng] 杯 咖啡。 = Two coffees. ~ 二, 双
+一共 [十|shí] 块。 = That is ten yuan. ~ 四, 是
+六、 七、 [八|bā]。 = Six, seven, eight. ~ 九, 五
+
+--- lesson zh-likes | What you like | 6
+note:
+**喜欢** (xǐhuan) means to like. **不** (not) goes before the verb: **我 不 喜欢 茶**.
+words:
+我 喜欢 {wǒ xǐhuan} = I like
+我 不 喜欢 {wǒ bù xǐhuan} = I do not like | I don't like
+面包 {miànbāo} = bread
+奶酪 {nǎilào} = cheese
+葡萄酒 {pútaojiǔ} = wine
+啤酒 {píjiǔ} = beer
+非常 {fēicháng} = very | very much | really
+你 喜欢 吗？ {nǐ xǐhuan ma?} = do you like it? | do you like?
+sentences:
+我 喜欢 咖啡。 {wǒ xǐhuan kāfēi.} = I like coffee.
+我 不 喜欢 茶。 {wǒ bù xǐhuan chá.} = I do not like tea. | I don't like tea.
+我 非常 喜欢 奶酪。 {wǒ fēicháng xǐhuan nǎilào.} = I like cheese a lot. | I really like cheese. | I like cheese very much.
+你 喜欢 葡萄酒 吗？ {nǐ xǐhuan pútaojiǔ ma?} = Do you like wine?
+我 喜欢 猫。 {wǒ xǐhuan māo.} = I like cats.
+对， 非常 喜欢。 {duì, fēicháng xǐhuan.} = Yes, very much. | Yes, a lot. | Yes, I really like it.
+gaps:
+我 [不|bù] 喜欢 啤酒。 = I don't like beer. ~ 没, 也
+你 喜欢 面包 [吗|ma]？ = Do you like bread? ~ 呢, 的
+我 [喜欢|xǐhuan] 奶酪。 = I like cheese. ~ 喜, 欢
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson zh-family | Family | 6
+note:
+Mandarin names relatives precisely: **哥哥** (gēge) is an older brother, **弟弟** (dìdi) a younger one; **姐姐** (jiějie) an older sister, **妹妹** (mèimei) a younger one.
+
+My is **我 的** (wǒ de), but with family people usually just say **我**: **我 妈妈** (my mum).
+words:
+妈妈 {māma} = mum | mom | mother
+爸爸 {bàba} = dad | father
+哥哥 {gēge} = brother | older brother
+姐姐 {jiějie} = sister | older sister
+儿子 {érzi} = son
+女儿 {nǚ'ér} = daughter
+我 的 {wǒ de} = my | mine
+你 的 {nǐ de} = your | yours
+sentences:
+我 妈妈 叫 安娜。 {wǒ māma jiào Ānnà.} = My mum is called Anna. | My mother's name is Anna. | My mom is called Anna.
+你 爸爸 叫 什么 名字？ {nǐ bàba jiào shénme míngzi?} = What is your dad called? | What is your father's name? | What's your dad's name?
+我 有 一 个 哥哥 和 一 个 姐姐。 {wǒ yǒu yí ge gēge hé yí ge jiějie.} = I have a brother and a sister. | I have an older brother and an older sister. | I've got a brother and a sister.
+我 父母 来自 上海。 {wǒ fùmǔ láizì Shànghǎi.} = My parents come from Shanghai. | My parents are from Shanghai.
+我 女儿 很 善良。 {wǒ nǚ'ér hěn shànliáng.} = My daughter is very kind. | My daughter is kind.
+爱莎 是 奥斯卡 的 姐姐。 {Àishā shì Àosīkǎ de jiějie.} = Elsa is Oskar's sister. | Elsa is Oskar's older sister.
+gaps:
+我 [哥哥|gēge] 叫 奥斯卡。 = My older brother is called Oskar. ~ 姐姐, 妹妹
+这 是 我 [的|de] 书。 = This is my book. ~ 得, 地
+我 [有|yǒu] 一 个 姐姐。 = I have an older sister. ~ 是, 在
+
+--- lesson zh-describe | Describing people | 6
+note:
+Adjectives need no "is": **他 很 高** (tā hěn gāo) means he is tall. **很** (hěn) links them, and means "very" only weakly.
+words:
+高 {gāo} = tall | high
+矮 {ǎi} = short
+善良 {shànliáng} = kind | good-hearted
+年轻 {niánqīng} = young
+老 {lǎo} = old
+很 {hěn} = very
+男人 {nánrén} = man | a man
+女人 {nǚrén} = woman | a woman
+sentences:
+我 哥哥 很 高。 {wǒ gēge hěn gāo.} = My brother is tall. | My older brother is tall.
+我 姐姐 很 矮。 {wǒ jiějie hěn ǎi.} = My sister is short. | My older sister is short.
+那个 女人 很 善良。 {nàge nǚrén hěn shànliáng.} = That woman is very kind. | That woman is kind. | The woman is very kind.
+孩子们 很 年轻。 {háizimen hěn niánqīng.} = The children are young. | The kids are young.
+我 爸爸 很 老。 {wǒ bàba hěn lǎo.} = My father is old. | My dad is old.
+他 是 一 个 善良 的 人。 {tā shì yí ge shànliáng de rén.} = He is a kind man. | He is a kind person. | He's a kind man.
+gaps:
+他 [很|hěn] 高。 = He is tall. ~ 是, 有
+他 是 一 [个|ge] 善良 的 人。 = He is a kind person. ~ 本, 杯
+她 [不|bù] 高。 = She is not tall. ~ 没, 也
+
+--- lesson zh-have | Having and ages | 6
+note:
+**有** (yǒu) means have, and its "not" is **没有** (méiyǒu). For age there is no verb: **我 二十 岁** (wǒ èrshí suì) means I am twenty.
+words:
+我 有 {wǒ yǒu} = I have | I've got
+你 有 {nǐ yǒu} = you have | you've got
+他 有 {tā yǒu} = he has | he's got
+狗 {gǒu} = dog | a dog
+猫 {māo} = cat | a cat
+房子 {fángzi} = house | a house
+二十 岁 {èrshí suì} = twenty years old | twenty
+你 多 大？ {nǐ duō dà?} = how old are you?
+sentences:
+我 有 一 只 狗。 {wǒ yǒu yì zhī gǒu.} = I have a dog. | I've got a dog.
+你 有 猫 吗？ {nǐ yǒu māo ma?} = Do you have a cat? | Have you got a cat?
+爱莎 的 房子 很 大。 {Àishā de fángzi hěn dà.} = Elsa's house is big.
+我 二十 岁。 {wǒ èrshí suì.} = I am twenty years old. | I am twenty. | I'm twenty.
+你 多 大？ {nǐ duō dà?} = How old are you?
+我 儿子 十 岁。 {wǒ érzi shí suì.} = My son is ten years old. | My son is ten.
+gaps:
+奥斯卡 [有|yǒu] 一 只 猫。 = Oskar has a cat. ~ 是, 在
+我 [没有|méiyǒu] 狗。 = I don't have a dog. ~ 不, 不有
+一 [只|zhī] 狗。 = A dog. ~ 杯, 本
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson zh-speak | Talking about yourself | 7
+note:
+Verbs never change: **我 说, 你 说, 我们 说**. **们** (men) makes we and they: **我们, 他们**. **在** (zài) + a place says where: **在 北京**.
+words:
+说 {shuō} = to speak | speak | to say
+工作 {gōngzuò} = to work | work | job
+学 {xué} = to learn | learn | to study
+我 说 {wǒ shuō} = I speak
+我 工作 {wǒ gōngzuò} = I work
+我 学 {wǒ xué} = I learn | I am learning
+我们 {wǒmen} = we | us
+在 {zài} = in | at
+sentences:
+我 说 英语 和 中文。 {wǒ shuō Yīngyǔ hé Zhōngwén.} = I speak English and Chinese.
+你 说 中文 吗？ {nǐ shuō Zhōngwén ma?} = Do you speak Chinese?
+我 爸爸 在 北京 工作。 {wǒ bàba zài Běijīng gōngzuò.} = My father works in Beijing. | My dad works in Beijing.
+我们 说 英语。 {wǒmen shuō Yīngyǔ.} = We speak English.
+我 学 中文。 {wǒ xué Zhōngwén.} = I am learning Chinese. | I'm learning Chinese. | I learn Chinese. | I study Chinese.
+爱莎 和 奥斯卡 在 咖啡馆 工作。 {Àishā hé Àosīkǎ zài kāfēiguǎn gōngzuò.} = Elsa and Oskar work in a café. | Elsa and Oskar work at a cafe.
+gaps:
+他 [在|zài] 咖啡馆 工作。 = He works in a café. ~ 是, 有
+[我们|wǒmen] 说 中文。 = We speak Chinese. ~ 我, 你们
+我 妹妹 住 [在|zài] 广州。 = My sister lives in Guangzhou. ~ 到, 从
+
+--- lesson zh-days | Days and time | 6
+note:
+The days are numbered: **星期一** (xīngqīyī) is Monday, up to **星期六** (Saturday); Sunday is **星期天**.
+
+Time words come **before** the verb: **我 今天 工作** or **今天 我 工作**.
+words:
+今天 {jīntiān} = today
+明天 {míngtiān} = tomorrow
+星期一 {xīngqīyī} = Monday | on Monday
+星期五 {xīngqīwǔ} = Friday | on Friday
+星期六 {xīngqīliù} = Saturday | on Saturday
+星期天 {xīngqītiān} = Sunday | on Sunday
+总是 {zǒngshì} = always
+有时候 {yǒushíhou} = sometimes
+sentences:
+今天 星期一。 {jīntiān xīngqīyī.} = Today is Monday. | It is Monday today. | It's Monday today.
+明天 星期六。 {míngtiān xīngqīliù.} = Tomorrow is Saturday.
+我 星期五 工作。 {wǒ xīngqīwǔ gōngzuò.} | 星期五 我 工作。 {xīngqīwǔ wǒ gōngzuò.} = I work on Friday. | I am working on Friday.
+星期天 我 学习。 {xīngqītiān wǒ xuéxí.} = On Sunday I study. | I study on Sunday.
+我 总是 跟 爱莎 说 中文。 {wǒ zǒngshì gēn Àishā shuō Zhōngwén.} = I always speak Chinese with Elsa.
+我 有时候 星期六 工作。 {wǒ yǒushíhou xīngqīliù gōngzuò.} = Sometimes I work on Saturdays. | I sometimes work on Saturdays.
+gaps:
+今天 [星期一|xīngqīyī]。 = Today is Monday. ~ 一星期, 星期
+我 星期五 [工作|gōngzuò]。 = I work on Friday. ~ 工, 作
+我 [总是|zǒngshì] 说 中文。 = I always speak Chinese. ~ 总, 是总
+
+--- lesson zh-eat | Eating and living | 7
+note:
+**住** (zhù) is to live somewhere. Chinese meals are shared: the dishes go in the middle and everyone takes some.
+words:
+吃 {chī} = to eat | eat
+喝 {hē} = to drink | drink
+住 {zhù} = to live | live
+我 吃 {wǒ chī} = I eat
+我 喝 {wǒ hē} = I drink
+我 住 {wǒ zhù} = I live
+城市 {chéngshì} = city | a city | town
+鱼 {yú} = fish
+sentences:
+我 吃 面包 和 奶酪。 {wǒ chī miànbāo hé nǎilào.} = I eat bread and cheese. | I am eating bread and cheese. | I'm eating bread and cheese.
+我 不 喝 啤酒。 {wǒ bù hē píjiǔ.} = I do not drink beer. | I don't drink beer.
+我 住 在 一 个 大 城市。 {wǒ zhù zài yí ge dà chéngshì.} = I live in a big city. | I live in a big town.
+你 住 在 哪儿？ {nǐ zhù zài nǎr?} = Where do you live?
+星期五 我们 吃 鱼。 {xīngqīwǔ wǒmen chī yú.} = On Friday we eat fish. | We eat fish on Friday. | We eat fish on Fridays.
+我 父母 住 在 成都。 {wǒ fùmǔ zhù zài Chéngdū.} = My parents live in Chengdu.
+gaps:
+我 [住|zhù] 在 西安。 = I live in Xi'an. ~ 是, 有
+我们 [吃|chī] 鱼。 = We eat fish. ~ 喝, 说
+我 [不|bù] 喝 牛奶。 = I don't drink milk. ~ 很, 也
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson zh-where | Where is it? | 6
+note:
+**在 哪儿？** (zài nǎr) asks where something is: **火车站 在 哪儿？** The answer uses **在** too: **在 左边** (on the left).
+words:
+在 哪儿？ {zài nǎr?} = where is? | where is it?
+火车站 {huǒchēzhàn} = the station | station | train station
+酒店 {jiǔdiàn} = the hotel | hotel
+厕所 {cèsuǒ} = the toilet | toilet | the bathroom
+左边 {zuǒbian} = on the left | left | the left
+右边 {yòubian} = on the right | right | the right
+近 {jìn} = near | nearby | close
+远 {yuǎn} = far | far away
+sentences:
+火车站 在 哪儿？ {huǒchēzhàn zài nǎr?} = Where is the station? | Where's the station? | Where is the train station?
+请问， 厕所 在 哪儿？ {qǐngwèn, cèsuǒ zài nǎr?} = Excuse me, where is the toilet? | Where is the toilet, please? | Where's the toilet, please? | Where is the bathroom, please?
+酒店 在 右边。 {jiǔdiàn zài yòubian.} = The hotel is on the right. | The hotel is to the right.
+火车站 很 近。 {huǒchēzhàn hěn jìn.} = The station is near. | The station is nearby. | The station is close.
+远 吗？ {yuǎn ma?} = Is it far?
+厕所 在 左边。 {cèsuǒ zài zuǒbian.} = The toilet is on the left. | The bathroom is on the left.
+gaps:
+酒店 [在|zài] 哪儿？ = Where is the hotel? ~ 是, 有
+酒店 在 [右边|yòubian]。 = The hotel is on the right. ~ 右, 边右
+[远|yuǎn] 吗？ = Is it far? ~ 近, 运
+
+--- lesson zh-need | Wanting and needing | 6
+note:
+**想** (want to), **能** (can) and **需要** (need) go straight before the next verb: **我 想 去 北京**.
+words:
+我 想 {wǒ xiǎng} = I want | I want to | I would like to
+我 能 {wǒ néng} = I can
+我 需要 {wǒ xūyào} = I need
+去 {qù} = to go | go
+票 {piào} = ticket | a ticket
+火车 {huǒchē} = train | a train
+公交车 {gōngjiāochē} = bus | a bus
+出租车 {chūzūchē} = taxi | a taxi
+sentences:
+我 需要 一 张 票。 {wǒ xūyào yì zhāng piào.} = I need a ticket.
+我 想 去 北京。 {wǒ xiǎng qù Běijīng.} = I want to go to Beijing. | I would like to go to Beijing. | I want to travel to Beijing.
+我 能 用 卡 付 钱 吗？ {wǒ néng yòng kǎ fù qián ma?} = Can I pay by card? | May I pay by card?
+我 需要 一 辆 出租车。 {wǒ xūyào yí liàng chūzūchē.} = I need a taxi.
+火车 十 点 开。 {huǒchē shí diǎn kāi.} = The train leaves at ten. | The train leaves at ten o'clock.
+公交车 在 哪儿？ {gōngjiāochē zài nǎr?} = Where is the bus? | Where's the bus?
+gaps:
+我 想 [回|huí] 家。 = I want to go home. ~ 来, 在
+我 [能|néng] 在 这儿 付 钱 吗？ = Can I pay here? ~ 是, 有
+我 [需要|xūyào] 帮助。 = I need help. ~ 需, 要需
+
+--- lesson zh-plans | Making plans | 7
+note:
+There are no tenses. **要** (yào) + verb talks about what you will do, and words like **明天** (tomorrow) do the rest: **明天 我 要 去 游泳**.
+words:
+我 要 {wǒ yào} = I will | I am going to | I'm going to | I want
+我们 要 {wǒmen yào} = we will | we are going to | we're going to
+海滩 {hǎitān} = the beach | beach
+博物馆 {bówùguǎn} = the museum | museum
+今天 晚上 {jīntiān wǎnshang} = tonight | this evening
+一起 {yìqǐ} = together
+太 好 了！ {tài hǎo le!} = great! | how nice! | how fun!
+走 吧！ {zǒu ba!} = come on! | let's go!
+sentences:
+我 要 去 海滩。 {wǒ yào qù hǎitān.} = I am going to go to the beach. | I'm going to the beach. | I will go to the beach.
+我们 要 一起 吃饭。 {wǒmen yào yìqǐ chīfàn.} = We are going to eat together. | We're going to eat together. | We will eat together.
+你 要 去 博物馆 吗？ {nǐ yào qù bówùguǎn ma?} = Are you going to the museum? | Will you go to the museum?
+今天 晚上 我 要 学习。 {jīntiān wǎnshang wǒ yào xuéxí.} = Tonight I am going to study. | I'm going to study tonight.
+明天 我们 去 海滩。 {míngtiān wǒmen qù hǎitān.} = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We will go to the beach tomorrow.
+太 好 了！ 走 吧！ {tài hǎo le! zǒu ba!} = Great! Come on! | Great! Let's go! | How fun! Come on!
+gaps:
+我 要 [游泳|yóuyǒng]。 = I am going to swim. ~ 游, 泳游
+明天 我们 [要|yào] 去 旅行。 = Tomorrow we will travel. | Tomorrow we are going to travel. ~ 了, 的
+我们 去 [博物馆|bówùguǎn]。 = We are going to the museum. ~ 博物, 馆博物

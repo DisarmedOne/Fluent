@@ -1,0 +1,466 @@
+# Dutch for English speakers. Standard Dutch as spoken in the Netherlands.
+course nl | Dutch | Nederlands | nl-NL
+about: Spoken by about 25 million people in the Netherlands, Belgium and Suriname. It sits between English and German, so many words will look familiar.
+hello: Hallo!
+
+=== placement
+? How do you say "thank you"?
+- alsjeblieft
+* dank je
+- doei
+- sorry
+unit: first
+why: Dank je is thank you. Alsjeblieft is please, and also here you are.
+? "Ik heet Sanne" means…
+- I like Sanne.
+* My name is Sanne.
+- I call Sanne.
+- I am hot, Sanne.
+unit: first
+why: Ik heet means I am called.
+? Choose the right word: "___ huis is groot."
+- De
+* Het
+- Een de
+- Die
+unit: cafe
+why: Huis is a het-word.
+? "Hoeveel kost dat?" means…
+- Where is it?
+- What time is it?
+* How much is that?
+- How are you?
+unit: cafe
+why: Hoeveel means how much.
+? "Mijn zus is lang." Who is tall?
+- my brother
+* my sister
+- my mother
+- my aunt
+unit: people
+why: Zus is sister.
+? Choose the right word: "Wij ___ Nederlands."
+- leer
+- leert
+* leren
+- geleerd
+unit: daily
+why: With wij (we), the verb takes -en.
+? Choose the right order: "Today I am working."
+- Vandaag ik werk.
+* Vandaag werk ik.
+- Ik vandaag werk.
+- Werk vandaag ik.
+unit: daily
+why: The verb comes second in a Dutch sentence.
+? "Waar is het station?" asks…
+- when the train leaves
+* where the station is
+- how far the station is
+- if the station is open
+unit: around
+why: Waar is where.
+
+=== unit first | First words | Hello, please and thank you, your name and where you are from.
+
+--- lesson nl-hello | Hello and goodbye | 5
+note:
+Dutch spelling is regular once you know a few sounds: **ij** and **ei** sound alike, **oe** is like oo in food, and **g** is a rough sound in the throat.
+
+**Alsjeblieft** means please, and also here you are. To strangers say **alstublieft** and **dank u**.
+words:
+hallo = hello
+doei = bye
+goedemorgen = good morning
+welterusten = good night | sleep well
+dank je = thank you | thanks
+alsjeblieft = please | here you are
+ja = yes
+nee = no
+sentences:
+Hallo, goedemorgen! = Hello, good morning! | Hi, good morning!
+Doei en dank je! = Bye and thank you! | Bye and thanks!
+Ja, alsjeblieft. = Yes, please.
+Nee, dank je. = No, thank you. | No, thanks.
+Welterusten, Sanne. = Good night, Sanne. | Sleep well, Sanne.
+Hallo, Daan! Hoe gaat het? = Hello, Daan! How are you? | Hi, Daan! How are you? | Hi, Daan! How's it going?
+gaps:
+Dank [je]! = Thank you! ~ ik, nee
+Hoe [gaat] het? = How are you? ~ ga, gaan
+Nee, [dank] je. = No, thank you. ~ doei, hallo
+
+--- lesson nl-name | Who are you? | 6
+note:
+**Ik ben** means I am, and **jij bent** (or **je bent**) means you are.
+
+In questions the **-t** disappears before jij and je: **ben je?**
+words:
+ik = I
+jij = you
+ik ben = I am | I'm
+jij bent = you are | you're
+ik heet = my name is | I am called
+hoe heet je? = what is your name? | what's your name?
+leuk je te ontmoeten = nice to meet you | pleased to meet you
+en = and
+sentences:
+Ik heet Sanne. = My name is Sanne. | I am called Sanne. | I am Sanne. | I'm Sanne.
+Hoe heet je? = What is your name? | What's your name?
+Ik ben Daan. = I am Daan. | I'm Daan.
+Ben jij Sanne? | Ben je Sanne? = Are you Sanne?
+Leuk je te ontmoeten, Sanne. = Nice to meet you, Sanne. | Pleased to meet you, Sanne.
+Ik ben Sanne en jij bent Daan. = I am Sanne and you are Daan. | I'm Sanne and you're Daan.
+gaps:
+Ik [ben] Sanne. = I am Sanne. ~ bent, is
+Jij [bent] Daan. = You are Daan. ~ ben, is
+Hoe [heet] je? = What is your name? ~ heten, heette
+
+--- lesson nl-from | Where are you from? | 6
+note:
+**Ik kom uit** means I come from. **Waar kom je vandaan?** asks where you are from.
+
+Languages and nationalities take a capital: **Engels**, **Nederlands**.
+words:
+uit = from | out of
+ik kom uit = I come from | I am from | I'm from
+Nederland = the Netherlands | Netherlands
+Engeland = England
+Engels = English
+Nederlands = Dutch
+ook = also | too
+maar = but
+sentences:
+Ik kom uit Nederland. = I come from the Netherlands. | I am from the Netherlands. | I'm from the Netherlands.
+Waar kom je vandaan? = Where do you come from? | Where are you from?
+Ik kom uit Engeland. = I come from England. | I am from England. | I'm from England.
+Daan is Nederlander. = Daan is Dutch.
+Ik ben Engels, maar ik spreek Nederlands. = I am English, but I speak Dutch. | I'm English, but I speak Dutch.
+Ik kom ook uit Nederland. = I also come from the Netherlands. | I'm from the Netherlands too. | I come from the Netherlands too.
+gaps:
+Ik kom [uit] Engeland. = I come from England. ~ van, in
+Waar [kom] je vandaan? = Where do you come from? ~ komt, komen
+Daan [is] Nederlander. = Daan is Dutch. ~ ben, bent
+
+=== unit cafe | At the café | Ordering, numbers and prices, and saying what you like.
+
+--- lesson nl-order | Ordering | 6
+note:
+Dutch has two words for the: **de** (most nouns) and **het**. All plurals take de, and all **-je** words take het. Learn each noun with its article.
+
+**Ik wil graag** is a polite I would like.
+words:
+de koffie = coffee | the coffee
+de thee = tea | the tea
+het water = water | the water
+de melk = milk | the milk
+ik wil graag = I would like | I'd like
+met = with
+zonder = without
+de rekening = the bill | bill | the check
+sentences:
+Ik wil graag een koffie. = I would like a coffee. | I'd like a coffee.
+Een thee met melk, alsjeblieft. = A tea with milk, please. | Tea with milk, please.
+Een koffie zonder suiker, alsjeblieft. = A coffee without sugar, please. | Coffee without sugar, please.
+Ik wil graag water. = I would like some water. | I'd like water. | I would like water.
+De rekening, alsjeblieft. = The bill, please. | The check, please.
+Anders nog iets? = Anything else? | Something else?
+gaps:
+[Het] water is koud. = The water is cold. ~ De, Een de
+Een thee [met] melk. = A tea with milk. ~ zonder, van
+Ik wil [graag] koffie. = I would like coffee. ~ leuk, goed
+
+--- lesson nl-numbers | Numbers and prices | 7
+note:
+One to ten: **een, twee, drie, vier, vijf, zes, zeven, acht, negen, tien**.
+
+**Euro** stays singular after a number: **twee euro**.
+words:
+één = one
+twee = two
+drie = three
+vier = four
+vijf = five
+zes = six
+zeven = seven
+acht = eight
+negen = nine
+tien = ten
+hoeveel kost dat? = how much is that? | how much does that cost? | how much is it?
+de euro = euro | the euro
+sentences:
+Hoeveel kost de koffie? = How much is the coffee? | How much does the coffee cost?
+Dat kost twee euro. = That costs two euros. | It costs two euros. | That is two euros.
+Twee koffie, alsjeblieft. = Two coffees, please.
+Drie thee en een water. = Three teas and a water. | Three teas and one water.
+Dat is tien euro. = That is ten euros. | That's ten euros. | It's ten euros.
+Ik wil er graag vijf. = I would like five. | I'd like five of them.
+gaps:
+Dat [kost] twee euro. = That costs two euros. ~ kosten, kos
+Drie thee [en] een water. = Three teas and a water. ~ of, maar
+Zes, zeven, [acht]. = Six, seven, eight. ~ negen, vijf
+
+--- lesson nl-likes | What you like | 6
+note:
+Say you like doing something with **graag** after the verb: **ik drink graag koffie**.
+
+For things use **ik vind … lekker** (food) or **leuk** (other things).
+words:
+ik hou van = I love | I like
+ik vind het lekker = I like it | I think it tastes good
+het brood = bread | the bread
+de kaas = cheese | the cheese
+de wijn = wine | the wine
+het bier = beer | the beer
+heel erg = very much | really
+vind je het leuk? = do you like it?
+sentences:
+Ik hou van koffie. = I love coffee. | I like coffee.
+Ik drink niet graag thee. = I do not like drinking tea. | I don't like drinking tea. | I don't like tea.
+Ik hou heel erg van kaas. = I love cheese very much. | I really love cheese. | I really like cheese.
+Hou je van wijn? = Do you like wine? | Do you love wine?
+Ik hou van katten. = I love cats. | I like cats.
+Het brood is lekker. = The bread is tasty. | The bread is good. | The bread tastes good.
+gaps:
+Ik hou [van] kaas. = I love cheese. ~ op, met
+Ik drink [graag] bier. = I like drinking beer. ~ leuk, lekkere
+Ik drink [niet] graag melk. = I don't like drinking milk. ~ geen, nee
+
+=== unit people | People | Family, describing people, and what people have.
+
+--- lesson nl-family | Family | 6
+note:
+**Mijn** means my and **jouw** (or **je**) means your. They do not change with the noun.
+
+**Van** shows who something belongs to: **de zus van Daan**.
+words:
+de moeder = mother | the mother | mum | mom
+de vader = father | the father | dad
+de broer = brother | the brother
+de zus = sister | the sister
+de zoon = son | the son
+de dochter = daughter | the daughter
+mijn = my
+jouw = your
+sentences:
+Mijn moeder heet Anna. = My mother is called Anna. | My mother's name is Anna. | My mum is called Anna.
+Hoe heet jouw vader? = What is your father called? | What is your father's name? | What's your father's name?
+Ik heb een broer en een zus. = I have a brother and a sister. | I've got a brother and a sister.
+Mijn ouders komen uit Utrecht. = My parents come from Utrecht. | My parents are from Utrecht.
+Mijn dochter is heel lief. = My daughter is very sweet. | My daughter is very kind.
+Sanne is de zus van Daan. = Sanne is Daan's sister. | Sanne is the sister of Daan.
+gaps:
+[Mijn] moeder heet Anna. = My mother is called Anna. ~ Ik, Mij
+Sanne is de zus [van] Daan. = Sanne is Daan's sister. ~ uit, voor
+Ik [heb] een broer. = I have a brother. ~ hebt, heeft
+
+--- lesson nl-describe | Describing people | 6
+note:
+After **is**, adjectives take no ending: **de man is lang**.
+
+Before a noun they usually add **-e**: **de lange man**, but **een lang kind** (a het-word with een).
+words:
+lang = tall | long
+klein = small | short | little
+aardig = nice | kind
+jong = young
+oud = old
+heel = very
+de man = man | the man | husband
+de vrouw = woman | the woman | wife
+sentences:
+Mijn broer is lang. = My brother is tall.
+Mijn zus is klein. = My sister is short. | My sister is small. | My sister is little.
+De vrouw is heel aardig. = The woman is very nice. | The woman is very kind.
+De kinderen zijn jong. = The children are young. | The kids are young.
+Mijn vader is oud. = My father is old. | My dad is old.
+Het is een aardige man. = He is a nice man. | He's a nice man. | It is a nice man.
+gaps:
+De kinderen [zijn] jong. = The children are young. ~ is, bent
+De [lange] man is mijn vader. = The tall man is my father. ~ lang, langer
+De vrouw is heel [aardig]. = The woman is very nice. ~ aardige, aardiger
+
+--- lesson nl-have | Having and ages | 6
+note:
+**Hebben** means to have: **ik heb**, **jij hebt**, **hij heeft**, **wij hebben**.
+
+For age use **zijn**: **ik ben twintig jaar**.
+words:
+ik heb = I have | I've got
+jij hebt = you have | you've got
+hij heeft = he has | he's got
+de hond = dog | the dog
+de kat = cat | the cat
+het huis = house | the house | home
+twintig jaar = twenty years | twenty years old
+hoe oud ben je? = how old are you?
+sentences:
+Ik heb een hond. = I have a dog. | I've got a dog.
+Heb je een kat? = Do you have a cat? | Have you got a cat?
+Sanne heeft een groot huis. = Sanne has a big house.
+Ik ben twintig jaar. = I am twenty years old. | I am twenty. | I'm twenty.
+Hoe oud ben je? = How old are you?
+Mijn zoon is tien jaar. = My son is ten years old. | My son is ten.
+gaps:
+Daan [heeft] een kat. = Daan has a cat. ~ heb, hebt
+Wij [hebben] een hond. = We have a dog. ~ heeft, hebt
+Ik [ben] twintig jaar. = I am twenty. ~ heb, is
+
+=== unit daily | Daily life | Everyday verbs, days of the week, eating and where you live.
+
+--- lesson nl-speak | Talking about yourself | 7
+note:
+Take **-en** off the verb to get the stem. With **werken**: ik **werk**, jij **werkt**, hij **werkt**, wij **werken**.
+
+Spelling keeps the sound: **spreken** becomes **ik spreek**.
+words:
+spreken = to speak | speak
+werken = to work | work
+leren = to learn | to study | learn
+ik spreek = I speak
+ik werk = I work
+ik leer = I learn | I study | I am learning
+wij = we
+in = in
+sentences:
+Ik spreek Engels en Nederlands. = I speak English and Dutch.
+Spreek je Nederlands? = Do you speak Dutch?
+Mijn vader werkt in Amsterdam. = My father works in Amsterdam. | My dad works in Amsterdam.
+Wij spreken Engels. = We speak English.
+Ik leer Nederlands. = I am learning Dutch. | I'm learning Dutch. | I learn Dutch. | I study Dutch.
+Sanne en Daan werken in een café. = Sanne and Daan work in a café. | Sanne and Daan work in a cafe.
+gaps:
+Hij [werkt] in een café. = He works in a café. ~ werk, werken
+Wij [leren] Nederlands. = We are learning Dutch. ~ leert, leer
+[Spreek] je Engels? = Do you speak English? ~ Spreekt, Spreken
+
+--- lesson nl-days | Days and time | 6
+note:
+Days are written in lower case: maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag. **Op maandag** means on Monday.
+
+The verb stays second: **vandaag werk ik**.
+words:
+vandaag = today
+morgen = tomorrow
+op maandag = on Monday | Monday
+op vrijdag = on Friday | Friday
+op zaterdag = on Saturday | Saturday
+op zondag = on Sunday | Sunday
+altijd = always
+soms = sometimes
+sentences:
+Vandaag is het maandag. = Today is Monday. | It is Monday today. | It's Monday today.
+Morgen is het zaterdag. = Tomorrow is Saturday.
+Ik werk op vrijdag. | Op vrijdag werk ik. = I work on Friday. | I am working on Friday.
+Op zondag leer ik. = On Sunday I study. | I study on Sunday. | On Sunday I learn.
+Ik spreek altijd Nederlands met Sanne. = I always speak Dutch with Sanne.
+Soms werk ik op zaterdag. = Sometimes I work on Saturday. | I sometimes work on Saturday.
+gaps:
+Vandaag [werk] ik. = Today I work. ~ ik werk, werken
+Ik werk [op] vrijdag. = I work on Friday. ~ in, om
+Ik spreek [altijd] Nederlands. = I always speak Dutch. ~ nooit, vandaag
+
+--- lesson nl-eat | Eating and living | 7
+note:
+**Wonen** is to live somewhere, and **leven** is to be alive or to live a life.
+
+**Ik eet** (eten) and **ik drink** (drinken).
+words:
+eten = to eat | eat | food
+drinken = to drink | drink
+wonen = to live | live
+ik eet = I eat
+ik drink = I drink
+ik woon = I live
+de stad = city | the city | town
+de vis = fish | the fish
+sentences:
+Ik eet brood met kaas. = I eat bread with cheese. | I am eating bread with cheese. | I'm eating bread with cheese.
+Ik drink geen bier. = I do not drink beer. | I don't drink beer.
+Ik woon in een grote stad. = I live in a big city. | I live in a big town.
+Waar woon je? = Where do you live?
+Op vrijdag eten we vis. = On Friday we eat fish. | We eat fish on Friday. | We eat fish on Fridays.
+Mijn ouders wonen in Rotterdam. = My parents live in Rotterdam.
+gaps:
+Ik [woon] in Utrecht. = I live in Utrecht. ~ woont, wonen
+Ik drink [geen] melk. = I drink no milk. ~ niet, nee
+Wij [eten] vis. = We eat fish. ~ eet, ete
+
+=== unit around | Getting around | Finding your way, what you want and need, and making plans.
+
+--- lesson nl-where | Where is it? | 6
+note:
+**Waar is…?** asks where one thing is, and **waar zijn…?** asks about more than one.
+
+**Links** is left, **rechts** right and **rechtdoor** straight ahead.
+words:
+waar is…? = where is…? | where is
+het station = station | the station
+het hotel = hotel | the hotel
+de wc = toilet | the toilet | bathroom
+links = on the left | left | to the left
+rechts = on the right | right | to the right
+dichtbij = nearby | close by | near
+ver = far | far away
+sentences:
+Waar is het station? = Where is the station? | Where's the station?
+Waar is de wc, alsjeblieft? = Where is the toilet, please? | Where's the toilet, please? | Where is the bathroom, please?
+Het hotel is rechts. = The hotel is on the right. | The hotel is to the right.
+Het station is dichtbij. = The station is nearby. | The station is close by. | The station is near.
+Is het ver? = Is it far? | Is it far away?
+De wc is links. = The toilet is on the left. | The bathroom is on the left.
+gaps:
+Waar [is] het hotel? = Where is the hotel? ~ zijn, ben
+Het hotel is [rechts]. = The hotel is on the right. ~ recht, linker
+Waar [zijn] de wc's? = Where are the toilets? ~ is, ben
+
+--- lesson nl-need | Wanting and needing | 6
+note:
+**Willen** (to want) and **kunnen** (can) are irregular: **ik wil, jij wilt**; **ik kan, jij kunt**.
+
+The second verb goes to the **end**: **ik wil naar huis gaan**.
+words:
+ik wil = I want
+ik kan = I can
+ik heb nodig = I need
+gaan = to go | go
+het kaartje = ticket | the ticket
+de trein = train | the train
+de bus = bus | the bus
+een taxi = a taxi | taxi
+sentences:
+Ik heb een kaartje nodig. = I need a ticket.
+Ik wil naar Amsterdam gaan. = I want to go to Amsterdam.
+Kan ik met pin betalen? = Can I pay by card? | Can I pay with a debit card? | May I pay by card?
+Ik heb een taxi nodig. = I need a taxi.
+De trein vertrekt om tien uur. = The train leaves at ten. | The train leaves at ten o'clock.
+Waar is de bus? = Where is the bus? | Where's the bus?
+gaps:
+Ik wil naar huis [gaan]. = I want to go home. ~ ga, gaat
+[Kan] ik hier betalen? = Can I pay here? ~ Kunt, Kunnen
+Ik heb hulp [nodig]. = I need help. ~ moeten, nood
+
+--- lesson nl-plans | Making plans | 7
+note:
+For plans, use **gaan** + verb at the end: **ik ga zwemmen**.
+
+The present with a time word also works: **morgen ga ik naar Delft**.
+words:
+ik ga = I go | I am going | I'm going
+wij gaan = we go | we are going | we're going
+het strand = beach | the beach
+het museum = museum | the museum
+vanavond = tonight | this evening
+samen = together
+wat leuk! = how nice! | great! | what fun!
+kom op! = come on!
+sentences:
+Ik ga naar het strand. = I am going to the beach. | I'm going to the beach. | I go to the beach.
+Wij gaan samen eten. = We are going to eat together. | We're going to eat together.
+Ga je naar het museum? = Are you going to the museum? | Do you go to the museum?
+Vanavond ga ik studeren. = Tonight I am going to study. | I'm going to study tonight.
+Morgen gaan we naar het strand. = Tomorrow we are going to the beach. | We're going to the beach tomorrow. | We are going to the beach tomorrow.
+Wat leuk! Kom op! = How nice! Come on! | Great! Come on!
+gaps:
+Ik [ga] naar huis. = I am going home. ~ gaat, gaan
+Morgen [gaan] we zwemmen. = Tomorrow we are going swimming. ~ gaat, ga
+Wij gaan [naar] het museum. = We are going to the museum. ~ op, bij

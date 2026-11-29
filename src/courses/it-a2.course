@@ -1,0 +1,793 @@
+# Italian A2. Adds units to it.course.
+
+=== placement
+? "Mi alzo alle sette" means…
+- I go to bed at seven.
+* I get up at seven.
+- I have breakfast at seven.
+- I leave at seven.
+unit: routine
+why: Alzarsi is to get up.
+? Choose the right word: "Ieri ___ al cinema."
+- vado
+- andrò
+* sono andato
+- ho andato
+unit: past
+why: Andare uses essere in the past.
+
+=== unit routine | Daily routine | Reflexive verbs, the time and how often.
+
+--- lesson it-a2-morning | My morning | 7
+note:
+Reflexive verbs take **mi, ti, si, ci, vi, si**: **mi alzo**.
+words:
+mi alzo = I get up
+mi faccio la doccia = I take a shower | I shower
+mi vesto = I get dressed
+mi sveglio = I wake up
+vado a letto = I go to bed
+la colazione = breakfast | the breakfast
+il pranzo = lunch | the lunch
+la cena = dinner | the dinner
+presto = early | soon
+tardi = late
+prima = first | before
+poi = then | after that
+sentences:
+Mi alzo presto. = I get up early.
+Prima mi faccio la doccia, poi mi vesto. = First I shower, then I get dressed. | First I take a shower and then I get dressed.
+A che ora ti svegli? = What time do you wake up?
+Il sabato vado a letto tardi. = On Saturdays I go to bed late. | I go to bed late on Saturdays.
+La colazione è pronta. = Breakfast is ready.
+Mio fratello si alza alle sette. = My brother gets up at seven. | My brother gets up at seven o'clock.
+gaps:
+[Mi] alzo presto. = I get up early. ~ Ti, Si
+Tu [ti] svegli tardi. = You wake up late. ~ mi, si
+Lui [si] veste. = He gets dressed. ~ mi, ti
+
+--- lesson it-a2-time | Telling the time | 7
+note:
+**Che ore sono?** Answer **sono le tre**, but **è l'una**.
+
+**E mezza** is half past, **e un quarto** quarter past, **meno un quarto** quarter to.
+words:
+l'ora = hour | time | the hour
+il minuto = minute | the minute
+l'orologio = clock | watch | the watch
+e mezza = half past
+e un quarto = quarter past
+meno un quarto = quarter to
+mezzogiorno = noon | midday
+mezzanotte = midnight
+la settimana = week | the week
+il mese = month | the month
+adesso = now
+dopo = after | later | afterwards
+sentences:
+Che ore sono? = What time is it? | What's the time?
+Sono le tre e mezza. = It is half past three. | It's half past three. | It's three thirty.
+È l'una e un quarto. = It is a quarter past one. | It's quarter past one.
+Sono le cinque meno un quarto. = It is a quarter to five. | It's quarter to five.
+La lezione comincia alle nove. = The lesson starts at nine. | The class starts at nine o'clock.
+Adesso non ho tempo. = I don't have time now. | I do not have time right now.
+gaps:
+[Sono] le tre. = It is three o'clock. ~ È, Siamo
+[È] l'una. = It is one o'clock. ~ Sono, Ha
+Sono le due e [mezza]. = It is half past two. ~ quarto, ora
+
+--- lesson it-a2-often | How often | 6
+note:
+With **mai** after the verb, keep **non**: **non mangio mai carne**.
+words:
+mai = never | ever
+quasi sempre = almost always | nearly always
+spesso = often
+ogni giorno = every day | each day
+una volta = once | one time
+ancora = again | still | yet
+il fine settimana = weekend | the weekend
+lo sport = sport | sports
+correre = to run | run
+leggere = to read | read
+riposare = to rest | rest
+di solito = usually | normally
+sentences:
+Non mangio mai la carne. = I never eat meat.
+Faccio sport ogni giorno. = I do sport every day. | I exercise every day. | I play sport every day.
+Nel fine settimana riposo. = At the weekend I rest. | I rest on the weekend.
+Di solito leggo prima di dormire. = I usually read before sleeping. | Usually I read before I sleep.
+Corro spesso la mattina. = I often run in the morning.
+Dillo ancora una volta. = Say it again. | Say it one more time.
+gaps:
+Non bevo [mai] caffè. = I never drink coffee. ~ sempre, spesso
+Faccio sport [ogni] giorno. = I do sport every day. ~ tutti, ognuni
+Leggo prima [di] dormire. = I read before sleeping. ~ a, per
+
+=== unit home | At home | Rooms, furniture and chores.
+
+--- lesson it-a2-rooms | Rooms | 7
+note:
+**C'è** means there is, **ci sono** there are.
+words:
+la cucina = kitchen | the kitchen
+il soggiorno = living room | the living room
+la camera da letto = bedroom | the bedroom
+la sala da pranzo = dining room | the dining room
+la stanza da bagno = bathroom | the bathroom
+il giardino = garden | the garden | yard
+la porta = door | the door
+la finestra = window | the window
+le scale = stairs | the stairs
+di sopra = upstairs | above
+di sotto = downstairs | below
+c'è = there is
+sentences:
+Ci sono due camere da letto di sopra. = There are two bedrooms upstairs.
+La cucina è di sotto. = The kitchen is downstairs.
+Il mio appartamento ha un piccolo giardino. = My flat has a small garden. | My apartment has a small garden.
+Apri la finestra, per favore. = Open the window, please.
+C'è un bagno qui? = Is there a bathroom here? | Is there a toilet here?
+Il soggiorno è molto grande. = The living room is very big.
+gaps:
+[Ci sono] tre porte. = There are three doors. ~ C'è, È
+La cucina [è] di sotto. = The kitchen is downstairs. ~ sono, ha
+Il giardino è [piccolo]. = The garden is small. ~ piccola, piccoli
+
+--- lesson it-a2-furniture | Furniture | 7
+note:
+**Sopra** on or above, **sotto** under, **accanto a** next to, **davanti a** in front of, **dietro** behind.
+words:
+il tavolo = table | the table
+la sedia = chair | the chair
+il letto = bed | the bed
+il divano = sofa | couch | the sofa
+l'armadio = wardrobe | cupboard | the wardrobe
+la lampada = lamp | the lamp
+il frigorifero = fridge | refrigerator | the fridge
+sopra = on | above | on top of
+sotto = under | underneath | below
+accanto a = next to | beside
+davanti a = in front of
+dietro = behind
+sentences:
+Il gatto è sotto il tavolo. = The cat is under the table.
+La lampada è sopra l'armadio. = The lamp is on the wardrobe. | The lamp is on top of the cupboard.
+La sedia è accanto al letto. = The chair is next to the bed. | The chair is beside the bed.
+C'è del latte nel frigorifero. = There is milk in the fridge.
+Il cane dorme dietro il divano. = The dog sleeps behind the sofa. | The dog is sleeping behind the couch.
+Non c'è niente davanti alla porta. = There is nothing in front of the door.
+gaps:
+Il gatto è [sotto] la sedia. = The cat is under the chair. ~ sopra, davanti
+La sedia è accanto [al] letto. = The chair is next to the bed. ~ a il, di
+C'è latte [nel] frigorifero. = There is milk in the fridge. ~ in il, al
+
+--- lesson it-a2-chores | Chores | 7
+note:
+**Devo** + verb means I have to. **Bisogna** is a general must.
+words:
+pulire = to clean | clean
+lavare = to wash | wash
+cucinare = to cook | cook
+stirare = to iron | iron
+la spazzatura = rubbish | trash | garbage | the rubbish
+i vestiti = clothes | the clothes
+i piatti = dishes | plates | the dishes
+devo = I have to | I must
+bisogna = one has to | you have to | it is necessary to
+aiutare = to help | help
+il pavimento = floor | the floor
+sporco = dirty
+sentences:
+Devo pulire la cucina. = I have to clean the kitchen. | I must clean the kitchen.
+Mi puoi aiutare con i piatti? = Can you help me with the dishes?
+Bisogna portare fuori la spazzatura. = The rubbish has to be taken out. | You have to take out the trash.
+Mio padre cucina molto bene. = My father cooks very well. | My dad cooks very well.
+Il pavimento è sporco. = The floor is dirty.
+La domenica lavo i vestiti. = On Sundays I wash the clothes. | I wash the clothes on Sundays.
+gaps:
+[Devo] pulire. = I have to clean. ~ Dovere, Deve io
+Bisogna [lavare] i piatti. = The dishes need washing. ~ lavo, lavato
+Il pavimento [è] sporco. = The floor is dirty. ~ ha, sono
+
+=== unit shopping | Shopping | Clothes, colours and paying.
+
+--- lesson it-a2-clothes | Clothes | 7
+note:
+**Portare** means to wear and to carry. **Provare** is to try on.
+words:
+la camicia = shirt | the shirt
+la maglietta = t-shirt | tshirt | the t-shirt
+i pantaloni = trousers | pants | the trousers
+la gonna = skirt | the skirt
+il vestito = dress | suit | the dress
+le scarpe = shoes | the shoes
+il cappotto = coat | the coat
+il cappello = hat | the hat
+la giacca = jacket | the jacket
+portare = to wear | to carry | to bring
+provare = to try on | to try | try on
+la taglia = size | the size
+sentences:
+Lei porta un bel vestito. = She is wearing a pretty dress. | She's wearing a nice dress.
+Posso provare questa giacca? = Can I try on this jacket? | May I try this jacket on?
+Ho bisogno di un cappotto nuovo. = I need a new coat.
+Che taglia porta? = What size do you wear? | What size are you?
+Queste scarpe sono molto comode. = These shoes are very comfortable.
+I pantaloni sono troppo lunghi. = The trousers are too long. | The pants are too long.
+gaps:
+Queste scarpe [sono] care. = These shoes are expensive. ~ è, siamo
+Lei [porta] una gonna. = She is wearing a skirt. ~ porto, portano
+Posso [provare] questo? = May I try this on? ~ provo, provato
+
+--- lesson it-a2-colours | Colours | 6
+note:
+Colours agree: **la camicia rossa**. **Blu, rosa** and **viola** never change.
+words:
+rosso = red
+blu = blue
+verde = green
+giallo = yellow
+nero = black
+bianco = white
+grigio = grey | gray
+marrone = brown
+arancione = orange
+rosa = pink
+bello = beautiful | nice | handsome
+brutto = ugly
+sentences:
+La camicia è rossa. = The shirt is red.
+Vorrei le scarpe nere. = I would like the black shoes. | I'd like the black shoes.
+Il mio colore preferito è il verde. = My favourite colour is green. | My favorite color is green.
+Il cielo è blu. = The sky is blue.
+Non mi piace il cappotto grigio. = I don't like the grey coat. | I do not like the gray coat.
+Che bella gonna! = What a pretty skirt! | What a nice skirt!
+gaps:
+La camicia è [rossa]. = The shirt is red. ~ rosso, rossi
+Le scarpe sono [nere]. = The shoes are black. ~ neri, nero
+La gonna è [bianca]. = The skirt is white. ~ bianco, bianchi
+
+--- lesson it-a2-paying | At the shop | 7
+note:
+**Questo** this and **quello** that agree with the noun. **Troppo** means too.
+words:
+il negozio = shop | store | the shop
+il prezzo = price | the price
+caro = expensive | dear
+economico = cheap | inexpensive
+la carta di credito = credit card | the credit card
+i contanti = cash | the cash
+il resto = change | the change | rest
+il sacchetto = bag | the bag
+lo scontrino = receipt | the receipt
+cercare = to look for | to search | to try
+pagare = to pay | pay
+troppo caro = too expensive
+sentences:
+È troppo caro. = It is too expensive. | It's too expensive.
+Accettate la carta? = Do you take cards? | Do you accept cards?
+Pago in contanti. = I am paying in cash. | I'm paying cash. | I pay in cash.
+Cerco una camicia economica. = I am looking for a cheap shirt. | I'm looking for a cheap shirt.
+Posso avere lo scontrino? = Can I have the receipt? | May I have the receipt?
+Ecco il suo resto. = Here is your change.
+gaps:
+[Cerco] un cappotto. = I am looking for a coat. ~ Cerca, Cerchiamo
+[Questa] borsa è cara. = This bag is expensive. ~ Questo, Questi
+Pago [con] la carta. = I pay by card. ~ da, in
+
+=== unit food | Food and eating out | Groceries, restaurants and tastes.
+
+--- lesson it-a2-market | At the market | 7
+note:
+For amounts: **un chilo di mele**, **un litro di latte**.
+words:
+la mela = apple | the apple
+il limone = lemon | the lemon
+la banana = banana | the banana
+il pomodoro = tomato | the tomato
+la patata = potato | the potato
+la cipolla = onion | the onion
+l'uovo = egg | the egg
+la carne = meat | the meat
+il riso = rice | the rice
+il chilo = kilo | kilogram | the kilo
+il litro = litre | liter | the litre
+fresco = fresh | cool
+sentences:
+Un chilo di mele, per favore. = A kilo of apples, please.
+Le uova sono fresche. = The eggs are fresh.
+Ho bisogno di cipolle e pomodori. = I need onions and tomatoes.
+Quant'è in tutto? = How much is it all together? | How much altogether?
+Non mangio la carne. = I don't eat meat. | I do not eat meat.
+Compro un litro di latte. = I am buying a litre of milk. | I buy a liter of milk. | I'm buying a litre of milk.
+gaps:
+Un chilo [di] pomodori. = A kilo of tomatoes. ~ del, a
+Le uova [sono] fresche. = The eggs are fresh. ~ è, siete
+Compro [una] mela. = I buy an apple. ~ un, uno
+
+--- lesson it-a2-restaurant | At a restaurant | 7
+note:
+**Il primo** is the pasta course, **il secondo** the main dish, **il dolce** dessert.
+words:
+il ristorante = restaurant | the restaurant
+il cameriere = waiter | the waiter
+il menù = menu | the menu
+la zuppa = soup | the soup
+l'insalata = salad | the salad
+il dolce = dessert | the dessert
+la prenotazione = reservation | booking | the reservation
+la mancia = tip | the tip
+per me = for me
+buonissimo = delicious | very good
+salato = salty | savoury
+dolcissimo = very sweet
+sentences:
+Ho una prenotazione per due. = I have a reservation for two. | I have a booking for two.
+Mi porta il menù, per favore? = Could you bring me the menu, please? | Can you bring me the menu, please?
+Per me la zuppa, per favore. = The soup for me, please. | For me, the soup, please.
+Come dolce vorrei un gelato. = For dessert I would like an ice cream. | I'd like ice cream for dessert.
+È davvero buonissimo. = It is really delicious.
+La zuppa è troppo salata. = The soup is too salty.
+gaps:
+Ho [una] prenotazione. = I have a reservation. ~ un, uno
+[Per] me l'insalata. = The salad for me. ~ Di, A
+La zuppa è [salata]. = The soup is salty. ~ salato, salati
+
+--- lesson it-a2-tastes | Likes and tastes | 7
+note:
+**Mi piace da morire** and **adoro** are strong. **Preferisco** is I prefer.
+words:
+adoro = I love | I adore
+preferisco = I prefer
+odiare = to hate | hate
+il cioccolato = chocolate | the chocolate
+il gelato = ice cream | the ice cream
+lo zucchero = sugar | the sugar
+il sale = salt | the salt
+piccante = spicy | hot
+amaro = bitter
+assaggiare = to taste | to try | taste
+il cibo = food | the food
+il sapore = flavour | flavor | taste
+sentences:
+Adoro il cioccolato. = I love chocolate.
+Preferisco il pesce alla carne. = I prefer fish to meat.
+Vuoi assaggiare la salsa? = Do you want to try the sauce? | Would you like to taste the sauce?
+Il cibo indiano è piccante. = Indian food is spicy.
+Non metto zucchero nel caffè. = I don't put sugar in my coffee. | I don't take sugar in my coffee.
+Questo gelato ha un sapore strano. = This ice cream tastes strange. | This ice cream has a strange flavour.
+gaps:
+[Adoro] il gelato. = I love ice cream. ~ Adora, Adori
+Preferisco il tè [al] caffè. = I prefer tea to coffee. ~ a il, di
+La salsa è [piccante]. = The sauce is spicy. ~ piccanta, piccanti
+
+=== unit health | Body and health | Feeling ill and seeing the doctor.
+
+--- lesson it-a2-body | The body | 7
+note:
+**Mi fa male** + one thing, **mi fanno male** + several.
+words:
+la testa = head | the head
+la mano = hand | the hand
+il piede = foot | the foot
+il braccio = arm | the arm
+la gamba = leg | the leg
+l'occhio = eye | the eye
+la bocca = mouth | the mouth
+il dente = tooth | the tooth
+la schiena = back | the back
+la pancia = stomach | belly | tummy
+mi fa male = it hurts | my ... hurts
+il corpo = body | the body
+sentences:
+Mi fa male la testa. = My head hurts. | I have a headache.
+Mi fanno male i piedi. = My feet hurt.
+Ho gli occhi verdi. = I have green eyes.
+Mi fa molto male la schiena. = My back hurts a lot.
+Lavati le mani prima di mangiare. = Wash your hands before eating. | Wash your hands before you eat.
+Il bambino ha mal di pancia. = The child has a stomach ache. | The child has a tummy ache.
+gaps:
+Mi [fa] male la gamba. = My leg hurts. ~ fanno, faccio
+Mi [fanno] male i denti. = My teeth hurt. ~ fa, facciamo
+Ho mal [di] testa. = I have a headache. ~ a, da
+
+--- lesson it-a2-ill | Feeling ill | 7
+note:
+**Avere** covers many states: **ho la febbre**, **ho freddo**, **ho fame**, **ho sete**.
+words:
+malato = ill | sick
+la febbre = fever | the fever
+la tosse = cough | the cough
+il raffreddore = cold | the cold
+stanco = tired
+meglio = better
+peggio = worse
+avere freddo = to be cold | be cold
+avere caldo = to be hot | be hot
+avere fame = to be hungry | be hungry
+avere sete = to be thirsty | be thirsty
+avere sonno = to be sleepy | be sleepy
+sentences:
+Sono malato. = I am ill. | I'm sick.
+Ho la febbre e la tosse. = I have a fever and a cough. | I've got a temperature and a cough.
+Oggi mi sento meglio. = I feel better today. | Today I feel better.
+Lei è molto stanca. = She is very tired.
+Hai sete? = Are you thirsty?
+Non esco perché ho il raffreddore. = I'm not going out because I have a cold.
+gaps:
+[Ho] freddo. = I am cold. ~ Sono, Sto
+[Sono] malato. = I am ill. ~ Ho, Sei
+Lui [ha] la febbre. = He has a fever. ~ è, ho
+
+--- lesson it-a2-doctor | At the doctor | 7
+note:
+**Deve** is you must (polite). **Dovrebbe** is softer.
+words:
+il medico = doctor | the doctor
+la farmacia = pharmacy | chemist | the pharmacy
+la ricetta = prescription | recipe | the prescription
+la pastiglia = tablet | pill | the tablet
+l'ospedale = hospital | the hospital
+l'appuntamento = appointment | the appointment
+la salute = health | the health
+deve = you must | he must | she must
+si riposi = rest | get some rest
+da ieri = since yesterday
+due volte al giorno = twice a day
+l'emergenza = emergency | the emergency
+sentences:
+Ho bisogno di un appuntamento con il medico. = I need an appointment with the doctor.
+Dov'è la farmacia più vicina? = Where is the nearest pharmacy? | Where's the closest chemist?
+Prenda questa pastiglia due volte al giorno. = Take this tablet twice a day.
+Sto male da ieri. = I have felt ill since yesterday. | I've felt bad since yesterday.
+Deve riposare e bere molta acqua. = You must rest and drink lots of water. | You have to rest and drink plenty of water.
+È un'emergenza. = It is an emergency. | It's an emergency.
+gaps:
+Ho [un] appuntamento. = I have an appointment. ~ una, uno
+Sto male [da] ieri. = I have been ill since yesterday. ~ per, di
+[Deve] bere molto. = You must drink a lot. ~ Devo, Dovere
+
+=== unit past | Talking about the past | The passato prossimo: what you did.
+
+--- lesson it-a2-did | What I did | 8
+note:
+The past uses **avere** + a past form: **ho parlato**. -are verbs end in **-ato**.
+words:
+ieri = yesterday
+ieri sera = last night | yesterday evening
+la settimana scorsa = last week
+l'anno scorso = last year
+ho parlato = I spoke | I talked
+ho lavorato = I worked
+ho comprato = I bought
+ho cucinato = I cooked
+ho visitato = I visited
+ho guardato = I watched | I looked
+ho chiamato = I called
+ho studiato = I studied
+sentences:
+Ieri ho lavorato molto. = Yesterday I worked a lot. | I worked a lot yesterday.
+Ieri sera ho chiamato mia madre. = Last night I called my mother. | I called my mum last night.
+L'anno scorso ho visitato Firenze. = Last year I visited Florence. | I visited Florence last year.
+Ho comprato un regalo per te. = I bought a present for you. | I bought you a gift.
+Hai studiato ieri sera? = Did you study last night?
+La settimana scorsa ho parlato con il direttore. = Last week I spoke to the director. | I talked to the director last week.
+gaps:
+[Ho] mangiato una mela. = I ate an apple. ~ Sono, Ha io
+Tu [hai] lavorato ieri. = You worked yesterday. ~ sei, ho
+Loro [hanno] guardato la TV. = They watched TV. ~ sono, abbiamo
+
+--- lesson it-a2-irregular | Irregular past forms | 8
+note:
+Learn these: **fatto**, **preso**, **visto**, **bevuto**, **letto**, **scritto**, **messo**.
+words:
+ho fatto = I did | I made
+ho preso = I took
+ho visto = I saw
+ho bevuto = I drank
+ho letto = I read it
+ho avuto = I had
+ho scritto = I wrote
+ho capito = I understood
+ho messo = I put
+ho detto = I said | I told
+all'improvviso = suddenly
+allora = then | so
+sentences:
+Che cosa hai fatto ieri? = What did you do yesterday?
+Ho visto un bel film. = I saw a good film. | I watched a good movie.
+Abbiamo preso il treno. = We took the train.
+Ho bevuto un caffè con Giulia. = I had a coffee with Giulia. | I drank a coffee with Giulia.
+Non ho capito la domanda. = I didn't understand the question. | I did not understand the question.
+Ho scritto una lettera a mia nonna. = I wrote a letter to my grandmother.
+gaps:
+Ho [fatto] la spesa. = I did the shopping. ~ fare, faccio
+Hai [visto] il film? = Have you seen the film? ~ vedere, vedo
+Lui ha [preso] l'autobus. = He took the bus. ~ prendere, prende
+
+--- lesson it-a2-wentwas | Going and coming | 8
+note:
+Verbs of movement use **essere**, and the past form agrees: **è andato**, **è andata**.
+words:
+sono andato = I went
+è andata = she went
+sono venuto = I came
+sono arrivato = I arrived
+sono partito = I left
+sono rimasto = I stayed
+sono tornato = I came back | I returned
+sono nato = I was born
+le vacanze = holiday | holidays | vacation
+divertente = fun | funny
+tutto il giorno = all day | the whole day
+è stato = it was
+sentences:
+Sabato sono andato in spiaggia. = On Saturday I went to the beach. | I went to the beach on Saturday.
+La festa è stata molto divertente. = The party was a lot of fun. | The party was very fun.
+Lei è andata al museo. = She went to the museum.
+Sono rimasto a casa tutto il giorno. = I stayed at home all day.
+Siamo arrivati tardi. = We arrived late.
+Sono nato in Italia. = I was born in Italy.
+gaps:
+[Sono] andato al cinema. = I went to the cinema. ~ Ho, Sei
+Lei è [partita] presto. = She left early. ~ partito, partire
+Loro [sono] venuti ieri. = They came yesterday. ~ hanno, è
+
+=== unit travel | Travel | Stations, hotels and directions.
+
+--- lesson it-a2-station | At the station | 7
+note:
+A return ticket is **andata e ritorno**.
+words:
+l'aeroporto = airport | the airport
+l'aereo = plane | airplane | the plane
+il binario = platform | track | the platform
+i bagagli = luggage | baggage | the luggage
+la valigia = suitcase | the suitcase
+il passaporto = passport | the passport
+l'orario = timetable | schedule | opening hours
+il ritardo = delay | the delay
+andata e ritorno = return | round trip
+partire = to leave | to depart | leave
+arrivare = to arrive | arrive
+perdere = to lose | to miss | miss
+sentences:
+A che ora arriva il treno? = What time does the train arrive?
+Un biglietto di andata e ritorno, per favore. = A return ticket, please. | A round-trip ticket, please.
+La mia valigia è molto pesante. = My suitcase is very heavy.
+L'aereo è in ritardo. = The plane is delayed. | The flight is late.
+Ho perso il passaporto. = I have lost my passport. | I've lost my passport.
+Da quale binario parte il treno? = Which platform does the train leave from?
+gaps:
+Il treno [parte] alle otto. = The train leaves at eight. ~ parto, partiamo
+L'aereo è [in] ritardo. = The plane is delayed. ~ a, di
+Ho [perso] il treno. = I missed the train. ~ perdere, perdo
+
+--- lesson it-a2-hotel | At the hotel | 7
+note:
+**Compreso** means included.
+words:
+la camera = room | the room
+la chiave = key | the key
+la reception = reception | the reception
+la doccia = shower | the shower
+l'asciugamano = towel | the towel
+compreso = included
+la notte = night | the night
+la camera doppia = double room | the double room
+la camera singola = single room | the single room
+prenotare = to book | to reserve | book
+libero = free | available | vacant
+il soggiorno breve = short stay
+sentences:
+Vorrei prenotare una camera doppia. = I would like to book a double room. | I'd like to reserve a double room.
+La colazione è compresa? = Is breakfast included?
+Ecco la sua chiave. = Here is your key. | Here's your key.
+Non ci sono asciugamani in bagno. = There are no towels in the bathroom.
+Restiamo tre notti. = We are staying three nights. | We're staying for three nights.
+Avete una camera libera? = Do you have a free room? | Do you have a room available?
+gaps:
+Vorrei [una] camera. = I would like a room. ~ un, uno
+La colazione è [compresa]. = Breakfast is included. ~ compreso, compresi
+[Ecco] la chiave. = Here is the key. ~ Lì, Dove
+
+--- lesson it-a2-directions | Directions | 7
+note:
+Polite commands: **vada** go, **giri** turn, **prenda** take, **attraversi** cross.
+words:
+sempre dritto = straight ahead | straight on
+l'angolo = corner | angle | the corner
+la strada = street | road | the street
+la piazza = square | the square
+il semaforo = traffic light | traffic lights
+il ponte = bridge | the bridge
+vada = go
+giri = turn
+attraversi = cross
+la cartina = map | the map
+mi sono perso = I am lost | I got lost
+a dieci minuti = ten minutes away
+sentences:
+Vada sempre dritto. = Go straight ahead. | Keep going straight on.
+Giri a sinistra all'angolo. = Turn left at the corner.
+Attraversi il ponte. = Cross the bridge.
+Mi sono perso. Ha una cartina? = I am lost. Do you have a map? | I got lost. Do you have a map?
+La piazza è a dieci minuti. = The square is ten minutes away.
+Giri a destra al semaforo. = Turn right at the traffic light. | Turn right at the traffic lights.
+gaps:
+[Vada] sempre dritto. = Go straight ahead. ~ Vado, Andare
+Giri [a] destra. = Turn right. ~ in, di
+Prenda [la] prima strada. = Take the first street. ~ il, lo
+
+=== unit work | Work and study | Jobs, the office and school.
+
+--- lesson it-a2-jobs | Jobs | 7
+note:
+With jobs, the article often drops: **sono insegnante**.
+words:
+l'insegnante = teacher | the teacher
+l'infermiere = nurse | the nurse
+l'ingegnere = engineer | the engineer
+il cuoco = cook | chef | the cook
+l'avvocato = lawyer | the lawyer
+il poliziotto = police officer | policeman | the police officer
+lo studente = student | the student
+il capo = boss | the boss
+l'azienda = company | firm | the company
+l'ufficio = office | the office
+lo stipendio = salary | pay | wage
+il mestiere = job | trade | profession
+sentences:
+Sono ingegnere. = I am an engineer. | I'm an engineer.
+Il mio capo è molto simpatico. = My boss is very nice. | My boss is very friendly.
+Che lavoro fai? = What do you do for a living? | What is your job?
+Lavoro in un ufficio. = I work in an office.
+L'azienda cerca un cuoco. = The company is looking for a cook.
+Lo stipendio non è molto alto. = The salary is not very high. | The pay isn't very high.
+gaps:
+Lavoro [in] un ufficio. = I work in an office. ~ a, di
+Il mio capo [è] simpatico. = My boss is nice. ~ ha, sono
+[Lo] studente studia. = The student studies. ~ Il, La
+
+--- lesson it-a2-office | At the office | 7
+note:
+**Stare** + **-ando / -endo** shows what is happening now.
+words:
+la mail = email | mail | the email
+il computer = computer | the computer
+la riunione = meeting | the meeting
+la relazione = report | relationship | the report
+la telefonata = phone call | call | the call
+impegnato = busy
+sto lavorando = I am working | I'm working
+appena = just | as soon as
+mandare = to send | send
+finire = to finish | to end | finish
+cominciare = to start | to begin | start
+domattina = tomorrow morning
+sentences:
+Ho una riunione alle dieci. = I have a meeting at ten. | I have a meeting at ten o'clock.
+Sto scrivendo una relazione. = I am writing a report. | I'm writing a report.
+Ho appena mandato la mail. = I have just sent the email. | I just sent the email.
+Il mio computer non funziona. = My computer does not work. | My computer isn't working.
+In questo momento sono impegnato. = I am busy at the moment. | I'm busy right now.
+Domani finiamo il progetto. = Tomorrow we are finishing the project. | We'll finish the project tomorrow.
+gaps:
+Sto [lavorando]. = I am working. ~ lavorare, lavoro
+Ho [una] telefonata. = I have a call. ~ un, uno
+[Cominciamo] alle nove. = We start at nine. ~ Cominciare, Cominciano io
+
+--- lesson it-a2-study | School and study | 7
+note:
+**Sapere** is to know a fact; **conoscere** is to know a person or place.
+words:
+la scuola = school | the school
+l'università = university | the university
+l'esame = exam | test | the exam
+i compiti = homework | the homework
+il libro = book | the book
+il quaderno = notebook | exercise book
+la penna = pen | the pen
+la domanda = question | the question
+la risposta = answer | the answer
+sapere = to know | know
+conoscere = to know | to be familiar with
+superare = to pass | to overcome | pass
+sentences:
+Domani ho un esame. = I have an exam tomorrow. | Tomorrow I have an exam.
+Hai fatto i compiti? = Have you done your homework? | Did you do your homework?
+Non so la risposta. = I don't know the answer.
+Conosco il tuo insegnante. = I know your teacher.
+Studio all'università. = I study at university. | I'm studying at the university.
+Voglio superare l'esame. = I want to pass the exam.
+gaps:
+Non [so] la risposta. = I don't know the answer. ~ conosco, sapere
+[Conosco] Marco. = I know Marco. ~ So, Sapere
+Imparo [a] nuotare. = I am learning to swim. ~ di, per
+
+=== unit world | Weather and nature | Weather, seasons and the outdoors.
+
+--- lesson it-a2-weather | The weather | 7
+note:
+**Fa caldo**, **fa freddo**, **c'è il sole**, **piove**, **nevica**.
+words:
+il tempo = weather | time | the weather
+c'è il sole = it is sunny | it's sunny
+fa freddo = it is cold | it's cold
+fa caldo = it is hot | it's hot
+tira vento = it is windy | it's windy
+piove = it rains | it is raining
+nevica = it snows | it is snowing
+la nuvola = cloud | the cloud
+la pioggia = rain | the rain
+la neve = snow | the snow
+l'ombrello = umbrella | the umbrella
+il grado = degree | the degree
+sentences:
+Oggi fa molto caldo. = It is very hot today. | Today it's really hot.
+Domani pioverà. = It is going to rain tomorrow. | It will rain tomorrow.
+Prendi l'ombrello, piove. = Take the umbrella, it's raining.
+In inverno nevica in montagna. = In winter it snows in the mountains.
+Ci sono venti gradi. = It is twenty degrees. | It's twenty degrees.
+Non mi piace quando tira vento. = I don't like it when it is windy.
+gaps:
+[Fa] freddo. = It is cold. ~ È, Ha
+Oggi [piove] molto. = It is raining a lot today. ~ pioggia, piovere
+C'è [il] sole. = It is sunny. ~ la, lo
+
+--- lesson it-a2-seasons | Months and seasons | 7
+note:
+Use **in** with months and seasons: **in estate**, **in luglio**.
+words:
+la primavera = spring | the spring
+l'estate = summer | the summer
+l'autunno = autumn | fall
+l'inverno = winter | the winter
+gennaio = January
+marzo = March
+maggio = May
+luglio = July
+settembre = September
+dicembre = December
+il compleanno = birthday | the birthday
+la data = date | the date
+sentences:
+Il mio compleanno è in luglio. = My birthday is in July.
+In estate andiamo al mare. = In summer we go to the sea.
+Oggi è il tre maggio. = Today is the third of May. | Today is May the third.
+In autunno cadono le foglie. = The leaves fall in autumn. | In autumn the leaves fall.
+Quando è il tuo compleanno? = When is your birthday?
+La primavera è la mia stagione preferita. = Spring is my favourite season. | Spring is my favorite season.
+gaps:
+Fa caldo [in] estate. = It is hot in summer. ~ a, di
+Il due [gennaio]. = The second of January. ~ giorno, mese
+Quando è [il] tuo compleanno? = When is your birthday? ~ la, lo
+
+--- lesson it-a2-nature | Nature and animals | 7
+note:
+To compare: **più … di** more than, **meno … di** less than.
+words:
+la montagna = mountain | the mountain
+il fiume = river | the river
+il mare = sea | the sea
+il bosco = wood | forest | the forest
+l'albero = tree | the tree
+il fiore = flower | the flower
+il cavallo = horse | the horse
+l'uccello = bird | the bird
+la mucca = cow | the cow
+il lago = lake | the lake
+più di = more than
+meno di = less than
+sentences:
+Il fiume è più lungo del lago. = The river is longer than the lake.
+Mi piace camminare nel bosco. = I like walking in the forest. | I like to walk in the woods.
+Ci sono molti uccelli sull'albero. = There are many birds in the tree.
+Il cavallo è più grande del cane. = The horse is bigger than the dog.
+Questo fiore è molto bello. = This flower is very beautiful. | This flower is very pretty.
+Il mare è meno freddo del lago. = The sea is less cold than the lake. | The sea is not as cold as the lake.
+gaps:
+Il mare è più grande [del] lago. = The sea is bigger than the lake. ~ che il, di il
+C'è [un] albero. = There is a tree. ~ una, uno
+La montagna è [più] alta. = The mountain is higher. ~ molto di, tanto di

@@ -2,12 +2,12 @@
 // (build/make-audio.py), so it sounds the same on every computer, offline, with nothing to install. A voice built
 // into Windows is only a fallback for text that has no recording.
 import recordings from './audio/manifest.js';
+import { langIds } from './lang.js';
 
 let voices = [];
 let chosen = {}; // course id -> Windows voice name, for the fallback
 let rate = 0.9;
 let playing = null;
-const LANG = { es: 'es-ES', fr: 'fr-FR', de: 'de-DE' };
 
 export function loadVoices() {
   return new Promise((resolve) => {
@@ -30,15 +30,16 @@ export function configureVoice(settings) {
   rate = settings.rate ?? 0.9;
 }
 
-export const voicesFor = (course) => voices.filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith(LANG[course].slice(0, 2)));
+export const voicesFor = (course) => voices.filter((v) => v.lang.toLowerCase().startsWith(course));
 const windowsVoice = (course) => {
   const list = voicesFor(course);
-  return list.find((v) => v.name === chosen[course]) ?? list.find((v) => v.lang.replace('_', '-') === LANG[course]) ?? list[0] ?? null;
+  return list.find((v) => v.name === chosen[course]) ?? list[0] ?? null;
 };
 const recordingOf = (text, course) => recordings[course]?.[text] ?? recordings[course]?.[String(text).trim()] ?? null;
 
 export const hasRecordings = (course) => !!recordings[course];
 export const canSpeak = (course) => hasRecordings(course) || !!windowsVoice(course);
+export const anySpeech = () => langIds().some(canSpeak);
 
 export function hush() {
   if (playing) {

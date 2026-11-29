@@ -1,31 +1,16 @@
 // The algorithms behind Fluent, with no AI: which language to suggest, where placement puts you, how much XP an
 // exercise earns, how well you know each word (and how that fades), and what to practise today. Pure functions.
+const { LANGS } = require('../courses/langs');
 const DAY = 864e5;
 
 // ---------- which language to suggest ----------
-const GOALS = {
-  travel: { es: 3, fr: 2, de: 1 },
-  work: { de: 3, es: 2, fr: 2 },
-  people: { es: 1, fr: 1, de: 1 },
-  culture: { fr: 3, es: 2, de: 1 },
-  school: { fr: 2, es: 2, de: 2 },
-  moving: { de: 2, es: 2, fr: 2 },
-  brain: { es: 2, fr: 1, de: 1 },
-};
-const REASONS = {
-  es: 'Spanish is spoken in more than twenty countries and sounds the way it is written, so it rewards you quickly. A great first language.',
-  fr: 'French opens up film, food, books and five continents. A third of English words come from French, so much of it will feel familiar.',
-  de: 'German is the most spoken first language in Europe and a strong asset at work. It is a close cousin of English, and its rules are reliable.',
-};
-
-function recommend(goals = []) {
-  const score = { es: 0, fr: 0, de: 0 };
-  for (const g of goals) for (const [c, w] of Object.entries(GOALS[g] ?? {})) score[c] += w;
-  if (!goals.length) score.es += 1;
-  const ids = Object.keys(score);
-  return Object.entries(score)
-    .sort((a, b) => b[1] - a[1] || ids.indexOf(a[0]) - ids.indexOf(b[0]))
-    .map(([id, s]) => ({ id, score: s, reason: REASONS[id] }));
+// Only languages with a course (the ids passed in) are scored. Ties keep the order of the language list.
+function recommend(goals = [], ids = Object.keys(LANGS)) {
+  const score = (id) => goals.reduce((sum, g) => sum + (LANGS[id].goals[g] ?? 0), 0);
+  return ids
+    .map((id, i) => ({ id, score: score(id), reason: LANGS[id].reason, i }))
+    .sort((a, b) => b.score - a.score || a.i - b.i)
+    .map(({ i, ...r }) => r);
 }
 
 // ---------- placement ----------

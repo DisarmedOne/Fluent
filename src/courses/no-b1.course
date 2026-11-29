@@ -1,0 +1,447 @@
+# Norwegian B1. Adds units to no.course.
+
+=== placement
+? "Før bodde jeg i Bergen" means…
+- I will live in Bergen.
+* I used to live in Bergen.
+- I want to live in Bergen.
+- Live in Bergen!
+unit: memories
+why: Før means in the past, and bodde is the past tense.
+? Choose the right order: "…because I am not tired."
+- fordi jeg er ikke trøtt
+* fordi jeg ikke er trøtt
+- fordi ikke jeg er trøtt er
+- fordi er jeg ikke trøtt
+unit: wishes
+why: In a clause with fordi, ikke comes before the verb.
+
+=== unit memories | Memories | Telling stories about the past.
+
+--- lesson no-b1-childhood | When I was little | 8
+note:
+**Da jeg var liten** means when I was little. **Pleide å** means used to.
+words:
+da jeg var liten = when I was little | when I was small
+jeg lekte = I played | I used to play
+jeg pleide å = I used to
+jeg gikk på skolen = I went to school
+før = in the past | before | formerly
+en landsby = village | a village
+et minne = memory | a memory
+barndommen = childhood | the childhood
+en leke = toy | a toy
+hver sommer = every summer
+på den tiden = back then | at that time
+lekeplassen = the playground | playground
+sentences:
+Da jeg var liten, bodde jeg i en landsby. = When I was little, I lived in a village.
+Hver sommer reiste vi til havet. = Every summer we went to the sea.
+Mormoren min hadde en stor hage. = My grandmother had a big garden.
+Før spilte jeg ofte fotball. = I often used to play football. | In the past I often played soccer.
+Jeg har mange minner fra barndommen. = I have many memories from my childhood. | I have many memories of childhood.
+På den tiden var alt annerledes. = Back then everything was different.
+gaps:
+Da jeg [var] liten, hadde jeg en hund. = When I was little, I had a dog. ~ er, være
+Jeg [pleide] å sykle til skolen. = I used to cycle to school. ~ pleier, pleie
+Vi [hadde] en katt. = We had a cat. ~ ha, hatt
+
+--- lesson no-b1-story | Telling a story | 8
+note:
+**Da** is when (once, in the past); **mens** is while. If the sentence starts with a time clause, the next verb comes first.
+words:
+mens = while
+plutselig skjedde det = suddenly it happened
+til slutt = in the end | finally
+i begynnelsen = at first | at the beginning
+en historie = story | a story
+å fortelle = to tell | tell
+å skje = to happen | happen
+å merke = to notice | notice
+en lyd = sound | noise | a sound
+en overraskelse = surprise | a surprise
+å være redd = to be afraid | to be scared
+endelig = at last | finally
+sentences:
+Det regnet da jeg gikk ut. = It was raining when I went out.
+Mens vi spiste, ringte telefonen. = While we were eating, the phone rang.
+I begynnelsen forsto jeg ingenting. = At first I did not understand anything. | At first I didn't understand anything.
+Plutselig hørte vi en lyd. = Suddenly we heard a noise. | All of a sudden we heard a sound.
+Jeg merket at jeg ikke hadde noen nøkler. = I noticed that I didn't have any keys. | I noticed that I had no keys.
+Hva skjedde? = What happened?
+gaps:
+[Mens] jeg leste, sov han. = While I was reading, he slept. ~ Under, Derfor
+Da jeg kom, [lagde] hun mat. = When I arrived, she was cooking. ~ lager, lage
+Hva har [skjedd]? = What has happened? ~ skjedde, skje
+
+--- lesson no-b1-changes | Then and now | 8
+note:
+**Ikke lenger** means no longer, and **fortsatt** means still.
+words:
+ikke lenger = no longer | not any more
+fortsatt = still
+å forandre seg = to change | change
+å flytte = to move | move house
+å vokse opp = to grow up | grow up
+en vane = habit | a habit
+et område = area | neighbourhood | an area
+moderne = modern
+rolig = calm | quiet
+bråkete = noisy
+befolkningen = the population | population
+nå til dags = nowadays | these days
+sentences:
+Før røykte jeg, men ikke lenger. = I used to smoke, but not any more.
+Jeg bor fortsatt i det samme området. = I still live in the same area. | I still live in the same neighbourhood.
+I fjor flyttet vi til byen. = Last year we moved to town. | Last year we moved to the city.
+Nå til dags har nesten alle en mobil. = Nowadays almost everyone has a mobile. | These days nearly everyone has a cell phone.
+Landsbyen har forandret seg mye. = The village has changed a lot.
+Området mitt var roligere før. = My area used to be quieter. | My neighbourhood was calmer before.
+gaps:
+Jeg jobber ikke der [lenger]. = I no longer work there. ~ lang, mer enn
+Jeg lærer [fortsatt] norsk. = I still learn Norwegian. ~ allerede, aldri
+Vi har [flyttet] til Trondheim. = We have moved to Trondheim. ~ flytte, flytter
+
+=== unit future | The future | Predictions, conditions and arrangements.
+
+--- lesson no-b1-will | What will happen | 8
+note:
+**Skal** is for plans, **kommer til å** for predictions: **det kommer til å regne**.
+words:
+neste år = next year
+snart nok = soon enough
+jeg kommer til å = I will | I am going to
+du kommer til å = you will
+han skal = he will | he is going to
+vi får se = we will see | we'll see
+framtiden = the future | future
+kanskje = maybe | perhaps
+sannsynligvis = probably
+å love = to promise | promise
+i morgen ettermiddag = tomorrow afternoon
+sikkert = surely | certainly | safe
+sentences:
+Neste år skal jeg reise til Japan. = Next year I will travel to Japan. | Next year I'm going to travel to Japan.
+Jeg lover at jeg skal ringe. = I promise that I will call. | I promise I'll call.
+Det regner kanskje i morgen. = Maybe it will rain tomorrow. | It might rain tomorrow.
+Snart kommer jeg til å ha mer tid. = Soon I will have more time.
+Jeg kommer ikke til å kunne komme på festen. = I won't be able to come to the party.
+Blir du med oss? = Are you coming with us? | Will you come with us?
+gaps:
+Det [kommer] til å bli kaldt. = It will be cold. ~ komme, kom
+Jeg [skal] hjelpe deg. = I will help you. ~ skulle ha, skullet
+Vi får [se]. = We'll see. ~ ser, sett
+
+--- lesson no-b1-ifthen | If this, then that | 8
+note:
+**Hvis** means if. When the sentence starts with **hvis**, the main part begins with the verb: **hvis det regner, blir jeg hjemme**.
+words:
+hvis = if
+i tilfelle = in case | if
+så snart = as soon as
+å vinne = to win | win
+en sjanse = chance | a chance
+et lotteri = lottery | a lottery
+å spare = to save | save
+å sløse = to waste | waste
+penger = money
+et mål = goal | aim | a goal
+å oppnå = to achieve | to reach | achieve
+en innsats = effort | an effort
+sentences:
+Hvis jeg har tid, hjelper jeg deg. = If I have time, I will help you.
+Hvis jeg sparer, kan jeg reise. = If I save, I can travel.
+Hvis du ikke leser, består du ikke prøven. = If you don't study, you won't pass the test.
+Vi drar til vannet hvis sola skinner. = We'll go to the lake if the sun shines.
+Jeg ringer så snart jeg kommer fram. = I will call as soon as I arrive. | I'll call as soon as I get there.
+Ikke sløs bort alle pengene dine. = Don't waste all your money.
+gaps:
+Hvis det [regner], blir jeg hjemme. = If it rains, I'll stay. ~ regne, regnet
+Hvis jeg har tid, [kommer] jeg. = If I have time, I'll come. ~ jeg kommer, komme
+[Hvis] du vil, kan du bli med. = If you want, you can come along. ~ Men, Eller
+
+--- lesson no-b1-planning | Making arrangements | 8
+note:
+**Skal vi møtes?** means shall we meet? To accept: **absolutt**, **det passer fint**.
+words:
+å møtes = to meet | to see each other
+en kalender = calendar | a calendar
+ok da = all right then | OK then
+absolutt = absolutely | definitely
+å invitere = to invite | invite
+en invitasjon = invitation | an invitation
+å avlyse = to cancel | cancel
+tilgjengelig = available
+en plan = plan | a plan
+å bekrefte = to confirm | confirm
+neste uke = next week
+si fra = let me know | tell me
+sentences:
+Skal vi møtes på fredag klokka seks? = Shall we meet on Friday at six?
+Beklager, jeg kan ikke. = Sorry, I can't.
+Si fra hvis planene dine endrer seg. = Let me know if your plans change.
+Jeg vil invitere deg på festen min. = I want to invite you to my party.
+Jeg må avlyse møtet. = I have to cancel the meeting.
+Det passer fint, vi ses neste uke. = That's fine, see you next week. | OK, see you next week.
+gaps:
+Skal [vi] møtes? = Shall we meet? ~ oss, vår
+Jeg må [avlyse] møtet. = I have to cancel the meeting. ~ avlyser, avlyst
+Vi ses [neste] uke. = See you next week. ~ nær, nest
+
+=== unit wishes | Reasons and wishes | Because, that, and word order in clauses.
+
+--- lesson no-b1-because | Because and that | 9
+note:
+After **fordi** (because) and **at** (that), **ikke** comes **before** the verb: **fordi jeg ikke vil**.
+words:
+fordi = because
+at jeg = that I
+for å = in order to
+selv om = although | even though
+derfor = therefore | that's why
+likevel = anyway | still
+jeg håper = I hope
+tilgi meg = forgive me | I'm sorry
+grunnen = the reason | reason
+i tide = on time | in time
+å skynde seg = to hurry | hurry up
+å rekke = to catch | to make it
+sentences:
+Jeg blir hjemme fordi jeg er trøtt. = I am staying at home because I am tired. | I'm staying home because I'm tired.
+Jeg håper at du har det bra. = I hope that you are well. | I hope you're well.
+Selv om det er dyrt, liker jeg det. = Although it is expensive, I like it.
+Jeg var trøtt, derfor gikk jeg. = I was tired, that's why I left.
+Han rakk ikke bussen fordi han var sen. = He missed the bus because he was late.
+Det regner, men jeg går ut likevel. = It's raining, but I'm going out anyway. | It is raining, but I am still going out.
+gaps:
+Jeg kommer ikke fordi jeg [er] syk. = I'm not coming because I'm ill. ~ være, vært
+Han sier at han [ikke] kan. = He says that he can't. ~ nei, ingen
+Jeg håper [at] du kommer. = I hope you come. ~ om, som
+
+--- lesson no-b1-feelings | Feelings | 9
+note:
+**Glad for** happy about, **stolt av** proud of, **sint på** angry with.
+words:
+jeg er glad = I am happy | I'm glad
+jeg blir irritert = I get annoyed
+jeg er bekymret = I am worried | I worry
+lei meg = sad | sorry
+lykkelig = happy | lucky
+sint = angry
+nervøs = nervous
+frykten = the fear | fear
+stolt = proud
+kjedelig = boring
+ivrig = eager | excited
+et smil = smile | a smile
+sentences:
+Jeg er glad for at du er her. = I am glad that you are here. | I'm glad you're here.
+Jeg er bekymret fordi du ikke sover. = I am worried because you don't sleep.
+Jeg er veldig stolt av deg. = I am very proud of you.
+Jeg er redd for store hunder. = I am afraid of big dogs.
+Søsteren min er sint på meg. = My sister is angry with me.
+Jeg gleder meg til ferien. = I am looking forward to the holiday. | I'm looking forward to the vacation.
+gaps:
+Jeg er redd [for] edderkopper. = I'm afraid of spiders. ~ av, på
+Hun er sint [på] meg. = She is angry with me. ~ med, av
+Jeg gleder meg [til] helgen. = I'm looking forward to the weekend. ~ på, mot
+
+--- lesson no-b1-advice | Giving advice | 9
+note:
+**Du burde** means you should. **Hvis jeg var deg** means if I were you.
+words:
+du burde = you should
+hvis jeg var deg = if I were you
+jeg ville = I would
+et råd = advice | a piece of advice
+et tips = tip | a tip
+å slappe av = to relax | relax
+å sove nok = to sleep enough
+å være forsiktig = to be careful | be careful
+å unngå = to avoid | avoid
+stresset = the stress | stress
+å ta vare på seg selv = to take care of oneself | to look after yourself
+det er viktig = it is important | it's important
+sentences:
+Du burde hvile mer. = You should rest more.
+Det er viktig å sove nok. = It is important to sleep enough. | It's important to get enough sleep.
+Du burde gå til legen. = You should go to the doctor.
+Hvis jeg var deg, ville jeg ikke gått. = If I were you, I wouldn't go.
+Takk for tipset. = Thanks for the tip.
+Man bør unngå stress. = One should avoid stress. | You should avoid stress.
+gaps:
+Du [burde] drikke mer. = You should drink more. ~ bør ha, burdet
+Det er viktig [å] trene. = It is important to exercise. ~ for, til
+Jeg [ville] ikke gjort det. = I wouldn't do that. ~ vil, villet
+
+=== unit opinions | Opinions | Agreeing, disagreeing and reporting.
+
+--- lesson no-b1-think | What I think | 8
+note:
+Norwegian has three words for think: **synes** (opinion), **tror** (belief), **tenker** (using your head).
+words:
+jeg synes = I think | in my view
+jeg tror = I think | I believe
+etter min mening = in my opinion
+jeg er enig = I agree
+jeg er uenig = I disagree | I don't agree
+imidlertid = however
+selv om det = even if it | even though it
+nemlig = you see | namely
+sannheten = the truth | truth
+en løgn = lie | a lie
+det kommer an på = it depends
+selvfølgelig = of course | obviously
+sentences:
+Jeg tror at du har rett. = I think that you are right. | I think you're right.
+Etter min mening er det en god idé. = In my opinion it is a good idea.
+Jeg er ikke enig med deg. = I don't agree with you. | I disagree with you.
+Selv om det er dyrt, vil jeg ha det. = Even if it is expensive, I want it.
+Jeg tror ikke at det er sant. = I don't think it is true. | I don't think it's true.
+Det kommer an på hvor mye tid du har. = It depends on how much time you have.
+gaps:
+Jeg er [enig]. = I agree. ~ ene, eneste
+Det kommer an [på]. = It depends. ~ av, om
+Jeg [tror] at det regner. = I think it's raining. ~ tenke, trodd
+
+--- lesson no-b1-media | News and media | 8
+note:
+**Ifølge** means according to.
+words:
+nyhetene = the news | news
+avisa = the newspaper | newspaper
+tv = television | TV
+sosiale medier = social media
+artikkelen = the article | article
+ifølge rapporten = according to the report
+han sier = he says
+å publisere = to publish | publish
+informasjon = information
+en sending = broadcast | a broadcast
+et intervju = interview | an interview
+å stole på = to trust | trust
+sentences:
+Ifølge rapporten blir det kaldt. = According to the report, it will be cold.
+Jeg leser avisa hver morgen. = I read the newspaper every morning.
+Vennen min sier at han ikke kommer. = My friend says that he is not coming.
+Jeg stoler ikke på alt jeg leser. = I don't trust everything I read.
+Jeg så et interessant intervju. = I saw an interesting interview.
+Hun legger ut bilder på sosiale medier. = She posts pictures on social media.
+gaps:
+Han sier at han [er] trøtt. = He says he is tired. ~ være, vært
+Jeg stoler [på] deg. = I trust you. ~ i, til
+[Ifølge] avisa er det sant. = According to the paper it is true. ~ Uten, Under
+
+--- lesson no-b1-environment | The environment | 8
+note:
+**Slik at** means so that. **For å** + verb means in order to.
+words:
+miljøet = the environment | environment
+forurensning = pollution
+å resirkulere = to recycle | recycle
+å beskytte = to protect | protect
+plast = plastic
+energi = energy
+planeten = the planet | planet
+klimaendringene = climate change
+drikkevann = drinking water
+en løsning = solution | a solution
+kollektivtransporten = public transport | public transportation
+slik at = so that
+sentences:
+Vi må beskytte miljøet. = We must protect the environment.
+Man bør resirkulere plast. = You should recycle plastic. | Plastic should be recycled.
+Klimaendringene er et stort problem. = Climate change is a big problem.
+Jeg tar bussen for å beskytte miljøet. = I take the bus to protect the environment.
+Jeg slukker lyset for å spare energi. = I turn off the light to save energy.
+Det finnes ingen enkel løsning. = There is no easy solution.
+gaps:
+Vi må [resirkulere] mer. = We must recycle more. ~ resirkulerer, resirkulert
+Jeg kommer for [å] hjelpe. = I'm coming to help. ~ om, og
+Det finnes [ingen] enkel løsning. = There is no easy solution. ~ intet, ikke
+
+=== unit life | Life and work | Interviews, complaints and polite requests.
+
+--- lesson no-b1-interview | A job interview | 9
+note:
+**I tre år** means for three years: **jeg har jobbet her i tre år**.
+words:
+i tre år = for three years
+erfaring = experience
+en CV = CV | a resume
+stillingen = the position | the job
+ferdigheter = skills
+pålitelig = reliable
+motivert = motivated
+et team = team | a team
+å søke på jobben = to apply for the job
+å ansette = to hire | to employ | hire
+et jobbintervju = job interview
+en utdanning = education | training | an education
+sentences:
+Jeg har jobbet på et hotell i tre år. = I have worked in a hotel for three years. | I've been working at a hotel for three years.
+Jeg har erfaring med kunder. = I have experience with customers.
+Jeg vil søke på stillingen. = I want to apply for the position. | I would like to apply for the job.
+Jeg er pålitelig og motivert. = I am reliable and motivated.
+Jeg liker å jobbe i team. = I like working in a team. | I like teamwork.
+Når kan du begynne? = When can you start?
+gaps:
+Jeg [har] jobbet her lenge. = I have worked here for a long time. ~ ha, er
+Jeg har erfaring [med] det. = I have experience of that. ~ om, til
+De har [ansatt] meg. = They have hired me. ~ ansette, ansatte
+
+--- lesson no-b1-problems | Solving problems | 9
+note:
+To complain politely: **unnskyld, det er et problem med…** and **kunne dere…?**
+words:
+en klage = complaint | a complaint
+en refusjon = refund | a refund
+ødelagt = broken
+det virker ikke = it does not work | it doesn't work
+kunne du = could you
+å levere tilbake = to return | to give back
+en feil = mistake | fault | an error
+å reparere = to fix | to repair
+garantien = the guarantee | the warranty
+servicen = the service | service
+unnskyld meg = excuse me
+med en gang = immediately | at once
+sentences:
+Unnskyld, dusjen er ødelagt. = Excuse me, the shower is broken.
+Kunne du hjelpe meg? = Could you help me?
+Jeg vil levere tilbake disse skoene. = I want to return these shoes. | I would like to return these shoes.
+Jeg vil ha pengene tilbake. = I want my money back. | I would like a refund.
+Stolen er ødelagt. = The chair is broken.
+De har ikke reparert den ennå. = They haven't fixed it yet.
+gaps:
+[Kunne] du gjenta? = Could you repeat? ~ Kan ha, Kunnet
+Jeg vil levere den [tilbake]. = I want to return it. ~ bak, i går
+Det er ikke klart [ennå]. = It isn't ready yet. ~ allerede, nå
+
+--- lesson no-b1-wouldlike | Dreams | 9
+note:
+**Ville** + verb means would. **Hvis jeg hadde penger, ville jeg reist.**
+words:
+jeg skulle gjerne = I would like | I'd like
+du kunne = you could
+å reise rundt = to travel around | travel
+en drøm = dream | a dream
+hele verden = the whole world
+en dag = one day | a day
+umulig = impossible
+mulig = possible
+friheten = freedom | the freedom
+å tørre = to dare | dare
+å virkeliggjøre = to fulfil | to make come true
+i utlandet = abroad
+sentences:
+Jeg skulle gjerne bodd i utlandet. = I would like to live abroad. | I'd love to live abroad.
+Hvis jeg hadde mer penger, ville jeg reist jorda rundt. = If I had more money, I would travel around the world.
+En dag skal jeg virkeliggjøre drømmen min. = One day I will make my dream come true.
+Kunne du lukke døra? = Could you close the door?
+Jeg ville kjøpt et hus ved havet. = I would buy a house by the sea.
+Ingenting er umulig. = Nothing is impossible.
+gaps:
+Hvis jeg [hadde] tid, ville jeg kommet. = If I had time, I would come. ~ har, hatt
+Jeg [ville] gjerne reist. = I would love to travel. ~ vil, villet
+Det [hadde] vært gøy. = That would be fun. ~ ha, hatt

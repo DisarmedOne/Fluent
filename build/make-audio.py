@@ -20,11 +20,7 @@ import soundfile as sf
 from piper import PiperVoice, SynthesisConfig
 
 # Voices and their licences. Every voice here allows commercial use; SIWIS asks for a credit (see Settings).
-VOICES = {
-    "es": "es_ES-davefx-medium",  # CC0
-    "fr": "fr_FR-siwis-medium",  # CC BY 4.0, SIWIS French Speech Synthesis Database
-    "de": "de_DE-thorsten-high",  # CC0, Thorsten-Voice
-}
+# Voices come from src/courses/langs.js through build/audio-texts.js. Check a new voice's licence before adding it.
 OUT = pathlib.Path(__file__).resolve().parent.parent / "src" / "renderer" / "audio"
 
 
@@ -33,11 +29,12 @@ def file_id(lang, text):
 
 
 def main(texts_path, voices_dir):
-    texts = json.loads(pathlib.Path(texts_path).read_text(encoding="utf-8"))
+    data = json.loads(pathlib.Path(texts_path).read_text(encoding="utf-8"))
+    texts, voices = data["texts"], data["voices"]
     manifest = {}
     made = 0
     for lang, items in texts.items():
-        voice = PiperVoice.load(str(pathlib.Path(voices_dir) / f"{VOICES[lang]}.onnx"))
+        voice = PiperVoice.load(str(pathlib.Path(voices_dir) / f"{voices[lang]}.onnx"))
         # A little slower than the voice's default, which suits learners; no randomness between runs.
         config = SynthesisConfig(length_scale=1.08, noise_scale=0.5, noise_w_scale=0.6)
         folder = OUT / lang

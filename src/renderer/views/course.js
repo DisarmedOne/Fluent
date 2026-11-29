@@ -2,7 +2,7 @@
 import { h, iconEl, api, toast, prose } from '../ui.js';
 import { t, tn } from '../i18n.js';
 
-const LEVEL_NAMES = { A1: 'Beginner', A2: 'Elementary', B1: 'Intermediate' };
+const LEVEL_NAMES = { A1: 'Beginner', A2: 'Elementary', B1: 'Intermediate', B2: 'Upper intermediate' };
 
 export default function course(root, S, ctx) {
   const c = S.courses.find((x) => x.id === S.route.id);

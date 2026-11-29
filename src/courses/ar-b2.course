@@ -1,0 +1,361 @@
+# Arabic B2. Adds units to ar.course. No vowel marks.
+
+=== placement
+? "يباع البيت" means…
+- The house sold.
+* The house is being sold.
+- The house must sell.
+- They are at the house.
+unit: passive
+why: The passive changes the vowels: يبيع (sells) becomes يباع (is sold).
+? Choose the right word: "لو كنت أعرف ذلك ___."
+- سأبقى
+* لبقيت
+- أبقى
+- يبقى
+unit: hypothetical
+why: After لو, the answer takes لـ: لبقيت means I would have stayed.
+
+=== unit passive | The passive and relatives | What gets done, and which one you mean.
+
+--- lesson ar-b2-passive | It is being done | 9
+note:
+The passive changes the vowels: **بنى** (he built) becomes **بُني** (was built). Often people use **تم** with a noun instead: **تم بناء البيت** (the house was built).
+words:
+يقال إن = it is said that
+بني = was built
+يباع = is sold | is for sale
+مصمم = designed | designer
+مخترع = invented | inventor
+مدروس = investigated | studied
+عبر = through | by means of | via
+الحكومة = the government | government
+قانون = law | a law
+يطبق = to introduce | to apply | applies
+إجراء = measure | a measure
+اختراع = invention | an invention
+sentences:
+يتم ترميم المتحف هذه السنة. = The museum is being renovated this year.
+بني هذا البيت سنة 1900. = This house was built in 1900.
+سيطبق القانون الجديد السنة القادمة. = The new law will be introduced next year.
+يقال إنه سيستقيل. = It is said that he is going to quit. | People say he is leaving.
+صمم الجسر مهندس عربي. = The bridge was designed by an Arab engineer.
+ما زال الإجراء قيد النقاش. = The measure is still being discussed.
+gaps:
+البيت [يباع] الآن. = The house is being sold now. ~ يبيع, باع
+تم [إصلاح] الدراجة. = The bike was repaired. ~ أصلح, يصلح
+[بني] الجسر السنة الماضية. = The bridge was built last year. ~ يبني, سيبني
+
+--- lesson ar-b2-relative | The one who | 9
+note:
+**الذي** (masculine) and **التي** (feminine) mean who, which and that. After a noun without **الـ** they are left out: **أبحث عن شخص يتكلم اليابانية**.
+words:
+الذي = who | which | that
+التي = who | which | that (feminine)
+ما = what | which
+كل من = whoever | everyone who
+شخص = someone | a person
+لا شيء = nothing
+الجار = the neighbour | the neighbor
+زميل = colleague | a colleague
+موضوع = subject | topic | a subject
+يناقش = to discuss | discusses
+على ما يبدو = apparently
+في هذه الأثناء = meanwhile | in the meantime
+sentences:
+المرأة التي تقف هناك زميلتي. = The woman who is standing there is my colleague.
+الكتاب الذي أقرؤه ممتع. = The book I'm reading is exciting. | The book that I am reading is exciting.
+هذا كل ما أعرفه. = That is all I know. | That's everything I know.
+الرجل الذي أعمل معه لطيف. = The man I work with is nice.
+الموضوع الذي نتكلم عنه صعب. = The subject we are talking about is difficult.
+أبحث عن شخص يتكلم اليابانية. = I am looking for someone who speaks Japanese. | I'm looking for someone who speaks Japanese.
+gaps:
+الطفل [الذي] يلعب ابن عمي. = The child who is playing is my cousin. ~ التي, الذين
+المرأة [التي] تقف هناك زميلتي. = The woman who is standing there is my colleague. ~ الذي, اللواتي
+هذا كل [ما] أعرفه. = That is all I know. ~ لا, لم
+
+--- lesson ar-b2-process | How things are made | 9
+note:
+Process texts often use **يتم** with a noun: **يتم نقل المواد** (the materials are transported).
+words:
+الإنتاج = the production | production
+مادة خام = raw material | a raw material
+مصنع = factory | a factory
+يعالج = to process | processes
+ينقل = to transport | transports
+بعد ذلك = after that | subsequently
+في الختام = finally | lastly
+الجودة = the quality | quality
+يفحص = to check | to inspect | checks
+المستهلك = the consumer | consumer
+يوصل = to deliver | delivers
+منتج = product | a product
+sentences:
+أولا يتم نقل المواد الخام. = First the raw materials are transported.
+بعد ذلك تعالج في المصنع. = Next they are processed in the factory.
+يتم فحص الجودة بعناية. = The quality is carefully checked.
+في الختام يتم توصيل المنتجات. = Finally the products are delivered.
+المستهلك يدفع الثمن. = The consumer pays the price.
+كيف يصنع الجبن؟ = How is cheese made?
+gaps:
+سيتم [توصيل] الطرود غدا. = The parcels will be delivered tomorrow. ~ يوصل, وصل
+كيف [يصنع] هذا؟ = How is this made? ~ صنع, صناعة
+يتم [غسل] التفاح أولا. = The apples are washed first. ~ يغسل, غسيل
+
+=== unit hypothetical | What if | Regrets, guesses and reported speech.
+
+--- lesson ar-b2-regret | If only | 9
+note:
+Unreal past: **لو كنت أعرف لبقيت** (if I had known, I would have stayed). **ليتني** means if only I.
+words:
+ليتني = if only I
+يندم = to regret | regrets
+يخطئ = to make a mistake | to be mistaken
+وإلا = otherwise | or else
+القرار = the decision | decision
+اختيار = choice | a choice
+بعد فوات الأوان = in hindsight | too late
+يمنع = to prevent | prevents
+مناسبة = opportunity | occasion | an opportunity
+يشك = to doubt | doubts
+العواقب = the consequences
+مسبقا = in advance
+sentences:
+لو كنت أعرف ذلك لبقيت. = If I had known that, I would have stayed.
+ليتني استمعت! = If only I had listened!
+أندم على قراري. = I regret my decision.
+بعد فوات الأوان كان اختيارا جيدا. = In hindsight it was a good choice.
+كان بإمكاننا أن نمنع المشكلة. = We could have prevented the problem.
+كان عليك أن تتصل بي من قبل. = You should have called me earlier. | You should have phoned me sooner.
+gaps:
+[ليتني] عرفت! = If only I had known! ~ لعلني, ليته
+أنا [أندم] على ذلك. = I regret it. ~ ندمت, يندم
+كان [عليك] أن تتصل. = You should have called. ~ عليه, علينا
+
+--- lesson ar-b2-guess | Probably and perhaps | 9
+note:
+**يبدو أن** means it seems that, and **تبين أن** it turned out that. **حسب ما يقال** means reportedly.
+words:
+يبدو أن = it seems as if | it looks like
+تبين أن = it turns out that | it turned out that
+من المفترض = presumably | supposedly
+من الواضح = obviously | evidently
+من المحتمل أن = it is likely that
+يستبعد = to rule out | to exclude
+يفترض = to assume | to suppose
+انطباع = impression | an impression
+يعرف بالتأكيد = to know for sure
+حسب ما يقال = reportedly | it is said
+غير محتمل = unlikely
+قد = possibly | may | might
+sentences:
+على الأرجح هو عالق في الزحمة. = He is probably stuck in traffic. | He's probably stuck in traffic.
+يبدو أنها ستمطر. = It looks as if it is going to rain. | It looks like it's going to rain.
+تبين أنها كانت على حق. = It turned out that she was right. | It turns out that she was right.
+عندي انطباع أنه متعب. = I have the impression that he is tired.
+لا نستطيع أن نستبعد أي شيء. = We can't rule anything out. | We cannot exclude anything.
+يبدو هذا غير محتمل جدا. = That seems very unlikely.
+gaps:
+[تبين] أن هذا صحيح. = It turned out to be true. | It turns out to be true. ~ بين, تبيين
+من المحتمل [أن] يأتي. = He is likely to come. ~ لكي, لأن
+هي [على] الأرجح في البيت. = She is probably at home. ~ في, من
+
+--- lesson ar-b2-reported | He said that | 9
+note:
+In reported speech the tense usually stays as it was: **قال إنه متعب**. **إذا** or **هل** means whether: **سألت إذا كان عندي وقت**.
+words:
+قال إن = he said that
+سألت إذا = she asked whether | she asked if
+يدعي = to claim | claims
+يعترف = to admit | to confess
+ينكر = to deny | denies
+يشرح = to explain | explains
+يحذر = to warn | warns
+تصريح = statement | a statement
+حسب قوله = according to him
+مصدر = source | a source
+إشاعة = rumour | rumor | a rumour
+رسالة = message | letter | a message
+sentences:
+قال إنه متعب. = He said that he was tired. | He said he was tired.
+سألت إذا كنت أريد أن آتي معها. = She asked if I wanted to come along. | She asked whether I wanted to come.
+الوزير ينكر الإشاعة. = The minister denies the rumour. | The minister denies the rumor.
+اعترف أنه كان مخطئا. = He admitted that he had been wrong.
+هل تستطيع أن تشرح ما حدث؟ = Can you explain what has happened? | Can you explain what happened?
+الشرطة تحذر من الطرق الزلقة. = The police are warning about slippery roads. | The police warn of icy roads.
+gaps:
+سألت [إذا] كان عندي وقت. = She asked if I had time. ~ لكن, لأن
+قال [إنه] سيأتي. = He said he would come. ~ لأنه, لكنه
+[شرحت] ذلك. = I have explained it. ~ أشرح, سأشرح
+
+=== unit society | Society and debate | Arguing a point, work and the world.
+
+--- lesson ar-b2-argue | Making an argument | 9
+note:
+Linking words: **من ناحية … ومن ناحية أخرى**, **بالإضافة إلى ذلك**, **على العكس**.
+words:
+من ناحية = on the one hand
+من ناحية أخرى = on the other hand
+بالإضافة إلى ذلك = moreover | besides | in addition
+على العكس = by contrast | on the contrary
+رغم ذلك = despite that | nevertheless
+حجة = argument | an argument
+موقف = position | point of view
+ميزة = advantage | an advantage
+عيب = disadvantage | drawback | a disadvantage
+يقنع = to convince | to persuade
+يستنتج = to conclude | concludes
+نقاش = debate | discussion | a debate
+sentences:
+من ناحية هو عملي ومن ناحية أخرى غال. = On the one hand it is practical, on the other hand expensive.
+بالإضافة إلى ذلك يأخذ وقتا طويلا. = Moreover, it takes a long time. | Besides, it takes a long time.
+هذه الحجة لا تقنعني. = That argument does not convince me. | That argument doesn't convince me.
+أفهم موقفك. = I understand your position. | I understand your point of view.
+لكل ميزة عيب أيضا. = Every advantage also has a disadvantage.
+نستطيع أن نستنتج أنه يعمل. = We can conclude that it works.
+gaps:
+من [ناحية] هو جيد. = On the one hand it's good. ~ نواح, نحو
+[بالإضافة] إلى ذلك الوقت متأخر. = Besides, it's late. ~ إضافي, أضاف
+[أقنعني]. = He has convinced me. ~ يقنعني, سيقنعني
+
+--- lesson ar-b2-worklife | Work life | 9
+note:
+Arabic work emails are formal: **السيدة آنا المحترمة** and **مع أطيب التحيات**.
+words:
+عزيزي العميل = dear customer
+مع أطيب التحيات = kind regards | best regards
+الموعد النهائي = deadline | the deadline
+حجم العمل = the workload | workload
+استشارة = consultation | a consultation
+المسؤولية = the responsibility | responsibility
+ترقية = promotion | a promotion
+استقالة = resignation | dismissal
+النقابة = the union | the trade union
+العمل من البيت = working from home | to work from home
+يتفاوض = to negotiate | negotiates
+مرفق = attachment | attached
+sentences:
+التقرير في المرفق. = The report is in the attachment. | The report is attached.
+كان حجم العمل كبيرا مؤخرا. = The workload has been high lately.
+أعمل من البيت يومين في الأسبوع. = I work from home two days a week.
+يجب أن نتفاوض على الراتب. = We have to negotiate the salary. | We must negotiate about pay.
+عندها مسؤولية كبيرة. = She has a lot of responsibility. | She has a big responsibility.
+هل نستطيع تأجيل الموعد النهائي؟ = Can we move the deadline? | Can we postpone the deadline?
+gaps:
+مع أطيب [التحيات] = Kind regards ~ تحية, حيا
+أعمل [من] البيت. = I work from home. ~ إلى, على
+يجب أن [نتفاوض]. = We have to negotiate. ~ تفاوضنا, سنتفاوض
+
+--- lesson ar-b2-world | The wider world | 9
+note:
+For trends: **يرتفع** (rises), **ينخفض** (falls), **زيادة** (an increase), **انخفاض** (a decrease).
+words:
+المجتمع = society | the society
+الانتخابات = the election | elections
+الاقتصاد = the economy | economy
+البطالة = unemployment
+سوق السكن = the housing market
+الهجرة = immigration
+المساواة = equality | gender equality
+زيادة = increase | rise | an increase
+انخفاض = decrease | fall | a decrease
+يرتفع = to rise | rises
+ينخفض = to fall | falls
+السياسة = politics | policy
+sentences:
+الأسعار ترتفع منذ عدة أشهر. = Prices have been rising for several months. | Prices have risen for several months.
+انخفضت البطالة. = Unemployment has fallen. | Unemployment has gone down.
+الانتخابات بعد أسبوعين. = There is an election in two weeks. | The elections are in two weeks.
+تغيرت سياسة الحكومة. = The government's policy has changed.
+هناك زيادة كبيرة في عدد الطلاب. = There has been a large increase in the number of students. | There is a big increase in the number of students.
+سوق السكن مشكلة كبيرة. = The housing market is a big problem.
+gaps:
+[ارتفعت] الأسعار. = Prices have risen. ~ ترتفع, سترتفع
+هناك زيادة [في] حركة المرور. = There is an increase in traffic. ~ من, على
+العدد [ينخفض]. = The number is falling. ~ انخفض, انخفاض
+
+=== unit idioms | Natural Arabic | Everyday expressions and little words.
+
+--- lesson ar-b2-sayings | Everyday sayings | 9
+note:
+**إن شاء الله** (God willing) is said about any plan, by people of every faith.
+words:
+مضبوط = just right | exactly right
+مريح = cosy | cozy | comfortable
+لا مشكلة = no problem | don't worry
+يناسبني = that suits me | that works for me
+لا فكرة عندي = no idea | I have no idea
+على مهلك = take it easy | take your time
+يمد يد العون = to lend a hand
+يتدبر أمره = to manage | to get by
+مفلس = broke | to be broke
+يتابع = to keep track of | to follow
+يمر = to drop by | to pass by
+بالتوفيق = good luck
+sentences:
+الجو مضبوط اليوم. = The weather is just right today. | It is just warm enough today.
+ما أجمل أن تكون هنا! = How nice that you are here!
+لا مشكلة، كل شيء على ما يرام. = No problem, it's fine. | Don't worry, everything is fine.
+لا فكرة عندي. = I have no idea.
+أنا مفلس هذا الشهر. | أنا مفلسة هذا الشهر. = I am broke this month. | I'm totally broke this month.
+سأمر عليك الليلة. = I'll drop by tonight. | I'll pop round this evening.
+gaps:
+على [مهلك]. = Take it easy. ~ مهل, أمهل
+[لا] فكرة عندي. = I have no idea. ~ لن, لم
+[بالتوفيق]! = Good luck! ~ وفق, موفق
+
+--- lesson ar-b2-particles | Little words | 9
+note:
+Small words like **يعني**, **طيب** and **خلاص** carry a lot of meaning and rarely translate directly.
+words:
+يعني = I mean | like
+طيب = OK | well | fine
+يا = oh | hey (when calling someone)
+خلاص = that's it | enough | done
+آه = oh | I see
+بالضبط = exactly | precisely
+بالمناسبة = by the way
+في الحقيقة = actually | really
+على أي حال = anyway | in any case
+إلى حد ما = quite | rather | fairly
+لا يهم = never mind | it doesn't matter
+إطلاقا = absolutely not | not at all
+sentences:
+أنت تعرف كيف هي الأمور. = You know how it is. | You know how things are.
+لا يهم، هذا ليس مهما. = Never mind, it is not important. | Whatever, it's not important.
+بالمناسبة، هل رأيت أوسكار؟ = By the way, have you seen Oskar?
+في الحقيقة ليست عندي رغبة. = Actually, I don't feel like it.
+كان ذلك صعبا إلى حد ما. = It was quite difficult. | It was fairly hard.
+على أي حال نلتقي غدا. = Anyway, we'll see each other tomorrow. | Anyway, see you tomorrow.
+gaps:
+[بالمناسبة]، ماذا تفعل؟ = By the way, what are you doing? ~ مناسبة, المناسب
+سأذهب [على] أي حال. = I'm going anyway. ~ في, من
+كان جيدا [إلى] حد ما. = It was quite good. ~ على, من
+
+--- lesson ar-b2-culture | Arab life | 9
+note:
+**الضيافة**, hospitality, matters a lot: guests are offered coffee, dates and food, and saying no once is only polite.
+words:
+القهوة العربية = Arabic coffee
+التمر = dates
+رمضان = Ramadan
+الإفطار = iftar | the evening meal in Ramadan
+الحمص = hummus
+الفلافل = falafel
+الضيافة = hospitality
+سوق = market | souk | a market
+الصحراء = the desert | desert
+العيد = Eid | the holiday
+صحتين = enjoy your meal
+طابور = queue | line | a queue
+sentences:
+تفضل قهوة عربية. = Have some Arabic coffee. | Please have some Arabic coffee.
+أحب التمر مع القهوة. = I love dates with coffee. | I like dates with coffee.
+في رمضان نفطر بعد غروب الشمس. = In Ramadan we break the fast after sunset.
+اشترينا توابل في السوق. = We bought spices at the market. | We bought spices in the souk.
+الحمص والفلافل لذيذان. = Hummus and falafel are tasty.
+الصحراء جميلة في الليل. = The desert is beautiful at night.
+gaps:
+تفضل [قهوة] عربية. = Have some Arabic coffee. ~ قهوتي, مقهى
+نقف في [الطابور]. = We are queueing. ~ طوابير, الطابع
+[صحتين]! = Enjoy your meal! ~ صحة, صحي
