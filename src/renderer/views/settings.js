@@ -1,6 +1,7 @@
 // Settings: look and sound, voices, the daily goal, the account, updates and your data.
 import { h, api, toast, ask, iconEl } from '../ui.js';
 import { t } from '../i18n.js';
+import { planCard } from '../plan.js';
 import { say } from '../voice.js';
 
 export default function settings(root, S, ctx) {
@@ -28,6 +29,15 @@ export default function settings(root, S, ctx) {
       h('div.row', {}, S.courses.map((c) => h('button.btn.sm.secondary', { onclick: () => say(c.hello, c.id) }, iconEl('speaker'), c.name))),
     );
 
+  // Made once each time Settings opens, so changing a setting doesn't ask the server again.
+  const plan = planCard({
+    title: t('Your plan'),
+    load: S.account ? () => api(window.fluent.plan()) : null,
+    gives: t('Every lesson in all Fluent courses.'),
+    free: t('The first unit of every course is free; Pro lessons are open to everyone while Pro is not for sale.'),
+    upgrade: () => window.fluent.openPricing(),
+  });
+
   function draw() {
     const update = h('button.btn.sm.secondary', {
       onclick: async () => {
@@ -50,6 +60,7 @@ export default function settings(root, S, ctx) {
           'div.settings-list',
           {},
           row(t('Theme'), null, seg('theme', [['system', t('System')], ['light', t('Light')], ['dark', t('Dark')]])),
+          row(t('Full screen'), t('Fill the whole screen. Press F11 at any time to switch.'), h('button.btn.sm.secondary', { onclick: () => window.fluent.toggleFullScreen() }, t('Switch full screen'))),
           row(t('Text size'), t('Size of the words and sentences in exercises.'), seg('textSize', [['s', 'S'], ['m', 'M'], ['l', 'L']])),
           row(t('Sounds'), t('Quiet tones for right answers and finished lessons.'), toggle('sound')),
           row(t('Motion'), null, seg('motion', [['full', t('Full')], ['system', t('System')], ['reduced', t('Reduced')]])),
@@ -79,7 +90,7 @@ export default function settings(root, S, ctx) {
           S.account
             ? row(t('Signed in'), S.account.email, h('div.row', {}, h('button.btn.sm.secondary', { onclick: async () => { await api(window.fluent.signOut()); S.account = null; S.guest = false; ctx.go({ name: 'onboarding', stage: 'account' }); } }, t('Sign out'))))
             : row(t('Not signed in'), t('An account is optional. It is the same free Steelfable account as Margin and Indent.'), h('button.btn.sm.secondary', { onclick: () => { S.guest = false; ctx.go({ name: 'onboarding', stage: 'account' }); } }, t('Sign in'))),
-          row(t('Your plan'), t('Free plan. The first unit of every course is free; Pro lessons are open to everyone while Pro is not for sale.'), h('button.btn.sm', { onclick: () => window.fluent.openPricing() }, t('Upgrade'))),
+          plan,
           S.account
             ? row(t('Delete account'), t('Deletes your Steelfable account, also for Margin and Indent. Your progress on this computer stays.'), h('button.btn.sm.secondary', {
                 onclick: async () => {

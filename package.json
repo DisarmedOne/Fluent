@@ -1,7 +1,7 @@
 {
   "name": "fluent",
   "productName": "Fluent",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Learn a language by using it.",
   "main": "src/main/main.js",
   "private": true,

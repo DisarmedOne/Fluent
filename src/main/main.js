@@ -6,6 +6,7 @@ const { FluentError, friendly } = require('./errors');
 const { createEngine } = require('./engine');
 const updater = require('./updater');
 const account = require('./account');
+const plan = require('./plan');
 const catalog = require('../courses').load();
 
 const BAR = { light: { color: '#F1EEF2', symbolColor: '#4A424E' }, dark: { color: '#161317', symbolColor: '#BEB3C2' } };
@@ -26,6 +27,8 @@ function paintTitleBar() {
   win.setBackgroundColor(c.color);
 }
 
+const toggleFullScreen = () => win?.setFullScreen(!win.isFullScreen());
+
 function createWindow() {
   const c = BAR[isDark() ? 'dark' : 'light'];
   win = new BrowserWindow({
@@ -41,6 +44,15 @@ function createWindow() {
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, sandbox: true },
   });
   win.once('ready-to-show', () => win.show());
+  // There is no menu, so F11 is wired up here.
+  win.webContents.on('before-input-event', (e, input) => {
+    if (input.type !== 'keyDown' || input.key !== 'F11') return;
+    e.preventDefault();
+    if (!input.isAutoRepeat) toggleFullScreen();
+  });
+  win.on('enter-full-screen', () => emit('fullscreen', true));
+  win.on('leave-full-screen', () => emit('fullscreen', false));
+  win.webContents.on('did-finish-load', () => emit('fullscreen', win.isFullScreen()));
   win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   win.webContents.on('will-navigate', (e) => e.preventDefault());
   win.webContents.on('will-attach-webview', (e) => e.preventDefault());
@@ -57,6 +69,37 @@ async function saveAccount(r) {
   return publicAccount();
 }
 const readSession = (saved) => JSON.parse(safeStorage.decryptString(Buffer.from(saved.session, 'base64')));
+
+// Renewing replaces the saved sign-in, so only one renewal may run at a time.
+let renewing = null;
+async function accessToken() {
+  const expired = () => new FluentError('SIGNIN', 'Your sign-in has expired. Sign out, then sign in again.');
+  const saved = S().account;
+  if (!saved) throw expired();
+  let session;
+  try {
+    session = readSession(saved);
+  } catch {
+    throw expired();
+  }
+  if (session.expires_at * 1000 > Date.now() + 60e3) return session.access_token;
+  renewing ??= (async () => {
+    try {
+      const fresh = await account.refresh(session);
+      saved.session = safeStorage.encryptString(JSON.stringify(fresh)).toString('base64');
+      await store.save();
+      return fresh.access_token;
+    } catch (e) {
+      if (e.code === 'OFFLINE' || e.code === 'SERVER' || e.code === 'RATE') throw e;
+      throw expired();
+    } finally {
+      renewing = null;
+    }
+  })();
+  return renewing;
+}
+
+const accountPlan = async () => plan.describe(await account.myPlans(await accessToken()));
 
 async function accountGoogle() {
   const r = await account.signInWithGoogle((url) => shell.openExternal(url), {
@@ -137,6 +180,10 @@ function registerIpc() {
   handle('account:google', accountGoogle);
   handle('account:google-cancel', () => account.cancelGoogle());
   handle('account:signout', accountSignOut);
+  handle('account:plan', accountPlan);
+  handle('window:fullscreen', () => {
+    toggleFullScreen();
+  });
   handle('account:delete', accountDelete);
 
   handle('onboarding:recommend', (goals) => L.recommend(Array.isArray(goals) ? goals : [], catalog.courses.map((c) => c.id)));

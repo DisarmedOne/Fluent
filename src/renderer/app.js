@@ -1,3 +1,4 @@
+import { proName } from './plan.js';
 import { h, iconEl, api, toast, setSound, sound, tooltips } from './ui.js';
 import { t, tn, setLang } from './i18n.js';
 import { loadVoices, configureVoice } from './voice.js';
@@ -73,6 +74,7 @@ function render() {
     view.scrollTop = 0;
     document.getElementById('shell').classList.toggle('focus', FOCUS.has(S.route.name));
     renderSidebar();
+    checkPlan();
     cleanup = views[S.route.name](view, S, ctx) || null;
   };
   // A hidden window (minimised, or still opening) cannot animate, so it swaps straight away.
@@ -80,6 +82,25 @@ function render() {
     const tr = document.startViewTransition(swap);
     for (const p of [tr.ready, tr.finished]) p.catch(() => {});
   } else swap();
+}
+
+// Asked again only when the signed-in account changes.
+// For the sidebar: undefined while unknown (it then says nothing), null on the free plan.
+let planFor = null;
+function checkPlan() {
+  const who = S.account?.email ?? '';
+  if (who === planFor) return;
+  planFor = who;
+  S.planName = who ? undefined : null;
+  renderSidebar();
+  if (!who) return;
+  api(window.fluent.plan())
+    .then((plans) => {
+      if (planFor !== who) return;
+      S.planName = proName(plans);
+      renderSidebar();
+    })
+    .catch(() => {});
 }
 
 function renderSidebar() {
@@ -109,7 +130,9 @@ function renderSidebar() {
     h(
       'div.sidecard',
       {},
-      h('div.plan', {}, h('span.label', {}, t('Free plan')), h('button.btn.sm', { type: 'button', onclick: () => window.fluent.openPricing() }, t('Upgrade'))),
+      S.planName === undefined
+        ? null
+        : h('div.plan', {}, h('span.label', {}, S.planName ?? t('Free plan')), S.planName ? null : h('button.btn.sm', { type: 'button', onclick: () => window.fluent.openPricing() }, t('Upgrade'))),
       h(
         `div.goal${met ? '.met' : ''}`,
         {},
@@ -150,6 +173,10 @@ function showUpdate({ version, current }) {
 }
 
 tooltips();
+
+// Registered before the app starts, so a reload in full screen still shows the way out.
+document.getElementById('exit-full').onclick = () => window.fluent.toggleFullScreen();
+window.fluent.onFullScreen((on) => document.body.classList.toggle('fullscreen', on));
 
 async function boot() {
   const [data] = await Promise.all([api(window.fluent.boot()), loadVoices()]);
