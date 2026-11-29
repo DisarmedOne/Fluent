@@ -321,7 +321,7 @@ namespace FluentSetup
             link.TargetPath = AppExe;
             link.WorkingDirectory = Dir;
             link.IconLocation = AppExe + ",0";
-            link.Description = "Learn to code by writing it.";
+            link.Description = "Learn a language by using it.";
             link.Save();
         }
 
