@@ -7,6 +7,7 @@ const { createEngine } = require('./engine');
 const updater = require('./updater');
 const account = require('./account');
 const accountCheck = require('./sync');
+const paywall = require('./paywall');
 const catalog = require('../courses').load();
 
 const BAR = { light: { color: '#F1EEF2', symbolColor: '#4A424E' }, dark: { color: '#161317', symbolColor: '#BEB3C2' } };
@@ -64,6 +65,7 @@ const emit = (channel, payload) => win?.webContents.send(channel, payload);
 // ---------- account (the shared Steelfable account; optional) ----------
 const publicAccount = () => (S().account ? { email: S().account.email, name: S().account.name ?? '' } : null);
 async function saveAccount(r) {
+  delete S().pro;
   S().account = { email: r.email, session: safeStorage.encryptString(JSON.stringify(r.session)).toString('base64') };
   await store.save();
   return publicAccount();
@@ -99,7 +101,7 @@ async function accessToken() {
   return renewing;
 }
 
-const syncAccount = () =>
+const checkAccount = () =>
   accountCheck.check({
     current: () => S().account ?? null,
     token: accessToken,
@@ -107,6 +109,7 @@ const syncAccount = () =>
     plans: account.myPlans,
     save: () => store.save(),
     forget: async () => {
+      delete S().pro;
       delete S().account;
       S().guest = false;
       await store.save();
@@ -142,8 +145,28 @@ async function accountDelete() {
   return null;
 }
 
+// Plans are saved on every look, so Pro works offline until it ends.
+async function syncAccount() {
+  const result = await checkAccount();
+  if (result.state === 'ok') {
+    S().pro = result.plans;
+    await store.save();
+  }
+  return result;
+}
+
+// Asks the server once more before saying no, so a plan bought a minute ago opens straight away.
+async function proLocked() {
+  if (!paywall.locked(S(), 'fluent')) return false;
+  if (S().account) await syncAccount().catch(() => {});
+  return paywall.locked(S(), 'fluent');
+}
+// A lesson after the first unit that has not been finished. Finished lessons stay open.
+const lockedLesson = async (view) => view.pro && !view.done && (await proLocked());
+
 async function accountSignOut() {
   const saved = S().account;
+  delete S().pro;
   delete S().account;
   S().guest = false;
   await store.save();
@@ -232,7 +255,11 @@ function registerIpc() {
 
   handle('courses:list', engine.courses);
   handle('course:set', saving(engine.setCourse));
-  handle('lesson:get', engine.lesson);
+  handle('lesson:get', async (id) => {
+    const view = engine.lesson(id);
+    if (await lockedLesson(view)) throw new FluentError('PRO', 'This lesson is part of Fluent Pro.');
+    return view;
+  });
   handle('step:done', saving(engine.stepDone));
   handle('lesson:done', saving(engine.lessonDone));
   handle('lesson:position', saving((id, index) => {
@@ -252,11 +279,17 @@ function registerIpc() {
   handle('home:get', engine.home);
   handle('practice:get', engine.practice);
   handle('practice:rate', saving(engine.rate));
-  handle('drill:get', engine.drill);
+  handle('drill:get', async (kind, opts) => {
+    if (kind === 'listen' && (await proLocked())) throw new FluentError('PRO', 'Listening practice is part of Fluent Pro.');
+    return engine.drill(kind, opts);
+  });
   handle('drill:done', saving(engine.drillDone));
   handle('challenge:get', engine.challenge);
   handle('challenge:done', saving(engine.challengeDone));
-  handle('lightning:get', engine.lightning);
+  handle('lightning:get', async (...args) => {
+    if (await proLocked()) throw new FluentError('PRO', 'The lightning round is part of Fluent Pro.');
+    return engine.lightning(...args);
+  });
   handle('lightning:done', saving(engine.lightningDone));
   handle('words:get', engine.words);
   handle('progress:get', engine.progress);
@@ -286,6 +319,15 @@ function registerIpc() {
   handle('open:data', () => shell.openPath(store.root()));
   // Windows' own page for adding speech voices (Settings > Time & language > Speech).
   handle('open:voices', () => shell.openExternal('ms-settings:speech'));
+  handle('pro:check', async (route) => {
+    if (route.name === 'session' && ['listen', 'lightning'].includes(route.kind)) return proLocked();
+    if (route?.name !== 'lesson') return false;
+    try {
+      return await lockedLesson(engine.lesson(route.id));
+    } catch {
+      return false; // the lesson screen itself says what is wrong
+    }
+  });
   handle('open:pricing', () => shell.openExternal('https://steelfable.com/pricing/'));
   handle('open:website', () => shell.openExternal('https://steelfable.com/fluent/'));
   handle('open:support', () => shell.openExternal('https://steelfable.com/contact/'));
@@ -305,6 +347,9 @@ else {
     app.setAppUserModelId(app.isPackaged ? 'app.fluent.languages' : process.execPath);
     await store.load();
     registerIpc();
+    const askSale = () => paywall.refresh(S(), () => store.save());
+    askSale();
+    setInterval(askSale, 3 * 3600e3).unref();
     nativeTheme.on('updated', paintTitleBar);
     createWindow();
     updater.start();

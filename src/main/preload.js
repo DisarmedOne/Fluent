@@ -63,6 +63,7 @@ contextBridge.exposeInMainWorld('fluent', {
   openData: () => call('open:data'),
   openVoices: () => call('open:voices'),
   openPricing: () => call('open:pricing'),
+  proCheck: (route) => call('pro:check', route),
   openWebsite: () => call('open:website'),
   openSupport: () => call('open:support'),
   openTerms: () => call('open:terms'),
