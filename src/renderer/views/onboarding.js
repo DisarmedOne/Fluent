@@ -44,7 +44,9 @@ export default function onboarding(root, S, ctx) {
     ob.quiz = null;
     ob.stage = 'placement';
   } else if (S.route.stage) ob.stage = S.route.stage;
-  if (ob.stage === 'account' && (S.account || S.guest)) ob.stage = S.onboarding.done ? 'done' : 'goals';
+  // Nothing past the welcome screen works without an account.
+  if (!S.account && ob.stage !== 'intro') ob.stage = 'account';
+  if (ob.stage === 'account' && S.account) ob.stage = S.onboarding.done ? 'done' : 'goals';
   if (ob.stage === 'done') return ctx.enter();
   let stop = null;
 
@@ -133,7 +135,7 @@ export default function onboarding(root, S, ctx) {
           h('p.label', {}, t('A Steelfable app')),
           h('h1.h1', {}, t('Learn a language by '), h('em', {}, t('using')), t(' it.')),
           h('p.lede', {}, t('{n} languages from English. Short lessons where you hear, build and write real sentences, and a review that brings every word back before you forget it. No AI, no ads, and it all runs on your own computer.', { n: S.courses.length })),
-          h('div.row', {}, h('button.btn.lg.accent', { onclick: () => go(S.account || S.guest ? 'goals' : 'account'), autofocus: true }, t('Get started'), iconEl('arrow'))),
+          h('div.row', {}, h('button.btn.lg.accent', { onclick: () => go(S.account ? 'goals' : 'account'), autofocus: true }, t('Get started'), iconEl('arrow'))),
         ),
         stageEl,
       ),
@@ -158,21 +160,8 @@ export default function onboarding(root, S, ctx) {
       ageNote.textContent = t('Tick this box to continue.');
       ageBox.focus();
     };
-    const skip = h('button.link.quiet', {
-      type: 'button',
-      onclick: async () => {
-        if (!ob.adult) return nudge();
-        try {
-          await api(window.fluent.skipSignIn());
-          S.guest = true;
-          next();
-        } catch (e) {
-          toast(e.message);
-        }
-      },
-    }, t('Not now: use Fluent without an account'));
     const lock = () => {
-      for (const b of [...holder.querySelectorAll('[data-adult]'), skip]) b.setAttribute('aria-disabled', String(!ob.adult));
+      for (const b of holder.querySelectorAll('[data-adult]')) b.setAttribute('aria-disabled', String(!ob.adult));
     };
     const next = () => (S.onboarding.done ? ctx.enter() : go('goals'));
 
@@ -245,12 +234,11 @@ export default function onboarding(root, S, ctx) {
       { style: 'max-width: 620px' },
       h('p.label', {}, t('Before you start')),
       h('h1.h1', {}, t('Your Steelfable account')),
-      h('p.lede', {}, t('An account is optional. It is the same free account as Margin and Indent. Your lessons and progress stay on this computer either way.')),
+      h('p.lede', {}, t('Fluent needs a free Steelfable account, the same one as Margin and Indent. Your lessons and progress stay on this computer.')),
       ageRow,
       ageNote,
       h('p.hint', {}, `${t('By continuing, you agree to the terms.')} `, h('button.link.quiet', { type: 'button', onclick: () => window.fluent.openTerms() }, t('Terms')), ' · ', h('button.link.quiet', { type: 'button', onclick: () => window.fluent.openPrivacy() }, t('Privacy policy'))),
       holder,
-      h('div', {}, skip),
     );
   }
 

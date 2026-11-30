@@ -27,7 +27,6 @@ const fresh = () => ({
   progress: {}, // lessonId -> { done, xp, steps: { [i]: { right, first } }, placed }
   position: {}, // lessonId -> step index to resume at
   words: {}, // "course:word" -> strength { m, s, n, last } and, once learned, review { due, ease, interval, reps }
-  guest: false,
 });
 
 const store = {
