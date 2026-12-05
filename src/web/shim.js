@@ -91,6 +91,16 @@ const saving = (fn) => async (...args) => {
   return r;
 };
 
+// A link from the home page can open a course: /app/fluent/?course=es
+{
+  const want = new URLSearchParams(location.search).get('course');
+  if (want && catalog.byId[want] && S().onboarding.done) {
+    engine.setCourse(want);
+    save().catch(() => {});
+  }
+  if (want) history.replaceState(null, '', location.pathname);
+}
+
 const handlers = {
   boot: () => ({ settings: publicSettings(), onboarding: S().onboarding, profile: engine.profile(), courses: engine.courses(), course: S().course, version: 'web', account: publicAccount() }),
   sendCode: acct.handlers.sendCode,
