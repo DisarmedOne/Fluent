@@ -12,8 +12,9 @@ cpSync(R + 'styles.css', OUT + 'styles.css');
 cpSync(R + 'views', OUT + 'views', { recursive: true });
 for (const f of ['auth.js', 'session.js', 'apps.js', 'apps.css']) cpSync(SHARED + f, OUT + f);
 for (const f of ['shim.js', 'web.css']) cpSync('src/web/' + f, OUT + f);
-// Recordings are not on the web yet: reading aloud uses the voices built into the browser.
-writeFileSync(OUT + 'audio/manifest.js', 'export default {};\n');
+// The recordings are on R2 (build/upload-audio.mjs); the page plays them from there.
+cpSync(R + 'audio/manifest.js', OUT + 'audio/manifest.js');
+writeFileSync(OUT + 'voice.js', readFileSync(R + 'voice.js', 'utf8').replace('new Audio(`audio/${file}`)', 'new Audio(`https://downloads.steelfable.com/fluent-audio/${file}`)'));
 // session.js in Margin imports nothing; auth.js imports it from the same folder.
 
 const patch = (text, edits) => edits.reduce((out, [from, to]) => {
