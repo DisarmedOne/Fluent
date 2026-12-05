@@ -10,7 +10,7 @@ mkdirSync(OUT + 'audio', { recursive: true });
 for (const f of readdirSync(R).filter((n) => n.endsWith('.js'))) if (f !== 'app.js') cpSync(R + f, OUT + f);
 cpSync(R + 'styles.css', OUT + 'styles.css');
 cpSync(R + 'views', OUT + 'views', { recursive: true });
-for (const f of ['auth.js', 'session.js', 'apps.js', 'apps.css']) cpSync(SHARED + f, OUT + f);
+for (const f of ['auth.js', 'session.js', 'apps.js', 'apps.css', 'appsync.js', 'shared.js', 'syncrow.js']) cpSync(SHARED + f, OUT + f);
 for (const f of ['shim.js', 'web.css']) cpSync('src/web/' + f, OUT + f);
 // The recordings are on R2 (build/upload-audio.mjs); the page plays them from there.
 cpSync(R + 'audio/manifest.js', OUT + 'audio/manifest.js');
@@ -28,6 +28,20 @@ writeFileSync(
     ["h('span.ver', {}, 'v' + S.version)", "h('span.ver', {}, 'web')"],
     ['        h(`span.streak${p.streak ? \'\' : \'.cold\'}`', '        h(`span.streak${p.streak ? \'\' : \'.cold\'}`'],
   ]).replace(/(\n  \);\n}\n\nfunction showUpdate)/, "\n    appSwitcher('Fluent'),$1"),
+);
+
+// On the web the data is in the browser: no folder to open, nothing to update, and progress can follow the account.
+const settingsSrc = readFileSync(R + 'views/settings.js', 'utf8');
+writeFileSync(
+  OUT + 'views/settings.js',
+  patch(settingsSrc, [
+    ["import { h", "import { syncControl } from '../syncrow.js';\nimport { h"],
+    [
+      "row(t('Your data'), t('Progress and words are stored on this computer only.'), button(t('Open data folder'), () => window.fluent.openData())),",
+      "row(t('Sync across devices'), t('Keep your progress on your account so it follows you to other browsers. Off until you turn it on, on each device.'), syncControl(h, t, window.fluent)),\n    row(t('Your data'), t('Progress and words are saved in this browser.'), h('span')),",
+    ],
+    [/ {4}row\(t\('Updates'\),.*\r?\n/.exec(settingsSrc)[0], ''],
+  ]),
 );
 
 const wrap = (src, out, { head = '', uses = {} } = {}) => {

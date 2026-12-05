@@ -7,6 +7,7 @@ import errors from './errors-core.js';
 import paywall from './paywall-core.js';
 import plan from './plan-core.js';
 import { makeAccount } from './auth.js';
+import { syncControl } from './appsync.js';
 
 const { FluentError, friendly } = errors;
 const KEY = 'fluent.state';
@@ -35,9 +36,12 @@ function load() {
 }
 let state = load();
 const S = () => state;
+let sync = null; // the switch in Settings (appsync.js), set up below
+const write = () => localStorage.setItem(KEY, JSON.stringify(state));
 const save = async () => {
   try {
-    localStorage.setItem(KEY, JSON.stringify(state));
+    write();
+    sync?.touch();
   } catch {
     throw new FluentError('STORAGE', 'This browser has no room left to save your progress.');
   }
@@ -48,6 +52,16 @@ const engine = engineCore.createEngine(S, catalog);
 const L = learn;
 
 const acct = makeAccount({ Err: FluentError, state: S, save, describe: plan.describe });
+sync = syncControl({
+  app: 'fluent',
+  local: S,
+  apply: async (merged) => {
+    Object.assign(state, merged);
+    write();
+  },
+  token: acct.accessToken,
+});
+sync.now();
 const publicAccount = () => {
   const a = acct.current();
   return a ? { email: a.email, name: S().account?.name ?? '' } : null;
@@ -162,9 +176,13 @@ const handlers = {
     S().settings.rate = Math.min(1.2, Math.max(0.5, S().settings.rate || 0.9));
     return publicSettings();
   }),
-  resetProgress: saving(() => {
+  syncStatus: () => sync.status(),
+  setSync: (on) => sync.set(!!on),
+  syncNow: () => sync.now().then(() => sync.status()),
+  resetProgress: saving(async () => {
     const keep = { settings: S().settings, account: S().account };
     state = { ...fresh(), ...keep };
+    await sync.set(false); // otherwise the saved copy would bring the progress straight back
     return true;
   }),
   reload: () => location.reload(),
