@@ -10,8 +10,8 @@ export function proWall(openPricing) {
     h(
       'form',
       { method: 'dialog' },
-      h('h2.h2', { id: 'pro-title' }, t('Part of Fluent Pro')),
-      h('p.small', {}, t('Lessons after the first unit, listening practice and the lightning round come with Fluent Pro. Finished lessons stay open, and word review stays free.')),
+      h('h2.h2', { id: 'pro-title' }, t('Part of Steelfable Pro')),
+      h('p.small', {}, t('Lessons after the first unit, listening practice and the lightning round come with Steelfable Pro. Finished lessons stay open, and word review stays free.')),
       h('div.row', {}, h('button.btn', { type: 'button', onclick: () => (openPricing(), dialog.close()) }, t('See plans')), h('button.link.quiet', { type: 'submit' }, t('Not now'))),
     ),
   );

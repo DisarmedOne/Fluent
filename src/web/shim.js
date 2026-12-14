@@ -139,7 +139,7 @@ const handlers = {
   setCourse: saving(engine.setCourse),
   lesson: async (id) => {
     const view = engine.lesson(id);
-    if (await lockedLesson(view)) throw new FluentError('PRO', 'This lesson is part of Fluent Pro.');
+    if (await lockedLesson(view)) throw new FluentError('PRO', 'This lesson is part of Steelfable Pro.');
     return view;
   },
   stepDone: saving(engine.stepDone),
@@ -162,14 +162,14 @@ const handlers = {
   practice: engine.practice,
   rate: saving(engine.rate),
   drill: async (kind, opts) => {
-    if (kind === 'listen' && (await proLocked())) throw new FluentError('PRO', 'Listening practice is part of Fluent Pro.');
+    if (kind === 'listen' && (await proLocked())) throw new FluentError('PRO', 'Listening practice is part of Steelfable Pro.');
     return engine.drill(kind, opts);
   },
   drillDone: saving(engine.drillDone),
   challenge: engine.challenge,
   challengeDone: saving(engine.challengeDone),
   lightning: async (...args) => {
-    if (await proLocked()) throw new FluentError('PRO', 'The lightning round is part of Fluent Pro.');
+    if (await proLocked()) throw new FluentError('PRO', 'The lightning round is part of Steelfable Pro.');
     return engine.lightning(...args);
   },
   lightningDone: saving(engine.lightningDone),

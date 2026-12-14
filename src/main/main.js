@@ -252,7 +252,7 @@ function registerIpc() {
   handle('course:set', saving(engine.setCourse));
   handle('lesson:get', async (id) => {
     const view = engine.lesson(id);
-    if (await lockedLesson(view)) throw new FluentError('PRO', 'This lesson is part of Fluent Pro.');
+    if (await lockedLesson(view)) throw new FluentError('PRO', 'This lesson is part of Steelfable Pro.');
     return view;
   });
   handle('step:done', saving(engine.stepDone));
@@ -275,14 +275,14 @@ function registerIpc() {
   handle('practice:get', engine.practice);
   handle('practice:rate', saving(engine.rate));
   handle('drill:get', async (kind, opts) => {
-    if (kind === 'listen' && (await proLocked())) throw new FluentError('PRO', 'Listening practice is part of Fluent Pro.');
+    if (kind === 'listen' && (await proLocked())) throw new FluentError('PRO', 'Listening practice is part of Steelfable Pro.');
     return engine.drill(kind, opts);
   });
   handle('drill:done', saving(engine.drillDone));
   handle('challenge:get', engine.challenge);
   handle('challenge:done', saving(engine.challengeDone));
   handle('lightning:get', async (...args) => {
-    if (await proLocked()) throw new FluentError('PRO', 'The lightning round is part of Fluent Pro.');
+    if (await proLocked()) throw new FluentError('PRO', 'The lightning round is part of Steelfable Pro.');
     return engine.lightning(...args);
   });
   handle('lightning:done', saving(engine.lightningDone));
